@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="516" viewBox="0 0 950 516">
+<title>Mean absolute error of remaining energy estimates during 1C discharge</title>
+<desc>The two-rate estimate has the lowest mean absolute error at each temperature. Each group uses the same four cells. The primary comparison covers 20, 30 and 35 °C.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#19324a">
+<text x="30" y="37" font-size="25" text-anchor="start" fill="#19324a" font-weight="700">Remaining energy during intermittent 1C discharge</text>
+<text x="30" y="67" font-size="17" text-anchor="start" fill="#19324a" font-weight="400">Mean absolute error (Wh)   ·   Four sodium-ion cells weighted equally</text>
+<text x="90" y="440" font-size="16" text-anchor="middle" fill="#19324a" font-weight="400">10</text>
+<rect x="238" y="97" width="44" height="315" fill="#e0efee"/>
+<text x="260" y="440" font-size="16" text-anchor="middle" fill="#19324a" font-weight="400">20</text>
+<text x="345" y="440" font-size="16" text-anchor="middle" fill="#19324a" font-weight="400">25</text>
+<rect x="408" y="97" width="44" height="315" fill="#e0efee"/>
+<text x="430" y="440" font-size="16" text-anchor="middle" fill="#19324a" font-weight="400">30</text>
+<rect x="493" y="97" width="44" height="315" fill="#e0efee"/>
+<text x="515" y="440" font-size="16" text-anchor="middle" fill="#19324a" font-weight="400">35</text>
+<text x="685" y="440" font-size="16" text-anchor="middle" fill="#19324a" font-weight="400">45</text>
+<text x="69" y="418.0" font-size="16" text-anchor="end" fill="#19324a" font-weight="400">0.00</text>
+<path d="M80 412.0H699" stroke="#c1ceda"/>
+<text x="69" y="355.0" font-size="16" text-anchor="end" fill="#19324a" font-weight="400">0.05</text>
+<path d="M80 349.0H699" stroke="#c1ceda"/>
+<text x="69" y="292.0" font-size="16" text-anchor="end" fill="#19324a" font-weight="400">0.10</text>
+<path d="M80 286.0H699" stroke="#c1ceda"/>
+<text x="69" y="229.0" font-size="16" text-anchor="end" fill="#19324a" font-weight="400">0.15</text>
+<path d="M80 223.0H699" stroke="#c1ceda"/>
+<text x="69" y="166.0" font-size="16" text-anchor="end" fill="#19324a" font-weight="400">0.20</text>
+<path d="M80 160.0H699" stroke="#c1ceda"/>
+<text x="69" y="103.0" font-size="16" text-anchor="end" fill="#19324a" font-weight="400">0.25</text>
+<path d="M80 97.0H699" stroke="#c1ceda"/>
+<polyline points="90,291.92 260,264.33 345,239.01 430,198.59 515,165.43 685,130.13" stroke="#80527b" fill="none" stroke-width="3" stroke-dasharray="6 5"/>
+<circle cx="90" cy="291.92" r="5.6" fill="#80527b" stroke="white" stroke-width="1.6"/>
+<circle cx="260" cy="264.33" r="5.6" fill="#80527b" stroke="white" stroke-width="1.6"/>
+<circle cx="345" cy="239.01" r="5.6" fill="#80527b" stroke="white" stroke-width="1.6"/>
+<circle cx="430" cy="198.59" r="5.6" fill="#80527b" stroke="white" stroke-width="1.6"/>
+<circle cx="515" cy="165.43" r="5.6" fill="#80527b" stroke="white" stroke-width="1.6"/>
+<circle cx="685" cy="130.13" r="5.6" fill="#80527b" stroke="white" stroke-width="1.6"/>
+<text x="711" y="136.13" font-size="17" text-anchor="start" fill="#80527b" font-weight="700">Calendar lookup</text>
+<polyline points="90,137.78 260,228.43 345,248.59 430,277.2 515,307.45 685,332.74" stroke="#b34e15" fill="none" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="90" cy="137.78" r="5.6" fill="#b34e15" stroke="white" stroke-width="1.6"/>
+<circle cx="260" cy="228.43" r="5.6" fill="#b34e15" stroke="white" stroke-width="1.6"/>
+<circle cx="345" cy="248.59" r="5.6" fill="#b34e15" stroke="white" stroke-width="1.6"/>
+<circle cx="430" cy="277.2" r="5.6" fill="#b34e15" stroke="white" stroke-width="1.6"/>
+<circle cx="515" cy="307.45" r="5.6" fill="#b34e15" stroke="white" stroke-width="1.6"/>
+<circle cx="685" cy="332.74" r="5.6" fill="#b34e15" stroke="white" stroke-width="1.6"/>
+<text x="711" y="327.74" font-size="17" text-anchor="start" fill="#b34e15" font-weight="700">C/20 curve</text>
+<polyline points="90,200.54 260,256.67 345,273.48 430,299.79 515,325.82 685,341.6" stroke="#2269aa" fill="none" stroke-width="3" stroke-dasharray="9 4"/>
+<circle cx="90" cy="200.54" r="5.6" fill="#2269aa" stroke="white" stroke-width="1.6"/>
+<circle cx="260" cy="256.67" r="5.6" fill="#2269aa" stroke="white" stroke-width="1.6"/>
+<circle cx="345" cy="273.48" r="5.6" fill="#2269aa" stroke="white" stroke-width="1.6"/>
+<circle cx="430" cy="299.79" r="5.6" fill="#2269aa" stroke="white" stroke-width="1.6"/>
+<circle cx="515" cy="325.82" r="5.6" fill="#2269aa" stroke="white" stroke-width="1.6"/>
+<circle cx="685" cy="341.6" r="5.6" fill="#2269aa" stroke="white" stroke-width="1.6"/>
+<text x="711" y="356.6" font-size="17" text-anchor="start" fill="#2269aa" font-weight="700">0.1C pulses</text>
+<polyline points="90,342.86 260,360.23 345,352.49 430,359.68 515,377.39 685,381.63" stroke="#006d5a" fill="none" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="90" cy="342.86" r="5.6" fill="#006d5a" stroke="white" stroke-width="1.6"/>
+<circle cx="260" cy="360.23" r="5.6" fill="#006d5a" stroke="white" stroke-width="1.6"/>
+<circle cx="345" cy="352.49" r="5.6" fill="#006d5a" stroke="white" stroke-width="1.6"/>
+<circle cx="430" cy="359.68" r="5.6" fill="#006d5a" stroke="white" stroke-width="1.6"/>
+<circle cx="515" cy="377.39" r="5.6" fill="#006d5a" stroke="white" stroke-width="1.6"/>
+<circle cx="685" cy="381.63" r="5.6" fill="#006d5a" stroke="white" stroke-width="1.6"/>
+<text x="711" y="391.63" font-size="17" text-anchor="start" fill="#006d5a" font-weight="700">Two-rate estimate</text>
+<text x="90" y="488" font-size="17" text-anchor="start" fill="#19324a" font-weight="700">Chamber temperature (°C)</text>
+<rect x="398" y="471" width="21" height="21" fill="#e0efee"/>
+<text x="430" y="488" font-size="16" text-anchor="start" fill="#19324a" font-weight="400">Primary tests of the two-rate estimate</text>
+</g></svg>

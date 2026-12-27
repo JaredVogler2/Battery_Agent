@@ -34,7 +34,7 @@ def stamp(s):
     return datetime.strptime(s, '%d.%m.%Y %H:%M:%S').isoformat()
 
 
-def record(path, digest, cell, protocol, cohort):
+def record(path, digest, cell, protocol, cohort, *, integrated=False):
     if sha3_512(path.read_bytes()).hexdigest() != digest:
         raise ValueError('checksum ' + path.name)
     meta = {}
@@ -59,13 +59,16 @@ def record(path, digest, cell, protocol, cohort):
         reasons.append('short pause')
     if worst > .5:
         reasons.append('integration')
-    return dict(cohort=cohort, cell=cell, protocol=protocol, record=path.name,
+    result = dict(cohort=cohort, cell=cell, protocol=protocol, record=path.name,
                 start=start, end=end, channel=channel, plan=meta['Testplan'],
                 pause_h=pause['duration_h'], pause_abs_mAh=pause['absolute_mAh'],
                 last_V=pause['end_V'], discharge_C=steps[11]['start_C'],
                 arrival_Wh=sum(steps[n]['Wh'] for n in (11, 12)), ref_Wh=ref['Wh'],
                 max_error_pct=worst, sign_disagreement=any(s['sign_disagreement'] for s in checks),
                 excluded='+'.join(reasons), sha3_512=digest)
+    if integrated:
+        result['integral_Wh'] = sum(steps[n]['integrated_Wh'] for n in (11,12))
+    return result
 
 
 def cycle_records(folder, sample):
@@ -196,7 +199,7 @@ def gates(rows, who, checks, name, scenario):
                    cells_tied=sum(abs(x)<=1e-10 for x in diff),
                    reduction_pct=100*mean(diff)/mean(other.values()), min_loo_gain_Wh=minimum,
                    coverage=size, accuracy=accuracy, improvement=improvement, reserve=reserve,
-                   passes=size and accuracy and improvement and reserve and (name not in ('A12','A13') or stable))
+                   passes=size and accuracy and improvement and reserve and (name not in ('A12','A13','A16','A17') or stable))
 
 
 def report(predictions):

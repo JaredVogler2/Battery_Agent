@@ -34,7 +34,7 @@ def file_for(r,folder):
     return folder/(Path(r['path']).stem+'.txt')
 
 
-def main(folder, repeat=False):
+def main(folder, repeat=False, remaining=False):
     folder.mkdir(parents=True,exist_ok=True)
     lookup=manifest(folder)
     def fetch(r):
@@ -52,7 +52,9 @@ def main(folder, repeat=False):
                 if attempt==3:
                     raise
                 time.sleep(2**attempt)
-    rows=sample(4,10) if repeat else sample()
+    if repeat and remaining:
+        raise ValueError('choose a single sample')
+    rows=sample(10,None) if remaining else sample(4,10) if repeat else sample()
     if len(set(file_for(r,folder) for r in rows))!=len(rows):
         raise ValueError('filename collision')
     with ThreadPoolExecutor(max_workers=5) as pool:
@@ -60,4 +62,4 @@ def main(folder, repeat=False):
 
 
 if __name__=='__main__':
-    main(Path(sys.argv[1]), '--repeat' in sys.argv[2:])
+    main(Path(sys.argv[1]), '--repeat' in sys.argv[2:], '--remaining' in sys.argv[2:])

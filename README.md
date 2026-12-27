@@ -6,10 +6,14 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [Predicting energy at higher current](manuscripts/rate-change/) tests earlier discharge measurements at three additional temperatures. Four sodium-ion cells support a replication study.
+- [Errors from slow discharge curves](manuscripts/intermittent-energy/) separates the voltage and charge contributions and tests how input errors change the result.
+- [What can be known before discharge?](manuscripts/forecast-timing/) checks all 818 cycling exports. One interrupted test changes the worst error for small voltage changes more than nineteenfold.
+- [What size channels can hide](manuscripts/channel-order/) quantifies when a diffusion-model ranking can reverse for two NMC811 powders.
+- [Powder measurements](manuscripts/area-moment/) and a [published NCM85 curve](manuscripts/powder-curve/) show when surface area narrows a model prediction more than another size percentile.
 - [Which cells disappear from a voltage test?](manuscripts/energy-transfer/) follows 525 archived check-ups. Two incomplete histories account for all six large overestimates after calendar storage.
 - [When a linear interface fails](manuscripts/nonlinear-interface/) shows how two charging models with the same slope near zero current can give incompatible limits on particle concentration.
 - [Measuring NMC powder](manuscripts/particle-quantiles/) shows which additional particle-size percentile most narrows uncertainty under a volume-weighted model.
-
 - [When a percentage reduction misleads](manuscripts/particle-populations/) shows why two particle sizes or a different diffusivity history can give a bigger percentage improvement while leaving a higher concentration peak.
 - [Finite particles and the cost of approaching a concentration limit](manuscripts/sphere-limits/) shows when peak reduction becomes impossible and how rapidly the energy cost grows near the limit.
 - [One more storage measurement](projects/stationary/MEASUREMENT.md) identifies where an extra observation can cut worst-case energy uncertainty by about 30%.
@@ -79,11 +83,17 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-27 · [Cycling transfer and repeat](manuscripts/energy-transfer/#4-a13--does-a-small-voltage-change-identify-reliable-estimates) — Correcting the previous error reduced average error to 0.061 Wh on 84 pairs and 0.043 Wh on 137 different pairs. Both tests failed the overestimate limit. An excluded discharge had an 8.33 mAh counter reversal.
 - 2026-12-27 · [Nonlinear interfaces](manuscripts/nonlinear-interface/) — At equal zero-current slope, one ideal linear model requires a normalized peak above 2.865 while a nonlinear model permits constant current below 2.640. Two solvers agreed on eight violations of the linear bound in 54 examples.
 - 2026-12-27 · [Powder percentiles](manuscripts/particle-quantiles/) — At a 1 µm diffusion length, three size percentiles allowed a 57–59% spread in the theoretical peak floor under volume weighting. The source gives seven laboratory readings on one powder and leaves the weighting unspecified.
+- 2026-12-27 · [Forecast timing](manuscripts/forecast-timing/) — For small voltage changes, screening with future measurements cut the worst error of carrying forward the last result from 1.037 to 0.054 Wh. An instrument event remains unresolved.
+- 2026-12-27 · [Intermittent tests](manuscripts/intermittent-energy/) — Earlier slow curves overestimated 496 of 496 fast pulse readings on four cells. Temperature interpolation helped on these data but a 5 mV offset breached the exploratory 0.10 Wh maximum.
+- 2026-12-27 · [Two-rate comparison](manuscripts/rate-change/) — Using two earlier full energies reduced mean absolute error to 0.0411, 0.0415 and 0.0275 Wh at 20, 30 and 35 °C. Replicate across cells and schedules.
+- 2026-12-27 · [Powder surface area](manuscripts/area-moment/) and [curve reconstruction](manuscripts/powder-curve/) — The preferred measurement changed with diffusion length. The plotted median and text disagree under the primary interpretation.
+- 2026-12-27 · [NMC811 size channels](manuscripts/channel-order/) — Two numerical volume histograms imply a consistent ranking under common size assignments. At a 1 µm diffusion length a 17.86% allowance for different distributions within each channel permits a tie.
 
 ## Research decisions
 
 | Question | Current decision | Evidence still needed |
 |---|---|---|
+| Can a slower test predict 1C energy? | [Replicate the two-rate comparison](manuscripts/rate-change/) | Independent lots and schedules with complete endpoint records |
 | Can we estimate available energy after storage? | [Check incomplete histories](manuscripts/energy-transfer/) and keep full tests | Reserve errors across lots, loads, rest times and independent instruments |
 | Can charge timing help at fixed speed? | [Check charge balance and current history](manuscripts/pulse-accounting/) before comparing rates | Multi-lot life, temperature and measured energy |
 | Can testing end earlier? | Keep full tests and [validate nonlinear responses independently](manuscripts/voltage-response/) | Instrument repeatability, false rejects and test cost |

@@ -2,6 +2,12 @@
 
 **Decision on 2026-12-27** — Use the complete cycle-ageing collection and keep each serial in one fold. No cycle-life estimate has yet been made. [Methods note](../../manuscripts/archive-audit/README.md) · [Evidence register](../../research/claims.csv)
 
+## Discharge rate and forecast timing
+
+[Pulse comparison](../../manuscripts/intermittent-energy/) · [Two-rate test](../../manuscripts/rate-change/) · [818 cycling checks](../../manuscripts/forecast-timing/) · [Verification](REPRODUCE.md#forecast-timing-and-pulse-tests)
+
+The 1C result merits replication on other cells and schedules. Keep the original full energy checks. A quality flag set after discharge can hide a large miss in a forecast issued at rest.
+
 ## Energy available after storage
 
 [Which cells disappear from a rested-voltage test?](../../manuscripts/energy-transfer/) · [525-export verification](REPRODUCE.md#transfer-and-follow-up)

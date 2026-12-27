@@ -135,3 +135,32 @@ git diff -- projects/ageing/results manuscripts/energy-transfer
 - The summary tables give equal weight to each serial present in a subset. Subset means may not combine to the overall mean. In the [first decisions](results/cycling_gates.csv) and [repeat decisions](results/repeat_full_gates.csv), every comparator must pass for the screen to pass. Leave-one-out gain is the smallest comparator minus candidate MAE when individually omitting scoring serials. Calibration remains fixed.
 - In the [repeat coverage table](results/repeat_coverage.csv), tests and pairs are sample-wide denominators. Records, cells, median days, possible group changes under ±5 mV and zero corrections refer to the specific row. The [repeat plan](REPEAT_PLAN.md) tests two criteria separately. A successful small-change subset cannot override a failed overall screen.
 - [Counter maxima](results/rollback_steps.csv) retain the adjacent pair with largest signed Ah-Step increase per discharge step. The scope is steps 11, 12 and the second 17 and 18. A negative maximum means all changes were negative. The 1 mAh threshold and follow-up comparisons are descriptive, chosen after inspecting the original outcomes.
+
+## Forecast timing and pulse tests
+
+From the repository root with Python 3.11+ and NumPy, compare the committed results offline. The pulse tests reuse the first-visit calibration in voltage_inputs.csv. The cycling analysis uses cycling_inputs.csv and repeat_inputs.csv. Recompute the A18–A19 tables before the rate analyses when rebuilding.
+
+~~~sh
+python3 projects/ageing/scripts/availability.py
+python3 projects/ageing/scripts/intermittent.py
+python3 projects/ageing/scripts/rate_change.py
+python3 projects/ageing/scripts/rate_error.py
+python3 projects/ageing/scripts/rate_sensitivity.py
+python3 projects/ageing/scripts/test_forecast.py
+python3 projects/ageing/scripts/test_rate_change.py
+python3 manuscripts/intermittent-energy/figure.py
+~~~
+
+For a raw replay use dedicated directories outside the checkout and allow several GB. The first two downloads reuse the A09 and A13 samples. The third completes all 818 cycling files. The final two commands share 24 open-circuit exports, about 1 GB. The fetchers check source digests. Omit --fetch after downloading. Add --write to an analysis command to regenerate its CSV outputs. Re-run the offline checks and inspect any diff.
+
+~~~sh
+export OPENBLAS_NUM_THREADS=1
+python3 projects/ageing/scripts/checkups.py /tmp/energy-transfer
+python3 projects/ageing/scripts/checkups.py /tmp/energy-transfer --repeat
+python3 projects/ageing/scripts/checkups.py /tmp/energy-transfer --remaining
+python3 projects/ageing/scripts/availability.py --raw /tmp/energy-transfer
+python3 projects/ageing/scripts/intermittent.py --raw /tmp/rehm-ocv --fetch
+python3 projects/ageing/scripts/rate_change.py --raw /tmp/rehm-ocv
+~~~
+
+[Forecast timing](../../manuscripts/forecast-timing/) · [Pulse estimates](../../manuscripts/intermittent-energy/) · [Rate comparison](../../manuscripts/rate-change/) · [Rehm file manifest](intermittent.tsv)

@@ -34,5 +34,9 @@ GitHub reported public visibility for JaredVogler2/Battery_Agent on the review d
 | A08–A10, A12–A15 | [Transfer working paper](../manuscripts/energy-transfer/) and [repeat plan](../projects/ageing/REPEAT_PLAN.md) | Conventional comparisons, public archive extracts, missing observations, exclusions and counter audit |
 | C32–C34 | [Nonlinear model](../manuscripts/nonlinear-interface/) | Mathematical limits, illustrative dimensionless parameters and numerical tests. No cell design or operating schedule. |
 | C35 | [Powder measurements](../manuscripts/particle-quantiles/) | Published percentiles and analytical uncertainty limits under two weighting conventions |
+| A16–A17 | [Forecast timing](../manuscripts/forecast-timing/) | Public cycling archive errors, time-ordered histories and tester event audit |
+| A18–A23 | [Pulse forecasts](../manuscripts/intermittent-energy/) and [rate comparison](../manuscripts/rate-change/) | Public archive measurements, linear extrapolation, energy accounting, scalar approximation and error sensitivity |
+| C36–C37 | [Area bounds](../manuscripts/area-moment/) and [curve](../manuscripts/powder-curve/) | Conditional mathematical comparisons and a licensed figure extract |
+| C38 | [Size channel sensitivity](../manuscripts/channel-order/) | Mathematical sensitivity analysis and aggregate model results. Source workbook and figures excluded |
 
 Public disclosure can affect filing options, which vary by jurisdiction. See [EPO guidance on absolute novelty](https://www.epo.org/en/legal/guidelines-epc/2025/g_vi_1.html) and [USPTO guidance on exceptions](https://www.uspto.gov/web/offices/pac/mpep/s2153.html). Do not assume a grace period applies. A scientific result, an inventive contribution and a patent claim require separate assessments.

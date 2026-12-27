@@ -8,6 +8,10 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 
 | Track | Best next step | Why |
 |---|---|---|
+| A18–A23 · Intermittent energy | [Test two-rate extrapolation](../manuscripts/rate-change/) across lots and schedules | The four-cell result survived three added temperatures. [A retrospective alternative](../manuscripts/intermittent-energy/) is sensitive to measurement offsets |
+| A16–A17 · Timing of exclusions | [Separate interruptions from completed discharges](../manuscripts/forecast-timing/) | One file changes the worst small-change error on the pooled cycling archive |
+| C38 · Size resolution | [Repeat with finer channels and measured tails](../manuscripts/channel-order/) | A common convention preserves the model ranking. Different distributions within the channels can reverse it |
+| C36–C37 · Powder area and channels | [Check instrument exports](../manuscripts/powder-curve/) and limits on fines | The [bound from area](../manuscripts/area-moment/) depends on support and diffusion length |
 | C35 · Powder characterization | [Verify weighting and the size histogram](../manuscripts/particle-quantiles/) | A median diameter alone can understate even the lowest compatible peak |
 | C32–C34 · Interface kinetics | [Measure finite-current response](../manuscripts/nonlinear-interface/) | Equal slopes at zero current permit incompatible peak bounds in two idealized models |
 | C28–C31 · Particle populations | [Test size-dependent current sharing](../manuscripts/particle-populations/) with measured parameters | Equal volume and area still allow a reversal between absolute and relative peak rankings |

@@ -34,7 +34,9 @@ paper=root/'manuscripts/archive-audit'
 calendar=root/'manuscripts/calendar-checks'
 ageing=root/'projects/ageing'
 energy=root/'manuscripts/energy-transfer'
-figures=[(energy/'figure.py',energy/'visits.svg'),(paper/'figure.py',paper/'overlap.svg'),(paper/'errors.py',paper/'errors.svg'),
+pulse=root/'manuscripts/intermittent-energy'
+figures=[(pulse/'figure.py',pulse/'errors.svg'),
+         (energy/'figure.py',energy/'visits.svg'),(paper/'figure.py',paper/'overlap.svg'),(paper/'errors.py',paper/'errors.svg'),
          (calendar/'figure.py',calendar/'calendar.svg'),
          (ageing/'scripts/voltage_figure.py',ageing/'results/voltage.svg')]
 for script,svg in figures:
@@ -65,7 +67,10 @@ if args.all:
             count += 1
     print(f'Checked {count} Node.js analyses.')
     for name in ('scripts/check_interface.py','scripts/check_nonlinear.py',
-                 'scripts/quantiles.py','tests/test_quantiles.py'):
+                 'scripts/quantiles.py','tests/test_quantiles.py',
+                 'scripts/area_moment.py','tests/test_area_moment.py',
+                 'scripts/powder_curve.py','tests/test_powder_curve.py',
+                 'tests/test_channel_order.py'):
         script = root / 'projects/charging' / name
         subprocess.run([sys.executable, str(script)], check=True, cwd=root,
                        env=dict(os.environ,OPENBLAS_NUM_THREADS='1'))

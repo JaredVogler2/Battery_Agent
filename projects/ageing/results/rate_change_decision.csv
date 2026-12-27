@@ -1,0 +1,5 @@
+model,subset,primary_passes,secondary_passes,all_three
+ratio,all,3,2,True
+ratio,interior,2,2,False
+extrapolated,all,3,3,True
+extrapolated,interior,3,3,True

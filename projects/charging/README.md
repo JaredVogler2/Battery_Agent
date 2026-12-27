@@ -2,6 +2,8 @@
 
 [Research log](../../README.md) · [Evidence](SOURCES.md) · [Reproduce](REPRODUCE.md)
 
+The [powder area study](../../manuscripts/area-moment/) derives sharp bounds for a measured surface-area moment. The [NCM85 test](../../manuscripts/powder-curve/) compares a reported median with a vector trace and ranks two ways to reduce uncertainty. [Two NMC811 powders](../../manuscripts/channel-order/) show how much variation can hide within a size channel.
+
 The [nonlinear interface paper](../../manuscripts/nonlinear-interface/) derives a peak bound that permits redistribution. A constant-current example rules out using a zero-current slope alone. The [NMC111 powder analysis](../../manuscripts/particle-quantiles/) shows how percentile weighting affects the lowest possible peak.
 
 The [particle populations paper](../../manuscripts/particle-populations/) tests how particle size, current partition and a changing diffusivity affect absolute and relative concentration peaks. See the [plan](MIXTURE_PLAN.md).

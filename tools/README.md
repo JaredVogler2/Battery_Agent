@@ -1,8 +1,8 @@
 # Reproduce a research milestone
 
-For the full offline check, use Python 3.11+ with NumPy and SciPy plus Node.js 20 or later. From the repository root run `python3 tools/verify.py --all`. This includes the default Python checks, 26 JavaScript analyses, independent linear programs, spectral comparisons and powder percentile checks.
+For the full offline check, use Python 3.11+ with NumPy and SciPy plus Node.js 20 or later. From the repository root run `python3 tools/verify.py --all`. This includes the default Python checks, 26 JavaScript analyses, independent linear programs, spectral comparisons, powder percentile and area bounds, curve reconstruction checks and synthetic size channel bounds. A complete C38 source replay separately requires the [original workbook](../manuscripts/channel-order/#reproduction).
 
-For just the original Python checks, install NumPy as described in the charging guide and run `python tools/verify.py`. This runs project tests, checks the claim register and relative Markdown file paths and regenerates the archive, calendar and voltage figures. It does not validate external URLs, patent status, source licenses, scientific novelty or the raw experiments.
+For just the default Python checks, install NumPy as described in the charging guide and run `python tools/verify.py`. This runs project tests, checks the claim register and relative Markdown file paths and regenerates the archive, calendar, voltage and pulse figures. The default tests also recompute the forecast and rate comparisons from the extracted tables. The command does not validate external URLs, patent status, source licenses, scientific novelty or the raw experiments.
 
 To rebuild results from primary inputs, follow the individual instructions for [charging](../projects/charging/REPRODUCE.md), [stationary storage](../projects/stationary/REPRODUCE.md) and [ageing](../projects/ageing/README.md). Follow the [capacity benchmark steps](../projects/ageing/REPRODUCE.md) for the second study. Run `python manuscripts/archive-audit/figure.py` and inspect `git diff` after a rebuild.
 

@@ -271,3 +271,24 @@ python3 projects/charging/tests/test_quantiles.py
 ~~~
 
 The first three commands verify the tables by default and accept `--write` for regeneration. The [C32–C34 model](../../manuscripts/nonlinear-interface/) includes the C31 comparison, refinement and a second numerical method. The [C35 paper](../../manuscripts/particle-quantiles/) includes source attribution, the optional XML check and how to interpret each interval. The last two commands require only the standard library.
+
+## Powder area and reconstructed volume fractions
+
+From the repository root run the standard-library checks below. The area analysis reuses the C35 inputs. The curve analysis reuses the traced volume distribution. The two scripts compare the CSV results by default. Use --write for regeneration.
+
+~~~sh
+python3 projects/charging/scripts/area_moment.py
+python3 projects/charging/tests/test_area_moment.py
+python3 projects/charging/scripts/powder_curve.py
+python3 projects/charging/tests/test_powder_curve.py
+~~~
+
+The [C36 paper](../../manuscripts/area-moment/) explains the moment bounds. For the optional raw C37 extraction follow the [figure source and hash](../../manuscripts/powder-curve/) and use PyMuPDF 1.26.6 and NumPy.
+
+~~~sh
+python3 projects/charging/scripts/powder_curve.py --pdf /path/to/PMC13658891.1.pdf
+~~~
+
+### Numerical powder channels
+
+Run `python3 projects/charging/tests/test_channel_order.py` for the synthetic extrema and aggregate checks. The [C38 methods note](../../manuscripts/channel-order/#reproduction) gives the source, checksum, permission limits and optional openpyxl replay. The original workbook stays outside the checkout.
