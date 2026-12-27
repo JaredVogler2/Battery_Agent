@@ -85,3 +85,41 @@ node scripts/relaxation.cjs --source "$archive"
 Use a POSIX shell and curl for this example. The [script](scripts/relaxation.cjs) checks the original Git blob IDs, then verifies eleven files. Use the optional `--write` flag to regenerate files instead of comparing. The first analysis used V8 with GitHub source contents and blob IDs, plus an in-memory adapter. Native Node filesystem and hash operations await local verification.
 
 Expect 72 candidate rests, 69 eligible, and 34 common conditions. Each error row identifies the early window (minutes), test channel, nominal end state (%), nominal rate (C) and exponential time constant (seconds). In the audit, times are seconds, pulse charge uses Ah, previous current uses A and invalid row IDs use the original Data_Point value. Matched rows use both state and rate. The first rate in each state is 3.6C. In the allocation table, `asClose` counts assignments with total absolute voltage disagreement at or below that of the actual pairing. No random seed is needed.
+
+## Pulse charge audit
+
+From projects/charging, Node.js 20 or later runs the offline C07–C08 checks with its standard library.
+
+```sh
+node scripts/particles.cjs
+```
+
+This compares nine regenerated outputs to disk, including the figure. It uses derived charge positions, timing, voltage differences, forecast errors and the calibration grid. Self-tests check the sphere roots, superposition, scaling and an exact decay example. To repeat integration, voltage extraction and fitting, use the exact five files from the [earlier archive](https://github.com/petermattia/battery-parameter-spaces/tree/ec9508f9d2d6098f6e9a46dfaf79a222e65d7491). If you already have that checkout, pass its root to `--source`. The POSIX example below requires curl and downloads the five files into a separate temporary directory.
+
+```sh
+archive=$(mktemp -d)
+revision=ec9508f9d2d6098f6e9a46dfaf79a222e65d7491
+base="https://raw.githubusercontent.com/petermattia/battery-parameter-spaces/$revision/Validation/Overpotential%20analysis"
+folder="$archive/Validation/Overpotential analysis"
+mkdir -p "$folder/slow gitt"
+for channel in 15 16
+do
+  name="2019-01-14-GITT_CH$channel.csv"
+  curl -fsSL "$base/$name" -o "$folder/$name" || exit 1
+done
+for channel in 14 15 16
+do
+  name="2019-01-18_gitt_slow_CH$channel.csv"
+  curl -fsSL "$base/slow%20gitt/$name" -o "$folder/slow gitt/$name" || exit 1
+done
+node scripts/particles.cjs --source "$archive"
+```
+
+The [script](scripts/particles.cjs) checks the Git object IDs of the raw files and verifies 17 outputs. Use `--write` with the same command to replace derived files. Expect 180 rests, 105 slow positions flagged, 78 comparisons with two different available references, 69 fast calibration cases and 107 slow forecasts. The original run used V8, GitHub contents and object IDs with an in-memory adapter. The local filesystem and native Node hash calls remain to be verified separately.
+
+### Interpretation of the particle tables
+
+- [Positions](results/particle_positions.csv) preserve the original channel, charge block label, pulse position, rate, net charge by right and left integrals and register change. The bin is the nearest multiple of 20 percentage points relative to the first pulse start. The flag is 1 for absolute label discrepancy above 5 points. Missing time values are in seconds. The eligibility field refers to C07. C08 only needs the hour endpoint.
+- [Timing](results/particle_audit.csv) and [counts](results/particle_counts.csv) include the first return and the interval from the previous rest end to the next pulse onset. A clock discrepancy of 90 s in fast CH15 concerns the final rest, which is excluded from voltage scoring. [Voltage ranges](results/particle_ranges.csv) show full-block voltage extrema and hour coverage.
+- [Reference levels](results/particle_refs.csv) and [paired differences](results/particle_comparisons.csv) use mV. Distances in the [comparison summary](results/particle_voltage.csv) are absolute values. Unchanged, missing or unmatched observations have blank paired fields.
+- [Forecast errors](results/particle_errors.csv) are prediction minus observation in mV. Numeric suffixes 15 and 16 identify single-channel calibration. A blank adjusted value means no matching charge reference. Mean and maximum errors in the [decisions](results/particle_gates.csv) are absolute. Gain is one minus the ratio of MAEs. Omissions change scoring only. Seven decimal places in the derived tables support recomputation and carry no claim of sensor precision.

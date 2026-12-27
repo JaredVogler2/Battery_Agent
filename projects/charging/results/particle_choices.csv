@@ -1,0 +1,10 @@
+donor,model,decay,train_mae
+both,sphere,420,0.8477691
+both,history,510,0.7068289
+both,exponential,300,0.8883173
+15,sphere,390,0.8295713
+15,history,480,0.6945576
+15,exponential,300,0.8719193
+16,sphere,420,0.8616198
+16,history,510,0.7153015
+16,exponential,300,0.9042468

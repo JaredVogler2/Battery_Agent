@@ -12,8 +12,11 @@ Run the independent JavaScript checks from the repository root with Node.js 20 o
 node projects/ageing/scripts/history.cjs
 node projects/charging/scripts/transport.cjs
 node projects/charging/scripts/relaxation.cjs
+node projects/charging/scripts/particles.cjs
 ```
 
 See the [transport guide](../projects/charging/REPRODUCE.md#transport-and-resistive-loss) for raw input checks and the exact allocation comparison.
 
 The [rest voltage guide](../projects/charging/REPRODUCE.md#rest-voltage) covers pulse timing, the source-based fits and the derived forecasts.
+
+Use the [pulse audit guide](../projects/charging/REPRODUCE.md#pulse-charge-audit) to reproduce C07–C08 from five historical files.

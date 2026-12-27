@@ -1,0 +1,5 @@
+channel,n,sphere_mae,sphere_max,best,best_mae,gain,mean_pass,max_pass,gain_pass
+14,36,6.4238795,74.3766293,inverse,4.6521227,-0.3808491,false,false,false
+15,35,5.2363315,82.4242385,history,4.3912446,-0.1924482,false,false,false
+16,36,6.444888,86.7262674,inverse,5.0553693,-0.27486,false,false,false
+all,107,6.0424975,86.7262674,inverse,4.7625579,-0.2687505,false,false,false

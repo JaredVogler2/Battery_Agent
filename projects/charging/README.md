@@ -2,6 +2,8 @@
 
 [Research log](../../README.md) · [Evidence](SOURCES.md) · [Reproduce](REPRODUCE.md)
 
+The [pulse charge audit](../../manuscripts/pulse-accounting/) found a short return step in three slower-pulse records. The [finite-particle test](PARTICLES.md) shows why voltage transfer should be checked across the actual charge range. Some archived pulse voltages reach 4.196 V. Treat these records as research evidence only.
+
 The [transport comparison](TRANSPORT.md) found that the modeled diffusion peak failed both life-ranking tests. A [working paper](../../manuscripts/charge-transport/) gives a lower bound on resistive cost when that peak is constrained. Both use published schedules.
 
 The [one-hour voltage comparison](RELAXATION.md) tests the model against observed voltage after charge pulses and documents where early extrapolation failed.

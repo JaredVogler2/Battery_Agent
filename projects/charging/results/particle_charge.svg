@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 532" width="1100" height="532" role="img" aria-labelledby="title desc">
+<title id="title">Net input and one-hour voltage agreement</title>
+<desc id="desc">All three slow files track about one extra step after the first return. The voltage disagreement falls in every comparable block when matched by net charge.</desc>
+<rect width="1100" height="532" fill="white"/>
+<g fill="#123247" font-family="sans-serif" font-size="15">
+<text x="26" y="36" text-anchor="start" font-size="25" font-weight="bold">The first return changes the charge comparison</text>
+<text x="26" y="65" text-anchor="start" font-size="16">January 2019 pulse tests   /   180 rests across five files   /   percentages use nominal capacity of 1.1 Ah</text>
+<text x="26" y="110" text-anchor="start" font-size="18" font-weight="bold">A    Net input from the start of the first pulse</text>
+<text x="577" y="110" text-anchor="start" font-size="18" font-weight="bold">B    Mean absolute voltage difference (mV)</text>
+<rect x="35" y="132" width="19.00" height="13" fill="#ac4414"/>
+<text x="61" y="144" text-anchor="start" font-size="15">Slow</text>
+<rect x="141" y="132" width="19.00" height="13" fill="#006970"/>
+<text x="167" y="144" text-anchor="start" font-size="15">Fast</text>
+<path d="M246 139h30" stroke="#364452" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="282" y="144" text-anchor="start" font-size="15">Script label</text>
+<rect x="581" y="132" width="19.00" height="13" fill="#62378a"/>
+<text x="607" y="144" text-anchor="start" font-size="15">Script label</text>
+<rect x="763" y="132" width="19.00" height="13" fill="#006970"/>
+<text x="790" y="144" text-anchor="start" font-size="15">Net charge bin</text>
+<path d="M69 424H501" stroke="#d5dfe2"/>
+<text x="58" y="429" text-anchor="end" font-size="14">0%</text>
+<path d="M69 378H501" stroke="#d5dfe2"/>
+<text x="58" y="383" text-anchor="end" font-size="14">20%</text>
+<path d="M69 332H501" stroke="#d5dfe2"/>
+<text x="58" y="337" text-anchor="end" font-size="14">40%</text>
+<path d="M69 286H501" stroke="#d5dfe2"/>
+<text x="58" y="291" text-anchor="end" font-size="14">60%</text>
+<path d="M69 240H501" stroke="#d5dfe2"/>
+<text x="58" y="245" text-anchor="end" font-size="14">80%</text>
+<path d="M69 194H501" stroke="#d5dfe2"/>
+<text x="58" y="199" text-anchor="end" font-size="14">100%</text>
+<path d="M69 175V424" stroke="#cbd5d9"/>
+<text x="123" y="449" text-anchor="middle" font-size="14">Block 1</text>
+<path d="M177 175V424" stroke="#cbd5d9"/>
+<text x="231" y="449" text-anchor="middle" font-size="14">Block 2</text>
+<path d="M285 175V424" stroke="#cbd5d9"/>
+<text x="339" y="449" text-anchor="middle" font-size="14">Block 3</text>
+<path d="M393 175V424" stroke="#cbd5d9"/>
+<text x="447" y="449" text-anchor="middle" font-size="14">Block 4</text>
+<polyline points="75,377.99 87,375.39 99,375.38 111,375.38 123,375.37 135,375.35 147,375.34 159,375.35 171,375.33 183,329.33 195,329.33 207,329.32 219,329.31 231,329.31 243,329.3 255,329.29 267,329.29 279,329.28 291,283.27 303,283.26 315,283.26 327,283.25 339,283.24 351,283.23 363,283.23 375,283.22 387,283.2 399,237.21 411,237.2 423,237.2 435,237.19 447,237.19 459,237.18 471,237.17 483,237.16 495,237.15" stroke="#006970" stroke-width="2" fill="none"/>
+<circle cx="75" cy="377.99" r="3.8" fill="#006970"/>
+<circle cx="87" cy="375.39" r="3.8" fill="#006970"/>
+<circle cx="99" cy="375.38" r="3.8" fill="#006970"/>
+<circle cx="111" cy="375.38" r="3.8" fill="#006970"/>
+<circle cx="123" cy="375.37" r="3.8" fill="#006970"/>
+<circle cx="135" cy="375.35" r="3.8" fill="#006970"/>
+<circle cx="147" cy="375.34" r="3.8" fill="#006970"/>
+<circle cx="159" cy="375.35" r="3.8" fill="#006970"/>
+<circle cx="171" cy="375.33" r="3.8" fill="#006970"/>
+<circle cx="183" cy="329.33" r="3.8" fill="#006970"/>
+<circle cx="195" cy="329.33" r="3.8" fill="#006970"/>
+<circle cx="207" cy="329.32" r="3.8" fill="#006970"/>
+<circle cx="219" cy="329.31" r="3.8" fill="#006970"/>
+<circle cx="231" cy="329.31" r="3.8" fill="#006970"/>
+<circle cx="243" cy="329.3" r="3.8" fill="#006970"/>
+<circle cx="255" cy="329.29" r="3.8" fill="#006970"/>
+<circle cx="267" cy="329.29" r="3.8" fill="#006970"/>
+<circle cx="279" cy="329.28" r="3.8" fill="#006970"/>
+<circle cx="291" cy="283.27" r="3.8" fill="#006970"/>
+<circle cx="303" cy="283.26" r="3.8" fill="#006970"/>
+<circle cx="315" cy="283.26" r="3.8" fill="#006970"/>
+<circle cx="327" cy="283.25" r="3.8" fill="#006970"/>
+<circle cx="339" cy="283.24" r="3.8" fill="#006970"/>
+<circle cx="351" cy="283.23" r="3.8" fill="#006970"/>
+<circle cx="363" cy="283.23" r="3.8" fill="#006970"/>
+<circle cx="375" cy="283.22" r="3.8" fill="#006970"/>
+<circle cx="387" cy="283.2" r="3.8" fill="#006970"/>
+<circle cx="399" cy="237.21" r="3.8" fill="#006970"/>
+<circle cx="411" cy="237.2" r="3.8" fill="#006970"/>
+<circle cx="423" cy="237.2" r="3.8" fill="#006970"/>
+<circle cx="435" cy="237.19" r="3.8" fill="#006970"/>
+<circle cx="447" cy="237.19" r="3.8" fill="#006970"/>
+<circle cx="459" cy="237.18" r="3.8" fill="#006970"/>
+<circle cx="471" cy="237.17" r="3.8" fill="#006970"/>
+<circle cx="483" cy="237.16" r="3.8" fill="#006970"/>
+<circle cx="495" cy="237.15" r="3.8" fill="#006970"/>
+<polyline points="75,378 87,332 99,332 111,332 123,332 135,331.99 147,331.99 159,331.99 171,331.98 183,285.98 195,285.98 207,285.98 219,285.98 231,285.98 243,285.98 255,285.98 267,285.98 279,285.98 291,239.97 303,239.97 315,239.97 327,239.97 339,239.97 351,239.96 363,239.96 375,239.95 387,239.95 399,193.96 411,193.95 423,193.95 435,193.95 447,193.95 459,193.94 471,193.94 483,193.94 495,193.93" stroke="#ac4414" stroke-width="2" fill="none"/>
+<circle cx="75" cy="378" r="3.8" fill="#ac4414"/>
+<circle cx="87" cy="332" r="3.8" fill="#ac4414"/>
+<circle cx="99" cy="332" r="3.8" fill="#ac4414"/>
+<circle cx="111" cy="332" r="3.8" fill="#ac4414"/>
+<circle cx="123" cy="332" r="3.8" fill="#ac4414"/>
+<circle cx="135" cy="331.99" r="3.8" fill="#ac4414"/>
+<circle cx="147" cy="331.99" r="3.8" fill="#ac4414"/>
+<circle cx="159" cy="331.99" r="3.8" fill="#ac4414"/>
+<circle cx="171" cy="331.98" r="3.8" fill="#ac4414"/>
+<circle cx="183" cy="285.98" r="3.8" fill="#ac4414"/>
+<circle cx="195" cy="285.98" r="3.8" fill="#ac4414"/>
+<circle cx="207" cy="285.98" r="3.8" fill="#ac4414"/>
+<circle cx="219" cy="285.98" r="3.8" fill="#ac4414"/>
+<circle cx="231" cy="285.98" r="3.8" fill="#ac4414"/>
+<circle cx="243" cy="285.98" r="3.8" fill="#ac4414"/>
+<circle cx="255" cy="285.98" r="3.8" fill="#ac4414"/>
+<circle cx="267" cy="285.98" r="3.8" fill="#ac4414"/>
+<circle cx="279" cy="285.98" r="3.8" fill="#ac4414"/>
+<circle cx="291" cy="239.97" r="3.8" fill="#ac4414"/>
+<circle cx="303" cy="239.97" r="3.8" fill="#ac4414"/>
+<circle cx="315" cy="239.97" r="3.8" fill="#ac4414"/>
+<circle cx="327" cy="239.97" r="3.8" fill="#ac4414"/>
+<circle cx="339" cy="239.97" r="3.8" fill="#ac4414"/>
+<circle cx="351" cy="239.96" r="3.8" fill="#ac4414"/>
+<circle cx="363" cy="239.96" r="3.8" fill="#ac4414"/>
+<circle cx="375" cy="239.95" r="3.8" fill="#ac4414"/>
+<circle cx="387" cy="239.95" r="3.8" fill="#ac4414"/>
+<circle cx="399" cy="193.96" r="3.8" fill="#ac4414"/>
+<circle cx="411" cy="193.95" r="3.8" fill="#ac4414"/>
+<circle cx="423" cy="193.95" r="3.8" fill="#ac4414"/>
+<circle cx="435" cy="193.95" r="3.8" fill="#ac4414"/>
+<circle cx="447" cy="193.95" r="3.8" fill="#ac4414"/>
+<circle cx="459" cy="193.94" r="3.8" fill="#ac4414"/>
+<circle cx="471" cy="193.94" r="3.8" fill="#ac4414"/>
+<circle cx="483" cy="193.94" r="3.8" fill="#ac4414"/>
+<circle cx="495" cy="193.93" r="3.8" fill="#ac4414"/>
+<path d="M69 378h108" stroke="#364452" stroke-width="1.8" stroke-dasharray="5 3"/>
+<path d="M177 332h108" stroke="#364452" stroke-width="1.8" stroke-dasharray="5 3"/>
+<path d="M285 286h108" stroke="#364452" stroke-width="1.8" stroke-dasharray="5 3"/>
+<path d="M393 240h108" stroke="#364452" stroke-width="1.8" stroke-dasharray="5 3"/>
+<text x="277" y="478" text-anchor="middle" font-size="15">Nine successive pulses per block</text>
+<text x="581" y="189" text-anchor="start" font-size="15" font-weight="bold">20% label</text>
+<text x="581" y="210" text-anchor="start" font-size="14">n = 24</text>
+<rect x="682" y="177" width="315.79" height="13" fill="#62378a"/>
+<text x="1005.7919475000001" y="189" text-anchor="start" font-size="14">42.67</text>
+<rect x="682" y="198" width="5.08" height="13" fill="#006970"/>
+<text x="695.0817958333333" y="210" text-anchor="start" font-size="14">0.69</text>
+<text x="581" y="257" text-anchor="start" font-size="15" font-weight="bold">40% label</text>
+<text x="581" y="278" text-anchor="start" font-size="14">n = 27</text>
+<rect x="682" y="245" width="38.89" height="13" fill="#62378a"/>
+<text x="728.8913577777778" y="257" text-anchor="start" font-size="14">5.26</text>
+<rect x="682" y="266" width="8.73" height="13" fill="#006970"/>
+<text x="698.7342611111111" y="278" text-anchor="start" font-size="14">1.18</text>
+<text x="581" y="325" text-anchor="start" font-size="15" font-weight="bold">60% label</text>
+<text x="581" y="346" text-anchor="start" font-size="14">n = 27</text>
+<rect x="682" y="313" width="239.70" height="13" fill="#62378a"/>
+<text x="929.6958803703704" y="325" text-anchor="start" font-size="14">32.39</text>
+<rect x="682" y="334" width="6.61" height="13" fill="#006970"/>
+<text x="696.6069940740741" y="346" text-anchor="start" font-size="14">0.89</text>
+<text x="581" y="393" text-anchor="start" font-size="15" font-weight="bold">All</text>
+<text x="581" y="414" text-anchor="start" font-size="14">n = 78</text>
+<rect x="682" y="381" width="193.60" height="13" fill="#62378a"/>
+<text x="883.6007970512821" y="393" text-anchor="start" font-size="14">26.16</text>
+<rect x="682" y="402" width="6.87" height="13" fill="#006970"/>
+<text x="696.8740639743589" y="414" text-anchor="start" font-size="14">0.93</text>
+<text x="581" y="465" text-anchor="start" font-size="15">The 80% label moves beyond the fast reference range.</text>
+<text x="26" y="513" text-anchor="start" font-size="14">A shows channel means. B uses 78 slow rests with two distinct reference levels. Both comparisons use the same observed endpoints.</text>
+</g></svg>

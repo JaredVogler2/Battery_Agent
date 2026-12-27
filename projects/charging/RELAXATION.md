@@ -59,6 +59,10 @@ Within nominal states 20%, 40%, 60% and 80%, respectively, only 72/362880, 2/362
 
 [First and later pulses](results/relaxation_position.csv) · [Paired changes](results/relaxation_agreements.csv) · [All rate assignments](results/relaxation_allocations.csv)
 
+## Follow-up
+
+The [charge audit](../../manuscripts/pulse-accounting/) found a small charge offset after the first return in both fast files and an offset of about 220 mAh in three later slow files. The [finite-particle transfer test](PARTICLES.md) retains the C06 nominal labels alongside charge-based comparisons.
+
 ## Decision
 
 Retire the single-pulse diffusion fit as the primary extrapolator for this setting. Keep the paired agreement as a replication question. Separate rate from history by comparing different orders with the same preceding conditions, randomized across independent cells and channels. Test transfer to another instrument and lot with reference records collected before testing. Preserve the whole hour for validation. Shortening a real rest would change the next pulse's initial conditions. These data establish no time saving, plating threshold, life extension or safe charging instruction.

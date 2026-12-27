@@ -6,6 +6,7 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [Pulse charge audit](manuscripts/pulse-accounting/) explains a missing return of about 220 mAh in three historical files and the effect on voltage comparisons.
 - [Voltage after a charge pulse](projects/charging/RELAXATION.md) shows how the first pulse in a test series can change the apparent accuracy of a forecast.
 - [Fast charging and resistive loss](manuscripts/charge-transport/) derives a peak concentration limit and checks it against 224 published schedules.
 - [When past measurements help](projects/ageing/HISTORY.md) compares four energy estimates and shows how one unusual cell changed the conclusion.
@@ -44,13 +45,15 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-27 · [Cell history](projects/ageing/HISTORY.md) — Using the last prediction error reduced mean error to 0.026 Wh versus 0.044 Wh for repeating the previous energy on 22 cells. The advantage disappeared without cell 009. [Transfer to cycling](projects/ageing/CYCLING_ENERGY_PLAN.md) awaits raw-data access.
 - 2026-12-27 · [Charging tradeoff](manuscripts/charge-transport/) — At fixed time and charge, a 10% reduction in modeled peak surface concentration rise requires at least 2.14% more resistive loss under ideal diffusion and fixed resistance. Of 224 schedules, 33 reached that target in the model. [The peak failed to predict life reliably](projects/charging/TRANSPORT.md). No new cell was tested.
 - 2026-12-27 · [Voltage relaxation](projects/charging/RELAXATION.md) — A diffusion fit underestimated the one-hour voltage on all 69 eligible rests. The voltage changes on two channels agreed within 0.353 mV across 34 matched conditions. Fixed pulse order makes the effect of current hard to separate from test history.
+- 2026-12-27 · [Pulse series audit](manuscripts/pulse-accounting/) — In 105 of 108 slower-pulse rests, net input was about one charge step above the original label. Matching by net input reduced mean one-hour voltage disagreement from 26.16 to 0.93 mV across 78 comparisons. The upper group lacked a fast reference and reached 4.196 V during a pulse. Do not use these records as charging instructions.
+- 2026-12-27 · [Finite-particle forecast](projects/charging/PARTICLES.md) — On 107 slower-pulse rests, a sphere model missed one-hour voltage by 6.04 mV on average. All 27 predictions above the calibration range were high. The model failed the transfer criteria.
 
 ## Research decisions
 
 | Question | Current decision | Evidence still needed |
 |---|---|---|
 | Can we estimate available energy after storage? | [Compare history and voltage](projects/ageing/HISTORY.md) and keep full tests | Reserve errors across lots, loads, rest times and independent instruments |
-| Can charge timing help at fixed speed? | [Separate rate from prior current](projects/charging/RELAXATION.md) in the next comparison | Multi-lot life, temperature and measured energy |
+| Can charge timing help at fixed speed? | [Check charge balance and current history](manuscripts/pulse-accounting/) before comparing rates | Multi-lot life, temperature and measured energy |
 | Can testing end earlier? | Keep full tests and [evaluate errors on weak cells](projects/ageing/BENCHMARK.md) | Instrument repeatability, false rejects and test cost |
 | Can a different chemistry deliver more useful energy per dollar? | [Test sodium-ion lifetime and variable loads](projects/stationary/) | Calendar aging, standby losses, yield and installed cost |
 
