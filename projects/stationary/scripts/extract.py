@@ -10,10 +10,12 @@ FIELDS = ['model','cell','nominal_Wh','mode','rate','repeat','charge_h','dischar
           'input_Wh','output_Wh','input_Ah','output_Ah','peak_C','max_integral_error']
 
 
-def step(rows):
+def step(rows, curve=None):
     t = energy = 0.
     peak = -100.
     for row in rows:
+        if curve is not None:
+            curve.append((float(row[12]), float(row[15])))
         now = float(row[3])
         if now < t:
             raise ValueError('time reversal')
@@ -24,7 +26,7 @@ def step(rows):
     return t, wh, float(row[12]), peak, abs(energy/wh-1)
 
 
-def extract(file):
+def extract(file, curves=None):
     model = {'CY':'Na_HP','HAIDI':'LFP','Sh':'Na_HE'}[file.name.split('_')[0]]
     with file.open(encoding='latin1') as stream:
         header = {}
@@ -45,7 +47,11 @@ def extract(file):
             if line not in LINES:
                 continue
             mode = LINES[line]
-            ch = step(data)
+            curve = None
+            if curves is not None and mode == 'CP' and counts[mode] % 2 == 0:
+                curve = [(0., 0.)]
+                curves.append(curve)
+            ch = step(data, curve)
             next_line, data = next(steps)
             assert next_line == line+1
             dis = step(data)

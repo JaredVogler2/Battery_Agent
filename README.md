@@ -12,6 +12,8 @@ A reproducible battery research program. Each project records the decision, evid
 
 - 2026-12-27 · [Stationary storage](projects/stationary/) — High-power sodium-ion and LFP both reached an estimated 96.4% second-cycle efficiency over four hours. The sodium model required about 76% more cells per usable kWh. First-cycle differences warrant testing under changing loads.
 
+- 2026-12-27 · [Cold storage](projects/stationary/COLD.md) — At 10 °C four high-energy sodium cells lost efficiency at higher power. One fell from 81.5% to 54.3% on repetition. The high-power model passed a separate test for sensitivity to where cycle accounting starts.
+
 ## Research decisions
 
 | Question | Current decision | Evidence still needed |

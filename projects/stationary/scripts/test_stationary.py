@@ -23,3 +23,18 @@ class Tests(unittest.TestCase):
         row = [0]*18
         row[3], row[6], row[7], row[12], row[15] = 2, 3, -1, -2, -6
         self.assertEqual(step([row]), (2,-6,-2,0,0))
+
+    def test_prefix(self):
+        from boundary import prefix_energy
+        curve = [(0,0),(.1,.2),(.3,.8)]
+        self.assertAlmostEqual(prefix_energy(curve,.2),.5)
+        self.assertIsNone(prefix_energy(curve,-.01))
+        with self.assertRaises(ValueError):
+            prefix_energy(curve,.4)
+
+    def test_boundary(self):
+        from boundary import calculate
+        result = calculate((4,3,1.2,1),(3.5,3,1,1),[(0,0),(.2,.5)])
+        self.assertGreater(result['gain_pp'],0)
+        self.assertEqual(result['shared_input_gap_pp'],0)
+        self.assertAlmostEqual(result['trimmed_gap_pp'],0)

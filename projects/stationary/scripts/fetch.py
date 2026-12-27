@@ -1,4 +1,4 @@
-"""Retrieve only the 25 C efficiency traces, about 620 MB."""
+"""Retrieve the 25 C or 10 C efficiency traces."""
 import hashlib
 from pathlib import Path
 import shutil
@@ -8,10 +8,11 @@ import urllib.request
 BASE = 'https://dataserv.ub.tum.de/public.php/dav/files/m1762675/Corresponding%20Data%20for%20Rehm%20(2025)/EfficiencyMeasurements/'
 
 
-def traces(folder, download=False):
+def traces(folder, download=False, cold=False):
+    prefix = "cold_" if cold else ""
     hashes = {name: digest for digest, name in
-              (line.split() for line in Path('inputs.sha256').read_text().splitlines())}
-    for line in Path('sizes.txt').read_text().splitlines():
+              (line.split() for line in Path(prefix+'inputs.sha256').read_text().splitlines())}
+    for line in Path(prefix+'sizes.txt').read_text().splitlines():
         name, size = line.split()
         file = Path(folder) / name
         if download and not file.exists():
@@ -30,5 +31,5 @@ def traces(folder, download=False):
 
 
 if __name__ == '__main__':
-    for file in traces(sys.argv[1], True):
+    for file in traces(sys.argv[1], True, cold="--cold" in sys.argv[2:]):
         print(file)

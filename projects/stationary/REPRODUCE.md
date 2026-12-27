@@ -20,3 +20,20 @@ The first command downloads the 12 Basytec text files in EfficiencyMeasurements/
 - Use the second pair at each rate to reduce carryover from preceding conditions. Keep the first as sensitivity because changes in residual charge can bias apparent efficiency. Repeats share cells. Do not count them as independent replicates.
 - Interpolate input and output Wh and charge hours linearly against discharge hours separately per cell and mode, without extrapolation. Take ratios per cell before averaging. This approximates operation between tested settings. It does not establish a continuous power curve. The four-cell minimum and maximum describe spread, not population confidence intervals.
 - Nominal energy equals header capacity times header voltage. Output can exceed this label because actual voltage and capacity differ. Round-trip efficiency uses measured input energy as denominator. Cells per kWh is a continuous estimate based on mean output, before pack margins or integer constraints.
+
+## Temperature and cycle boundaries
+
+Use the same [Rehm et al. data](https://doi.org/10.14459/2024mp1762675) and attribution above. The additional 5_10Cel text traces require approximately 600 MB. Run after the 25 °C extraction.
+
+```sh
+python scripts/fetch.py /tmp/tum-battery --cold
+python scripts/boundary.py /tmp/tum-battery
+python scripts/climate.py
+python -m unittest discover -s scripts
+```
+
+The boundary analysis checks both manifests and the order of each constant-current and constant-power block. It regenerates cold_cycles.csv, boundary.csv and boundary_summary.csv. The climate comparison runs offline on both cycle tables. It uses the same second-repeat power interpolation as the primary analysis at two and four hours. Temperature names refer to the chamber setting, not constant cell surface temperature.
+
+The additional charge-balance calculation uses measured cumulative Wh-Step against Ah-Step from the start of the first constant-power charge. For positive excess net Ah in the first pair relative to the second, subtract the corresponding initial Wh using piecewise linear interpolation. Recompute the first efficiency using that reduced input. Negative excess is omitted from this one sensitivity only. No charge is removed from the original observations. The primary transfer test uses every pair.
+
+Run `python scripts/audit.py` after the boundary analysis to regenerate cold_audit.csv and influence.csv offline. The audit is exploratory. It reports each high-energy sodium cell at the three higher power settings and recomputes the mean repeat gain and interpolated efficiencies with each cell left out in turn.
