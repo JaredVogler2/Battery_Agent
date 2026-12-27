@@ -214,3 +214,32 @@ The optional searches also compare newly generated numerical evidence. For C14 a
 - [Calibration evidence](results/calibration_evidence.json) stores the same fixed-schedule integer format as C11 with optional amplitude in mV (default 200). It includes two additional C14-format checks on January ID 167 and April ID 203. The [schedule limits](results/calibration_limits.csv) contain 75 planned comparisons and 100 exploratory comparisons at four further combinations. Minute zero denotes only the first five readings.
 - In the [joint checks](results/calibration_joint.csv), shape_id and shape_cap identify the tolerance floor that justifies the lower edge of the band. In the single_high row this is the preceding band's capped test. The cap_id record rules out the stated cap up through the ceiling. Except for uv in microvolts and minute in minutes, physical entries are mV. The [paper](../../manuscripts/voltage-compatibility/) explains the split into cases and the constant-signal argument.
 - Original verification used V8 with in-memory file adapters. The checks use previously extracted observations, with a separate C12 source rerun against pinned GitHub objects. Native Node file and digest operations still need independent verification.
+
+## Temperature and current history
+
+Run in `projects/charging` with Node.js 20 or later. First verify [C14 support](#model-compatibility), which shares the integer polynomial, signed contrast and curve routines with this study.
+
+```sh
+node scripts/history_sign.cjs
+node scripts/temperature.cjs
+```
+
+For a source rebuild, use the two pinned archives and the [timing instructions](#voltage-timing) first. The initial command below checks the raw voltage and temperature alignment, step integration and current history. The second repeats the numerical search, which can take several minutes.
+
+```sh
+node scripts/history_sign.cjs --source "$archive"
+node scripts/temperature.cjs --search
+```
+
+Append `--write` to intentionally regenerate derived outputs. The raw extraction and numerical search replace their respective evidence only when combined with `--write`. Run the history command before the temperature command. Numerical search results can vary by floating-point implementation. The proof checks use the saved candidates with integer arithmetic. The initial verification used V8 with in-memory adapters. Native Node file operations and independent local hashing remain to be verified.
+
+### History evidence
+
+- [Step summaries](results/history_steps.json) give file order, zero-based block b, source step k, row count n, current sign, duration and preceding gap in 0.0001 s ticks. The id field joins to the zero-based C10 observation row for eligible rests. The bad count identifies invalid internal times. For each current interval use the last sample, the preceding sample, or the lesser. The first interval uses the first sample. The step charge totals right, left and lower are decimal integer strings in units of 10⁻¹⁴ A s. Fields r2, l2 and w2 are twice the respective forward first moments in 10⁻¹⁸ A s². Read as BigInt. The [clock audit](results/history_issues.csv) records anomalies through the final analyzed rest.
+- [Sign tests](results/history_signs.csv) mark nonnegative cumulative charge as positive, a sign certified by its second integral as integrated, and a negative sign for sufficiently long time constants as negative_long. The envelope is open when the lesser current cannot certify nonnegativity. Net and minimum charge are in mAh from the file origin. The area column gives a conservative minimum of the second integral in mAh s. Columns ending in gaps include nonnegative gaps at zero current.
+- [Thermal samples](results/history_temperature.csv) give z1 through z30 in 10⁻⁷ °C relative to 30 °C. A blank follows the C12 missing-time convention. [Pulse context](results/history_context.csv) includes the preceding discharge magnitude, intervening charge, measured pulse, timestamp deviation and temperature range. The four C14 exceptions have special equal to one. [Peer summaries](results/history_peers.csv) exclude the target row and group by bin, by file and position, or by position and bin.
+- [Initial bounds](results/history_initial.csv) and [joint bounds](results/temperature_joint.csv) report required initial sums of negative mode magnitudes in mV. Fraction multiplies the elapsed age before rounding down. The joint positive and negative columns refer to the temperature coefficient's sign. See [the paper](../../manuscripts/voltage-mechanisms/) for the distinction between hidden initial contributions and measured voltage.
+
+### Temperature evidence
+
+[Candidates](results/temperature_evidence.json) use the [C14 format](#model-compatibility) with an extra integer alpha in 10⁻⁶ mV/°C. The [comparison table](results/temperature_limits.csv) gives per-sample temperature error allowance, absolute coefficient limit in mV/°C, lower and upper voltage errors, and one example coefficient. The zero-based example index selects a curve in the corresponding fits array. The pos and neg indices select one or two contrasts establishing the lower bound for each sign of the coefficient. A second index of −1 means one line suffices. The free rows cover all real coefficients. The [figure](results/temperature.svg) compares the primary bounds with C14 and shows the offset sensitivity checks.

@@ -154,7 +154,7 @@ function polynomialLower(coeff){
         s+v*choose(k,j)*(factor/choose(n,j)),0n));
     return hull(row,factor*scale,13).lo;
 }
-function contrast(points,{a,cap}){
+function functional(points,{a,cap}){
     const c=Array(31).fill(0n);
     for(const [k,v] of a){
         check(points.some(p=>p.k===k),'weight at missing sample');
@@ -172,11 +172,11 @@ function contrast(points,{a,cap}){
         const correction=-polynomialLower(q);
         c[1]+=correction;c[2]-=correction;
     }
-    return adjusted(points,c,limit,cap);
+    return secant(points,c,limit,cap);
 }
 // The preceding secant bounds the change in the unfavorable direction.
 // Rounding gamma up can only enlarge the bound, since the signal decreases.
-function adjusted(points,c,limit,cap) {
+function secant(points,c,limit,cap) {
     const d=c.slice(),origin=cap?0:points[0].t-1200000;
     points.forEach(({k,t},i)=>{
         const nominal=1200000*k+origin;
@@ -196,7 +196,16 @@ function adjusted(points,c,limit,cap) {
     });
     const value=points.reduce((v,p)=>v+d[p.k]*integer(p.y),0n);
     const norm=d.reduce((s,w)=>s+abs(w),0n);
-    return norm===0n?0n:max(0n,limit-value)/norm;
+    return {d,norm,deficit:limit-value};
+}
+function bound({norm,deficit}){
+    return norm===0n?0n:max(0n,deficit)/norm;
+}
+function adjusted(points,c,limit,cap){
+    return bound(secant(points,c,limit,cap));
+}
+function contrast(points,r){
+    return bound(functional(points,r));
 }
 function certifyFit(points,r){
     const {upper,total}=curve(points,r),lower=contrast(points,r);
@@ -373,5 +382,5 @@ function main(args){
     save(pending,write);
     console.log('Verified 992 model comparisons across 248 rests. Four exclusions persist at 100 microvolts with no amplitude cap.');
 }
-module.exports={inspect,search,certifyFit,loadRows,files};
+module.exports={inspect,search,certifyFit,loadRows,files,functional,curve};
 if(require.main===module)main(process.argv.slice(2));

@@ -34,3 +34,7 @@ C11–C13 use the January and April sources pinned above. The [later observation
 ### Whole-curve compatibility
 
 C14–C16 use the C10 and C12 observations from the same seven files. The [reproduction guide](REPRODUCE.md#model-compatibility) links each fit to the source row. The [working paper](../../manuscripts/voltage-compatibility/) distinguishes planned checks from the exploratory four-reading calculation and the joint parameter argument. The 60-point bin describes reconstructed charge input, with actual starting inventory unknown.
+
+### Temperature and current history
+
+C17–C19 use the same seven measurement files listed above, with the Temperature field at C12 observation times and Step_Time and Current from the first logged step. The [step summaries](results/history_steps.json) retain charge and first moments needed for the input test. The [working paper](../../manuscripts/voltage-mechanisms/) discusses distinct cell formats in the prior literature. No transfer of temperature calibration, cell identity or entropic coefficient is assumed.

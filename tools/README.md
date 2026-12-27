@@ -20,6 +20,8 @@ node projects/charging/scripts/timing_bounds.cjs
 node projects/charging/scripts/timing.cjs
 node projects/charging/scripts/compatibility.cjs
 node projects/charging/scripts/calibration.cjs
+node projects/charging/scripts/history_sign.cjs
+node projects/charging/scripts/temperature.cjs
 ```
 
 See the [transport guide](../projects/charging/REPRODUCE.md#transport-and-resistive-loss) for raw input checks and the exact allocation comparison.
@@ -33,3 +35,5 @@ The [aged-cell and voltage forecast guide](../projects/charging/REPRODUCE.md#age
 The [voltage timing guide](../projects/charging/REPRODUCE.md#voltage-timing) covers the C11–C13 integer proofs, numerical search, historical comparisons and amplitude checks.
 
 The [model compatibility guide](../projects/charging/REPRODUCE.md#model-compatibility) covers the C14–C16 evidence for each rest and the joint limits on fixed-schedule forecasts.
+
+The [temperature and current guide](../projects/charging/REPRODUCE.md#temperature-and-current-history) covers the C17–C19 current reconstructions, initial-state assumptions, thermal search and uncertainty checks.

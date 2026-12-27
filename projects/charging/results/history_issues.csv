@@ -1,0 +1,4 @@
+file,index,block,step,id,bad,gap_s,zero_current
+fast15,56,1,36,17,1,0.0591,1
+fast15,112,3,36,omitted,0,-90.0064,1
+fast16,56,1,36,51,1,0.0594,1
