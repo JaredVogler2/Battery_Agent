@@ -35,7 +35,9 @@ calendar=root/'manuscripts/calendar-checks'
 ageing=root/'projects/ageing'
 energy=root/'manuscripts/energy-transfer'
 pulse=root/'manuscripts/intermittent-energy'
-figures=[(pulse/'figure.py',pulse/'errors.svg'),
+chemistry=root/'manuscripts/chemistry-transfer'
+figures=[(chemistry/'figure.py',chemistry/'plateau.svg'),
+         (pulse/'figure.py',pulse/'errors.svg'),
          (energy/'figure.py',energy/'visits.svg'),(paper/'figure.py',paper/'overlap.svg'),(paper/'errors.py',paper/'errors.svg'),
          (calendar/'figure.py',calendar/'calendar.svg'),
          (ageing/'scripts/voltage_figure.py',ageing/'results/voltage.svg')]

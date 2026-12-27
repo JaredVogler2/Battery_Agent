@@ -6,7 +6,7 @@
 
 [Pulse comparison](../../manuscripts/intermittent-energy/) · [Two-rate test](../../manuscripts/rate-change/) · [818 cycling checks](../../manuscripts/forecast-timing/) · [Verification](REPRODUCE.md#forecast-timing-and-pulse-tests)
 
-The 1C result merits replication on other cells and schedules. Keep the original full energy checks. A quality flag set after discharge can hide a large miss in a forecast issued at rest.
+The 1C result failed on [two other cell models](../../manuscripts/chemistry-transfer/). Repeated LFP voltages can hide large changes in energy. [Reproduce the transfer and history comparison](REPRODUCE.md#additional-cell-models). Keep the original full energy checks. A quality flag set after discharge can hide a large miss in a forecast issued at rest.
 
 ## Energy available after storage
 

@@ -21,9 +21,8 @@ RATES = ('0.1C','1C')
 CHAMBERS = (25,10,45,20,30,35)
 
 
-def files(folder, fetch):
-    seen = set()
-    for line in (ROOT.parent/'intermittent.tsv').read_text().splitlines():
+def exports(folder, fetch, manifest):
+    for line in (ROOT.parent/manifest).read_text().splitlines():
         digest, size, source = line.split('\t')
         path = folder/source
         if fetch and not path.exists():
@@ -36,6 +35,12 @@ def files(folder, fetch):
             path.write_bytes(content)
         if path.stat().st_size!=int(size) or sha256(path.read_bytes()).hexdigest()!=digest:
             raise ValueError(path)
+        yield path,source
+
+
+def files(folder, fetch):
+    seen = set()
+    for path,source in exports(folder, fetch, 'intermittent.tsv'):
         cell, = [c for c in CELLS if '_'+c+'_' in source]
         chamber, = [t for t in CHAMBERS if source.endswith('_'+str(t)+'Cel.txt')]
         if (cell,chamber) in seen:

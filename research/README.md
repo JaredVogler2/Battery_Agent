@@ -8,6 +8,7 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 
 | Track | Best next step | Why |
 |---|---|---|
+| A24–A27 · Other cell models | [Test known and uncertain starting states with a separate meter](../manuscripts/chemistry-transfer/) | Rate scaling failed on two more models. Equal LFP voltage readings can imply different remaining Wh |
 | A18–A23 · Intermittent energy | [Test two-rate extrapolation](../manuscripts/rate-change/) across lots and schedules | The four-cell result survived three added temperatures. [A retrospective alternative](../manuscripts/intermittent-energy/) is sensitive to measurement offsets |
 | A16–A17 · Timing of exclusions | [Separate interruptions from completed discharges](../manuscripts/forecast-timing/) | One file changes the worst small-change error on the pooled cycling archive |
 | C38 · Size resolution | [Repeat with finer channels and measured tails](../manuscripts/channel-order/) | A common convention preserves the model ranking. Different distributions within the channels can reverse it |

@@ -38,5 +38,6 @@ GitHub reported public visibility for JaredVogler2/Battery_Agent on the review d
 | A18–A23 | [Pulse forecasts](../manuscripts/intermittent-energy/) and [rate comparison](../manuscripts/rate-change/) | Public archive measurements, linear extrapolation, energy accounting, scalar approximation and error sensitivity |
 | C36–C37 | [Area bounds](../manuscripts/area-moment/) and [curve](../manuscripts/powder-curve/) | Conditional mathematical comparisons and a licensed figure extract |
 | C38 | [Size channel sensitivity](../manuscripts/channel-order/) | Mathematical sensitivity analysis and aggregate model results. Source workbook and figures excluded |
+| A24–A27 | [Plan](../projects/ageing/CHEMISTRY_TRANSFER_PLAN.md) and [transfer study](../manuscripts/chemistry-transfer/) | Negative transfer, instrument and interval uncertainty, mathematical comparison and ordinary energy accounting on public data |
 
 Public disclosure can affect filing options, which vary by jurisdiction. See [EPO guidance on absolute novelty](https://www.epo.org/en/legal/guidelines-epc/2025/g_vi_1.html) and [USPTO guidance on exceptions](https://www.uspto.gov/web/offices/pac/mpep/s2153.html). Do not assume a grace period applies. A scientific result, an inventive contribution and a patent claim require separate assessments.

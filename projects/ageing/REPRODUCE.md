@@ -164,3 +164,25 @@ python3 projects/ageing/scripts/rate_change.py --raw /tmp/rehm-ocv
 ~~~
 
 [Forecast timing](../../manuscripts/forecast-timing/) · [Pulse estimates](../../manuscripts/intermittent-energy/) · [Rate comparison](../../manuscripts/rate-change/) · [Rehm file manifest](intermittent.tsv)
+
+## Additional cell models
+
+[Transfer and plateau study](../../manuscripts/chemistry-transfer/) · [Plan](CHEMISTRY_TRANSFER_PLAN.md) · [Source manifest](chemistry.tsv)
+
+From the repository root run the offline comparisons with Python 3.11+ and NumPy. A27 also reads the original CY results from the previous section.
+
+~~~sh
+python3 projects/ageing/scripts/chemistry.py
+python3 projects/ageing/scripts/plateau.py
+python3 projects/ageing/scripts/energy_budget.py
+python3 projects/ageing/scripts/test_chemistry.py
+python3 manuscripts/chemistry-transfer/figure.py
+~~~
+
+The optional raw replay downloads about 2.2 GB from the [Rehm archive](https://doi.org/10.14459/2024mp1762675) into a directory outside Git. Retain the double header in the original file. The parser verifies the repeated fragment before using the complete suffix in a temporary directory. The offline analysis stores only the surrounding C/20 curve knots used in interpolation and the pulse inputs.
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 python3 projects/ageing/scripts/chemistry.py --raw /tmp/rehm-ocv --fetch
+~~~
+
+Omit --fetch on subsequent runs. Append --write to the raw comparison to regenerate extracts and results. Then use --write on plateau.py and energy_budget.py before regenerating the figure. The tests include prefix conflicts, interpolation ties, counter timing, forecast independence from upcoming energy, exhaustive small interval problems and equal weighting of serials.

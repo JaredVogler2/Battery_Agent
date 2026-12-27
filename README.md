@@ -6,6 +6,7 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [When equal voltages hide different remaining energies](manuscripts/chemistry-transfer/) tests a second sodium-ion model and a lithium iron phosphate model. In 22 of 24 LFP files, identical voltage readings force an error above 0.25 Wh for any fixed voltage lookup.
 - [Predicting energy at higher current](manuscripts/rate-change/) tests earlier discharge measurements at three additional temperatures. Four sodium-ion cells support a replication study.
 - [Errors from slow discharge curves](manuscripts/intermittent-energy/) separates the voltage and charge contributions and tests how input errors change the result.
 - [What can be known before discharge?](manuscripts/forecast-timing/) checks all 818 cycling exports. One interrupted test changes the worst error for small voltage changes more than nineteenfold.
@@ -88,12 +89,13 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-27 · [Two-rate comparison](manuscripts/rate-change/) — Using two earlier full energies reduced mean absolute error to 0.0411, 0.0415 and 0.0275 Wh at 20, 30 and 35 °C. Replicate across cells and schedules.
 - 2026-12-27 · [Powder surface area](manuscripts/area-moment/) and [curve reconstruction](manuscripts/powder-curve/) — The preferred measurement changed with diffusion length. The plotted median and text disagree under the primary interpretation.
 - 2026-12-27 · [NMC811 size channels](manuscripts/channel-order/) — Two numerical volume histograms imply a consistent ranking under common size assignments. At a 1 µm diffusion length a 17.86% allowance for different distributions within each channel permits a tie.
+- 2026-12-27 · [Transfer across cell models](manuscripts/chemistry-transfer/) — The earlier two-rate estimate failed on both new models. In one LFP test two identical voltage readings had 1.49 Wh different remaining energy. Metering prior pulses helped when the starting state was known, with poor cold performance for the two-rate total.
 
 ## Research decisions
 
 | Question | Current decision | Evidence still needed |
 |---|---|---|
-| Can a slower test predict 1C energy? | [Replicate the two-rate comparison](manuscripts/rate-change/) | Independent lots and schedules with complete endpoint records |
+| Can a slower test predict 1C energy? | Transfer [failed on two other models](manuscripts/chemistry-transfer/). Retain current history | Independent metering, schedules, initial states and temperature order |
 | Can we estimate available energy after storage? | [Check incomplete histories](manuscripts/energy-transfer/) and keep full tests | Reserve errors across lots, loads, rest times and independent instruments |
 | Can charge timing help at fixed speed? | [Check charge balance and current history](manuscripts/pulse-accounting/) before comparing rates | Multi-lot life, temperature and measured energy |
 | Can testing end earlier? | Keep full tests and [validate nonlinear responses independently](manuscripts/voltage-response/) | Instrument repeatability, false rejects and test cost |
