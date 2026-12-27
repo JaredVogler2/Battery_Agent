@@ -38,3 +38,7 @@ C14–C16 use the C10 and C12 observations from the same seven files. The [repro
 ### Temperature and current history
 
 C17–C19 use the same seven measurement files listed above, with the Temperature field at C12 observation times and Step_Time and Current from the first logged step. The [step summaries](results/history_steps.json) retain charge and first moments needed for the input test. The [working paper](../../manuscripts/voltage-mechanisms/) discusses distinct cell formats in the prior literature. No transfer of temperature calibration, cell identity or entropic coefficient is assumed.
+
+### Voltage response and temperature lag
+
+C20–C22 reuse the same C14 observations, temperature readings and C17 numerical contrasts. The [working paper](../../manuscripts/voltage-response/) distinguishes model bounds from prior electrode-level observations. The results use no new cell measurements.

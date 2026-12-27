@@ -1,0 +1,5 @@
+id,lower,upper,example
+18,1.1,1.120928122,zero_coefficient
+52,1.1,1.148359571,filtered
+59,1.002,1.015589125,zero_coefficient
+230,1.01,1.028850132,zero_coefficient

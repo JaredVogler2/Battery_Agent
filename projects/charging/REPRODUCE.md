@@ -243,3 +243,18 @@ Append `--write` to intentionally regenerate derived outputs. The raw extraction
 ### Temperature evidence
 
 [Candidates](results/temperature_evidence.json) use the [C14 format](#model-compatibility) with an extra integer alpha in 10⁻⁶ mV/°C. The [comparison table](results/temperature_limits.csv) gives per-sample temperature error allowance, absolute coefficient limit in mV/°C, lower and upper voltage errors, and one example coefficient. The zero-based example index selects a curve in the corresponding fits array. The pos and neg indices select one or two contrasts establishing the lower bound for each sign of the coefficient. A second index of −1 means one line suffices. The free rows cover all real coefficients. The [figure](results/temperature.svg) compares the primary bounds with C14 and shows the offset sensitivity checks.
+
+## Response and temperature lag
+
+Run from `projects/charging` with Node.js 20 or later, after the C14 and C17 checks. The [paper](../../manuscripts/voltage-response/) explains the inequalities, controls and scope.
+
+```sh
+node scripts/response.cjs
+node scripts/lag.cjs
+```
+
+Add `--search` to either command to repeat the numerical nomination of candidates and compare them to disk. C20 uses the C14 program with extra bounded voltage drops. It tries trial ratios between verified limits, using fractions 0.50, 0.35 and 0.65 of the interval in rotation, up to ten times. C21–C22 use selected C17 and C20 contrasts plus additional probes where coverage was weakest. These probes include extreme numerical coefficients. Only integer checks determine the claims. Add `--write` to replace outputs intentionally. Replacing the evidence files also requires `--search`. Solver paths can vary by runtime. The original checks used V8 with in-memory adapters. Native Node file operations still need independent verification.
+
+- [Static evidence](results/response_evidence.json) uses C14's decay and contrast format. Each group gives a lower-bound contrast a and upper-bound latent terms that can come from different searches. The [summary](results/response_summary.csv) gives outward bracket endpoints, tolerance uv in microvolts and a scale factor for the latent values. For ratio one we use existing C14 curves. The [example knots](results/response_knots.csv) show centered voltage in mV, latent value after scaling and slope from the previous observation. These are rounded displays. Verify using the evidence and the original measurements.
+- [Lag evidence](results/lag_evidence.json) contains zero-based contrast pools. In numerical probes q and alpha use thousandths of retention and mV/°C respectively, and r is 10,000 times a trial ratio. For decreasing contrasts, index is zero-based and selects the first of two adjacent samples. The [interval proof](results/lag_partitions.csv) uses first and second to index the pool for each ID. A second value of −1 means a single inequality excludes the interval. [Summary](results/lag_summary.csv) lists the partition counts for both coefficient signs combined.
+- [Joint bounds](results/lag_joint.csv) use either the static upper example or [one filtered example](results/lag_example.csv) in ordinary units. The [figure](results/response.svg) uses the static and joint summaries. Blank fields in the static summary identify linear cases.

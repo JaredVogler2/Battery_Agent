@@ -25,10 +25,12 @@ function inspect(r){
 }
 // Maximize the reduction of a large initial error radius. For conditioning,
 // optimize amplitudes at 120 s, converting back to t=0 for the cap.
-function fit(points,cap,nodes){
+function fit(points,cap,nodes,ratio=1){
     const y=points.map(r=>r.y/M),low=Math.min(...y),high=Math.max(...y);
     const ref=(low+high)/2,R=(high-low)/2+1;
-    const m=2*y.length+(cap?1:0),n=nodes.length+3,last=m+n;
+    const gaps=ratio===1?0:y.length-1;
+    check(ratio>=1 && !(cap && gaps),'model options');
+    const m=2*y.length+(cap?1:0)+gaps,n=nodes.length+3+gaps,last=m+n;
     const tab=Array.from({length:m+1},()=>new Float64Array(last+1));
     const basic=Array.from({length:m},(_,i)=>n+i);
     for(let i=0;i<m;i++)tab[i][n+i]=1;
@@ -48,6 +50,17 @@ function fit(points,cap,nodes){
         nodes.forEach((x,j)=>tab[m-1][3+j]=1/x);
         tab[m-1][last]=cap;
     }
+    // C20. A nonnegative extra drop e[i] is allowed between neighbors.
+    // Bound it by (ratio-1) times the corresponding latent drop.
+    for(let i=0;i<gaps;i++){
+        const col=3+nodes.length+i,row=tab[2*y.length+i];
+        row[col]=1;
+        for(let j=0;j<=i;j++){
+            tab[2*j][col]=1;
+            tab[2*j+1][col]=-1;
+        }
+        for(let j=3;j<n-gaps;j++)row[j]=(1-ratio)*(tab[2*i][j]-tab[2*i+2][j]);
+    }
     const obj=tab[m];
     obj[0]=-1;
     for(let iter=0;iter<500;iter++){
@@ -61,12 +74,16 @@ function fit(points,cap,nodes){
             basic.forEach((v,i)=>co[v]=Math.max(0,tab[i][last]));
             const terms=nodes.map((x,j)=>[x,co[j+3]/x]).filter(([x,w])=>w>1e-10);
             const c=points.map((p,i)=>obj[n+2*i]-obj[n+2*i+1]);
+            for(let i=0;i<gaps;i++){
+                const dual=(ratio-1)*obj[n+2*y.length+i];
+                c[i]-=dual;c[i+1]+=dual;
+            }
             return {base:ref+co[1]-co[2],terms,c,error:R-obj[last]};
         }
-        let leave=-1,ratio=Infinity;
+        let leave=-1,pivotRatio=Infinity;
         for(let i=0;i<m;i++)if(tab[i][enter]>1e-11){
             const v=Math.max(0,tab[i][last])/tab[i][enter];
-            if(v<ratio || v===ratio && basic[i]<basic[leave]){ratio=v;leave=i;}
+            if(v<pivotRatio || v===pivotRatio && basic[i]<basic[leave]){pivotRatio=v;leave=i;}
         }
         check(leave>=0,'unbounded pivot');
         const u=tab[leave],p=u[enter];
@@ -81,11 +98,11 @@ function fit(points,cap,nodes){
     }
     throw Error('iteration limit');
 }
-function search(points,cap,steps=6){
+function search(points,cap,steps=6,ratio=1){
     let nodes=[.0001,.001,.005,...Array.from({length:63},(_,i)=>(i+1)/64),.995,.999,.9999,.99999];
     let r;
     for(let pass=0;pass<=steps;pass++){
-        const f=fit(points,cap,nodes);
+        const f=fit(points,cap,nodes,ratio);
         r=f;
         const delta=1/(128*2**pass);
         const next=f.terms.flatMap(([x])=>[x-delta,x+delta]).filter(x=>x>0 && x<1);
@@ -98,7 +115,7 @@ function search(points,cap,steps=6){
         const largest=terms.reduce((p,t)=>p[1]>t[1]?p:t);
         largest[1]-=sum(terms.map(t=>t[1]))-cap*M;
     }
-    return {cap,b:Math.round(r.base*M),terms,a:weights.flatMap((v,i)=>v?[[points[i].k,v]]:[])};
+    return {...(ratio===1?{}:{error:r.error}),cap,b:Math.round(r.base*M),terms,a:weights.flatMap((v,i)=>v?[[points[i].k,v]]:[])};
 }
 
 const scale=1000000000000n,P=10n**24n,mv=10000000n;
@@ -382,5 +399,5 @@ function main(args){
     save(pending,write);
     console.log('Verified 992 model comparisons across 248 rests. Four exclusions persist at 100 microvolts with no amplitude cap.');
 }
-module.exports={inspect,search,certifyFit,loadRows,files,functional,curve};
+module.exports={inspect,search,certifyFit,loadRows,files,functional,curve,powers,P};
 if(require.main===module)main(process.argv.slice(2));

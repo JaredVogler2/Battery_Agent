@@ -22,6 +22,8 @@ node projects/charging/scripts/compatibility.cjs
 node projects/charging/scripts/calibration.cjs
 node projects/charging/scripts/history_sign.cjs
 node projects/charging/scripts/temperature.cjs
+node projects/charging/scripts/response.cjs
+node projects/charging/scripts/lag.cjs
 ```
 
 See the [transport guide](../projects/charging/REPRODUCE.md#transport-and-resistive-loss) for raw input checks and the exact allocation comparison.
@@ -37,3 +39,5 @@ The [voltage timing guide](../projects/charging/REPRODUCE.md#voltage-timing) cov
 The [model compatibility guide](../projects/charging/REPRODUCE.md#model-compatibility) covers the C14–C16 evidence for each rest and the joint limits on fixed-schedule forecasts.
 
 The [temperature and current guide](../projects/charging/REPRODUCE.md#temperature-and-current-history) covers the C17–C19 current reconstructions, initial-state assumptions, thermal search and uncertainty checks.
+
+The [response and lag guide](../projects/charging/REPRODUCE.md#response-and-temperature-lag) covers the C20–C22 slope and temperature filter bounds.

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="505" viewBox="0 0 1120 505" role="img" aria-labelledby="title desc">
+<title id="title">How much must the voltage slope vary?</title>
+<desc id="desc">The two strongest January cases require over 12 and 17 percent variation respectively at 0.1 mV tolerance. Both require over 10 percent with any single temperature lag as defined here.</desc>
+<rect width="1120" height="505" fill="#fcfcfa"/>
+<g font-family="sans-serif">
+<text x="34" y="40" text-anchor="start" font-size="26" font-weight="700" fill="#162f45">Required variation in voltage sensitivity</text>
+<text x="34" y="70" text-anchor="start" font-size="16" font-weight="400" fill="#405a70">A linear response has 0% variation. A 10% variation means the largest slope is 1.10 times the smallest.</text>
+<line x1="34" y1="90" x2="1086" y2="90" stroke="#d2dedf" stroke-width="1.2"/>
+<text x="34" y="126" text-anchor="start" font-size="19" font-weight="700" fill="#162f45">A   No temperature correction</text>
+<text x="34" y="151" text-anchor="start" font-size="15" font-weight="400" fill="#405a70">Minimum variation by allowed voltage error</text>
+<text x="595" y="126" text-anchor="start" font-size="19" font-weight="700" fill="#162f45">B   With a temperature lag</text>
+<text x="595" y="151" text-anchor="start" font-size="15" font-weight="400" fill="#405a70">Bounds on the minimum at ±0.1 mV</text>
+<line x1="566" y1="111" x2="566" y2="477" stroke="#d2dedf" stroke-width="1.2"/>
+<line x1="130" y1="180" x2="130" y2="397" stroke="#d2dedf" stroke-width="1.2"/>
+<text x="130" y="418" text-anchor="middle" font-size="13" font-weight="400" fill="#405a70">0%</text>
+<line x1="702" y1="180" x2="702" y2="397" stroke="#d2dedf" stroke-width="1.2"/>
+<text x="702" y="418" text-anchor="middle" font-size="13" font-weight="400" fill="#405a70">0%</text>
+<line x1="204.5" y1="180" x2="204.5" y2="397" stroke="#d2dedf" stroke-width="1.2"/>
+<text x="204.5" y="418" text-anchor="middle" font-size="13" font-weight="400" fill="#405a70">5%</text>
+<line x1="792" y1="180" x2="792" y2="397" stroke="#d2dedf" stroke-width="1.2"/>
+<text x="792" y="418" text-anchor="middle" font-size="13" font-weight="400" fill="#405a70">5%</text>
+<line x1="279" y1="180" x2="279" y2="397" stroke="#d2dedf" stroke-width="1.2"/>
+<text x="279" y="418" text-anchor="middle" font-size="13" font-weight="400" fill="#405a70">10%</text>
+<line x1="882" y1="180" x2="882" y2="397" stroke="#d2dedf" stroke-width="1.2"/>
+<text x="882" y="418" text-anchor="middle" font-size="13" font-weight="400" fill="#405a70">10%</text>
+<line x1="353.5" y1="180" x2="353.5" y2="397" stroke="#d2dedf" stroke-width="1.2"/>
+<text x="353.5" y="418" text-anchor="middle" font-size="13" font-weight="400" fill="#405a70">15%</text>
+<line x1="972" y1="180" x2="972" y2="397" stroke="#d2dedf" stroke-width="1.2"/>
+<text x="972" y="418" text-anchor="middle" font-size="13" font-weight="400" fill="#405a70">15%</text>
+<line x1="428" y1="180" x2="428" y2="397" stroke="#d2dedf" stroke-width="1.2"/>
+<text x="428" y="418" text-anchor="middle" font-size="13" font-weight="400" fill="#405a70">20%</text>
+<line x1="1062" y1="180" x2="1062" y2="397" stroke="#d2dedf" stroke-width="1.2"/>
+<text x="1062" y="418" text-anchor="middle" font-size="13" font-weight="400" fill="#405a70">20%</text>
+<line x1="502.5" y1="180" x2="502.5" y2="397" stroke="#d2dedf" stroke-width="1.2"/>
+<text x="502.5" y="418" text-anchor="middle" font-size="13" font-weight="400" fill="#405a70">25%</text>
+<text x="34" y="211" text-anchor="start" font-size="15" font-weight="400" fill="#162f45">ID 18</text>
+<text x="595" y="211" text-anchor="start" font-size="15" font-weight="400" fill="#162f45">ID 18</text>
+<circle cx="409.32" cy="194" r="5.5" stroke="#246094" stroke-width="2.4" fill="#246094"/>
+<circle cx="310.01" cy="206" r="5.5" stroke="#aa421d" stroke-width="2.4" fill="#aa421d"/>
+<circle cx="176.94" cy="218" r="5.5" stroke="#00756b" stroke-width="2.4" fill="#00756b"/>
+<line x1="882.0000000000002" y1="206" x2="919.6706196" y2="206" stroke="#00756b" stroke-width="3"/>
+<circle cx="882.00" cy="206" r="5.5" stroke="#00756b" stroke-width="2.4" fill="#fcfcfa"/>
+<circle cx="919.67" cy="206" r="5.5" stroke="#00756b" stroke-width="2.4" fill="#00756b"/>
+<text x="871.0000000000002" y="211" text-anchor="end" font-size="13" font-weight="400" fill="#405a70">10.0%</text>
+<text x="930.6706196" y="211" text-anchor="start" font-size="13" font-weight="400" fill="#162f45">12.09%</text>
+<text x="34" y="266" text-anchor="start" font-size="15" font-weight="400" fill="#162f45">ID 52</text>
+<text x="595" y="266" text-anchor="start" font-size="15" font-weight="400" fill="#162f45">ID 52</text>
+<circle cx="507.19" cy="249" r="5.5" stroke="#246094" stroke-width="2.4" fill="#246094"/>
+<circle cx="383.93" cy="261" r="5.5" stroke="#aa421d" stroke-width="2.4" fill="#aa421d"/>
+<circle cx="208.45" cy="273" r="5.5" stroke="#00756b" stroke-width="2.4" fill="#00756b"/>
+<line x1="882.0000000000002" y1="261" x2="969.0472278000002" y2="261" stroke="#00756b" stroke-width="3"/>
+<circle cx="882.00" cy="261" r="5.5" stroke="#00756b" stroke-width="2.4" fill="#fcfcfa"/>
+<circle cx="969.05" cy="261" r="5.5" stroke="#00756b" stroke-width="2.4" fill="#00756b"/>
+<text x="871.0000000000002" y="266" text-anchor="end" font-size="13" font-weight="400" fill="#405a70">10.0%</text>
+<text x="980.0472278000002" y="266" text-anchor="start" font-size="13" font-weight="400" fill="#162f45">14.84%</text>
+<text x="34" y="321" text-anchor="start" font-size="15" font-weight="400" fill="#162f45">ID 59</text>
+<text x="595" y="321" text-anchor="start" font-size="15" font-weight="400" fill="#162f45">ID 59</text>
+<circle cx="262.29" cy="304" r="5.5" stroke="#246094" stroke-width="2.4" fill="#246094"/>
+<circle cx="153.07" cy="316" r="5.5" stroke="#aa421d" stroke-width="2.4" fill="#aa421d"/>
+<circle cx="130.00" cy="328" r="5.5" stroke="#00756b" stroke-width="2.4" fill="#00756b"/>
+<line x1="705.6" y1="316" x2="730.060425" y2="316" stroke="#00756b" stroke-width="3"/>
+<circle cx="705.60" cy="316" r="5.5" stroke="#00756b" stroke-width="2.4" fill="#fcfcfa"/>
+<circle cx="730.06" cy="316" r="5.5" stroke="#00756b" stroke-width="2.4" fill="#00756b"/>
+<text x="694.6" y="321" text-anchor="end" font-size="13" font-weight="400" fill="#405a70">0.2%</text>
+<text x="741.060425" y="321" text-anchor="start" font-size="13" font-weight="400" fill="#162f45">1.56%</text>
+<text x="34" y="376" text-anchor="start" font-size="15" font-weight="400" fill="#162f45">ID 230</text>
+<text x="595" y="376" text-anchor="start" font-size="15" font-weight="400" fill="#162f45">ID 230</text>
+<circle cx="265.96" cy="359" r="5.5" stroke="#246094" stroke-width="2.4" fill="#246094"/>
+<circle cx="172.90" cy="371" r="5.5" stroke="#aa421d" stroke-width="2.4" fill="#aa421d"/>
+<circle cx="130.00" cy="383" r="5.5" stroke="#00756b" stroke-width="2.4" fill="#00756b"/>
+<line x1="720" y1="371" x2="753.9302376000002" y2="371" stroke="#00756b" stroke-width="3"/>
+<circle cx="720.00" cy="371" r="5.5" stroke="#00756b" stroke-width="2.4" fill="#fcfcfa"/>
+<circle cx="753.93" cy="371" r="5.5" stroke="#00756b" stroke-width="2.4" fill="#00756b"/>
+<text x="709" y="376" text-anchor="end" font-size="13" font-weight="400" fill="#405a70">1.0%</text>
+<text x="764.9302376000002" y="376" text-anchor="start" font-size="13" font-weight="400" fill="#162f45">2.89%</text>
+<circle cx="42.00" cy="451" r="5.5" stroke="#246094" stroke-width="2.4" fill="#246094"/>
+<text x="56" y="456" text-anchor="start" font-size="15" font-weight="400" fill="#246094">±0.05 mV</text>
+<circle cx="202.00" cy="451" r="5.5" stroke="#aa421d" stroke-width="2.4" fill="#aa421d"/>
+<text x="216" y="456" text-anchor="start" font-size="15" font-weight="400" fill="#aa421d">±0.1 mV</text>
+<circle cx="365.00" cy="451" r="5.5" stroke="#00756b" stroke-width="2.4" fill="#00756b"/>
+<text x="379" y="456" text-anchor="start" font-size="15" font-weight="400" fill="#00756b">±0.2 mV</text>
+<circle cx="603.00" cy="451" r="5.5" stroke="#00756b" stroke-width="2.4" fill="#fcfcfa"/>
+<text x="617" y="456" text-anchor="start" font-size="15" font-weight="400" fill="#405a70">Excluded through</text>
+<circle cx="815.00" cy="451" r="5.5" stroke="#00756b" stroke-width="2.4" fill="#00756b"/>
+<text x="829" y="456" text-anchor="start" font-size="15" font-weight="400" fill="#405a70">Example fit at</text>
+<text x="34" y="483" text-anchor="start" font-size="13" font-weight="400" fill="#405a70">Interval midpoints. Each bracket spans less than 0.04 percentage points.</text>
+<text x="595" y="483" text-anchor="start" font-size="13" font-weight="400" fill="#405a70">Rounded values. A zero temperature coefficient is allowed.</text>
+</g>
+</svg>

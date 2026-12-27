@@ -6,6 +6,7 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [How nonlinear must the voltage response be?](manuscripts/voltage-response/) gives bounds on the slope variation needed to explain four archived battery rests.
 - [Temperature and current history](manuscripts/voltage-mechanisms/) checks two explanations for four unusual voltage curves and shows how temperature uncertainty affects the results.
 - [Where a battery voltage model fails](manuscripts/voltage-compatibility/) explains why four historical rests defy a common relaxation assumption even with no amplitude limit.
 - [How long must a battery rest?](manuscripts/voltage-timing/) tests the limits of denser readings and compares forecasts with seven historical records.
@@ -56,6 +57,7 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-27 · [Voltage timing](manuscripts/voltage-timing/) — Even continuous readings through minute 46 cannot guarantee a one-hour forecast within 1 mV under the model. A fixed six-reading comparison met that bound at minute 58 but missed its average-error goal in all seven files. Five rests challenged the model assumptions.
 - 2026-12-27 · [Model compatibility](manuscripts/voltage-compatibility/) — Four of 248 rests still conflict with the positive exponential model at ±0.1 mV after removing the amplitude cap. Tuning the cap and tolerance together cannot guarantee 1 mV on the tested schedules while covering the archive.
 - 2026-12-27 · [Thermal and electrical checks](manuscripts/voltage-mechanisms/) — A linear temperature correction leaves all four discrepancies at ±0.1 mV. In the fixed linear model the measured current history cannot generate a negative decay in those four rests. Two cases are sensitive to temperature uncertainty.
+- 2026-12-27 · [Voltage response and lag](manuscripts/voltage-response/) — Two January cases require more than 10% variation in model slope even with a freely scaled first-order temperature filter, assuming ±0.1 mV error.
 
 ## Research decisions
 
@@ -63,7 +65,7 @@ The studies use mathematical models and published measurements. We have not buil
 |---|---|---|
 | Can we estimate available energy after storage? | [Compare history and voltage](projects/ageing/HISTORY.md) and keep full tests | Reserve errors across lots, loads, rest times and independent instruments |
 | Can charge timing help at fixed speed? | [Check charge balance and current history](manuscripts/pulse-accounting/) before comparing rates | Multi-lot life, temperature and measured energy |
-| Can testing end earlier? | Keep full tests and [check temperature lag and voltage nonlinearity](manuscripts/voltage-mechanisms/) | Instrument repeatability, false rejects and test cost |
+| Can testing end earlier? | Keep full tests and [validate nonlinear responses independently](manuscripts/voltage-response/) | Instrument repeatability, false rejects and test cost |
 | Can a different chemistry deliver more useful energy per dollar? | [Test sodium-ion lifetime and variable loads](projects/stationary/) | Calendar aging, standby losses, yield and installed cost |
 
 Charge timing and early screening share [scripts and results](projects/charging/REPRODUCE.md). Charging rates describe historical tests only. They are unsuitable as operating instructions for other cells.
