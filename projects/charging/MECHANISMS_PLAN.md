@@ -1,0 +1,15 @@
+# C17–C18 · Can temperature or current history explain the four incompatible rests?
+
+27 December 2026 · Retrospective mechanism checks. [C14](../../manuscripts/voltage-compatibility/) identified IDs 18, 52, 59 and 230 among 248 rests. All four fall in the reconstructed 60-point charge bin. The voltage samples, short first returns and earlier pulse analyses are known. We checked temperature field availability and file-level ranges. This work reuses the same seven historical files. Temperature location, channel accuracy, starting inventory and histories before the files are uncertain.
+
+## C17 · Additive temperature response
+
+Test whether any real slope multiplying the recorded temperature change can reconcile each of the four rests with a free constant plus nonnegative exponential relaxation and ±0.1 mV reading errors. Use actual timestamps and the logged temperature at the same samples. Give each rest its own slope, time constants and unrestricted total amplitude. All rest observations, including the hour, enter the compatibility test. The 244 previous fits remain feasible at slope zero. Compare the minimum required uniform voltage tolerance with the no-temperature result. Require a curve to claim compatibility and an inequality covering the continuous decay domain and the entire slope range to claim exclusion. Otherwise leave the case open.
+
+Treat logged temperature as the explanatory variable for the primary check. Stress exclusions by allowing independent per-sample temperature offsets up to 0.01, 0.05 or 0.1 °C and absolute slopes up to 0.1, 1 or 5 mV/°C. These scales are sensitivity settings only. Report temperature and timing coverage, pulse conditions and comparisons with other rests in the same bin and at the same pulse position. Do not infer causality, equilibrium, calibration or a material coefficient from a fitted slope.
+
+## C18 · History and the sign of a linear relaxation mode
+
+For an initially unpolarized linear sum of first-order modes with nonnegative gains and fixed time constants, can prior discharge and charge steps generate negative relaxation amplitudes at rest onset? Reconstruct signed current from the first recorded segment, positive for charge. Audit rest currents, timing, delivered charge and previous discharges. Seek a sign for all time constants using cumulative charge integrated backwards and, if needed, its time integral. One negative cumulative interval alone is inconclusive. Check left and right current sampling conventions and report clock assumptions. Examine all 248 rests and highlight the four exceptions. Report unresolved cases and sensitivity to unobserved initial polarization.
+
+These checks concern the recorded input and specific response models. Unmeasured current, changing parameters, gradients, sensor drift, nonlinear electrode behavior and errors outside the assumed limits remain possible. There is no intervention, hardware recommendation, patent assessment or change to operating limits. The source records include high pulse voltages.
