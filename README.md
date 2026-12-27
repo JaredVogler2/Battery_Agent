@@ -6,6 +6,7 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [When past measurements help](projects/ageing/HISTORY.md) compares four energy estimates and shows how one unusual cell changed the conclusion.
 - [Usable energy after storage](projects/ageing/VOLTAGE.md) tests a rested voltage estimate against 22 later measurements.
 - [Calendar storage paper](manuscripts/calendar-checks/) compares energy before recharging with full capacity after recharging.
 - [Working methods paper](manuscripts/archive-audit/) and [cell-grouped benchmark index](projects/ageing/) for commercial sodium-ion ageing.
@@ -37,11 +38,14 @@ These are computational analyses of published measurements. We have not built a 
 - 2026-12-27 · [Calendar storage analysis](manuscripts/calendar-checks/) — Across 35 sodium-ion cells the apparent retention gap narrowed from 1.21 to 0.38 percentage points when limited to comparable equipment histories. Two unusually brief rests reversed the comparison of energy available before recharge.
 - 2026-12-27 · [Rested voltage](projects/ageing/VOLTAGE.md) — On 22 ninth visits, a simple lookup averaged 0.060 Wh error versus 0.141 Wh using assigned charge. It overestimated 17 cells and breached the 0.25 Wh limit at a later visit. A temperature sensitivity check left the average nearly unchanged. [Intervening visits](projects/ageing/SEQUENCE_PLAN.md) remain to be checked.
 
+- 2026-12-27 · [Voltage uncertainty](projects/ageing/VOLTAGE_LIMITS.md) — Two cells only 1.79 mV apart differed by 0.322 Wh before recharge. At a hypothetical ±1 mV reading tolerance, any fixed voltage-only curve faces at least 0.161 Wh worst-case error on the pooled later checks.
+- 2026-12-27 · [Cell history](projects/ageing/HISTORY.md) — Using the last prediction error reduced mean error to 0.026 Wh versus 0.044 Wh for repeating the previous energy on 22 cells. The advantage disappeared without cell 009. [Transfer to cycling](projects/ageing/CYCLING_ENERGY_PLAN.md) awaits raw-data access.
+
 ## Research decisions
 
 | Question | Current decision | Evidence still needed |
 |---|---|---|
-| Can we estimate available energy after storage? | [Replicate the lookup](projects/ageing/VOLTAGE.md) and keep full tests | Reserve errors across lots, loads, rest times and independent instruments |
+| Can we estimate available energy after storage? | [Compare history and voltage](projects/ageing/HISTORY.md) and keep full tests | Reserve errors across lots, loads, rest times and independent instruments |
 | Can charge timing help at fixed speed? | Replicate the two low-loss schedules with the same currents in different order | Multi-lot life, temperature and measured energy |
 | Can testing end earlier? | Keep full tests and [evaluate errors on weak cells](projects/ageing/BENCHMARK.md) | Instrument repeatability, false rejects and test cost |
 | Can a different chemistry deliver more useful energy per dollar? | [Test sodium-ion lifetime and variable loads](projects/stationary/) | Calendar aging, standby losses, yield and installed cost |

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 534" role="img" aria-labelledby="title desc">
+<title id="title">Error in estimated energy before recharge</title>
+<desc id="desc">The cell-specific correction beats carrying forward the last energy on average. Omitting cell 009 reverses this result. Voltage alone has higher error in both comparisons.</desc>
+<rect width="1080" height="534" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#162f46">
+<text x="32" y="44" font-size="29" font-weight="700" fill="#162f46" text-anchor="start">How much does the previous measurement help?</text>
+<text x="32" y="80" font-size="19" font-weight="400" fill="#162f46" text-anchor="start">Mean absolute error in watt-hours at the final visit. Shorter bars indicate smaller errors.</text>
+<text x="32" y="201" font-size="17" font-weight="600" fill="#162f46" text-anchor="start">Voltage alone</text>
+<text x="32" y="264" font-size="17" font-weight="600" fill="#162f46" text-anchor="start">Previous energy</text>
+<text x="32" y="327" font-size="17" font-weight="600" fill="#162f46" text-anchor="start">Cell-specific correction</text>
+<text x="32" y="390" font-size="17" font-weight="600" fill="#162f46" text-anchor="start">Other-cell correction</text>
+<text x="278" y="137" font-size="20" font-weight="700" fill="#162f46" text-anchor="start">All 22 cells</text>
+<path d="M278 162V415" stroke="#cddae2"/>
+<text x="278" y="440" font-size="15" font-weight="400" fill="#162f46" text-anchor="middle">0.00</text>
+<path d="M348 162V415" stroke="#cddae2"/>
+<text x="348" y="440" font-size="15" font-weight="400" fill="#162f46" text-anchor="middle">0.02</text>
+<path d="M418 162V415" stroke="#cddae2"/>
+<text x="418" y="440" font-size="15" font-weight="400" fill="#162f46" text-anchor="middle">0.04</text>
+<path d="M488 162V415" stroke="#cddae2"/>
+<text x="488" y="440" font-size="15" font-weight="400" fill="#162f46" text-anchor="middle">0.06</text>
+<path d="M558 162V415" stroke="#cddae2"/>
+<text x="558" y="440" font-size="15" font-weight="400" fill="#162f46" text-anchor="middle">0.08</text>
+<rect x="278" y="182" width="270.477" height="26" fill="#557288"/>
+<text x="556.477" y="201" font-size="16" font-weight="600" fill="#557288" text-anchor="start">0.0773</text>
+<rect x="278" y="245" width="155.427" height="26" fill="#a34b1d"/>
+<text x="441.427" y="264" font-size="16" font-weight="600" fill="#a34b1d" text-anchor="start">0.0444</text>
+<rect x="278" y="308" width="92.363" height="26" fill="#00685d"/>
+<text x="378.363" y="327" font-size="16" font-weight="600" fill="#00685d" text-anchor="start">0.0264</text>
+<rect x="278" y="371" width="263.63" height="26" fill="#557288"/>
+<text x="549.63" y="390" font-size="16" font-weight="600" fill="#557288" text-anchor="start">0.0753</text>
+<text x="686" y="137" font-size="20" font-weight="700" fill="#162f46" text-anchor="start">Without cell 009  ·  21 cells</text>
+<path d="M686 162V415" stroke="#cddae2"/>
+<text x="686" y="440" font-size="15" font-weight="400" fill="#162f46" text-anchor="middle">0.00</text>
+<path d="M756 162V415" stroke="#cddae2"/>
+<text x="756" y="440" font-size="15" font-weight="400" fill="#162f46" text-anchor="middle">0.02</text>
+<path d="M826 162V415" stroke="#cddae2"/>
+<text x="826" y="440" font-size="15" font-weight="400" fill="#162f46" text-anchor="middle">0.04</text>
+<path d="M896 162V415" stroke="#cddae2"/>
+<text x="896" y="440" font-size="15" font-weight="400" fill="#162f46" text-anchor="middle">0.06</text>
+<path d="M966 162V415" stroke="#cddae2"/>
+<text x="966" y="440" font-size="15" font-weight="400" fill="#162f46" text-anchor="middle">0.08</text>
+<rect x="686" y="182" width="279.212" height="26" fill="#557288"/>
+<text x="973.212" y="201" font-size="16" font-weight="600" fill="#557288" text-anchor="start">0.0798</text>
+<rect x="686" y="245" width="91.268" height="26" fill="#a34b1d"/>
+<text x="785.268" y="264" font-size="16" font-weight="600" fill="#a34b1d" text-anchor="start">0.0261</text>
+<rect x="686" y="308" width="92.704" height="26" fill="#00685d"/>
+<text x="786.704" y="327" font-size="16" font-weight="600" fill="#00685d" text-anchor="start">0.0265</text>
+<rect x="686" y="371" width="262.399" height="26" fill="#557288"/>
+<text x="956.399" y="390" font-size="16" font-weight="600" fill="#557288" text-anchor="start">0.0750</text>
+<path d="M32 464H1048" stroke="#cddae2"/>
+<text x="32" y="491" font-size="17" font-weight="600" fill="#162f46" text-anchor="start">The right panel removes one cell from scoring. Predictions are unchanged.</text>
+<text x="32" y="517" font-size="15" font-weight="400" fill="#162f46" text-anchor="start">Bahrke et al.  ·  TUM data 10.14459/2026mp1840745  ·  Battery Agent A11</text>
+</g></svg>

@@ -85,3 +85,20 @@ The [calendar downloader](scripts/calendar_files.py) uses the TUM manifest pinne
 - [A06](ARRIVAL_PLAN.md) at 607257e. [Script](scripts/arrival.py) · [Cell results](results/arrival_cells.csv) · [Step checks](results/arrival_checks.csv) · [Group means](results/arrival_groups.csv) · [Contrasts](results/arrival_contrasts.csv) · [Sensitivity](results/arrival_summary.csv). Positive values mean energy delivered. The near-zero comparisons use absolute arrival Wh divided by the final reference Wh. The four-hour sensitivity accepts pauses within one second of four hours. See the [methods and figure](../../manuscripts/calendar-checks/) for both calendar comparisons.
 - [A07](VOLTAGE_PLAN.md) at e2eba0a. Use [other cells' first visits](results/voltage_inputs.csv) for the calibration. [Voltage comparison](VOLTAGE.md) · [Counter check](scripts/countercheck.py). The independent check differences cumulative Ah and Wh across step boundaries and recomputes the interpolation without NumPy. The check uses the same original records.
 - [A08](SEQUENCE_PLAN.md) at d068821. The [ninth-visit sensitivity](results/sequence_ninth.csv) runs offline. For the pending intervening visits, fetch the additional text files with `python projects/ageing/scripts/calendar_files.py /tmp/a04 --sequence`, then run `python projects/ageing/scripts/sequence.py /tmp/a04`. Preserve the original results. Review every exclusion, visit order and test channel before reporting any new result.
+
+## Calibration and history checks
+
+[Voltage uncertainty](VOLTAGE_LIMITS.md) · [A11 plan](HISTORY_PLAN.md) · [Analysis and figure](HISTORY.md) · [Source code](scripts/history.cjs)
+
+Use Node.js 18 or later from the repository root. The analysis uses the JavaScript standard library and no external packages. Run this independent check separately from the Python suite.
+
+```sh
+node projects/ageing/scripts/history.cjs
+```
+
+The default command recomputes the five CSVs and the SVG in memory and compares them to the distributed files. Use `node projects/ageing/scripts/history.cjs --write` to regenerate. Input files come from A05, A06 and A07, all in the results directory. Regenerate those with the preceding raw-data steps if needed.
+
+- [Predictions](results/history_predictions.csv) use Wh. The prior residual equals prior measured Wh minus the A07 lookup. The final signed error is estimate minus actual. The other-cell residual uses both target and donor exclusions.
+- [Summary](results/history_summary.csv) uses one row per model and scoring subset. Models lookup, carry, personal and population are voltage alone, previous energy, own residual and other-cell residual, respectively. Counts compare the personal method against each alternative using 1e−10 Wh tie tolerance. Prefix omit removes a condition or serial only from scoring. [Full-set decision](results/history_gate.csv)
+- [Calibration deletions](results/voltage_deletions.csv) remove one additional training serial while keeping the same 22 ninth visits. [Voltage bounds](results/voltage_bounds.csv) identify the pair attaining each maximum gap. The suffix on each ID denotes the visit folder. Energies are fixed while voltage tolerance changes. Calculations use integer nanovolts for interval endpoints.
+- Consistency tests check chronology, serials, earlier predictions, final-label isolation, tied knots, endpoint clamping and interval feasibility. The A11 calculations and the A07 sensitivity analysis reuse already inspected outcomes. Neither is independent physical replication.

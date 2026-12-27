@@ -9,6 +9,8 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 | Track | Best next step | Why |
 |---|---|---|
 | A05–A06 · Storage history | Record energy before conditioning and randomize equipment assignment | The [calendar draft](../manuscripts/calendar-checks/) shows how two short rests reversed the comparison |
+| A11 · Previous prediction error | [Repeat the comparison](../projects/ageing/HISTORY.md) across different histories | One cell drives the advantage over carrying forward the previous energy |
+| A09–A10 · Cycling transfer | [Verify and score the opening discharge](../projects/ageing/CYCLING_ENERGY_PLAN.md) after raw-data access returns | A02 used a different discharge on 33 cycling serials |
 | A07–A08 · Usable energy | Test the frozen voltage lookup at intervening visits and independently | [Ninth-visit predictions](../projects/ageing/VOLTAGE.md) passed average error criteria but were usually optimistic |
 | A01–A04 · Validation methods | Test weak-cell errors on independent lots and verify lifetime time axes | A reproducible overlap finding now has a [working paper](../manuscripts/archive-audit/) and a benchmark index |
 | S01–S04 · Storage and temperature | Repeat reference tests after common-temperature recovery on randomized channels | Distinguishes persistent change from reversible differences and instrument effects |

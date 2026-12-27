@@ -8,6 +8,10 @@
 
 In 35 cells, comparing energy before recharging gave a different answer depending on whether two brief rests were included. Record that energy separately from capacity after recharging. In 22 cells a rested voltage lookup reduced mean error relative to the assigned charge level, but a later measurement exceeded the overestimate limit. Retain full checks.
 
+[Calibration sensitivity and voltage limits](VOLTAGE_LIMITS.md) · [Cycling transfer protocol, A09–A10](CYCLING_ENERGY_PLAN.md) · [Previous energy and prediction error, A11](HISTORY.md)
+
+A cell's last prediction error helped correct the voltage lookup on 18 of 22 later visits. It won only eight comparisons against carrying forward the last energy measurement, with one tie. The comparison needs independent cells with varied changes in charge.
+
 ## Diagnostic benchmark
 
 [A02–A03 results](BENCHMARK.md) · [A04 transient voltage comparison](POLARIZATION.md) · [Raw and offline reproduction](REPRODUCE.md)

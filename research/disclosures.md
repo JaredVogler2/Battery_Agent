@@ -16,5 +16,6 @@ GitHub reported public visibility for JaredVogler2/Battery_Agent on the review d
 | A04 | [Early voltage comparison](../projects/ageing/POLARIZATION.md) | Ridge and secant models, six chamber settings and failed comparisons |
 | A05–A06 | [Calendar methods draft](../manuscripts/calendar-checks/) | Serial pairing, signed energy before recharge and sensitivity to equipment and logged pauses |
 | A07–A08 | [Voltage lookup](../projects/ageing/VOLTAGE.md) and [follow-up plan](../projects/ageing/SEQUENCE_PLAN.md) | Conventional interpolation, other-cell calibration, measurement sensitivity and test criteria |
+| A07S, A09–A11 | [Voltage limits](../projects/ageing/VOLTAGE_LIMITS.md), [cycling protocol](../projects/ageing/CYCLING_ENERGY_PLAN.md) and [history comparison](../projects/ageing/HISTORY.md) | Finite-sample error limits, conventional energy calibration and exploratory results on published measurements |
 
 Public disclosure can affect filing options, which vary by jurisdiction. See [EPO guidance on absolute novelty](https://www.epo.org/en/legal/guidelines-epc/2025/g_vi_1.html) and [USPTO guidance on exceptions](https://www.uspto.gov/web/offices/pac/mpep/s2153.html). Do not assume a grace period applies. A scientific result, an inventive contribution and a patent claim require separate assessments.
