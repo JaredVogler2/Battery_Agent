@@ -1,0 +1,8 @@
+group,absolute,vs_trace,vs_median
+calendar,True,False,False
+chamber_10,True,True,NA
+chamber_20,True,True,NA
+chamber_25,True,True,NA
+chamber_30,True,True,NA
+chamber_35,True,True,NA
+chamber_45,True,False,NA

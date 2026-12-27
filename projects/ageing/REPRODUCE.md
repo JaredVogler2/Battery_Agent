@@ -46,3 +46,42 @@ Source data are credited under [CC BY 4.0](https://creativecommons.org/licenses/
 ## Optional independent implementation
 
 With scikit-learn 1.8.0 installed, run `python projects/ageing/scripts/crosscheck.py`. Its brute-force nearest neighbor and SVD ridge pipelines reproduced all 130 fixed-fold predictions for both 15-minute models to within 0.000001 mAh. This checks the estimator implementation using the same extracted inputs and partitions. It does not independently verify the measuring equipment.
+
+## Calendar storage and voltage comparisons, A04–A08
+
+Use Python 3.12.14 and NumPy 2.3.5 from the repository root. The source studies and CC BY 4.0 attribution above apply to all extracts and figures. The records are secondary analyses. The protocol commits are internal ordering records. They do not constitute independent registration.
+
+For an offline run, the derived CSV files are already included.
+
+```sh
+python projects/ageing/scripts/transient.py
+python projects/ageing/scripts/voltage.py
+python projects/ageing/scripts/sequence.py --ninth-only
+python manuscripts/calendar-checks/figure.py
+python projects/ageing/scripts/voltage_figure.py
+python tools/verify.py
+git diff -- projects/ageing/results manuscripts/calendar-checks
+```
+
+The offline tests recompute the capacity, energy and prediction comparisons from the released measurements. To repeat extraction as well, first obtain the A02 exports with checkups.py as above, then use the following commands. Allow roughly 1 GB for calendar exports through the A07 comparison and 1.2 GB for the 24 efficiency files. Files are reused on repeat runs. The CY-only downloader includes the three previously sampled temperatures. It can use the same location as the stationary study.
+
+```sh
+python projects/ageing/scripts/calendar_files.py /tmp/a04 --initial --intermediate
+python projects/ageing/scripts/transient_data.py --fetch /tmp/tum-battery
+python projects/ageing/scripts/transient_data.py /tmp/a02 /tmp/a04 /tmp/tum-battery
+python projects/ageing/scripts/transient.py
+python projects/ageing/scripts/calendar_pairs.py /tmp/a04
+python projects/ageing/scripts/arrival.py /tmp/a04
+python projects/ageing/scripts/voltage.py /tmp/a04
+python projects/ageing/scripts/countercheck.py /tmp/a04
+python projects/ageing/scripts/sequence.py --ninth-only
+python tools/verify.py
+```
+
+The [calendar downloader](scripts/calendar_files.py) uses the TUM manifest pinned in audit.py, verifying every retrieved text export using SHA3-512. Calendar files retain original folder names except the final folder, stored at the download root. The Rehm efficiency files use the stationary manifests and the [additional hashes](hot_inputs.sha256) and [sizes](hot_sizes.txt) for CY files at 30, 35 and 45 °C. These SHA-256 digests are repository fingerprints.
+
+- [A04](POLARIZATION_PLAN.md) at 0c8df4f. The [extractor](scripts/transient_data.py) uses 10 s and every minute through 15. Use the last recorded point at or before the requested time, allowing 1 ms for clock rounding and 1 s staleness. Require current within 2% of 0.625 A at each sample. Reused measurements must agree with the earlier prefixes and transfer inputs to their saved precision. [Analysis](POLARIZATION.md)
+- [A05](CALENDAR_PLAN.md) at ca701b1. [Script](scripts/calendar_pairs.py) · [Paired mAh and retention](results/calendar_pairs.csv) · [Channel and target audit](results/calendar_metadata.csv) · [Missing files](results/calendar_exclusions.csv) · [Contrasts](results/calendar_contrasts.csv) · [Sensitivity](results/calendar_summary.csv). The suffix is nominal charge percent. Start and end are visit start timestamps. Primary means use one row per serial from 00_Init_CUs. Four alternate exports in 00_neu have the same start dates and reference measurements. Two of those exports (008, 052) end prematurely later in the test. Cell 080 occurs only in the alternate folder. Cells 078 and 084 have intermediate records through check six. None of the three has a final record.
+- [A06](ARRIVAL_PLAN.md) at 607257e. [Script](scripts/arrival.py) · [Cell results](results/arrival_cells.csv) · [Step checks](results/arrival_checks.csv) · [Group means](results/arrival_groups.csv) · [Contrasts](results/arrival_contrasts.csv) · [Sensitivity](results/arrival_summary.csv). Positive values mean energy delivered. The near-zero comparisons use absolute arrival Wh divided by the final reference Wh. The four-hour sensitivity accepts pauses within one second of four hours. See the [methods and figure](../../manuscripts/calendar-checks/) for both calendar comparisons.
+- [A07](VOLTAGE_PLAN.md) at e2eba0a. Use [other cells' first visits](results/voltage_inputs.csv) for the calibration. [Voltage comparison](VOLTAGE.md) · [Counter check](scripts/countercheck.py). The independent check differences cumulative Ah and Wh across step boundaries and recomputes the interpolation without NumPy. The check uses the same original records.
+- [A08](SEQUENCE_PLAN.md) at d068821. The [ninth-visit sensitivity](results/sequence_ninth.csv) runs offline. For the pending intervening visits, fetch the additional text files with `python projects/ageing/scripts/calendar_files.py /tmp/a04 --sequence`, then run `python projects/ageing/scripts/sequence.py /tmp/a04`. Preserve the original results. Review every exclusion, visit order and test channel before reporting any new result.

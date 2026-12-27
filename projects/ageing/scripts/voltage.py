@@ -22,9 +22,9 @@ def table(stem):
         return list(csv.DictReader(f))
 
 
-def raw(folder):
+def raw(folder, visits=("01","09")):
     metadata = {r['cell']: r for r in table('calendar_metadata')}
-    for source, digest in intermediate(folder):
+    for source, digest in intermediate(folder, visits):
         path = folder/Path(source).parent.name/Path(source).name
         if sha3_512(path.read_bytes()).hexdigest() != digest:
             raise ValueError(path)

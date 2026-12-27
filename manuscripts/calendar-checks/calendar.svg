@@ -1,0 +1,431 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="1468" viewBox="0 0 1230 1468" role="figure" aria-labelledby="title" aria-describedby="desc">
+<title id="title">Capacity retention and energy available on return from storage</title>
+<desc id="desc">Thirty-five sodium-ion cell records grouped by storage label and nominal charge target. Each row shows the second reference discharge capacity as a percentage of baseline and the pre-recharge energy as a percentage of final full discharge energy. Cells 017 and 043 had short pauses and near-zero energy on arrival but retained approximately 100 and 97 percent of baseline capacity.</desc>
+<g font-family="DejaVu Sans, sans-serif" font-size="17" fill="#172f43">
+<rect x="0" y="0" width="1230" height="1468" fill="#ffffff"/>
+<text x="34" y="42" font-size="30" font-weight="bold" fill="#172f43" text-anchor="start">Capacity retention and energy available on return from storage</text>
+<text x="35" y="79" font-size="18" font-weight="normal" fill="#425d70" text-anchor="start">35 commercial sodium-ion cells  /  One cell per row  /  Each panel has its own scale and denominator</text>
+<circle cx="43.000" cy="118" r="6.3" fill="#006563"/>
+<text x="61" y="124" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">CU10 · intermediate check-ups</text>
+<path d="M408.000 110 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<text x="426" y="124" font-size="17" font-weight="bold" fill="#a3430e" text-anchor="start">NoCU · no intermediate records</text>
+<circle cx="810.000" cy="118" r="10.8" stroke="#172f43" stroke-width="1.9" fill="none"/>
+<text x="832" y="124" font-size="17" font-weight="bold" fill="#172f43" text-anchor="start">Short pause before first discharge</text>
+<path d="M32 146 L1198 146" stroke="#172f43" stroke-width="1.5"/>
+<text x="35" y="178" font-size="17" font-weight="bold" fill="#172f43" text-anchor="start">Storage</text>
+<text x="35" y="200" font-size="16" font-weight="normal" fill="#425d70" text-anchor="start">and target</text>
+<text x="160" y="178" font-size="17" font-weight="bold" fill="#172f43" text-anchor="start">Cell</text>
+<text x="160" y="200" font-size="16" font-weight="normal" fill="#425d70" text-anchor="start">ID</text>
+<text x="255" y="178" font-size="19" font-weight="bold" fill="#172f43" text-anchor="start">A   Capacity retained after recharge</text>
+<text x="255" y="201" font-size="16" font-weight="normal" fill="#425d70" text-anchor="start">Final reference mAh / initial reference mAh</text>
+<text x="739" y="178" font-size="19" font-weight="bold" fill="#172f43" text-anchor="start">B   Energy available before recharge</text>
+<text x="739" y="201" font-size="16" font-weight="normal" fill="#425d70" text-anchor="start">Arrival Wh / final reference Wh</text>
+<text x="255.0" y="232" font-size="15" font-weight="normal" fill="#425d70" text-anchor="middle">86%</text>
+<text x="340.5" y="232" font-size="15" font-weight="normal" fill="#425d70" text-anchor="middle">90%</text>
+<text x="426.0" y="232" font-size="15" font-weight="normal" fill="#425d70" text-anchor="middle">94%</text>
+<text x="511.5" y="232" font-size="15" font-weight="normal" fill="#425d70" text-anchor="middle">98%</text>
+<text x="597.0" y="232" font-size="15" font-weight="normal" fill="#425d70" text-anchor="middle">102%</text>
+<text x="739.0" y="232" font-size="15" font-weight="normal" fill="#425d70" text-anchor="middle">0%</text>
+<text x="824.5" y="232" font-size="15" font-weight="normal" fill="#425d70" text-anchor="middle">20%</text>
+<text x="910.0" y="232" font-size="15" font-weight="normal" fill="#425d70" text-anchor="middle">40%</text>
+<text x="995.5" y="232" font-size="15" font-weight="normal" fill="#425d70" text-anchor="middle">60%</text>
+<text x="1081.0" y="232" font-size="15" font-weight="normal" fill="#425d70" text-anchor="middle">80%</text>
+<rect x="28" y="246" width="1174" height="152" fill="#f0f5f7"/>
+<path d="M255.0 250 L255.0 394" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M340.5 250 L340.5 394" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M426.0 250 L426.0 394" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M511.5 250 L511.5 394" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M597.0 250 L597.0 394" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M739.0 250 L739.0 394" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M824.5 250 L824.5 394" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M910.0 250 L910.0 394" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M995.5 250 L995.5 394" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M1081.0 250 L1081.0 394" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M554.25 250 v144" stroke="#718895" stroke-dasharray="4 4"/>
+<text x="35" y="318.0" font-size="19" font-weight="bold" fill="#172f43" text-anchor="start">25 °C</text>
+<text x="35" y="341.0" font-size="18" font-weight="normal" fill="#425d70" text-anchor="start">10%</text>
+<g role="group" aria-label="MJBRe003, 25 °C, 10% target, CU10. Capacity 100.40%. Energy 5.74%. Pause 14400.0 seconds."><title>MJBRe003, 25 °C, 10% target, CU10. Capacity 100.40%. Energy 5.74%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="272" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">003</text>
+<circle cx="562.702" cy="266" r="6.3" fill="#006563"/>
+<circle cx="763.549" cy="266" r="6.3" fill="#006563"/>
+<text x="695" y="272" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">100.40%</text>
+<text x="1192" y="272" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">5.74%</text>
+</g></g>
+<g role="group" aria-label="MJBRe005, 25 °C, 10% target, CU10. Capacity 96.95%. Energy 5.54%. Pause 14400.0 seconds."><title>MJBRe005, 25 °C, 10% target, CU10. Capacity 96.95%. Energy 5.54%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="300" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">005</text>
+<circle cx="488.954" cy="294" r="6.3" fill="#006563"/>
+<circle cx="762.685" cy="294" r="6.3" fill="#006563"/>
+<text x="695" y="300" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">96.95%</text>
+<text x="1192" y="300" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">5.54%</text>
+</g></g>
+<g role="group" aria-label="MJBRe006, 25 °C, 10% target, CU10. Capacity 98.72%. Energy 5.58%. Pause 14400.0 seconds."><title>MJBRe006, 25 °C, 10% target, CU10. Capacity 98.72%. Energy 5.58%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="328" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">006</text>
+<circle cx="526.849" cy="322" r="6.3" fill="#006563"/>
+<circle cx="762.840" cy="322" r="6.3" fill="#006563"/>
+<text x="695" y="328" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">98.72%</text>
+<text x="1192" y="328" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">5.58%</text>
+</g></g>
+<g role="group" aria-label="MJBRe007, 25 °C, 10% target, NoCU. Capacity 100.44%. Energy 5.21%. Pause 14400.0 seconds."><title>MJBRe007, 25 °C, 10% target, NoCU. Capacity 100.44%. Energy 5.21%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="356" font-size="17" font-weight="bold" fill="#a3430e" text-anchor="start">007</text>
+<path d="M563.661 342 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<path d="M761.273 342 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<text x="695" y="356" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">100.44%</text>
+<text x="1192" y="356" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">5.21%</text>
+</g></g>
+<g role="group" aria-label="MJBRe008, 25 °C, 10% target, NoCU. Capacity 98.79%. Energy 5.16%. Pause 14400.0 seconds."><title>MJBRe008, 25 °C, 10% target, NoCU. Capacity 98.79%. Energy 5.16%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="384" font-size="17" font-weight="bold" fill="#a3430e" text-anchor="start">008</text>
+<path d="M528.289 370 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<path d="M761.061 370 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<text x="695" y="384" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">98.79%</text>
+<text x="1192" y="384" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">5.16%</text>
+</g></g>
+<path d="M255.0 402 L255.0 546" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M340.5 402 L340.5 546" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M426.0 402 L426.0 546" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M511.5 402 L511.5 546" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M597.0 402 L597.0 546" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M739.0 402 L739.0 546" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M824.5 402 L824.5 546" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M910.0 402 L910.0 546" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M995.5 402 L995.5 546" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M1081.0 402 L1081.0 546" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M554.25 402 v144" stroke="#718895" stroke-dasharray="4 4"/>
+<text x="35" y="470.0" font-size="19" font-weight="bold" fill="#172f43" text-anchor="start">25 °C</text>
+<text x="35" y="493.0" font-size="18" font-weight="normal" fill="#425d70" text-anchor="start">30%</text>
+<g role="group" aria-label="MJBRe009, 25 °C, 30% target, CU10. Capacity 99.36%. Energy 6.55%. Pause 14400.0 seconds."><title>MJBRe009, 25 °C, 30% target, CU10. Capacity 99.36%. Energy 6.55%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="424" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">009</text>
+<circle cx="540.671" cy="418" r="6.3" fill="#006563"/>
+<circle cx="767.016" cy="418" r="6.3" fill="#006563"/>
+<text x="695" y="424" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">99.36%</text>
+<text x="1192" y="424" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">6.55%</text>
+</g></g>
+<g role="group" aria-label="MJBRe011, 25 °C, 30% target, CU10. Capacity 99.76%. Energy 20.55%. Pause 14400.0 seconds."><title>MJBRe011, 25 °C, 30% target, CU10. Capacity 99.76%. Energy 20.55%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="452" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">011</text>
+<circle cx="549.218" cy="446" r="6.3" fill="#006563"/>
+<circle cx="826.831" cy="446" r="6.3" fill="#006563"/>
+<text x="695" y="452" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">99.76%</text>
+<text x="1192" y="452" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">20.55%</text>
+</g></g>
+<g role="group" aria-label="MJBRe015, 25 °C, 30% target, CU10. Capacity 96.23%. Energy 19.92%. Pause 14400.0 seconds."><title>MJBRe015, 25 °C, 30% target, CU10. Capacity 96.23%. Energy 19.92%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="480" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">015</text>
+<circle cx="473.573" cy="474" r="6.3" fill="#006563"/>
+<circle cx="824.157" cy="474" r="6.3" fill="#006563"/>
+<text x="695" y="480" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">96.23%</text>
+<text x="1192" y="480" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">19.92%</text>
+</g></g>
+<g role="group" aria-label="MJBRe017, 25 °C, 30% target, NoCU. Capacity 100.38%. Energy 0.09%. Pause 104.4 seconds."><title>MJBRe017, 25 °C, 30% target, NoCU. Capacity 100.38%. Energy 0.09%. Pause 104.4 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="508" font-size="17" font-weight="bold" fill="#a3430e" text-anchor="start">017</text>
+<path d="M562.288 494 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<circle cx="562.288" cy="502" r="10.8" stroke="#172f43" stroke-width="1.9" fill="none"/>
+<path d="M739.384 494 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<circle cx="739.384" cy="502" r="10.8" stroke="#172f43" stroke-width="1.9" fill="none"/>
+<text x="695" y="508" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">100.38%</text>
+<text x="1192" y="508" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">0.09%</text>
+</g></g>
+<g role="group" aria-label="MJBRe024, 25 °C, 30% target, NoCU. Capacity 97.89%. Energy 19.76%. Pause 14400.0 seconds."><title>MJBRe024, 25 °C, 30% target, NoCU. Capacity 97.89%. Energy 19.76%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="536" font-size="17" font-weight="bold" fill="#a3430e" text-anchor="start">024</text>
+<path d="M509.118 522 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<path d="M823.466 522 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<text x="695" y="536" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">97.89%</text>
+<text x="1192" y="536" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">19.76%</text>
+</g></g>
+<rect x="28" y="550" width="1174" height="152" fill="#f0f5f7"/>
+<path d="M255.0 554 L255.0 698" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M340.5 554 L340.5 698" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M426.0 554 L426.0 698" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M511.5 554 L511.5 698" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M597.0 554 L597.0 698" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M739.0 554 L739.0 698" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M824.5 554 L824.5 698" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M910.0 554 L910.0 698" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M995.5 554 L995.5 698" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M1081.0 554 L1081.0 698" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M554.25 554 v144" stroke="#718895" stroke-dasharray="4 4"/>
+<text x="35" y="622.0" font-size="19" font-weight="bold" fill="#172f43" text-anchor="start">25 °C</text>
+<text x="35" y="645.0" font-size="18" font-weight="normal" fill="#425d70" text-anchor="start">50%</text>
+<g role="group" aria-label="MJBRe027, 25 °C, 50% target, CU10. Capacity 94.18%. Energy 37.00%. Pause 14400.0 seconds."><title>MJBRe027, 25 °C, 50% target, CU10. Capacity 94.18%. Energy 37.00%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="576" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">027</text>
+<circle cx="429.829" cy="570" r="6.3" fill="#006563"/>
+<circle cx="897.179" cy="570" r="6.3" fill="#006563"/>
+<text x="695" y="576" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">94.18%</text>
+<text x="1192" y="576" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">37.00%</text>
+</g></g>
+<g role="group" aria-label="MJBRe028, 25 °C, 50% target, CU10. Capacity 95.29%. Energy 36.94%. Pause 14400.0 seconds."><title>MJBRe028, 25 °C, 50% target, CU10. Capacity 95.29%. Energy 36.94%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="604" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">028</text>
+<circle cx="453.623" cy="598" r="6.3" fill="#006563"/>
+<circle cx="896.935" cy="598" r="6.3" fill="#006563"/>
+<text x="695" y="604" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">95.29%</text>
+<text x="1192" y="604" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">36.94%</text>
+</g></g>
+<g role="group" aria-label="MJBRe032, 25 °C, 50% target, CU10. Capacity 93.76%. Energy 36.93%. Pause 14400.0 seconds."><title>MJBRe032, 25 °C, 50% target, CU10. Capacity 93.76%. Energy 36.93%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="632" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">032</text>
+<circle cx="420.825" cy="626" r="6.3" fill="#006563"/>
+<circle cx="896.855" cy="626" r="6.3" fill="#006563"/>
+<text x="695" y="632" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">93.76%</text>
+<text x="1192" y="632" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">36.93%</text>
+</g></g>
+<g role="group" aria-label="MJBRe034, 25 °C, 50% target, NoCU. Capacity 95.64%. Energy 37.63%. Pause 14400.0 seconds."><title>MJBRe034, 25 °C, 50% target, NoCU. Capacity 95.64%. Energy 37.63%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="660" font-size="17" font-weight="bold" fill="#a3430e" text-anchor="start">034</text>
+<path d="M461.137 646 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<path d="M899.854 646 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<text x="695" y="660" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">95.64%</text>
+<text x="1192" y="660" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">37.63%</text>
+</g></g>
+<g role="group" aria-label="MJBRe037, 25 °C, 50% target, NoCU. Capacity 96.19%. Energy 37.80%. Pause 14400.0 seconds."><title>MJBRe037, 25 °C, 50% target, NoCU. Capacity 96.19%. Energy 37.80%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="688" font-size="17" font-weight="bold" fill="#a3430e" text-anchor="start">037</text>
+<path d="M472.743 674 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<path d="M900.612 674 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<text x="695" y="688" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">96.19%</text>
+<text x="1192" y="688" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">37.80%</text>
+</g></g>
+<path d="M255.0 706 L255.0 850" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M340.5 706 L340.5 850" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M426.0 706 L426.0 850" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M511.5 706 L511.5 850" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M597.0 706 L597.0 850" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M739.0 706 L739.0 850" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M824.5 706 L824.5 850" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M910.0 706 L910.0 850" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M995.5 706 L995.5 850" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M1081.0 706 L1081.0 850" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M554.25 706 v144" stroke="#718895" stroke-dasharray="4 4"/>
+<text x="35" y="774.0" font-size="19" font-weight="bold" fill="#172f43" text-anchor="start">25 °C</text>
+<text x="35" y="797.0" font-size="18" font-weight="normal" fill="#425d70" text-anchor="start">70%</text>
+<g role="group" aria-label="MJBRe038, 25 °C, 70% target, CU10. Capacity 92.35%. Energy 46.28%. Pause 14400.0 seconds."><title>MJBRe038, 25 °C, 70% target, CU10. Capacity 92.35%. Energy 46.28%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="728" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">038</text>
+<circle cx="390.804" cy="722" r="6.3" fill="#006563"/>
+<circle cx="936.850" cy="722" r="6.3" fill="#006563"/>
+<text x="695" y="728" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">92.35%</text>
+<text x="1192" y="728" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">46.28%</text>
+</g></g>
+<g role="group" aria-label="MJBRe039, 25 °C, 70% target, CU10. Capacity 88.10%. Energy 53.72%. Pause 14400.0 seconds."><title>MJBRe039, 25 °C, 70% target, CU10. Capacity 88.10%. Energy 53.72%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="756" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">039</text>
+<circle cx="299.823" cy="750" r="6.3" fill="#006563"/>
+<circle cx="968.671" cy="750" r="6.3" fill="#006563"/>
+<text x="695" y="756" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">88.10%</text>
+<text x="1192" y="756" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">53.72%</text>
+</g></g>
+<g role="group" aria-label="MJBRe041, 25 °C, 70% target, CU10. Capacity 94.35%. Energy 42.50%. Pause 14400.0 seconds."><title>MJBRe041, 25 °C, 70% target, CU10. Capacity 94.35%. Energy 42.50%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="784" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">041</text>
+<circle cx="433.571" cy="778" r="6.3" fill="#006563"/>
+<circle cx="920.667" cy="778" r="6.3" fill="#006563"/>
+<text x="695" y="784" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">94.35%</text>
+<text x="1192" y="784" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">42.50%</text>
+</g></g>
+<g role="group" aria-label="MJBRe042, 25 °C, 70% target, NoCU. Capacity 98.08%. Energy 57.01%. Pause 14400.0 seconds."><title>MJBRe042, 25 °C, 70% target, NoCU. Capacity 98.08%. Energy 57.01%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="812" font-size="17" font-weight="bold" fill="#a3430e" text-anchor="start">042</text>
+<path d="M513.201 798 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<path d="M982.696 798 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<text x="695" y="812" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">98.08%</text>
+<text x="1192" y="812" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">57.01%</text>
+</g></g>
+<g role="group" aria-label="MJBRe043, 25 °C, 70% target, NoCU. Capacity 97.36%. Energy −0.0007%. Pause 103.5 seconds."><title>MJBRe043, 25 °C, 70% target, NoCU. Capacity 97.36%. Energy −0.0007%. Pause 103.5 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="840" font-size="17" font-weight="bold" fill="#a3430e" text-anchor="start">043</text>
+<path d="M497.859 826 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<circle cx="497.859" cy="834" r="10.8" stroke="#172f43" stroke-width="1.9" fill="none"/>
+<path d="M738.997 826 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<circle cx="738.997" cy="834" r="10.8" stroke="#172f43" stroke-width="1.9" fill="none"/>
+<text x="695" y="840" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">97.36%</text>
+<text x="1192" y="840" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">−0.0007%</text>
+</g></g>
+<rect x="28" y="854" width="1174" height="152" fill="#f0f5f7"/>
+<path d="M255.0 858 L255.0 1002" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M340.5 858 L340.5 1002" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M426.0 858 L426.0 1002" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M511.5 858 L511.5 1002" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M597.0 858 L597.0 1002" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M739.0 858 L739.0 1002" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M824.5 858 L824.5 1002" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M910.0 858 L910.0 1002" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M995.5 858 L995.5 1002" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M1081.0 858 L1081.0 1002" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M554.25 858 v144" stroke="#718895" stroke-dasharray="4 4"/>
+<text x="35" y="926.0" font-size="19" font-weight="bold" fill="#172f43" text-anchor="start">25 °C</text>
+<text x="35" y="949.0" font-size="18" font-weight="normal" fill="#425d70" text-anchor="start">90%</text>
+<g role="group" aria-label="MJBRe044, 25 °C, 90% target, CU10. Capacity 90.69%. Energy 52.00%. Pause 14400.0 seconds."><title>MJBRe044, 25 °C, 90% target, CU10. Capacity 90.69%. Energy 52.00%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="880" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">044</text>
+<circle cx="355.333" cy="874" r="6.3" fill="#006563"/>
+<circle cx="961.312" cy="874" r="6.3" fill="#006563"/>
+<text x="695" y="880" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">90.69%</text>
+<text x="1192" y="880" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">52.00%</text>
+</g></g>
+<g role="group" aria-label="MJBRe045, 25 °C, 90% target, CU10. Capacity 97.62%. Energy 79.69%. Pause 14400.0 seconds."><title>MJBRe045, 25 °C, 90% target, CU10. Capacity 97.62%. Energy 79.69%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="908" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">045</text>
+<circle cx="503.414" cy="902" r="6.3" fill="#006563"/>
+<circle cx="1079.665" cy="902" r="6.3" fill="#006563"/>
+<text x="695" y="908" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">97.62%</text>
+<text x="1192" y="908" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">79.69%</text>
+</g></g>
+<g role="group" aria-label="MJBRe047, 25 °C, 90% target, CU10. Capacity 91.72%. Energy 66.13%. Pause 14400.0 seconds."><title>MJBRe047, 25 °C, 90% target, CU10. Capacity 91.72%. Energy 66.13%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="936" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">047</text>
+<circle cx="377.360" cy="930" r="6.3" fill="#006563"/>
+<circle cx="1021.693" cy="930" r="6.3" fill="#006563"/>
+<text x="695" y="936" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">91.72%</text>
+<text x="1192" y="936" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">66.13%</text>
+</g></g>
+<g role="group" aria-label="MJBRe048, 25 °C, 90% target, NoCU. Capacity 94.95%. Energy 76.98%. Pause 14400.0 seconds."><title>MJBRe048, 25 °C, 90% target, NoCU. Capacity 94.95%. Energy 76.98%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="964" font-size="17" font-weight="bold" fill="#a3430e" text-anchor="start">048</text>
+<path d="M446.278 950 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<path d="M1068.106 950 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<text x="695" y="964" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">94.95%</text>
+<text x="1192" y="964" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">76.98%</text>
+</g></g>
+<g role="group" aria-label="MJBRe052, 25 °C, 90% target, NoCU. Capacity 97.56%. Energy 77.82%. Pause 14400.0 seconds."><title>MJBRe052, 25 °C, 90% target, NoCU. Capacity 97.56%. Energy 77.82%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="992" font-size="17" font-weight="bold" fill="#a3430e" text-anchor="start">052</text>
+<path d="M502.181 978 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<path d="M1071.667 978 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<text x="695" y="992" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">97.56%</text>
+<text x="1192" y="992" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">77.82%</text>
+</g></g>
+<path d="M28 1006 L1202 1006" stroke="#172f43" stroke-width="1.8"/>
+<path d="M255.0 1010 L255.0 1126" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M340.5 1010 L340.5 1126" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M426.0 1010 L426.0 1126" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M511.5 1010 L511.5 1126" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M597.0 1010 L597.0 1126" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M739.0 1010 L739.0 1126" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M824.5 1010 L824.5 1126" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M910.0 1010 L910.0 1126" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M995.5 1010 L995.5 1126" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M1081.0 1010 L1081.0 1126" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M554.25 1010 v116" stroke="#718895" stroke-dasharray="4 4"/>
+<text x="35" y="1064.0" font-size="19" font-weight="bold" fill="#172f43" text-anchor="start">45 °C</text>
+<text x="35" y="1087.0" font-size="18" font-weight="normal" fill="#425d70" text-anchor="start">10%</text>
+<g role="group" aria-label="MJBRe059, 45 °C, 10% target, CU10. Capacity 99.57%. Energy 5.46%. Pause 14400.0 seconds."><title>MJBRe059, 45 °C, 10% target, CU10. Capacity 99.57%. Energy 5.46%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="1032" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">059</text>
+<circle cx="545.045" cy="1026" r="6.3" fill="#006563"/>
+<circle cx="762.321" cy="1026" r="6.3" fill="#006563"/>
+<text x="695" y="1032" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">99.57%</text>
+<text x="1192" y="1032" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">5.46%</text>
+</g></g>
+<g role="group" aria-label="MJBRe066, 45 °C, 10% target, CU10. Capacity 99.47%. Energy 5.72%. Pause 14400.0 seconds."><title>MJBRe066, 45 °C, 10% target, CU10. Capacity 99.47%. Energy 5.72%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="1060" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">066</text>
+<circle cx="542.995" cy="1054" r="6.3" fill="#006563"/>
+<circle cx="763.438" cy="1054" r="6.3" fill="#006563"/>
+<text x="695" y="1060" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">99.47%</text>
+<text x="1192" y="1060" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">5.72%</text>
+</g></g>
+<g role="group" aria-label="MJBRe067, 45 °C, 10% target, CU10. Capacity 97.32%. Energy 5.56%. Pause 14400.0 seconds."><title>MJBRe067, 45 °C, 10% target, CU10. Capacity 97.32%. Energy 5.56%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="1088" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">067</text>
+<circle cx="496.986" cy="1082" r="6.3" fill="#006563"/>
+<circle cx="762.788" cy="1082" r="6.3" fill="#006563"/>
+<text x="695" y="1088" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">97.32%</text>
+<text x="1192" y="1088" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">5.56%</text>
+</g></g>
+<g role="group" aria-label="MJBRe070, 45 °C, 10% target, NoCU. Capacity 99.01%. Energy 4.28%. Pause 14400.0 seconds."><title>MJBRe070, 45 °C, 10% target, NoCU. Capacity 99.01%. Energy 4.28%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="1116" font-size="17" font-weight="bold" fill="#a3430e" text-anchor="start">070</text>
+<path d="M533.030 1102 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<path d="M757.292 1102 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<text x="695" y="1116" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">99.01%</text>
+<text x="1192" y="1116" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">4.28%</text>
+</g></g>
+<rect x="28" y="1130" width="1174" height="96" fill="#f0f5f7"/>
+<path d="M255.0 1134 L255.0 1222" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M340.5 1134 L340.5 1222" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M426.0 1134 L426.0 1222" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M511.5 1134 L511.5 1222" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M597.0 1134 L597.0 1222" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M739.0 1134 L739.0 1222" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M824.5 1134 L824.5 1222" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M910.0 1134 L910.0 1222" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M995.5 1134 L995.5 1222" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M1081.0 1134 L1081.0 1222" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M554.25 1134 v88" stroke="#718895" stroke-dasharray="4 4"/>
+<text x="35" y="1174.0" font-size="19" font-weight="bold" fill="#172f43" text-anchor="start">45 °C</text>
+<text x="35" y="1197.0" font-size="18" font-weight="normal" fill="#425d70" text-anchor="start">50%</text>
+<g role="group" aria-label="MJBRe073, 45 °C, 50% target, CU10. Capacity 97.01%. Energy 36.71%. Pause 14400.0 seconds."><title>MJBRe073, 45 °C, 50% target, CU10. Capacity 97.01%. Energy 36.71%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="1156" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">073</text>
+<circle cx="490.299" cy="1150" r="6.3" fill="#006563"/>
+<circle cx="895.923" cy="1150" r="6.3" fill="#006563"/>
+<text x="695" y="1156" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">97.01%</text>
+<text x="1192" y="1156" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">36.71%</text>
+</g></g>
+<g role="group" aria-label="MJBRe075, 45 °C, 50% target, CU10. Capacity 97.18%. Energy 36.46%. Pause 14400.0 seconds."><title>MJBRe075, 45 °C, 50% target, CU10. Capacity 97.18%. Energy 36.46%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="1184" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">075</text>
+<circle cx="493.925" cy="1178" r="6.3" fill="#006563"/>
+<circle cx="894.856" cy="1178" r="6.3" fill="#006563"/>
+<text x="695" y="1184" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">97.18%</text>
+<text x="1192" y="1184" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">36.46%</text>
+</g></g>
+<g role="group" aria-label="MJBRe079, 45 °C, 50% target, NoCU. Capacity 94.21%. Energy 34.10%. Pause 14400.0 seconds."><title>MJBRe079, 45 °C, 50% target, NoCU. Capacity 94.21%. Energy 34.10%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="1212" font-size="17" font-weight="bold" fill="#a3430e" text-anchor="start">079</text>
+<path d="M430.528 1198 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<path d="M884.781 1198 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<text x="695" y="1212" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">94.21%</text>
+<text x="1192" y="1212" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">34.10%</text>
+</g></g>
+<path d="M255.0 1230 L255.0 1318" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M340.5 1230 L340.5 1318" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M426.0 1230 L426.0 1318" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M511.5 1230 L511.5 1318" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M597.0 1230 L597.0 1318" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M739.0 1230 L739.0 1318" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M824.5 1230 L824.5 1318" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M910.0 1230 L910.0 1318" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M995.5 1230 L995.5 1318" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M1081.0 1230 L1081.0 1318" stroke="#c4d2d9" stroke-width="1"/>
+<path d="M554.25 1230 v88" stroke="#718895" stroke-dasharray="4 4"/>
+<text x="35" y="1270.0" font-size="19" font-weight="bold" fill="#172f43" text-anchor="start">45 °C</text>
+<text x="35" y="1293.0" font-size="18" font-weight="normal" fill="#425d70" text-anchor="start">90%</text>
+<g role="group" aria-label="MJBRe083, 45 °C, 90% target, CU10. Capacity 95.74%. Energy 76.46%. Pause 14400.0 seconds."><title>MJBRe083, 45 °C, 90% target, CU10. Capacity 95.74%. Energy 76.46%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="1252" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">083</text>
+<circle cx="463.187" cy="1246" r="6.3" fill="#006563"/>
+<circle cx="1065.876" cy="1246" r="6.3" fill="#006563"/>
+<text x="695" y="1252" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">95.74%</text>
+<text x="1192" y="1252" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">76.46%</text>
+</g></g>
+<g role="group" aria-label="MJBRe086, 45 °C, 90% target, CU10. Capacity 96.30%. Energy 76.28%. Pause 14400.0 seconds."><title>MJBRe086, 45 °C, 90% target, CU10. Capacity 96.30%. Energy 76.28%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="1280" font-size="17" font-weight="bold" fill="#006563" text-anchor="start">086</text>
+<circle cx="475.147" cy="1274" r="6.3" fill="#006563"/>
+<circle cx="1065.112" cy="1274" r="6.3" fill="#006563"/>
+<text x="695" y="1280" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">96.30%</text>
+<text x="1192" y="1280" font-size="17" font-weight="normal" fill="#006563" text-anchor="end">76.28%</text>
+</g></g>
+<g role="group" aria-label="MJBRe090, 45 °C, 90% target, NoCU. Capacity 96.24%. Energy 72.66%. Pause 14400.0 seconds."><title>MJBRe090, 45 °C, 90% target, NoCU. Capacity 96.24%. Energy 72.66%. Pause 14400.0 seconds.</title>
+<g aria-hidden="true">
+<text x="160" y="1308" font-size="17" font-weight="bold" fill="#a3430e" text-anchor="start">090</text>
+<path d="M473.928 1294 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<path d="M1049.630 1294 l8 8 -8 8 -8 -8Z" fill="#a3430e"/>
+<text x="695" y="1308" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">96.24%</text>
+<text x="1192" y="1308" font-size="17" font-weight="normal" fill="#a3430e" text-anchor="end">72.66%</text>
+</g></g>
+<path d="M28 1326 L1202 1326" stroke="#172f43" stroke-width="1.5"/>
+<text x="34" y="1355" font-size="16" font-weight="normal" fill="#172f43" text-anchor="start">Reference values use the second full discharge per visit. The dashed line marks 100% of baseline capacity.</text>
+<text x="34" y="1382" font-size="16" font-weight="normal" fill="#172f43" text-anchor="start">Cells 017 and 043 paused for about 104 seconds versus four hours in the other records.</text>
+<text x="34" y="1409" font-size="16" font-weight="normal" fill="#172f43" text-anchor="start">The sign of cell 043’s near-zero reading is unresolved. These observations cannot establish a self-discharge rate.</text>
+<text x="34" y="1441" font-size="15" font-weight="normal" fill="#425d70" text-anchor="start">Bahrke et al. (2026)  /  TUM data DOI 10.14459/2026mp1840745  /  Battery Agent A05 and A06</text>
+</g></svg>

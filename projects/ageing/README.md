@@ -1,14 +1,20 @@
-# A01 · Long-term sodium-ion ageing
+# Long-term sodium-ion ageing
 
 **Decision on 2026-12-27** — Use the complete cycle-ageing collection and keep each serial in one fold. No cycle-life estimate has yet been made. [Methods note](../../manuscripts/archive-audit/README.md) · [Evidence register](../../research/claims.csv)
 
+## Energy available after storage
+
+[Calendar manuscript, A05–A06](../../manuscripts/calendar-checks/) · [Rested voltage test, A07](VOLTAGE.md) · [Further testing, A08](SEQUENCE_PLAN.md)
+
+In 35 cells, comparing energy before recharging gave a different answer depending on whether two brief rests were included. Record that energy separately from capacity after recharging. In 22 cells a rested voltage lookup reduced mean error relative to the assigned charge level, but a later measurement exceeded the overestimate limit. Retain full checks.
+
 ## Diagnostic benchmark
 
-[A02–A03 results](BENCHMARK.md) · [Raw and offline reproduction](REPRODUCE.md)
+[A02–A03 results](BENCHMARK.md) · [A04 transient voltage comparison](POLARIZATION.md) · [Raw and offline reproduction](REPRODUCE.md)
 
 The 15-minute estimate passed its internal mean-error test. It underestimated all 24 reference capacities in a second study and missed the cold comparison target. Keep full reference discharges for now. The models estimate the current discharge only. The lifetime question below remains open.
 
-## Use the index
+## Use the A01 index
 
 [folds.csv](results/folds.csv) maps each unique MATLAB file to its source path, checksum, normalized cell identifier, protocol, multiplicity and test fold. For each outer run select one fold for evaluation and the other two for training. Fit preprocessing and any model selection within the training cells only. Preserve the test cells as unseen units. Use an additional protocol holdout to evaluate new schedules. An outer fold contains all nine protocols, so this index alone cannot test that claim.
 
@@ -24,7 +30,7 @@ python -m unittest discover -s projects/ageing/scripts
 git diff -- projects/ageing/results
 ```
 
-The first command downloads the public TUM checksum manifest and three sample files (~8.5 MB total). A changed manifest fails closed. Omit --verify-sample for a manifest-only refresh. The tests work offline. No MATLAB objects are executed. Results use the cycle_ageing branch only and exclude text exports, calendar data and degradation mode fits.
+The first command downloads the public TUM checksum manifest and three sample files (~8.5 MB total). A changed manifest fails closed. Omit --verify-sample for a manifest-only refresh. The tests work offline. No MATLAB objects are executed. A01 index results use the cycle_ageing branch only and exclude text exports, calendar data and degradation mode fits.
 
 ## Next scientific question
 

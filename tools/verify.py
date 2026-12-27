@@ -25,11 +25,15 @@ for page in root.rglob('*.md'):
         if target and '://' not in target and not (page.parent/target).exists():
             raise ValueError((page,href))
 paper=root/'manuscripts/archive-audit'
-for script, filename in [('figure.py','overlap.svg'),('errors.py','errors.svg')]:
-    svg=paper/filename
+calendar=root/'manuscripts/calendar-checks'
+ageing=root/'projects/ageing'
+figures=[(paper/'figure.py',paper/'overlap.svg'),(paper/'errors.py',paper/'errors.svg'),
+         (calendar/'figure.py',calendar/'calendar.svg'),
+         (ageing/'scripts/voltage_figure.py',ageing/'results/voltage.svg')]
+for script,svg in figures:
     before=svg.read_bytes()
-    subprocess.run([sys.executable,str(paper/script)],check=True)
+    subprocess.run([sys.executable,str(script)],check=True)
     ET.parse(svg)
     if svg.read_bytes()!=before:
-        raise ValueError('updated stale figure, review before release')
-print(f"Checked {len(claims)} claim records, relative Markdown paths and both audit figures.")
+        raise ValueError(f'updated stale figure {svg}, review before release')
+print(f"Checked {len(claims)} claim records, relative Markdown paths and {len(figures)} figures.")

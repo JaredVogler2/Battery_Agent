@@ -6,6 +6,8 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [Usable energy after storage](projects/ageing/VOLTAGE.md) tests a rested voltage estimate against 22 later measurements.
+- [Calendar storage paper](manuscripts/calendar-checks/) compares energy before recharging with full capacity after recharging.
 - [Working methods paper](manuscripts/archive-audit/) and [cell-grouped benchmark index](projects/ageing/) for commercial sodium-ion ageing.
 - [Charging and screening](projects/charging/) documents which early-life prediction failed to transfer.
 - [Storage and thermal performance](projects/stationary/) covers three commercial cell models and the limits of short-term measurements.
@@ -31,12 +33,17 @@ These are computational analyses of published measurements. We have not built a 
 
 - 2026-12-27 · [Partial-discharge benchmark](projects/ageing/BENCHMARK.md) — Mixing records across folds reduced apparent nearest-neighbor error by 14.3% relative to one fixed cell split. Other groupings gave 9–11%. A 15-minute regression underestimated capacity on all 24 checks from a second study and failed the cold comparison. Keep full tests.
 
+- 2026-12-27 · [Partial discharge follow-up](projects/ageing/POLARIZATION.md) — Using the first minute of voltage change missed the improvement target on 34 calendar-aged cells. Both voltage models underestimated all 48 chamber references.
+- 2026-12-27 · [Calendar storage analysis](manuscripts/calendar-checks/) — Across 35 sodium-ion cells the apparent retention gap narrowed from 1.21 to 0.38 percentage points when limited to comparable equipment histories. Two unusually brief rests reversed the comparison of energy available before recharge.
+- 2026-12-27 · [Rested voltage](projects/ageing/VOLTAGE.md) — On 22 ninth visits, a simple lookup averaged 0.060 Wh error versus 0.141 Wh using assigned charge. It overestimated 17 cells and breached the 0.25 Wh limit at a later visit. A temperature sensitivity check left the average nearly unchanged. [Intervening visits](projects/ageing/SEQUENCE_PLAN.md) remain to be checked.
+
 ## Research decisions
 
 | Question | Current decision | Evidence still needed |
 |---|---|---|
+| Can we estimate available energy after storage? | [Replicate the lookup](projects/ageing/VOLTAGE.md) and keep full tests | Reserve errors across lots, loads, rest times and independent instruments |
 | Can charge timing help at fixed speed? | Replicate the two low-loss schedules with the same currents in different order | Multi-lot life, temperature and measured energy |
 | Can testing end earlier? | Keep full tests and [evaluate errors on weak cells](projects/ageing/BENCHMARK.md) | Instrument repeatability, false rejects and test cost |
 | Can a different chemistry deliver more useful energy per dollar? | [Test sodium-ion lifetime and variable loads](projects/stationary/) | Calendar aging, standby losses, yield and installed cost |
 
-The first two questions share [scripts and results](projects/charging/REPRODUCE.md). Charging rates describe historical tests only. They are unsuitable as operating instructions for other cells.
+Charge timing and early screening share [scripts and results](projects/charging/REPRODUCE.md). Charging rates describe historical tests only. They are unsuitable as operating instructions for other cells.

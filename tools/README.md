@@ -1,6 +1,6 @@
 # Reproduce a research milestone
 
-From the root, install NumPy as described in the charging guide and run `python tools/verify.py`. This runs project tests, checks the claim register and relative Markdown file paths and regenerates both archive audit SVGs. It does not validate external URLs, patent status, source licenses, scientific novelty or the raw experiments.
+From the root, install NumPy as described in the charging guide and run `python tools/verify.py`. This runs project tests, checks the claim register and relative Markdown file paths and regenerates the archive, calendar and voltage figures. It does not validate external URLs, patent status, source licenses, scientific novelty or the raw experiments.
 
 To rebuild results from primary inputs, follow the individual instructions for [charging](../projects/charging/REPRODUCE.md), [stationary storage](../projects/stationary/REPRODUCE.md) and [ageing](../projects/ageing/README.md). Follow the [capacity benchmark steps](../projects/ageing/REPRODUCE.md) for the second study. Run `python manuscripts/archive-audit/figure.py` and inspect `git diff` after a rebuild.
 
