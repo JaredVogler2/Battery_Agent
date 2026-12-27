@@ -1,4 +1,5 @@
-"""Offline consistency checks. No fetching, publication or external services."""
+"""Offline consistency checks. Use --all for Node.js and SciPy analyses."""
+import argparse
 import csv
 from pathlib import Path
 import re
@@ -6,10 +7,14 @@ import subprocess
 import sys
 import xml.etree.ElementTree as ET
 
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--all', action='store_true', help='include offline Node.js and SciPy checks')
+args = parser.parse_args()
 root=Path(__file__).resolve().parents[1]
 for project in sorted((root/'projects').iterdir()):
     scripts=project/'scripts'
-    if scripts.is_dir():
+    # Python 3.12 exits with status 5 for a Node-only directory.
+    if scripts.is_dir() and any(scripts.rglob('test*.py')):
         subprocess.run([sys.executable,'-m','unittest','discover','-s',str(scripts)],check=True,cwd=project)
 with (root/'research/claims.csv').open() as file:
     claims=list(csv.DictReader(file))
@@ -37,3 +42,26 @@ for script,svg in figures:
     if svg.read_bytes()!=before:
         raise ValueError(f'updated stale figure {svg}, review before release')
 print(f"Checked {len(claims)} claim records, relative Markdown paths and {len(figures)} figures.")
+
+if args.all:
+    # Only explicit offline entry points. Helpers and raw fetchers are excluded.
+    suites = {
+        'ageing': 'history',
+        'charging': (
+            'transport relaxation particles aged recovery ambiguity timing_bounds timing '
+            'compatibility calibration history_sign temperature response lag resistance '
+            'certificate sphere sphere_proof sphere_pde population diffusivity'
+        ),
+        'stationary': 'auxiliary measurement',
+        'materials': 'inventory',
+    }
+    count = 0
+    for project, entries in suites.items():
+        for name in entries.split():
+            script = root / 'projects' / project / 'scripts' / f'{name}.cjs'
+            subprocess.run(['node', str(script)], check=True, cwd=root)
+            count += 1
+    print(f'Checked {count} Node.js analyses.')
+    interface = root / 'projects/charging/scripts/check_interface.py'
+    subprocess.run([sys.executable, str(interface)], check=True, cwd=root)
+    ET.parse(root / 'projects/charging/results/peak_comparisons.svg')

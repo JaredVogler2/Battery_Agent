@@ -1,12 +1,14 @@
 # Reproduce a research milestone
 
-From the root, install NumPy as described in the charging guide and run `python tools/verify.py`. This runs project tests, checks the claim register and relative Markdown file paths and regenerates the archive, calendar and voltage figures. It does not validate external URLs, patent status, source licenses, scientific novelty or the raw experiments.
+For the full offline check, use Python 3.11+ with NumPy and SciPy plus Node.js 20 or later. From the repository root run `python3 tools/verify.py --all`. This includes the default Python checks, 25 JavaScript analyses and the independent linear programs.
+
+For just the original Python checks, install NumPy as described in the charging guide and run `python tools/verify.py`. This runs project tests, checks the claim register and relative Markdown file paths and regenerates the archive, calendar and voltage figures. It does not validate external URLs, patent status, source licenses, scientific novelty or the raw experiments.
 
 To rebuild results from primary inputs, follow the individual instructions for [charging](../projects/charging/REPRODUCE.md), [stationary storage](../projects/stationary/REPRODUCE.md) and [ageing](../projects/ageing/README.md). Follow the [capacity benchmark steps](../projects/ageing/REPRODUCE.md) for the second study. Run `python manuscripts/archive-audit/figure.py` and inspect `git diff` after a rebuild.
 
 For a local snapshot of **tracked public material** use `git archive --format=zip --output=../battery-review.zip HEAD` then `sha256sum ../battery-review.zip`. Record the commit and checksum together. An archive is a reproducibility aid. It does not establish priority, protect a design or grant redistribution rights.
 
-Run the independent JavaScript checks from the repository root with Node.js 20 or later. The Python command above does not invoke them.
+Run the independent JavaScript checks from the repository root with Node.js 20 or later. The default Python command omits them. The `--all` option includes them.
 
 ```sh
 node projects/ageing/scripts/history.cjs
@@ -60,7 +62,7 @@ The commands compare generated results with committed files. The last four accep
 - [S05 and S06](../projects/stationary/AUXILIARY.md) use two committed 240-row extracts. [Rebuild the measurement tables](../projects/stationary/REPRODUCE.md) separately to audit the raw data.
 - [M01 and M02](../projects/materials/) use literature values transcribed from the linked abstracts. The script checks charge closure and sensitivity to alternative mass assumptions. It cannot verify unreported loadings or the full methods.
 
-On 27 December 2026 we evaluated the JavaScript in V8 against files read through GitHub, with an in-memory file interface. We checked the 224 policy rows against the pinned upstream table. Native Node.js execution, the Python suite and fresh raw trace extraction remain unverified for this milestone.
+On 27 December 2026 we evaluated the JavaScript in V8 against files read through GitHub, with an in-memory file interface. We checked the 224 policy rows against the pinned upstream table. The later native run below verified Node.js and the Python suite. Raw trace extraction was outside that run.
 
 ## Finite particles and storage measurements
 
@@ -80,4 +82,19 @@ Each command compares regenerated outputs to disk by default. To regenerate, app
 - [C25–C27](../manuscripts/sphere-limits/) use the [pinned grid](../projects/charging/REPRODUCE.md#transport-and-resistive-loss). The 224 planar peaks provide a cross-check with C05. The scenario table gives quadrature brackets in floating point. Separate integer calculations verify two exclusion ranges, the peak-current bracket and the near-limit energy case.
 - [S07](../projects/stationary/MEASUREMENT.md) uses the same [cold extract](../projects/stationary/results/cold_cycles.csv) and per-cell bounds as S06. The extra seven-hour values are constructed examples. Labels in the interval table refer to the error allowed on each new input or output measurement.
 
-The 27 December 2026 check ran the JavaScript in V8 with an in-memory file interface against GitHub content. Native Node.js and Python execution and new raw-data extraction were unavailable.
+The 27 December 2026 check ran the JavaScript in V8 with an in-memory file interface against GitHub content. Native Node.js and Python checks were subsequently completed using the committed extracts.
+
+## Particle populations and changing diffusivity
+
+The [C28–C31 paper](../manuscripts/particle-populations/) uses controlled mathematical examples. From the root, run the following checks in sequence. The first three use only Node.js. The final independent time-grid check uses NumPy and SciPy with HiGHS.
+
+```sh
+node projects/charging/scripts/sphere.cjs
+node projects/charging/scripts/population.cjs
+node projects/charging/scripts/diffusivity.cjs
+python3 projects/charging/scripts/check_interface.py
+```
+
+Run with `--write` on an individual command to regenerate its tables and figures. The Python comparison reads both Node analyses. Check the CSV diffs, solver residuals and figure after any change. The first change value in each Python refinement sequence is a zero placeholder. In the time-order comparison, `matched` means the first ceiling's attainable solution passes the switch check. `bracket` means the two ceilings give separate lower and upper tests. Ten-decimal outputs can obscure a small residual gap.
+
+The full offline suite ran natively on 27 December 2026 with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Node.js 24.22.3. This run also rechecked the previously V8-only results against the committed files. It used the local extracts and did not reacquire original experimental data.

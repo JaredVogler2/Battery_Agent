@@ -112,79 +112,83 @@ function peak(theta,rates) {
         return y;
     }));
 }
-const policies=grid(), limits=[], losses=[], summary=[];
-const simulated=policies.map((r,index)=>({index,planar:peak(0,r)}));
-check(simulated.filter(x=>x.planar<=.9).length===33,'C05 comparison');
-for(const theta of times) {
-    const e=envelope(theta,4096), coarse=envelope(theta,1024);
-    const best=e.optimal(Infinity)[0], ratio=e.optimal(5/3)[0];
-    let previous=1;
-    for(const L of ceilings) {
-        const [low,high]=e.optimal(L), [l,h]=coarse.optimal(L);
-        check(low<=high && high-low<.00001 && low>=l-1e-10 && high<=h+1e-10,'refinement');
-        check(low<=previous+1e-10 && high>=best-1e-10,'rate nesting');
-        previous=high;
-        const response=m=>{
-            const [a,b]=e.charge(L,m);
-            if (a>1 && high<m) return 'yes';
-            if (b<1 && low>m) return 'no';
-            throw Error('classification unresolved');
-        };
-        limits.push({theta,rate_ratio:L===Infinity?'unbounded':L,peak_lo:low,peak_hi:high,
-            coarse_width:h-l,drop_10pct:response(.9),drop_20pct:response(.8)});
+module.exports={times,step,inverse,envelope};
+if (require.main===module) run();
+function run() {
+    const policies=grid(), limits=[], losses=[], summary=[];
+    const simulated=policies.map((r,index)=>({index,planar:peak(0,r)}));
+    check(simulated.filter(x=>x.planar<=.9).length===33,'C05 comparison');
+    for(const theta of times) {
+        const e=envelope(theta,4096), coarse=envelope(theta,1024);
+        const best=e.optimal(Infinity)[0], ratio=e.optimal(5/3)[0];
+        let previous=1;
+        for(const L of ceilings) {
+            const [low,high]=e.optimal(L), [l,h]=coarse.optimal(L);
+            check(low<=high && high-low<.00001 && low>=l-1e-10 && high<=h+1e-10,'refinement');
+            check(low<=previous+1e-10 && high>=best-1e-10,'rate nesting');
+            previous=high;
+            const response=m=>{
+                const [a,b]=e.charge(L,m);
+                if (a>1 && high<m) return 'yes';
+                if (b<1 && low>m) return 'no';
+                throw Error('classification unresolved');
+            };
+            limits.push({theta,rate_ratio:L===Infinity?'unbounded':L,peak_lo:low,peak_hi:high,
+                coarse_width:h-l,drop_10pct:response(.9),drop_20pct:response(.8)});
+        }
+        for(const m of [.9,.8]) losses.push({theta,cap:m,...moment(theta,m)});
+        const values=policies.map((r,i)=>{
+            const M=peak(theta,r);
+            simulated[i]['theta_'+theta]=M;
+            check(M>=ratio-1e-9 && Math.min(Math.abs(M-.9),Math.abs(M-.8))>1e-8,'grid check');
+            return M;
+        });
+        summary.push({theta,S:e.S,B:e.B,inventory_floor:3*theta/e.S,infimum:best,
+            log_coefficient:1/(Math.PI*theta*e.B**2),unit_charge_lo:e.lo,unit_charge_hi:e.hi,
+            best_grid_peak:Math.min(...values),grid_10pct:values.filter(x=>x<=.9).length,
+            grid_20pct:values.filter(x=>x<=.8).length});
     }
-    for(const m of [.9,.8]) losses.push({theta,cap:m,...moment(theta,m)});
-    const values=policies.map((r,i)=>{
-        const M=peak(theta,r);
-        simulated[i]['theta_'+theta]=M;
-        check(M>=ratio-1e-9 && Math.min(Math.abs(M-.9),Math.abs(M-.8))>1e-8,'grid check');
-        return M;
-    });
-    summary.push({theta,S:e.S,B:e.B,inventory_floor:3*theta/e.S,infimum:best,
-        log_coefficient:1/(Math.PI*theta*e.B**2),unit_charge_lo:e.lo,unit_charge_hi:e.hi,
-        best_grid_peak:Math.min(...values),grid_10pct:values.filter(x=>x<=.9).length,
-        grid_20pct:values.filter(x=>x<=.8).length});
-}
-result('sphere_limits.csv',limits);
-result('sphere_losses.csv',losses);
-result('sphere_grid.csv',simulated);
-result('sphere_summary.csv',summary);
-console.log('Verified '+limits.length+' ceiling comparisons and '+policies.length*times.length+' finite-sphere peaks.');
+    result('sphere_limits.csv',limits);
+    result('sphere_losses.csv',losses);
+    result('sphere_grid.csv',simulated);
+    result('sphere_summary.csv',summary);
+    console.log('Verified '+limits.length+' ceiling comparisons and '+policies.length*times.length+' finite-sphere peaks.');
 
-// Only the nine evaluated times are shown. Lines guide the eye.
-function figure() {
-    const X=t=>(92+154*(4+Math.log10(t))).toFixed(2);
-    const Y=M=>(423-1300*(1-M)).toFixed(2);
-    const series=[
-        ['Unrestricted infimum','#00676b',92,summary.map(r=>r.infimum)],
-        ['Ceiling of 5/3 times mean','#80549a',372,limits.filter(x=>x.rate_ratio===5/3).map(x=>(x.peak_lo+x.peak_hi)/2)],
-        ['Best of 224','#b54817',677,summary.map(r=>r.best_grid_peak)]
-    ];
-    const lines=[
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 956 508" width="956" height="508" role="img" aria-labelledby="title desc">',
-        '<title id="title">Reduction in peak surface rise under three current constraints</title>',
-        '<desc id="desc">At dimensionless time 0.1 the unrestricted reduction approaches 20.01 percent, a finite ceiling permits 16.55 percent, and the grid achieves 12.62 percent.</desc>',
-        '<rect width="956" height="508" fill="white"/>',
-        '<g font-family="Arial, sans-serif" font-size="15" fill="#23354b">',
-        '<text x="32" y="34" font-size="22" font-weight="bold">How much can the peak surface rise fall?</text>',
-        '<text x="32" y="61">Reduction relative to constant current at equal total charge and time (%)</text>'
-    ];
-    for(const p of [0,5,10,15,20]){
-        const y=423-13*p;
-        lines.push('<path d="M92 '+y+'H862" stroke="'+(p%10===0?'#a7b5bf':'#d7dfe6')+'"/>',
-            '<text x="71" y="'+(y+5)+'" text-anchor="end">'+p+'</text>');
+    // Only the nine evaluated times are shown. Lines guide the eye.
+    function figure() {
+        const X=t=>(92+154*(4+Math.log10(t))).toFixed(2);
+        const Y=M=>(423-1300*(1-M)).toFixed(2);
+        const series=[
+            ['Unrestricted infimum','#00676b',92,summary.map(r=>r.infimum)],
+            ['Ceiling of 5/3 times mean','#80549a',372,limits.filter(x=>x.rate_ratio===5/3).map(x=>(x.peak_lo+x.peak_hi)/2)],
+            ['Best of 224','#b54817',677,summary.map(r=>r.best_grid_peak)]
+        ];
+        const lines=[
+            '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 956 508" width="956" height="508" role="img" aria-labelledby="title desc">',
+            '<title id="title">Reduction in peak surface rise under three current constraints</title>',
+            '<desc id="desc">At dimensionless time 0.1 the unrestricted reduction approaches 20.01 percent, a finite ceiling permits 16.55 percent, and the grid achieves 12.62 percent.</desc>',
+            '<rect width="956" height="508" fill="white"/>',
+            '<g font-family="Arial, sans-serif" font-size="15" fill="#23354b">',
+            '<text x="32" y="34" font-size="22" font-weight="bold">How much can the peak surface rise fall?</text>',
+            '<text x="32" y="61">Reduction relative to constant current at equal total charge and time (%)</text>'
+        ];
+        for(const p of [0,5,10,15,20]){
+            const y=423-13*p;
+            lines.push('<path d="M92 '+y+'H862" stroke="'+(p%10===0?'#a7b5bf':'#d7dfe6')+'"/>',
+                '<text x="71" y="'+(y+5)+'" text-anchor="end">'+p+'</text>');
+        }
+        for(const t of [.0001,.001,.01,.1,1,10])lines.push('<text x="'+X(t)+'" y="450" text-anchor="middle">'+t+'</text>');
+        lines.push('<text x="477" y="485" text-anchor="middle">Dimensionless diffusion time DT/a² (log scale)</text>');
+        for(const [j,[title,color,x,values]] of series.entries()) {
+            const pts=times.map((t,i)=>X(t)+','+Y(values[i])).join(' ');
+            const dash=['',' stroke-dasharray="8 4"',' stroke-dasharray="3 4"'][j];
+            lines.push('<path d="M'+x+' 96h36" stroke="'+color+'" stroke-width="3"'+dash+'/>',
+                '<text x="'+(x+46)+'" y="101">'+title+'</text>',
+                '<polyline points="'+pts+'" fill="none" stroke="'+color+'" stroke-width="2.5"'+dash+'/>');
+            times.forEach((t,i)=>lines.push('<circle cx="'+X(t)+'" cy="'+Y(values[i])+'" r="'+(5-j)+'" fill="'+color+'"/>'));
+        }
+        lines.push('</g>','</svg>');
+        return lines.join('\n')+'\n';
     }
-    for(const t of [.0001,.001,.01,.1,1,10])lines.push('<text x="'+X(t)+'" y="450" text-anchor="middle">'+t+'</text>');
-    lines.push('<text x="477" y="485" text-anchor="middle">Dimensionless diffusion time DT/a² (log scale)</text>');
-    for(const [j,[title,color,x,values]] of series.entries()) {
-        const pts=times.map((t,i)=>X(t)+','+Y(values[i])).join(' ');
-        const dash=['',' stroke-dasharray="8 4"',' stroke-dasharray="3 4"'][j];
-        lines.push('<path d="M'+x+' 96h36" stroke="'+color+'" stroke-width="3"'+dash+'/>',
-            '<text x="'+(x+46)+'" y="101">'+title+'</text>',
-            '<polyline points="'+pts+'" fill="none" stroke="'+color+'" stroke-width="2.5"'+dash+'/>');
-        times.forEach((t,i)=>lines.push('<circle cx="'+X(t)+'" cy="'+Y(values[i])+'" r="'+(5-j)+'" fill="'+color+'"/>'));
-    }
-    lines.push('</g>','</svg>');
-    return lines.join('\n')+'\n';
+    artifact('sphere.svg',figure());
 }
-artifact('sphere.svg',figure());

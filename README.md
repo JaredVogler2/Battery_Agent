@@ -6,6 +6,7 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [When a percentage reduction misleads](manuscripts/particle-populations/) shows why two particle sizes or a different diffusivity history can give a bigger percentage improvement while leaving a higher concentration peak.
 - [Finite particles and the cost of approaching a concentration limit](manuscripts/sphere-limits/) shows when peak reduction becomes impossible and how rapidly the energy cost grows near the limit.
 - [One more storage measurement](projects/stationary/MEASUREMENT.md) identifies where an extra observation can cut worst-case energy uncertainty by about 30%.
 - [Resistance during fast charging](manuscripts/resistance-bound/) proves a lower bound on Joule loss even when resistance varies with delivered charge.
@@ -68,6 +69,8 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-27 · [Sodium balance](projects/materials/) — The unknown mass basis changes how much extra charge needs explaining. A separate 112 to 130 Wh/kg result uses cell-core mass.
 - 2026-12-27 · [Finite particles](manuscripts/sphere-limits/) — At dimensionless diffusion time 0.1, reducing peak surface rise by 20% requires more than 3.115 times the reference Joule energy for a shared resistance profile spanning at most a factor of 1.2. At 0.1005 and above this target is impossible in the model. A coarse time step can reverse the feasibility decision.
 - 2026-12-27 · [Storage measurement design](projects/stationary/MEASUREMENT.md) — One common observation per cell in the 6–7 h range cuts worst-case uncertainty by about 30% in the 10 °C comparison under the stated shape and error assumptions. The remaining maximum is near 3.28 h.
+- 2026-12-27 · [Particle populations and diffusivity](manuscripts/particle-populations/) — At equal area and volume a two-size example raised the absolute peak floor by 2.16% while increasing the apparent improvement from 6.2% to 13.3%. A linear interface model gives a stronger lower bound and a discrete optimization check.
+- 2026-12-27 · [Native verification](tools/README.md) — Added a single offline command for Python, Node.js and SciPy checks. Fixed Python discovery in projects containing only JavaScript.
 
 ## Research decisions
 
