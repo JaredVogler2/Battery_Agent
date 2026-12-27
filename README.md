@@ -10,12 +10,14 @@ A reproducible battery research program. Each project records the decision, evid
 
 - 2026-12-27 · [Screening follow-up](projects/charging/REPLICATION.md) — The 20-reading rule ranked 19 of 31 additional pairs correctly. A shorter rule won only across files and lagged on earlier data. Neither is ready for sorting.
 
+- 2026-12-27 · [Stationary storage](projects/stationary/) — High-power sodium-ion and LFP both reached an estimated 96.4% second-cycle efficiency over four hours. The sodium model required about 76% more cells per usable kWh. First-cycle differences warrant testing under changing loads.
+
 ## Research decisions
 
 | Question | Current decision | Evidence still needed |
 |---|---|---|
 | Can charge timing help at fixed speed? | Replicate the two low-loss schedules with the same currents in different order | Multi-lot life, temperature and measured energy |
 | Can testing end earlier? | Keep full tests and compare both early rules on matched lots | Instrument repeatability, false rejects and test cost |
-| Can a different chemistry deliver more useful energy per dollar? | Compare LFP and sodium-ion for stationary storage under a common duty cycle | Matched usable Wh, calendar aging, standby losses, yield and installed cost |
+| Can a different chemistry deliver more useful energy per dollar? | [Test sodium-ion lifetime and variable loads](projects/stationary/) | Calendar aging, standby losses, yield and installed cost |
 
-The first two questions share [scripts and results](projects/charging/REPRODUCE.md). The chemistry comparison remains an open project. Charging rates describe historical tests only. They are unsuitable as operating instructions for other cells.
+The first two questions share [scripts and results](projects/charging/REPRODUCE.md). Charging rates describe historical tests only. They are unsuitable as operating instructions for other cells.

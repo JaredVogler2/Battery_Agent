@@ -1,0 +1,22 @@
+# Source and reproduction
+
+Rehm, M., Fischer, M., Rubio-Gomez, M., Schütte, M., Sauer, D. U. and Jossen, A. (2025). [Comparing the electrical performance of commercial sodium-ion and lithium-iron-phosphate batteries](https://doi.org/10.1016/j.jpowsour.2025.236290), Journal of Power Sources. [TUM data and documentation](https://doi.org/10.14459/2024mp1762675), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The CSV files are our extracts, interpolations and scenarios, with changes detailed below. The authors did not endorse these analyses.
+
+Run in this folder with Python 3.11+ and its standard library. The derived data are included, so only the last two commands are needed to rerun the comparison offline.
+
+```sh
+python scripts/fetch.py /tmp/tum-battery
+python scripts/extract.py /tmp/tum-battery
+python scripts/compare.py
+python -m unittest discover -s scripts
+```
+
+The first command downloads the 12 Basytec text files in EfficiencyMeasurements/6_25Cel (620 MB). Both download and extraction verify SHA-256. If the public endpoint moves, copy the listed files into the 6_25Cel subfolder of the chosen directory. Keep instrument serial numbers as strings.
+
+## Measurement choices
+
+- Use full pairs at 0.1, 0.2, 1/3, 0.5 and 2/3 per hour. CC scales current to nominal Ah and CP scales power to nominal Wh. Verify step totals divided by time against expected rates within 2%. Include only charge/discharge lines 34/35 and 53/54 for CC, 38/39 and 57/58 for CP. Exclude conditioning and subsequent partial window tests.
+- For each step, use final Wh-Step and Ah-Step, reversing discharge signs. Independently integrate recorded voltage times current using right endpoints and elapsed step hours. Reject discrepancies above 0.5%. This checks parsing and integration, not sensor calibration. Peak temperature is the highest T1 in the pair.
+- Use the second pair at each rate to reduce carryover from preceding conditions. Keep the first as sensitivity because changes in residual charge can bias apparent efficiency. Repeats share cells. Do not count them as independent replicates.
+- Interpolate input and output Wh and charge hours linearly against discharge hours separately per cell and mode, without extrapolation. Take ratios per cell before averaging. This approximates operation between tested settings. It does not establish a continuous power curve. The four-cell minimum and maximum describe spread, not population confidence intervals.
+- Nominal energy equals header capacity times header voltage. Output can exceed this label because actual voltage and capacity differ. Round-trip efficiency uses measured input energy as denominator. Cells per kWh is a continuous estimate based on mean output, before pack margins or integer constraints.

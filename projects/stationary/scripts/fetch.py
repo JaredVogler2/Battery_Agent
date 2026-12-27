@@ -1,0 +1,34 @@
+"""Retrieve only the 25 C efficiency traces, about 620 MB."""
+import hashlib
+from pathlib import Path
+import shutil
+import sys
+import urllib.request
+
+BASE = 'https://dataserv.ub.tum.de/public.php/dav/files/m1762675/Corresponding%20Data%20for%20Rehm%20(2025)/EfficiencyMeasurements/'
+
+
+def traces(folder, download=False):
+    hashes = {name: digest for digest, name in
+              (line.split() for line in Path('inputs.sha256').read_text().splitlines())}
+    for line in Path('sizes.txt').read_text().splitlines():
+        name, size = line.split()
+        file = Path(folder) / name
+        if download and not file.exists():
+            file.parent.mkdir(parents=True, exist_ok=True)
+            request = urllib.request.Request(BASE + name, headers={'X-Requested-With': 'XMLHttpRequest'})
+            tmp = file.with_suffix('.part')
+            with urllib.request.urlopen(request, timeout=180) as response, tmp.open('wb') as f:
+                shutil.copyfileobj(response, f)
+            if tmp.stat().st_size != int(size):
+                raise ValueError(name)
+            tmp.rename(file)
+        with file.open('rb') as f:
+            if hashlib.file_digest(f, 'sha256').hexdigest() != hashes[name]:
+                raise ValueError(name)
+        yield file
+
+
+if __name__ == '__main__':
+    for file in traces(sys.argv[1], True):
+        print(file)
