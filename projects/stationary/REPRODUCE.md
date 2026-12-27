@@ -40,7 +40,7 @@ Run `python scripts/audit.py` after the boundary analysis to regenerate cold_aud
 
 ## Thermal warning and cumulative charge
 
-Use the same credited source and both existing downloads. Add the four HAKADI 4_20Cel traces (about 206 MB). Run from this folder.
+Use the same credited source and both existing downloads. Add the 12 traces in 4_20Cel (about 620 MB, including four HAKADI files). Run from this folder.
 
 ```sh
 python scripts/fetch.py /tmp/tum-battery --mild
@@ -52,3 +52,21 @@ python -m unittest discover -s scripts
 The replay uses charge lines 34, 38, 53, 57 for the sweep and 110, 114 for later blocks with immediately following discharge steps. Index counts pairs within mode and block. Test 0 denotes development and 1 denotes test. The 432 rows include 160 previously analyzed sweep pairs. No interpolation enters the warning. The first sampled threshold crossing determines lead time. Balanced accuracy averages sensitivity and specificity. Empty rates have no denominator.
 
 The balance check reads the uninterrupted region from the first line 108 pause through the last line 118 command. It integrates current using right endpoints, verifies negligible current outside selected steps, and compares against step totals and the cumulative Ah column. Expected maximum disagreement is under 0.006 Ah. The script rejects disagreement above or equal to 0.01 Ah. Use Python without optimization so assertions remain enabled.
+
+## Reference discharges
+
+Use Python 3.11+ with assertions enabled. The [Rehm et al. source and attribution](#source-and-reproduction) above cover all the additional extracts. With the original 25 °C, cold and mild downloads in place, run
+
+```sh
+python scripts/fetch.py /tmp/tum-battery --warm
+python scripts/reference.py /tmp/tum-battery
+python -m unittest discover -s scripts
+```
+
+The warm manifest adds only HAKADI at 30, 35 and 45 °C (12 files, approximately 650 MB). The mild manifest now includes the other two models at 20 °C. The complete input set is 48 files, approximately 2.5 GB. The script also reads the previously generated results/balance.csv to check agreement on all 12 previously audited records.
+
+- Reference cycles use charge lines 22–23 followed by discharge 24–25 before the sequence and the same line numbers plus 100 afterward. Each occurs twice. Sum the magnitudes of final step Ah and Wh from the main discharge and the subsequent voltage hold. Check the main discharge current against half the nominal Ah per hour within 0.01 per hour. For each repeat compute 100 × (final / initial − 1) separately for charge delivered and energy delivered. Average the four cell percentages equally.
+- In reference_cells.csv, suffixes 1 and 2 identify repeats. Start temperatures are the first T1 readings of the second main discharge before and after. Hold minutes describe the voltage hold on the preceding charge. Main-only capacity changes exclude the discharge hold. These additional diagnostics are exploratory.
+- For the later load block use 110–111 and 114–115 in order twice per mode per group, across four groups. Use measured energy throughout. Verify the constant-current charge setting near 1C. The power-controlled steps can encounter current limiting. An initial check assuming all their average powers were within 2% of nominal failed on HAKADI 054 at 10 °C. We retain all records and report each cell's range of measured average charge power divided by nominal Wh in cp_min_per_h and cp_max_per_h.
+- Net nominal is signed cumulative input minus output Ah divided by rated Ah. Excess Ah is max(0, 0.99 × input − 1.01 × output − 1.2 × rated Ah). These are stress assumptions. The earlier balance audit independently integrated the recorded current only for the 12 HAKADI files at 10–25 °C. Other records use the instrument step totals.
+- The cell summary reports means, minima and maxima by chamber and model. The warm comparison is defined in [REFERENCE_PLAN.md](REFERENCE_PLAN.md). All serial identifiers should be read as strings.

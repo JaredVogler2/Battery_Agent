@@ -16,6 +16,8 @@ A reproducible battery research program. Each project records the decision, evid
 
 - 2026-12-27 · [Thermal warning and charge audit](projects/stationary/WARNING.md) — Four cold high-energy sodium cells accumulated a 4.13–5.10 Ah gap each over 16 pairs. The warning caught 61 of 64 test events but failed to beat the chamber-temperature comparison. Verify current independently before controller trials.
 
+- 2026-12-27 · [Reference capacity before and after testing](projects/stationary/REFERENCE.md) — At 10 °C the high-energy sodium model returned 16.08% less charge on average after testing, versus under 1% reductions for high-power sodium and LFP. At 45 °C the high-energy model had higher efficiency but a larger reduction than at 35 °C. Recovery remains unmeasured.
+
 ## Research decisions
 
 | Question | Current decision | Evidence still needed |

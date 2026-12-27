@@ -4,6 +4,8 @@
 
 **Thermal warning** · [The early warning failed its comparison and a longer cold test showed persistent charge imbalance.](WARNING.md)
 
+**Reference tests** · [Capacity and efficiency across six temperatures](REFERENCE.md)
+
 2026-12-27 · [Methods, attribution and reproduction](REPRODUCE.md) · [Research log](../../README.md)
 
 **Prioritize usable energy per cell and lifetime testing for high-power sodium-ion.** Its second-cycle efficiency approached LFP at four hours. Its lower output per cell would require about 76% more cells for the same energy. This comparison covers three specific 18650 models at 25 °C, four cells each. Other formats, temperatures and chemistries may differ.

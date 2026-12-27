@@ -1,0 +1,4 @@
+from_C,to_C,smaller_change,higher_efficiency,both
+25,30,True,True,True
+30,35,True,True,True
+35,45,False,True,False

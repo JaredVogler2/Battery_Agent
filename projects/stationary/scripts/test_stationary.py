@@ -57,3 +57,19 @@ class Tests(unittest.TestCase):
         from balance import excess
         self.assertEqual(excess(10,9),0.)
         self.assertAlmostEqual(excess(20,15),2.85)
+
+    def test_reference(self):
+        from reference import change, discharge
+        block = [(1,3,1),(.1,.3,.2),(-.95,-2.9,1.9),(-.05,-.1,.3)]
+        self.assertEqual(discharge(block,1), (1,3,.05))
+        self.assertAlmostEqual(change(1,.8),-20)
+        with self.assertRaises(ValueError):
+            discharge(block[:3],1)
+        with self.assertRaises(ValueError):
+            discharge(block,2)
+
+    def test_warm_prediction(self):
+        from reference import trend
+        groups = [dict(model='Na_HE',temp=t,mean_change_Ah_pct_2=c,mean_efficiency=e)
+                  for t,c,e in [(25,-4,.8),(30,-2,.9),(35,-1,.9),(45,2,.95)]]
+        self.assertEqual([r['both'] for r in trend(groups)],[True,False,False])
