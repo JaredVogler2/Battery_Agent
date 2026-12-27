@@ -25,16 +25,18 @@ These are computational analyses of published measurements. We have not built a 
 - 2026-12-27 · [Thermal warning and charge audit](projects/stationary/WARNING.md) — Four cold high-energy sodium cells accumulated a 4.13–5.10 Ah gap each over 16 pairs. The warning caught 61 of 64 test events but failed to beat the chamber-temperature comparison. Verify current independently before controller trials.
 - 2026-12-27 · [Reference capacity before and after testing](projects/stationary/REFERENCE.md) — At 10 °C the high-energy sodium model returned 16.08% less charge on average after testing, versus under 1% reductions for high-power sodium and LFP. At 45 °C the high-energy model had higher efficiency but a larger reduction than at 35 °C. Recovery remains unmeasured.
 - 2026-12-27 · [Research program](research/README.md) — Added candidate IDs, evidence and disclosure records, an invention record template and offline verification.
-- 2026-12-27 · [Ageing archive audit](manuscripts/archive-audit/) — 1,135 MATLAB paths map to 818 distinct digests from 33 inferred cell identifiers. Three cell-disjoint folds each cover nine protocols. Effect on prediction error remains untested.
+- 2026-12-27 · [Ageing archive audit](manuscripts/archive-audit/) — 1,135 MATLAB paths map to 818 distinct digests from 33 inferred cell identifiers. Three cell-disjoint folds each cover nine protocols. The full index is available for reuse.
 
 - 2026-12-27 · [Energy accounting](projects/stationary/ENERGY.md) — At 10 °C the output-to-input charge ratio accounts for 16.51 of the 17.95 percentage points separating the two sodium models during high-load tests. The physical mechanism remains unresolved.
+
+- 2026-12-27 · [Partial-discharge benchmark](projects/ageing/BENCHMARK.md) — Mixing records across folds reduced apparent nearest-neighbor error by 14.3% relative to one fixed cell split. Other groupings gave 9–11%. A 15-minute regression underestimated capacity on all 24 checks from a second study and failed the cold comparison. Keep full tests.
 
 ## Research decisions
 
 | Question | Current decision | Evidence still needed |
 |---|---|---|
 | Can charge timing help at fixed speed? | Replicate the two low-loss schedules with the same currents in different order | Multi-lot life, temperature and measured energy |
-| Can testing end earlier? | Keep full tests and compare both early rules on matched lots | Instrument repeatability, false rejects and test cost |
+| Can testing end earlier? | Keep full tests and [evaluate errors on weak cells](projects/ageing/BENCHMARK.md) | Instrument repeatability, false rejects and test cost |
 | Can a different chemistry deliver more useful energy per dollar? | [Test sodium-ion lifetime and variable loads](projects/stationary/) | Calendar aging, standby losses, yield and installed cost |
 
 The first two questions share [scripts and results](projects/charging/REPRODUCE.md). Charging rates describe historical tests only. They are unsuitable as operating instructions for other cells.

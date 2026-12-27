@@ -2,6 +2,12 @@
 
 **Decision on 2026-12-27** — Use the complete cycle-ageing collection and keep each serial in one fold. No cycle-life estimate has yet been made. [Methods note](../../manuscripts/archive-audit/README.md) · [Evidence register](../../research/claims.csv)
 
+## Diagnostic benchmark
+
+[A02–A03 results](BENCHMARK.md) · [Raw and offline reproduction](REPRODUCE.md)
+
+The 15-minute estimate passed its internal mean-error test. It underestimated all 24 reference capacities in a second study and missed the cold comparison target. Keep full reference discharges for now. The models estimate the current discharge only. The lifetime question below remains open.
+
 ## Use the index
 
 [folds.csv](results/folds.csv) maps each unique MATLAB file to its source path, checksum, normalized cell identifier, protocol, multiplicity and test fold. For each outer run select one fold for evaluation and the other two for training. Fit preprocessing and any model selection within the training cells only. Preserve the test cells as unseen units. Use an additional protocol holdout to evaluate new schedules. An outer fold contains all nine protocols, so this index alone cannot test that claim.

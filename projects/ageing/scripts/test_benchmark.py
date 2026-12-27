@@ -39,3 +39,40 @@ class Tests(unittest.TestCase):
         for m in ('median','nn15','ridge15','single15'):
             np.testing.assert_equal(a[m][:2],b[m][:2])
         np.testing.assert_equal(b['twin15'],y)
+
+    def test_relative_offset(self):
+        from transfer import relative
+        v=np.array([[3.2,3.4,3.5],[3.3,3.4,3.6]])
+        np.testing.assert_allclose(relative(v),relative(v+np.array([[.25],[-.4]])))
+
+    def test_cohort(self):
+        from audit import ROOT
+        import csv
+        def read(name):
+            with (ROOT/name).open() as f:
+                return list(csv.DictReader(f))
+        included=read('prefixes.csv')
+        excluded=read('exclusions.csv')
+        self.assertEqual(len(included),130)
+        self.assertEqual(len({r['text_sha3_512'] for r in included+excluded}),132)
+        self.assertEqual(len({(r['cell'],r['start']) for r in included}),130)
+        self.assertEqual({r['record']+'.mat' for r in included+excluded},
+                         {r['path'].split('/')[-1] for r in sample()})
+        ext=read('transfer_inputs.csv')
+        self.assertEqual(len({(r['cell'],r['position'],r['chamber']) for r in ext}),24)
+        self.assertFalse(set(r['cell'] for r in ext)&set(r['cell'] for r in included))
+
+    def test_release_errors(self):
+        import csv
+        from audit import ROOT
+        with (ROOT/'predictions.csv').open() as f:
+            rows=list(csv.DictReader(f))
+        with (ROOT/'benchmark.csv').open() as f:
+            for result in csv.DictReader(f):
+                if result['model'] not in ('nn15','ridge15','twin15','charge','median'):
+                    continue
+                obs=[r for r in rows if r['cohort']==result['cohort']]
+                cells={r['cell'] for r in obs}
+                errors=[np.mean([abs(float(r[result['model']])-float(r['target']))
+                                 for r in obs if r['cell']==c]) for c in cells]
+                self.assertAlmostEqual(np.mean(errors),float(result['cell_mae']),places=6)

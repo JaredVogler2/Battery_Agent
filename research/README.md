@@ -8,7 +8,7 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 
 | Track | Best next step | Why |
 |---|---|---|
-| A01 · Validation methods | Quantify changes in lifetime prediction error from grouped evaluation | A reproducible overlap finding now has a [working paper](../manuscripts/archive-audit/) and a benchmark index |
+| A01–A03 · Validation methods | Test weak-cell errors on independent lots and verify lifetime time axes | A reproducible overlap finding now has a [working paper](../manuscripts/archive-audit/) and a benchmark index |
 | S01–S04 · Storage and temperature | Repeat reference tests after common-temperature recovery on randomized channels | Distinguishes persistent change from reversible differences and instrument effects |
 | C01–C02 · Manufacturing and charging | Keep full testing and seek matched lots for independent replication | The short screening rule failed transfer and the order comparison has five cells per schedule |
 

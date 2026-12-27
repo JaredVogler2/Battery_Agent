@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="410" viewBox="0 0 860 410">
+  <title>Sensitivity of 15-minute mean absolute error to partition choice</title>
+  <rect width="860" height="410" fill="#f6f8fa" />
+  <g font-family="sans-serif" fill="#172c42">
+    <text x="22" y="34" font-size="22" font-weight="bold" text-anchor="start">How sensitive is a 15-minute estimate to the test split?</text>
+    <text x="22" y="62" font-size="15" font-weight="normal" text-anchor="start">Mean absolute error in mAh, weighting each cell equally. Lower is better.</text>
+    <line x1="266" x2="266" y1="90" y2="343" stroke="#d7e1e6" />
+    <text x="266" y="82" font-size="13" font-weight="normal" text-anchor="middle">35</text>
+    <line x1="341" x2="341" y1="90" y2="343" stroke="#d7e1e6" />
+    <text x="341" y="82" font-size="13" font-weight="normal" text-anchor="middle">40</text>
+    <line x1="416" x2="416" y1="90" y2="343" stroke="#d7e1e6" />
+    <text x="416" y="82" font-size="13" font-weight="normal" text-anchor="middle">45</text>
+    <line x1="491" x2="491" y1="90" y2="343" stroke="#d7e1e6" />
+    <text x="491" y="82" font-size="13" font-weight="normal" text-anchor="middle">50</text>
+    <line x1="566" x2="566" y1="90" y2="343" stroke="#d7e1e6" />
+    <text x="566" y="82" font-size="13" font-weight="normal" text-anchor="middle">55</text>
+    <line x1="641" x2="641" y1="90" y2="343" stroke="#d7e1e6" />
+    <text x="641" y="82" font-size="13" font-weight="normal" text-anchor="middle">60</text>
+    <line x1="716" x2="716" y1="90" y2="343" stroke="#d7e1e6" />
+    <text x="716" y="82" font-size="13" font-weight="normal" text-anchor="middle">65</text>
+    <text x="22" y="111" font-size="17" font-weight="bold" text-anchor="start">Nearest neighbor</text>
+    <text x="34" y="140" font-size="15" font-weight="normal" text-anchor="start">Fixed cell split</text>
+    <circle cx="491.01309950000007" cy="135" r="5.5" fill="#172c42" />
+    <text x="814" y="140" font-size="15" font-weight="bold" text-anchor="end">50.00</text>
+    <text x="34" y="169" font-size="15" font-weight="normal" text-anchor="start">Reshuffled cells</text>
+    <line x1="359.2794591174243" x2="584.250273814394" y1="164" y2="164" stroke="#006964" stroke-width="3" />
+    <circle cx="463.549587782197" cy="164" r="5.5" fill="#006964" />
+    <text x="814" y="169" font-size="15" font-weight="bold" text-anchor="end">48.17</text>
+    <text x="34" y="198" font-size="15" font-weight="normal" text-anchor="start">Reshuffled records</text>
+    <line x1="310.28498922500006" x2="472.56142212500004" y1="193" y2="193" stroke="#ac481a" stroke-width="3" />
+    <circle cx="383.88525369499996" cy="193" r="5.5" fill="#ac481a" />
+    <text x="814" y="198" font-size="15" font-weight="bold" text-anchor="end">42.86</text>
+    <text x="22" y="242" font-size="17" font-weight="bold" text-anchor="start">Ridge regression</text>
+    <text x="34" y="271" font-size="15" font-weight="normal" text-anchor="start">Fixed cell split</text>
+    <circle cx="563.114474" cy="266" r="5.5" fill="#172c42" />
+    <text x="814" y="271" font-size="15" font-weight="bold" text-anchor="end">54.81</text>
+    <text x="34" y="300" font-size="15" font-weight="normal" text-anchor="start">Reshuffled cells</text>
+    <line x1="501.05789607871316" x2="608.1795041684677" y1="295" y2="295" stroke="#006964" stroke-width="3" />
+    <circle cx="553.7031149053947" cy="295" r="5.5" fill="#006964" />
+    <text x="814" y="300" font-size="15" font-weight="bold" text-anchor="end">54.18</text>
+    <text x="34" y="329" font-size="15" font-weight="normal" text-anchor="start">Reshuffled records</text>
+    <line x1="501.352238" x2="626.714320625" y1="324" y2="324" stroke="#ac481a" stroke-width="3" />
+    <circle cx="538.55702039" cy="324" r="5.5" fill="#ac481a" />
+    <text x="814" y="329" font-size="15" font-weight="bold" text-anchor="end">53.17</text>
+    <text x="22" y="372" font-size="14" font-weight="normal" text-anchor="start">Dots show means. Lines span the 5th to 95th percentiles over 100 partition choices.</text>
+    <text x="22" y="394" font-size="14" font-weight="normal" text-anchor="start">All three methods preserve the number of check-ups in each fold for each protocol.</text>
+  </g>
+</svg>
