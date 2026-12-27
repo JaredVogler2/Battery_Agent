@@ -1,6 +1,7 @@
 """Offline consistency checks. Use --all for Node.js and SciPy analyses."""
 import argparse
 import csv
+import os
 from pathlib import Path
 import re
 import subprocess
@@ -32,7 +33,8 @@ for page in root.rglob('*.md'):
 paper=root/'manuscripts/archive-audit'
 calendar=root/'manuscripts/calendar-checks'
 ageing=root/'projects/ageing'
-figures=[(paper/'figure.py',paper/'overlap.svg'),(paper/'errors.py',paper/'errors.svg'),
+energy=root/'manuscripts/energy-transfer'
+figures=[(energy/'figure.py',energy/'visits.svg'),(paper/'figure.py',paper/'overlap.svg'),(paper/'errors.py',paper/'errors.svg'),
          (calendar/'figure.py',calendar/'calendar.svg'),
          (ageing/'scripts/voltage_figure.py',ageing/'results/voltage.svg')]
 for script,svg in figures:
@@ -50,7 +52,7 @@ if args.all:
         'charging': (
             'transport relaxation particles aged recovery ambiguity timing_bounds timing '
             'compatibility calibration history_sign temperature response lag resistance '
-            'certificate sphere sphere_proof sphere_pde population diffusivity'
+            'certificate sphere sphere_proof sphere_pde population diffusivity nonlinear'
         ),
         'stationary': 'auxiliary measurement',
         'materials': 'inventory',
@@ -62,6 +64,9 @@ if args.all:
             subprocess.run(['node', str(script)], check=True, cwd=root)
             count += 1
     print(f'Checked {count} Node.js analyses.')
-    interface = root / 'projects/charging/scripts/check_interface.py'
-    subprocess.run([sys.executable, str(interface)], check=True, cwd=root)
+    for name in ('scripts/check_interface.py','scripts/check_nonlinear.py',
+                 'scripts/quantiles.py','tests/test_quantiles.py'):
+        script = root / 'projects/charging' / name
+        subprocess.run([sys.executable, str(script)], check=True, cwd=root,
+                       env=dict(os.environ,OPENBLAS_NUM_THREADS='1'))
     ET.parse(root / 'projects/charging/results/peak_comparisons.svg')

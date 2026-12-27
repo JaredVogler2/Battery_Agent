@@ -53,7 +53,8 @@ def raw(folder, visits=("01","09")):
                    excluded=', '.join(reason))
 
 
-def estimate(train, test):
+def voltage_models(train, test):
+    """A07 voltage-only comparisons shared by calendar and cycling tests."""
     if any(r['cell'] == test['cell'] for r in train):
         raise ValueError('serial leakage')
     pairs = defaultdict(list)
@@ -69,8 +70,14 @@ def estimate(train, test):
         raise ValueError('no voltage variation')
     slope = ((a-a.mean()) @ (b-b.mean())) / ((a-a.mean()) @ (a-a.mean()))
     return dict(lookup=float(np.interp(v, x, y)), linear=float(b.mean()+slope*(v-a.mean())),
-                assignment=mean(float(r['arrival_Wh']) for r in train if r['suffix']==test['suffix']),
                 median=median(map(float,b)), clipped=v<x[0] or v>x[-1])
+
+
+def estimate(train, test):
+    v = voltage_models(train, test)
+    return dict(lookup=v['lookup'], linear=v['linear'],
+                assignment=mean(float(r['arrival_Wh']) for r in train if r['suffix']==test['suffix']),
+                median=v['median'], clipped=v['clipped'])
 
 
 def predict(data, final):

@@ -14,3 +14,7 @@ Before fetching the remaining visits, fix these checks.
 The [visit-nine sensitivity](results/sequence_ninth.csv) ran from the verified first and ninth visits. Filtering one unusual training temperature changed lookup error from 0.05987 to 0.05932 Wh. Signed test voltage offsets of −5 and +5 mV gave 0.05919 and 0.06664 Wh with the original calibration. The first visit of each test cell remains excluded from its own fit.
 
 The published manifest lists 164 text files across visits 2–8. The source server timed out on retrieval. The [analysis code](scripts/sequence.py) is ready for those files. Its repeated-visit calculations have only been exercised on synthetic histories. No estimates for visits 2–8 have been reported. Resume with the [reproduction commands](REPRODUCE.md) and compare against all criteria above.
+
+## Completed comparison · 27 December 2026
+
+All 164 records were subsequently retrieved and passed extraction. Six overestimates above 0.25 Wh failed the maximum-error test. This supersedes the earlier access limitation. [Results and limits](../../manuscripts/energy-transfer/) · [Reproduce](REPRODUCE.md#transfer-and-follow-up)

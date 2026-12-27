@@ -4,7 +4,11 @@
 
 ## Energy available after storage
 
-[Calendar manuscript, A05–A06](../../manuscripts/calendar-checks/) · [Rested voltage test, A07](VOLTAGE.md) · [Further testing, A08](SEQUENCE_PLAN.md)
+[Which cells disappear from a rested-voltage test?](../../manuscripts/energy-transfer/) · [525-export verification](REPRODUCE.md#transfer-and-follow-up)
+
+Six large overestimates in 164 calendar checks came from two cells with incomplete follow-up. In two separate samples of cycling measurements the previous prediction error helped on average but did not protect against individual overestimates. The second sample used the same archive and many of the same cells. Retain complete measurements and investigate discontinuities before interpreting unusually low readings.
+
+[Calendar manuscript, A05–A06](../../manuscripts/calendar-checks/) · [Rested voltage test, A07](VOLTAGE.md) · [Intervening visits, A08](SEQUENCE_PLAN.md)
 
 In 35 cells, comparing energy before recharging gave a different answer depending on whether two brief rests were included. Record that energy separately from capacity after recharging. In 22 cells a rested voltage lookup reduced mean error relative to the assigned charge level, but a later measurement exceeded the overestimate limit. Retain full checks.
 

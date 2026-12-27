@@ -1,6 +1,6 @@
 # Reproduce a research milestone
 
-For the full offline check, use Python 3.11+ with NumPy and SciPy plus Node.js 20 or later. From the repository root run `python3 tools/verify.py --all`. This includes the default Python checks, 25 JavaScript analyses and the independent linear programs.
+For the full offline check, use Python 3.11+ with NumPy and SciPy plus Node.js 20 or later. From the repository root run `python3 tools/verify.py --all`. This includes the default Python checks, 26 JavaScript analyses, independent linear programs, spectral comparisons and powder percentile checks.
 
 For just the original Python checks, install NumPy as described in the charging guide and run `python tools/verify.py`. This runs project tests, checks the claim register and relative Markdown file paths and regenerates the archive, calendar and voltage figures. It does not validate external URLs, patent status, source licenses, scientific novelty or the raw experiments.
 

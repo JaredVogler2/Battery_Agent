@@ -19,3 +19,7 @@ Compare on identical rows against A09 lookup and carrying forward the preceding 
 ## Source and boundaries
 
 [Bahrke et al. data](https://doi.org/10.14459/2026mp1840745) · [Methods paper](https://doi.org/10.1039/D6EB00020G) · [A02 sampling](REPRODUCE.md). Storage and cycling are different histories in the same study. Channel, rest, temperature and charge direction can differ. This comparison can assess transfer within one cell model. Instrument calibration, causal mechanisms and operational safety require other evidence.
+
+## Completed comparison · 27 December 2026
+
+All 132 cycling exports were retrieved. Both A09 and A10 failed the individual overestimate criterion. [Results and limits](../../manuscripts/energy-transfer/) · [Reproduce](REPRODUCE.md#transfer-and-follow-up)

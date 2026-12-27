@@ -8,16 +8,19 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 
 | Track | Best next step | Why |
 |---|---|---|
-| C28–C31 · Particle populations | [Test size-dependent current sharing](../manuscripts/particle-populations/) and nonlinear kinetics | Equal volume and area still allow a reversal between absolute and relative peak rankings |
+| C35 · Powder characterization | [Verify weighting and the size histogram](../manuscripts/particle-quantiles/) | A median diameter alone can understate even the lowest compatible peak |
+| C32–C34 · Interface kinetics | [Measure finite-current response](../manuscripts/nonlinear-interface/) | Equal slopes at zero current permit incompatible peak bounds in two idealized models |
+| C28–C31 · Particle populations | [Test size-dependent current sharing](../manuscripts/particle-populations/) with measured parameters | Equal volume and area still allow a reversal between absolute and relative peak rankings |
 | C25–C27 · Finite particles | [Check a higher-order solver](../manuscripts/sphere-limits/) and test particle distributions | At a sharp diffusion limit the energy cost grows logarithmically and discretization can change feasibility |
 | S07 · Storage measurements | [Verify error allowances](../projects/stationary/MEASUREMENT.md) and include uncertain historical values | Under exact historical data the worst remaining uncertainty after a 6–7 h observation occurs near 3.28 h |
 | C23–C24 · Resistance and diffusion | [Measure resistance against delivered charge](../manuscripts/resistance-bound/) with temperature controls | A loss bound survives limited resistance variation while rank depends on the direction of change |
 | S05–S06 · Auxiliary energy | [Compare matched six-hour output at 10 °C](../projects/stationary/AUXILIARY.md) and meter standby demand | The same measurements allow either model to use less input |
 | M01–M02 · Sodium compensation | [Verify mass and absolute charge](../projects/materials/) | Missing denominators prevent a finished-cell comparison |
 | A05–A06 · Storage history | Record energy before conditioning and randomize equipment assignment | The [calendar draft](../manuscripts/calendar-checks/) shows how two short rests reversed the comparison |
-| A11 · Previous prediction error | [Repeat the comparison](../projects/ageing/HISTORY.md) across different histories | One cell drives the advantage over carrying forward the previous energy |
-| A09–A10 · Cycling transfer | [Verify and score the opening discharge](../projects/ageing/CYCLING_ENERGY_PLAN.md) after raw-data access returns | A02 used a different discharge on 33 cycling serials |
-| A07–A08 · Usable energy | Test the frozen voltage lookup at intervening visits and independently | [Ninth-visit predictions](../projects/ageing/VOLTAGE.md) passed average error criteria but were usually optimistic |
+| A14–A15 · Missing data and counters | [Document withdrawals and tester states](../manuscripts/energy-transfer/) | Two cells lost follow-up. An unrelated cycling record showed a counter reversal |
+| A11–A13 · Previous prediction error | [Repeat on independent lots](../manuscripts/energy-transfer/) | Prior error correction helped on average but failed both cycling screens |
+| A09–A10 · Cycling transfer | [Check ageing and rest duration](../manuscripts/energy-transfer/) | Neither voltage alone nor scaling by prior reference met the maximum overestimate requirement |
+| A07–A08 · Usable energy | Keep all earlier measurements in [follow-up comparisons](../manuscripts/energy-transfer/) | The 22 ninth-visit cells omitted every earlier overestimate above 0.25 Wh |
 | A01–A04 · Validation methods | Test weak-cell errors on independent lots and verify lifetime time axes | A reproducible overlap finding now has a [working paper](../manuscripts/archive-audit/) and a benchmark index |
 | S01–S04 · Storage and temperature | Repeat reference tests after common-temperature recovery on randomized channels | Distinguishes persistent change from reversible differences and instrument effects |
 | C20–C22 · Nonlinear response | [Test a fixed map on new trajectories](../manuscripts/voltage-response/) | A separate function per rest fits the data but does not establish prediction or mechanism |

@@ -11,3 +11,7 @@ Use the same first calendar calibration and last completion cutoff, choosing the
 3. For sensitivity to voltage resolution, count pairs that could switch group if either reading were independently uncertain by up to 5 mV. Report the smaller group restricted to observed changes ≤40 mV. This changes selection only, keeping predictions fixed. Avoid confidence claims from dependent visits.
 
 Use [Bahrke et al.](https://doi.org/10.14459/2026mp1840745) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Keep full measurements. Any positive finding needs independent cells and a different study.
+
+## Completed comparison · 27 December 2026
+
+All 183 new records were retrieved. The correction missed by 0.25742 Wh on one of 111 smaller changes, while previous energy alone met the subset criteria. The full-pair correction failed again. [Results and limits](../../manuscripts/energy-transfer/) · [Reproduce](REPRODUCE.md#transfer-and-follow-up)

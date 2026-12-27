@@ -1,0 +1,13 @@
+study,scenario,model,versus,records,cells,cells_better,cells_tied,reduction_pct,min_loo_gain_Wh,coverage,accuracy,improvement,reserve,passes
+A09,all,lookup,linear,104,32,28,0,47.148153723,0.112408981,True,False,True,False,False
+A09,all,lookup,median,104,32,32,0,85.297751816,0.777351322,True,False,True,False,False
+A10,all,scaled,lookup,84,32,21,0,31.091103572,0.033437178,True,True,True,False,False
+A10,all,scaled,previous,84,32,10,0,59.021474827,0.063849859,True,True,True,False,False
+A12,all,corrected,lookup,84,32,27,0,57.738028869,0.07471926,True,True,True,False,False
+A12,all,corrected,previous,84,32,9,6,74.867784312,0.106020954,True,True,True,False,False
+A09,filtered,lookup,linear,104,32,28,0,48.173670369,0.11476214,True,False,True,False,False
+A09,filtered,lookup,median,104,32,32,0,85.571870893,0.78173939,True,False,True,False,False
+A10,filtered,scaled,lookup,84,32,21,0,30.200583293,0.031285731,True,True,True,False,False
+A10,filtered,scaled,previous,84,32,9,0,59.252780474,0.064429331,True,True,True,False,False
+A12,filtered,corrected,lookup,84,32,27,0,57.536449332,0.072847674,True,True,True,False,False
+A12,filtered,corrected,previous,84,32,10,6,75.210801142,0.106880287,True,True,True,False,False

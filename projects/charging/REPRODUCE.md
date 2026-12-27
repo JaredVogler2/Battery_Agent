@@ -258,3 +258,16 @@ Add `--search` to either command to repeat the numerical nomination of candidate
 - [Static evidence](results/response_evidence.json) uses C14's decay and contrast format. Each group gives a lower-bound contrast a and upper-bound latent terms that can come from different searches. The [summary](results/response_summary.csv) gives outward bracket endpoints, tolerance uv in microvolts and a scale factor for the latent values. For ratio one we use existing C14 curves. The [example knots](results/response_knots.csv) show centered voltage in mV, latent value after scaling and slope from the previous observation. These are rounded displays. Verify using the evidence and the original measurements.
 - [Lag evidence](results/lag_evidence.json) contains zero-based contrast pools. In numerical probes q and alpha use thousandths of retention and mV/°C respectively, and r is 10,000 times a trial ratio. For decreasing contrasts, index is zero-based and selects the first of two adjacent samples. The [interval proof](results/lag_partitions.csv) uses first and second to index the pool for each ID. A second value of −1 means a single inequality excludes the interval. [Summary](results/lag_summary.csv) lists the partition counts for both coefficient signs combined.
 - [Joint bounds](results/lag_joint.csv) use either the static upper example or [one filtered example](results/lag_example.csv) in ordinary units. The [figure](results/response.svg) uses the static and joint summaries. Blank fields in the static summary identify linear cases.
+
+## Nonlinear interfaces and powder percentiles
+
+Run from the repository root with Node.js 20+, Python 3.11+, NumPy and SciPy.
+
+~~~sh
+node projects/charging/scripts/nonlinear.cjs
+OPENBLAS_NUM_THREADS=1 python3 projects/charging/scripts/check_nonlinear.py
+python3 projects/charging/scripts/quantiles.py
+python3 projects/charging/tests/test_quantiles.py
+~~~
+
+The first three commands verify the tables by default and accept `--write` for regeneration. The [C32–C34 model](../../manuscripts/nonlinear-interface/) includes the C31 comparison, refinement and a second numerical method. The [C35 paper](../../manuscripts/particle-quantiles/) includes source attribution, the optional XML check and how to interpret each interval. The last two commands require only the standard library.

@@ -6,6 +6,10 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [Which cells disappear from a voltage test?](manuscripts/energy-transfer/) follows 525 archived check-ups. Two incomplete histories account for all six large overestimates after calendar storage.
+- [When a linear interface fails](manuscripts/nonlinear-interface/) shows how two charging models with the same slope near zero current can give incompatible limits on particle concentration.
+- [Measuring NMC powder](manuscripts/particle-quantiles/) shows which additional particle-size percentile most narrows uncertainty under a volume-weighted model.
+
 - [When a percentage reduction misleads](manuscripts/particle-populations/) shows why two particle sizes or a different diffusivity history can give a bigger percentage improvement while leaving a higher concentration peak.
 - [Finite particles and the cost of approaching a concentration limit](manuscripts/sphere-limits/) shows when peak reduction becomes impossible and how rapidly the energy cost grows near the limit.
 - [One more storage measurement](projects/stationary/MEASUREMENT.md) identifies where an extra observation can cut worst-case energy uncertainty by about 30%.
@@ -50,10 +54,10 @@ The studies use mathematical models and published measurements. We have not buil
 
 - 2026-12-27 · [Partial discharge follow-up](projects/ageing/POLARIZATION.md) — Using the first minute of voltage change missed the improvement target on 34 calendar-aged cells. Both voltage models underestimated all 48 chamber references.
 - 2026-12-27 · [Calendar storage analysis](manuscripts/calendar-checks/) — Across 35 sodium-ion cells the apparent retention gap narrowed from 1.21 to 0.38 percentage points when limited to comparable equipment histories. Two unusually brief rests reversed the comparison of energy available before recharge.
-- 2026-12-27 · [Rested voltage](projects/ageing/VOLTAGE.md) — On 22 ninth visits, a simple lookup averaged 0.060 Wh error versus 0.141 Wh using assigned charge. It overestimated 17 cells and breached the 0.25 Wh limit at a later visit. A temperature sensitivity check left the average nearly unchanged. [Intervening visits](projects/ageing/SEQUENCE_PLAN.md) remain to be checked.
+- 2026-12-27 · [Rested voltage](projects/ageing/VOLTAGE.md) — On 22 ninth visits, a simple lookup averaged 0.060 Wh error versus 0.141 Wh using assigned charge. It overestimated 17 cells and breached the 0.25 Wh limit at a later visit. A temperature sensitivity check left the average nearly unchanged. The [intervening visits](manuscripts/energy-transfer/) later revealed six large overestimates.
 
 - 2026-12-27 · [Voltage uncertainty](projects/ageing/VOLTAGE_LIMITS.md) — Two cells only 1.79 mV apart differed by 0.322 Wh before recharge. At a hypothetical ±1 mV reading tolerance, any fixed voltage-only curve faces at least 0.161 Wh worst-case error on the pooled later checks.
-- 2026-12-27 · [Cell history](projects/ageing/HISTORY.md) — Using the last prediction error reduced mean error to 0.026 Wh versus 0.044 Wh for repeating the previous energy on 22 cells. The advantage disappeared without cell 009. [Transfer to cycling](projects/ageing/CYCLING_ENERGY_PLAN.md) awaits raw-data access.
+- 2026-12-27 · [Cell history](projects/ageing/HISTORY.md) — Using the last prediction error reduced mean error to 0.026 Wh versus 0.044 Wh for repeating the previous energy on 22 cells. The advantage disappeared without cell 009. The [cycling follow-up](manuscripts/energy-transfer/) found lower average error and occasional large misses.
 - 2026-12-27 · [Charging tradeoff](manuscripts/charge-transport/) — At fixed time and charge, a 10% reduction in modeled peak surface concentration rise requires at least 2.14% more resistive loss under ideal diffusion and fixed resistance. Of 224 schedules, 33 reached that target in the model. [The peak failed to predict life reliably](projects/charging/TRANSPORT.md). No new cell was tested.
 - 2026-12-27 · [Voltage relaxation](projects/charging/RELAXATION.md) — A diffusion fit underestimated the one-hour voltage on all 69 eligible rests. The voltage changes on two channels agreed within 0.353 mV across 34 matched conditions. Fixed pulse order makes the effect of current hard to separate from test history.
 - 2026-12-27 · [Pulse series audit](manuscripts/pulse-accounting/) — In 105 of 108 slower-pulse rests, net input was about one charge step above the original label. Matching by net input reduced mean one-hour voltage disagreement from 26.16 to 0.93 mV across 78 comparisons. The upper group lacked a fast reference and reached 4.196 V during a pulse. Do not use these records as charging instructions.
@@ -71,12 +75,16 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-27 · [Storage measurement design](projects/stationary/MEASUREMENT.md) — One common observation per cell in the 6–7 h range cuts worst-case uncertainty by about 30% in the 10 °C comparison under the stated shape and error assumptions. The remaining maximum is near 3.28 h.
 - 2026-12-27 · [Particle populations and diffusivity](manuscripts/particle-populations/) — At equal area and volume a two-size example raised the absolute peak floor by 2.16% while increasing the apparent improvement from 6.2% to 13.3%. A linear interface model gives a stronger lower bound and a discrete optimization check.
 - 2026-12-27 · [Native verification](tools/README.md) — Added a single offline command for Python, Node.js and SciPy checks. Fixed Python discovery in projects containing only JavaScript.
+- 2026-12-27 · [Incomplete histories](manuscripts/energy-transfer/) — Among 164 intervening calendar checks, all six overestimates above 0.25 Wh occurred on two cells missing at visit nine. Comparing the same five visits, restricting scoring to cells with later records cut average absolute error from 0.055 to 0.039 Wh.
+- 2026-12-27 · [Cycling transfer and repeat](manuscripts/energy-transfer/#4-a13--does-a-small-voltage-change-identify-reliable-estimates) — Correcting the previous error reduced average error to 0.061 Wh on 84 pairs and 0.043 Wh on 137 different pairs. Both tests failed the overestimate limit. An excluded discharge had an 8.33 mAh counter reversal.
+- 2026-12-27 · [Nonlinear interfaces](manuscripts/nonlinear-interface/) — At equal zero-current slope, one ideal linear model requires a normalized peak above 2.865 while a nonlinear model permits constant current below 2.640. Two solvers agreed on eight violations of the linear bound in 54 examples.
+- 2026-12-27 · [Powder percentiles](manuscripts/particle-quantiles/) — At a 1 µm diffusion length, three size percentiles allowed a 57–59% spread in the theoretical peak floor under volume weighting. The source gives seven laboratory readings on one powder and leaves the weighting unspecified.
 
 ## Research decisions
 
 | Question | Current decision | Evidence still needed |
 |---|---|---|
-| Can we estimate available energy after storage? | [Compare history and voltage](projects/ageing/HISTORY.md) and keep full tests | Reserve errors across lots, loads, rest times and independent instruments |
+| Can we estimate available energy after storage? | [Check incomplete histories](manuscripts/energy-transfer/) and keep full tests | Reserve errors across lots, loads, rest times and independent instruments |
 | Can charge timing help at fixed speed? | [Check charge balance and current history](manuscripts/pulse-accounting/) before comparing rates | Multi-lot life, temperature and measured energy |
 | Can testing end earlier? | Keep full tests and [validate nonlinear responses independently](manuscripts/voltage-response/) | Instrument repeatability, false rejects and test cost |
 | Can a different chemistry deliver more useful energy per dollar? | [Test sodium-ion lifetime and variable loads](projects/stationary/) | Calendar aging, standby losses, yield and installed cost |

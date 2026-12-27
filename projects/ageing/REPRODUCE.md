@@ -84,7 +84,7 @@ The [calendar downloader](scripts/calendar_files.py) uses the TUM manifest pinne
 - [A05](CALENDAR_PLAN.md) at ca701b1. [Script](scripts/calendar_pairs.py) · [Paired mAh and retention](results/calendar_pairs.csv) · [Channel and target audit](results/calendar_metadata.csv) · [Missing files](results/calendar_exclusions.csv) · [Contrasts](results/calendar_contrasts.csv) · [Sensitivity](results/calendar_summary.csv). The suffix is nominal charge percent. Start and end are visit start timestamps. Primary means use one row per serial from 00_Init_CUs. Four alternate exports in 00_neu have the same start dates and reference measurements. Two of those exports (008, 052) end prematurely later in the test. Cell 080 occurs only in the alternate folder. Cells 078 and 084 have intermediate records through check six. None of the three has a final record.
 - [A06](ARRIVAL_PLAN.md) at 607257e. [Script](scripts/arrival.py) · [Cell results](results/arrival_cells.csv) · [Step checks](results/arrival_checks.csv) · [Group means](results/arrival_groups.csv) · [Contrasts](results/arrival_contrasts.csv) · [Sensitivity](results/arrival_summary.csv). Positive values mean energy delivered. The near-zero comparisons use absolute arrival Wh divided by the final reference Wh. The four-hour sensitivity accepts pauses within one second of four hours. See the [methods and figure](../../manuscripts/calendar-checks/) for both calendar comparisons.
 - [A07](VOLTAGE_PLAN.md) at e2eba0a. Use [other cells' first visits](results/voltage_inputs.csv) for the calibration. [Voltage comparison](VOLTAGE.md) · [Counter check](scripts/countercheck.py). The independent check differences cumulative Ah and Wh across step boundaries and recomputes the interpolation without NumPy. The check uses the same original records.
-- [A08](SEQUENCE_PLAN.md) at d068821. The [ninth-visit sensitivity](results/sequence_ninth.csv) runs offline. For the pending intervening visits, fetch the additional text files with `python projects/ageing/scripts/calendar_files.py /tmp/a04 --sequence`, then run `python projects/ageing/scripts/sequence.py /tmp/a04`. Preserve the original results. Review every exclusion, visit order and test channel before reporting any new result.
+- [A08](SEQUENCE_PLAN.md) at d068821. The [ninth-visit sensitivity](results/sequence_ninth.csv) runs offline. For the intervening visits, fetch the additional text files with `python projects/ageing/scripts/calendar_files.py /tmp/a04 --sequence`, then run `python projects/ageing/scripts/sequence.py /tmp/a04`. Preserve the original results. Review every exclusion, visit order and test channel before reporting any new result.
 
 ## Calibration and history checks
 
@@ -102,3 +102,36 @@ The default command recomputes the five CSVs and the SVG in memory and compares 
 - [Summary](results/history_summary.csv) uses one row per model and scoring subset. Models lookup, carry, personal and population are voltage alone, previous energy, own residual and other-cell residual, respectively. Counts compare the personal method against each alternative using 1e−10 Wh tie tolerance. Prefix omit removes a condition or serial only from scoring. [Full-set decision](results/history_gate.csv)
 - [Calibration deletions](results/voltage_deletions.csv) remove one additional training serial while keeping the same 22 ninth visits. [Voltage bounds](results/voltage_bounds.csv) identify the pair attaining each maximum gap. The suffix on each ID denotes the visit folder. Energies are fixed while voltage tolerance changes. Calculations use integer nanovolts for interval endpoints.
 - Consistency tests check chronology, serials, earlier predictions, final-label isolation, tied knots, endpoint clamping and interval feasibility. The A11 calculations and the A07 sensitivity analysis reuse already inspected outcomes. Neither is independent physical replication.
+
+## Transfer and follow-up
+
+[A08–A10 and A12–A15 paper](../../manuscripts/energy-transfer/) · [Transfer plan](CYCLING_ENERGY_PLAN.md) · [History plan](TRANSFER_HISTORY_PLAN.md) · [Repeat plan](REPEAT_PLAN.md)
+
+Use Python 3.12 with NumPy from the repository root. The commands below after the first block use the released A05–A07 measurements, including the earlier visit-ten comparison. Regenerating those earlier inputs from raw data is a separate step above. Run `python3 -m unittest discover -s projects/ageing/scripts` offline for the predictions, decisions and sensitivity checks. These tests cannot verify raw file contents.
+
+The raw comparison needs about 4.2 GiB outside Git. Use one folder for both cycling samples and the intermediate calendar subfolders. The existing calendar downloader also fetches the 35 final files, which these scripts do not use directly.
+
+~~~sh
+python3 projects/ageing/scripts/checkups.py /tmp/energy-transfer
+python3 projects/ageing/scripts/checkups.py /tmp/energy-transfer --repeat
+python3 projects/ageing/scripts/calendar_files.py /tmp/energy-transfer --intermediate --sequence
+~~~
+
+~~~sh
+python3 projects/ageing/scripts/sequence.py /tmp/energy-transfer
+python3 projects/ageing/scripts/cycling_energy.py --raw /tmp/energy-transfer
+python3 projects/ageing/scripts/repeat_energy.py --raw /tmp/energy-transfer
+python3 projects/ageing/scripts/check_transfer.py /tmp/energy-transfer
+python3 projects/ageing/scripts/follow_up.py
+python3 projects/ageing/scripts/rollback.py --raw /tmp/energy-transfer
+python3 manuscripts/energy-transfer/figure.py
+python3 tools/verify.py
+git diff -- projects/ageing/results manuscripts/energy-transfer
+~~~
+
+[Sequence](scripts/sequence.py) and the figure write their outputs. To rebuild instead of comparing the other five scripts' CSVs, add `--write` to their commands in this order. With no raw folder, [cycling](scripts/cycling_energy.py), [repeat](scripts/repeat_energy.py), [follow-up](scripts/follow_up.py) and [counter audit](scripts/rollback.py) use the released extracts. [The separate counter and chronology check](scripts/check_transfer.py) requires raw exports.
+
+- The [first sample](results/cycling_inputs.csv) combines 132 cycling and 46 calendar checks. The [second sample](results/repeat_inputs.csv) has 183 other cycling checks. The [other calendar visits](results/sequence_inputs.csv) contribute 164. The [calendar references](results/follow_up_references.csv) are an independent calculation on the same 210 calendar exports. All dates are local strings from the archive, with no time-zone conversion.
+- The summary tables give equal weight to each serial present in a subset. Subset means may not combine to the overall mean. In the [first decisions](results/cycling_gates.csv) and [repeat decisions](results/repeat_full_gates.csv), every comparator must pass for the screen to pass. Leave-one-out gain is the smallest comparator minus candidate MAE when individually omitting scoring serials. Calibration remains fixed.
+- In the [repeat coverage table](results/repeat_coverage.csv), tests and pairs are sample-wide denominators. Records, cells, median days, possible group changes under ±5 mV and zero corrections refer to the specific row. The [repeat plan](REPEAT_PLAN.md) tests two criteria separately. A successful small-change subset cannot override a failed overall screen.
+- [Counter maxima](results/rollback_steps.csv) retain the adjacent pair with largest signed Ah-Step increase per discharge step. The scope is steps 11, 12 and the second 17 and 18. A negative maximum means all changes were negative. The 1 mAh threshold and follow-up comparisons are descriptive, chosen after inspecting the original outcomes.

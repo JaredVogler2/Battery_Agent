@@ -9,7 +9,7 @@ import time
 from audit import download, ROOT, PIN
 
 
-def sample():
+def sample(start=0, stop=4):
     with (ROOT/'folds.csv').open() as f:
         rows = list(csv.DictReader(f))
     cells = defaultdict(list)
@@ -17,7 +17,7 @@ def sample():
         cells[r['cell']].append(r)
     assert len(cells)==33 and min(map(len,cells.values()))>=4
     return [r for cell in sorted(cells)
-            for r in sorted(cells[cell], key=lambda x:x['sha3_512'])[:4]]
+            for r in sorted(cells[cell], key=lambda x:x['sha3_512'])[start:stop]]
 
 
 def manifest(folder):
@@ -34,7 +34,7 @@ def file_for(r,folder):
     return folder/(Path(r['path']).stem+'.txt')
 
 
-def main(folder):
+def main(folder, repeat=False):
     folder.mkdir(parents=True,exist_ok=True)
     lookup=manifest(folder)
     def fetch(r):
@@ -52,7 +52,7 @@ def main(folder):
                 if attempt==3:
                     raise
                 time.sleep(2**attempt)
-    rows=sample()
+    rows=sample(4,10) if repeat else sample()
     if len(set(file_for(r,folder) for r in rows))!=len(rows):
         raise ValueError('filename collision')
     with ThreadPoolExecutor(max_workers=5) as pool:
@@ -60,4 +60,4 @@ def main(folder):
 
 
 if __name__=='__main__':
-    main(Path(sys.argv[1]))
+    main(Path(sys.argv[1]), '--repeat' in sys.argv[2:])

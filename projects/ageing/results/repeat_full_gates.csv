@@ -1,0 +1,5 @@
+study,scenario,model,versus,records,cells,cells_better,cells_tied,reduction_pct,min_loo_gain_Wh,coverage,accuracy,improvement,reserve,passes
+A13,all,corrected,lookup,137,30,30,0,68.624333777,0.0856254,True,True,True,False,False
+A13,all,corrected,previous,137,30,12,6,75.728528799,0.098398554,True,True,True,False,False
+A13,filtered,corrected,lookup,137,30,29,0,68.487918313,0.084029989,True,True,True,False,False
+A13,filtered,corrected,previous,137,30,12,6,75.971964109,0.098848088,True,True,True,False,False

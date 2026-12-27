@@ -1,0 +1,9 @@
+sample,scenario,model,coverage,accuracy,absolute_limit,larger_errors,small_pass,separated
+A12,all,corrected,True,True,True,True,True,True
+A12,all,previous,True,True,True,True,True,True
+A13,all,corrected,True,True,False,True,False,False
+A13,all,previous,True,True,True,True,True,True
+A12,filtered,corrected,True,True,True,True,True,True
+A12,filtered,previous,True,True,True,True,True,True
+A13,filtered,corrected,True,True,False,True,False,False
+A13,filtered,previous,True,True,True,True,True,True
