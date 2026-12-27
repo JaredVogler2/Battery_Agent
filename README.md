@@ -6,6 +6,9 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [Resistance during fast charging](manuscripts/resistance-bound/) proves a lower bound on Joule loss even when resistance varies with delivered charge.
+- [Standby demand and usable output](projects/stationary/AUXILIARY.md) shows why two curves through the same measured data can reverse a six-hour comparison.
+- [From sodium inventory to cell energy](projects/materials/) separates the charge supplied by added sodium from gains due to a change in counted mass.
 - [How nonlinear must the voltage response be?](manuscripts/voltage-response/) gives bounds on the slope variation needed to explain four archived battery rests.
 - [Temperature and current history](manuscripts/voltage-mechanisms/) checks two explanations for four unusual voltage curves and shows how temperature uncertainty affects the results.
 - [Where a battery voltage model fails](manuscripts/voltage-compatibility/) explains why four historical rests defy a common relaxation assumption even with no amplitude limit.
@@ -58,6 +61,9 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-27 · [Model compatibility](manuscripts/voltage-compatibility/) — Four of 248 rests still conflict with the positive exponential model at ±0.1 mV after removing the amplitude cap. Tuning the cap and tolerance together cannot guarantee 1 mV on the tested schedules while covering the archive.
 - 2026-12-27 · [Thermal and electrical checks](manuscripts/voltage-mechanisms/) — A linear temperature correction leaves all four discrepancies at ±0.1 mV. In the fixed linear model the measured current history cannot generate a negative decay in those four rests. Two cases are sensitive to temperature uncertainty.
 - 2026-12-27 · [Voltage response and lag](manuscripts/voltage-response/) — Two January cases require more than 10% variation in model slope even with a freely scaled first-order temperature filter, assuming ±0.1 mV error.
+- 2026-12-27 · [Resistance and diffusion](manuscripts/resistance-bound/) — In the planar model with a shared resistance profile spanning at most a factor of 1.2, lowering the peak surface concentration rise by 10% or 20% requires at least 1.10% or 28.33% more Joule energy.
+- 2026-12-27 · [Storage auxiliaries](projects/stationary/AUXILIARY.md) — At 10 °C and six hours, curves through the same data give opposite energy rankings for CY and LFP under a hypothetical 1.71 mW per cell.
+- 2026-12-27 · [Sodium balance](projects/materials/) — The unknown mass basis changes how much extra charge needs explaining. A separate 112 to 130 Wh/kg result uses cell-core mass.
 
 ## Research decisions
 

@@ -1,5 +1,7 @@
 # Four-hour storage with sodium-ion or lithium iron phosphate
 
+**Auxiliary energy** · [How standby power affects the comparison](AUXILIARY.md) includes two six-hour counterexamples and a measurement priority.
+
 **Follow-up** · [Cold tests and cycle boundaries](COLD.md) show a substantial efficiency drop at higher power for one sodium model.
 
 **Thermal warning** · [The early warning failed its comparison and a longer cold test showed persistent charge imbalance.](WARNING.md)

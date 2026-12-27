@@ -41,3 +41,23 @@ The [model compatibility guide](../projects/charging/REPRODUCE.md#model-compatib
 The [temperature and current guide](../projects/charging/REPRODUCE.md#temperature-and-current-history) covers the C17–C19 current reconstructions, initial-state assumptions, thermal search and uncertainty checks.
 
 The [response and lag guide](../projects/charging/REPRODUCE.md#response-and-temperature-lag) covers the C20–C22 slope and temperature filter bounds.
+
+## Energy comparisons
+
+From the repository root, use Node.js 18 or later with its standard library. Run these separately from the Python checks.
+
+```sh
+node projects/charging/scripts/transport.cjs
+node projects/charging/scripts/resistance.cjs
+node projects/charging/scripts/certificate.cjs
+node projects/stationary/scripts/auxiliary.cjs
+node projects/materials/scripts/inventory.cjs
+```
+
+The commands compare generated results with committed files. The last four accept `--write` to regenerate their own outputs. Inspect `git diff` after writing. They share [CSV and artifact checks](evidence.cjs).
+
+- [C23 and C24](../manuscripts/resistance-bound/) use the [C05 grid](../projects/charging/REPRODUCE.md#transport-and-resistive-loss) and a standalone integer certificate. The latter needs no grid or optimizer to prove the four bounds.
+- [S05 and S06](../projects/stationary/AUXILIARY.md) use two committed 240-row extracts. [Rebuild the measurement tables](../projects/stationary/REPRODUCE.md) separately to audit the raw data.
+- [M01 and M02](../projects/materials/) use literature values transcribed from the linked abstracts. The script checks charge closure and sensitivity to alternative mass assumptions. It cannot verify unreported loadings or the full methods.
+
+On 27 December 2026 we evaluated the JavaScript in V8 against files read through GitHub, with an in-memory file interface. We checked the 224 policy rows against the pinned upstream table. Native Node.js execution, the Python suite and fresh raw trace extraction remain unverified for this milestone.

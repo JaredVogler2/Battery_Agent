@@ -2,6 +2,8 @@
 
 [Research log](../../README.md) · [Evidence](SOURCES.md) · [Reproduce](REPRODUCE.md)
 
+The [resistance study](../../manuscripts/resistance-bound/) tests when lowering the diffusion peak must cost Joule energy and when a shared resistance trend can reverse the ordering of two schedules.
+
 The [voltage response study](../../manuscripts/voltage-response/) measures how far an increasing voltage function must depart from a linear response in four archived rests. See the [retrospective plan](RESPONSE_PLAN.md).
 
 The [temperature and history paper](../../manuscripts/voltage-mechanisms/) checks all four exceptions against a constant temperature response and 248 current histories. It also quantifies sensitivity to unmeasured initial polarization. See the [retrospective plan](MECHANISMS_PLAN.md).

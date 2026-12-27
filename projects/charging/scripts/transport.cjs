@@ -514,4 +514,5 @@ function main(args) {
     console.log((write?'Wrote ':'Verified ')+files.size+' files. 95 profile groups, 224 policies, 7 lower bounds.');
     if(!args.length) console.log('Use --source to check the raw inputs, lifetime ranks and group 3 minus 2 contrast.');
 }
-main(process.argv.slice(2));
+module.exports = {grid};
+if (require.main === module) main(process.argv.slice(2));

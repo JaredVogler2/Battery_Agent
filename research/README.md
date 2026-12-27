@@ -8,6 +8,9 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 
 | Track | Best next step | Why |
 |---|---|---|
+| C23–C24 · Resistance and diffusion | [Measure resistance against delivered charge](../manuscripts/resistance-bound/) with temperature controls | A loss bound survives limited resistance variation while rank depends on the direction of change |
+| S05–S06 · Auxiliary energy | [Compare matched six-hour output at 10 °C](../projects/stationary/AUXILIARY.md) and meter standby demand | The same measurements allow either model to use less input |
+| M01–M02 · Sodium compensation | [Verify mass and absolute charge](../projects/materials/) | Missing denominators prevent a finished-cell comparison |
 | A05–A06 · Storage history | Record energy before conditioning and randomize equipment assignment | The [calendar draft](../manuscripts/calendar-checks/) shows how two short rests reversed the comparison |
 | A11 · Previous prediction error | [Repeat the comparison](../projects/ageing/HISTORY.md) across different histories | One cell drives the advantage over carrying forward the previous energy |
 | A09–A10 · Cycling transfer | [Verify and score the opening discharge](../projects/ageing/CYCLING_ENERGY_PLAN.md) after raw-data access returns | A02 used a different discharge on 33 cycling serials |
