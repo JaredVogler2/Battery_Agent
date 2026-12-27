@@ -2,6 +2,8 @@
 
 [Voltage timing](../../manuscripts/rest-information/) compares 1,355 readings at seven times during each original rest. On HAIDI the early estimate usually reproduced the pulse-position baseline. The [A123 follow-up](../../manuscripts/a123-ageing/) tested a different laboratory and three driving histories. Both timing comparisons failed the planned improvement criterion there. [A123 audit and license](A123_DATA.md) · [Reproduction](REPRODUCE.md#voltage-during-rest)
 
+The [paired A123 study](../../manuscripts/capacity-energy/) checks 241 capacity exports. First confirmed 80% energy and capacity crossings agreed. A shorter discharge can raise mean voltage even as voltage over equal delivered charge falls. [Source audit](A123_DATA.md#paired-1c-discharge-checks) · [Replay](REPRODUCE.md#paired-capacity-tests)
+
 ## Sodium-ion life benchmark
 
 **Decision on 2026-12-27** — Use the complete cycle-ageing collection and keep each serial in one fold. No cycle-life estimate has yet been made. [Methods note](../../manuscripts/archive-audit/README.md) · [Evidence register](../../research/claims.csv)

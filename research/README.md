@@ -8,6 +8,8 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 
 | Track | Best next step | Why |
 |---|---|---|
+| A34–A38 · Energy and capacity | [Replicate the two voltage comparisons](../manuscripts/capacity-energy/) | Losing the end of a discharge can reverse the apparent voltage trend |
+| C40–C42 · Powder and time distributions | [Measure step uptake](../manuscripts/path-spread/) with [verified size uncertainty](../manuscripts/size-moments/) | Unknown paths and channels can change fitted diffusivity and rankings |
 | A31–A32 · A123 histories | [Test changed schedules and partial records](../manuscripts/a123-ageing/) | Within-file separation improved but predictive gains failed in a different laboratory |
 | A28–A30 · Voltage during rest | [Vary load and timing independently](../manuscripts/rest-information/) | The early HAIDI forecast agreed with known pulse position 449 times in 456 |
 | C39 · Effective diffusivity | [Obtain independent kinetic bounds](../manuscripts/diffusivity-order/) | An intermediate reversal can escape both short- and long-time checks |

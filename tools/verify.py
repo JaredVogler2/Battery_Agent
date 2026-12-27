@@ -37,7 +37,9 @@ energy=root/'manuscripts/energy-transfer'
 pulse=root/'manuscripts/intermittent-energy'
 chemistry=root/'manuscripts/chemistry-transfer'
 rest=root/'manuscripts/rest-information'
-figures=[(rest/'figure.py',rest/'timing.svg'),
+capacity=root/'manuscripts/capacity-energy'
+figures=[(capacity/'figure.py',capacity/'windows.svg'),
+         (rest/'figure.py',rest/'timing.svg'),
          (chemistry/'figure.py',chemistry/'plateau.svg'),
          (pulse/'figure.py',pulse/'errors.svg'),
          (energy/'figure.py',energy/'visits.svg'),(paper/'figure.py',paper/'overlap.svg'),(paper/'errors.py',paper/'errors.svg'),
@@ -74,7 +76,9 @@ if args.all:
                  'scripts/quantiles.py','tests/test_quantiles.py',
                  'scripts/area_moment.py','tests/test_area_moment.py',
                  'scripts/powder_curve.py','tests/test_powder_curve.py',
-                 'tests/test_channel_order.py','tests/test_diffusivity_order.py'):
+                 'tests/test_channel_order.py','tests/test_diffusivity_order.py',
+                 'tests/test_diffusivity_bins.py','tests/test_path_spread.py',
+                 'tests/test_size_moments.py'):
         script = root / 'projects/charging' / name
         subprocess.run([sys.executable, str(script)], check=True, cwd=root,
                        env=dict(os.environ,OPENBLAS_NUM_THREADS='1'))

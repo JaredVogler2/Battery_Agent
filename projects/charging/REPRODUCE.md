@@ -302,3 +302,22 @@ python3 projects/charging/scripts/diffusivity_order.py --workbook /path/to/41467
 ~~~
 
 The [paper](../../manuscripts/diffusivity-order/) gives the source and hash, mathematical certificate and assumptions. The program verifies the threshold by rational bounds, checks the 1,981-point sweep against a direct series at the reported lengths, and compares the aggregate CSV. Use --write only to regenerate that table.
+
+### Diffusivity uncertainty and distributed paths
+
+Run the following offline Python checks on C40–C42. The step-response examples use only the standard library. See [within-channel uncertainty](../../manuscripts/diffusivity-bins/), [time distributions](../../manuscripts/path-spread/) and [size moments](../../manuscripts/size-moments/).
+
+~~~sh
+python3 projects/charging/tests/test_diffusivity_bins.py
+python3 projects/charging/tests/test_path_spread.py
+python3 projects/charging/tests/test_size_moments.py
+~~~
+
+Replay both workbook-based certificates with the original C38 file and openpyxl outside Git. The code checks SHA-256 before analysis.
+
+~~~sh
+python3 projects/charging/scripts/diffusivity_bins.py --workbook /path/to/41467_2025_65068_MOESM5_ESM.xlsx
+python3 projects/charging/scripts/size_moments.py --workbook /path/to/41467_2025_65068_MOESM5_ESM.xlsx
+~~~
+
+Use --write on either analysis to replace the aggregate CSV. The synthetic CSV is reproduced by `python3 projects/charging/scripts/path_spread.py`, with the same option to regenerate it.

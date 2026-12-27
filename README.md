@@ -6,6 +6,8 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [What a shorter discharge can hide](manuscripts/capacity-energy/) checks 115 paired LFP visits. In 117 of 220 later unflagged discharges the full mean voltage rose while the mean over equal delivered charge fell.
+- [Diffusion over different times](manuscripts/path-spread/) explains how a static mixture can give a declining fitted diffusivity. [Powder uncertainty](manuscripts/diffusivity-bins/) and [size moment bounds](manuscripts/size-moments/) test what the reported NMC811 histograms can establish.
 - [When to read LFP voltage](manuscripts/rest-information/) shows a large advantage at 10 seconds on one model. [Three other LFP histories](manuscripts/a123-ageing/) challenge the result with 106 later tests.
 - [Diffusivity and particle size](manuscripts/diffusivity-order/) shows how a 5% change in an assumed material property can reverse a powder ranking twice.
 - [When equal voltages hide different remaining energies](manuscripts/chemistry-transfer/) tests a second sodium-ion model and a lithium iron phosphate model. In 22 of 24 LFP files, identical voltage readings force an error above 0.25 Wh for any fixed voltage lookup.
@@ -95,11 +97,15 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-27 · [Voltage during rest](manuscripts/rest-information/) — On HAIDI, reading at 10 seconds reduced held-file error from 0.1220 to 0.0155 Wh. The result matched a known-position forecast 449 times out of 456. Every physical rest retained its original duration.
 - 2026-12-27 · [A123 ageing challenge](manuscripts/a123-ageing/) — The same timing comparison failed on three other LFP cells. Across 106 later visits, average error fell only 2.64%. The [format audit](projects/ageing/A123_DATA.md) found all-zero Wh arrays in three initial MATLAB exports.
 - 2026-12-27 · [NMC811 diffusivity](manuscripts/diffusivity-order/) — Under a spherical model using the reported size labels, a diffusivity ratio of about 0.95266 separates guaranteed ordering across all durations from a possible reversal. Actual diffusivities remain unknown.
+- 2026-12-27 · [Energy, capacity and voltage](manuscripts/capacity-energy/) — All three A123 cells crossed 80% energy and capacity at matching checks. Changing the averaging window reversed the apparent voltage trend on 117 discharges. All 114 matching pulse tests followed the capacity tests, ruling out the planned forecast direction.
+- 2026-12-27 · [NMC811 size uncertainty](manuscripts/diffusivity-bins/) — At equal diffusivity, the spherical uptake comparison survives a 14.8163% allowance for different distributions within each size channel. Near the threshold the physical effect can be negligible.
+- 2026-12-27 · [Distributed diffusion times](manuscripts/path-spread/) and [powder measurements](manuscripts/size-moments/) — A static mixture produces different fitted times at different durations. The two measured size histograms permit overlapping ranges for the predicted spread.
 
 ## Research decisions
 
 | Question | Current decision | Evidence still needed |
 |---|---|---|
+| Does rising mean voltage indicate improvement? | [Compare equal delivered charge](manuscripts/capacity-energy/) | Repeat at matched temperatures and controlled starting states |
 | Is an early voltage enough? | [Keep position and history controls](manuscripts/a123-ageing/) | Separate measurement time from physical rest duration on new lots |
 | Can powder size decide the ranking? | [Keep diffusivity uncertainty explicit](manuscripts/diffusivity-order/) | Independent effective path length and diffusivity measurements |
 | Can a slower test predict 1C energy? | Transfer [failed on two other models](manuscripts/chemistry-transfer/). Retain current history | Independent metering, schedules, initial states and temperature order |

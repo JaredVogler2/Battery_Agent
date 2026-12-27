@@ -4,6 +4,8 @@
 
 The [powder area study](../../manuscripts/area-moment/) derives sharp bounds for a measured surface-area moment. The [NCM85 test](../../manuscripts/powder-curve/) compares a reported median with a vector trace and ranks two ways to reduce uncertainty. [Two NMC811 powders](../../manuscripts/channel-order/) show how much variation can hide within a size channel. The [diffusivity comparison](../../manuscripts/diffusivity-order/) finds the critical ratio for the point-diameter model across all durations. A 5% assumed disadvantage can reverse the ordering twice.
 
+[Joint size and diffusivity uncertainty](../../manuscripts/diffusivity-bins/) changes the point-size conclusion. [Distributed diffusion times](../../manuscripts/path-spread/) can make a constant-material model appear to slow down at longer observation times. [Size moment bounds](../../manuscripts/size-moments/) quantify the uncertainty for a two-powder comparison.
+
 The [nonlinear interface paper](../../manuscripts/nonlinear-interface/) derives a peak bound that permits redistribution. A constant-current example rules out using a zero-current slope alone. The [NMC111 powder analysis](../../manuscripts/particle-quantiles/) shows how percentile weighting affects the lowest possible peak.
 
 The [particle populations paper](../../manuscripts/particle-populations/) tests how particle size, current partition and a changing diffusivity affect absolute and relative concentration peaks. See the [plan](MIXTURE_PLAN.md).

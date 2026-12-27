@@ -225,3 +225,23 @@ python3 projects/ageing/scripts/a123_formats.py --raw /tmp/borealis-mat --csv /t
 ~~~
 
 The downloader compares source identity with [a123.tsv](a123.tsv). Only use its --write option when intentionally replacing the pinned manifest after a source review. The MATLAB check uses [a123_formats.tsv](a123_formats.tsv). To rebuild derived CSVs use --write on a123_extract.py and then a123.py. The tests cover clock resets, offset geometry, excluded future energies, ties, interior extrema, chronological donors and the released tables.
+
+## Paired capacity tests
+
+[A34–A38 working paper](../../manuscripts/capacity-energy/) · [A34–A36 plan](CAPACITY_PLAN.md) · [Revised order](REVERSE_PLAN.md) · [Source terms and audit](A123_DATA.md#paired-1c-discharge-checks). Use Python 3.11+ from the repository root. The default analysis uses the capacity audit and prefix minima plus A31–A32 extracts.
+
+~~~sh
+python3 projects/ageing/scripts/capacity_pairs.py
+python3 projects/ageing/scripts/capacity_window.py
+python3 projects/ageing/scripts/test_capacity.py
+python3 manuscripts/capacity-energy/figure.py
+~~~
+
+Replay from 241 original files using a separate folder. Also replay the A123 HPPC checks above for the pulse inputs.
+
+~~~sh
+python3 projects/ageing/scripts/borealis_capacity.py /tmp/borealis-capacity
+python3 projects/ageing/scripts/capacity_extract.py --raw /tmp/borealis-capacity
+~~~
+
+The downloader compares ZIP directories and verifies each member against [a123_capacity.tsv](a123_capacity.tsv). Pass --offline to verify cached files without requests. Only use its --write option when deliberately replacing the source manifest after review. To regenerate the derived tables add --write to capacity_extract.py, capacity_pairs.py and capacity_window.py in order, then redraw the figure. The audit and alignment tables are recomputed on raw replay. The tests cover chronology, prevention of future-value leakage, crossing confirmation, prefix extrema at knots and sign changes.
