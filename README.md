@@ -5,3 +5,15 @@ A reproducible battery research program. Each project records the decision, evid
 ## Dated changelog
 
 - 2026-12-27 · Started with fast charging and service life using published cell measurements. No physical experiments performed here.
+- 2026-12-27 · [Fast charging and life](projects/charging/) — Two temporary capacity drops changed the ranking of the leading schedules. Confirming the drop on the following cycle reproduced all 45 published lifetimes.
+- 2026-12-27 · [Manufacturing screen](projects/charging/#early-screening) — A small early capacity increase flagged the shorter-lived cell in 86 of 120 matched comparisons in a separate 43-cell dataset. Measurement precision matters. Evaluate on trial lots before using for sorting.
+
+## Research decisions
+
+| Question | Current decision | Evidence still needed |
+|---|---|---|
+| Can charge timing help at fixed speed? | Replicate the two low-loss schedules with the same currents in different order | Multi-lot life, temperature and measured energy |
+| Can testing end earlier? | Evaluate a 20-cycle screen alongside full tests | Instrument repeatability, false rejects and test cost |
+| Can a different chemistry deliver more useful energy per dollar? | Compare LFP and sodium-ion for stationary storage under a common duty cycle | Matched usable Wh, calendar aging, standby losses, yield and installed cost |
+
+The first two questions share [scripts and results](projects/charging/REPRODUCE.md). The chemistry comparison remains an open project. Charging rates describe historical tests only. They are unsuitable as operating instructions for other cells.

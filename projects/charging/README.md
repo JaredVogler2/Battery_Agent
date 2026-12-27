@@ -1,0 +1,37 @@
+# Fast charging, usable life and early screening
+
+[Research log](../../README.md) · [Evidence](SOURCES.md) · [Reproduce](REPRODUCE.md)
+
+## What changes when the charging time stays fixed?
+
+Attia and colleagues tested nine schedules with five cells each. Each targets 0–80% charge in ten minutes. A C-rate expresses current relative to nominal capacity. We reconstructed the fourth rate from the time left after three equal 20 percentage point steps. The results below use the first of two successive discharges below 0.88 Ah as the end of life.
+
+| Group | Four rates in C | Mean cycles | Median | Minimum | Mean Ah delivered before cutoff | Modeled resistive loss above constant 4.8C |
+|---|---|---:|---:|---:|---:|---:|
+| 2 | 4.8 / 5.2 / 5.2 / 4.16 | 890 | 864 | 774 | 913 | 0.83% |
+| 3 | 5.2 / 5.2 / 4.8 / 4.16 | 912 | 888 | 775 | 936 | 0.83% |
+| 8 | 8 / 7 / 5.2 / 2.68 | 496 | 477 | 443 | 510 | 19.17% |
+
+[All groups and cutoffs](results/protocols.csv). Groups 2 and 3 isolate order while holding the set of currents fixed. Their 21.6-cycle difference is small relative to cell variation. Removing the longest-lived cell in each gives 842 vs 848 cycles. Group 8 differs in several ways, so its shorter life cannot be attributed to any one step.
+
+Each segment delivers equal charge, so at constant resistance the integral of current squared over time relative to constant current is the arithmetic mean rate divided by 4.8. This idealized comparison excludes the final 20%, temperature effects, changing resistance, auxiliaries and voltage losses. Ah measures charge. Neither column establishes energy efficiency. The constant reference is calculated only.
+
+## Defining useful life
+
+One low reading at cycles 872 and 1056 in two cells was followed by recovery above 0.88 Ah. Taking those readings literally gives 217 and 110 fewer cycles than reported, moving group 3 just below group 2 (889.6 vs 890). Requiring 2, 3 or 5 consecutive readings reproduced all 45 labels when dated to the start of the run. A live decision would have to wait for confirmation. This retrospective metric must never delay safety responses.
+
+At a stricter 0.99 Ah cutoff, group 3 still leads on mean life at 789 cycles, but group 4 has a higher observed minimum (694 vs 673). Five cells cannot establish a warranty floor.
+
+## Early screening
+
+Within each schedule, we compared mean discharge capacity over readings 16–20 against 6–10. A **larger increase** predicted **shorter life**. The discovery set scored 64.5/90 pairs with half credit for ties. We explored multiple windows on those cells. We then [fixed the test](transfer.md) before scoring a separate 43-cell file, using its column positions as supplied.
+
+The second set scored **86/120 (71.7%)** across eight identical-profile groups. Shuffling scores within each group 50,000 times gave one-sided p ≈ 0.00050 including the observed ordering. This preserves shared cells across comparisons. It assumes exchangeability within groups. Three groups supply 84 pairs. Even excluding the strongest 25/28 group leaves 61/92. This is a ranking result, with 34 incorrect comparisons and no calibrated prediction of cycles remaining. Batch, temperature and channel differences could explain part of the association.
+
+[Added noise calculation](results/noise.csv) shows how fragile the ranking could be. Independent Gaussian error of 0.1 mAh standard deviation per reading gives 70.8% expected accuracy, compared with 60.4% at 1 mAh. These are hypothetical errors on top of recorded values. Drift and correlated errors require separate testing.
+
+## Next experiment
+
+Use qualified facilities and manufacturer-approved limits. Randomize channels within at least three new lots and blind analysts to final outcomes. Compare groups 2 and 3 only where both are authorized. Record input and discharge Wh, peak temperature, test time, scrap and life. Halt on any safety limit. Retain both candidates unless an independent lot-level comparison supports a practically useful gain (proposed 5% in lifetime delivered Wh without worse temperature or efficiency).
+
+Run the screen in parallel with full cycling, with no production rejects. Measure channel repeatability and compare against initial capacity alone. Require at least 65% matched accuracy in each lot and a pooled lower confidence bound above chance using resampling of independent cells within lots. Stop development if the screen fails these gates or extra cycling and false rejects outweigh savings. These are proposed engineering targets. No factory savings have been measured.
