@@ -39,5 +39,8 @@ GitHub reported public visibility for JaredVogler2/Battery_Agent on the review d
 | C36–C37 | [Area bounds](../manuscripts/area-moment/) and [curve](../manuscripts/powder-curve/) | Conditional mathematical comparisons and a licensed figure extract |
 | C38 | [Size channel sensitivity](../manuscripts/channel-order/) | Mathematical sensitivity analysis and aggregate model results. Source workbook and figures excluded |
 | A24–A27 | [Plan](../projects/ageing/CHEMISTRY_TRANSFER_PLAN.md) and [transfer study](../manuscripts/chemistry-transfer/) | Negative transfer, instrument and interval uncertainty, mathematical comparison and ordinary energy accounting on public data |
+| A28–A30 | [Plan](../projects/ageing/MEMORY_PLAN.md) and [timing study](../manuscripts/rest-information/) | Public time-series extracts, mathematical uncertainty and standard lookup comparisons |
+| A31–A32 | [Plan](../projects/ageing/A123_PLAN.md), [audit](../projects/ageing/A123_DATA.md) and [other laboratory](../manuscripts/a123-ageing/) | Public archive adaptations under CC BY-SA 4.0 and negative timing comparisons |
+| C39 | [Diffusivity comparison](../manuscripts/diffusivity-order/) | Conditional mathematical bounds on aggregate uptake. No source workbook, design or charging schedule |
 
 Public disclosure can affect filing options, which vary by jurisdiction. See [EPO guidance on absolute novelty](https://www.epo.org/en/legal/guidelines-epc/2025/g_vi_1.html) and [USPTO guidance on exceptions](https://www.uspto.gov/web/offices/pac/mpep/s2153.html). Do not assume a grace period applies. A scientific result, an inventive contribution and a patent claim require separate assessments.

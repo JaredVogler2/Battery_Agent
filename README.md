@@ -6,6 +6,8 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [When to read LFP voltage](manuscripts/rest-information/) shows a large advantage at 10 seconds on one model. [Three other LFP histories](manuscripts/a123-ageing/) challenge the result with 106 later tests.
+- [Diffusivity and particle size](manuscripts/diffusivity-order/) shows how a 5% change in an assumed material property can reverse a powder ranking twice.
 - [When equal voltages hide different remaining energies](manuscripts/chemistry-transfer/) tests a second sodium-ion model and a lithium iron phosphate model. In 22 of 24 LFP files, identical voltage readings force an error above 0.25 Wh for any fixed voltage lookup.
 - [Predicting energy at higher current](manuscripts/rate-change/) tests earlier discharge measurements at three additional temperatures. Four sodium-ion cells support a replication study.
 - [Errors from slow discharge curves](manuscripts/intermittent-energy/) separates the voltage and charge contributions and tests how input errors change the result.
@@ -90,11 +92,16 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-27 · [Powder surface area](manuscripts/area-moment/) and [curve reconstruction](manuscripts/powder-curve/) — The preferred measurement changed with diffusion length. The plotted median and text disagree under the primary interpretation.
 - 2026-12-27 · [NMC811 size channels](manuscripts/channel-order/) — Two numerical volume histograms imply a consistent ranking under common size assignments. At a 1 µm diffusion length a 17.86% allowance for different distributions within each channel permits a tie.
 - 2026-12-27 · [Transfer across cell models](manuscripts/chemistry-transfer/) — The earlier two-rate estimate failed on both new models. In one LFP test two identical voltage readings had 1.49 Wh different remaining energy. Metering prior pulses helped when the starting state was known, with poor cold performance for the two-rate total.
+- 2026-12-27 · [Voltage during rest](manuscripts/rest-information/) — On HAIDI, reading at 10 seconds reduced held-file error from 0.1220 to 0.0155 Wh. The result matched a known-position forecast 449 times out of 456. Every physical rest retained its original duration.
+- 2026-12-27 · [A123 ageing challenge](manuscripts/a123-ageing/) — The same timing comparison failed on three other LFP cells. Across 106 later visits, average error fell only 2.64%. The [format audit](projects/ageing/A123_DATA.md) found all-zero Wh arrays in three initial MATLAB exports.
+- 2026-12-27 · [NMC811 diffusivity](manuscripts/diffusivity-order/) — Under a spherical model using the reported size labels, a diffusivity ratio of about 0.95266 separates guaranteed ordering across all durations from a possible reversal. Actual diffusivities remain unknown.
 
 ## Research decisions
 
 | Question | Current decision | Evidence still needed |
 |---|---|---|
+| Is an early voltage enough? | [Keep position and history controls](manuscripts/a123-ageing/) | Separate measurement time from physical rest duration on new lots |
+| Can powder size decide the ranking? | [Keep diffusivity uncertainty explicit](manuscripts/diffusivity-order/) | Independent effective path length and diffusivity measurements |
 | Can a slower test predict 1C energy? | Transfer [failed on two other models](manuscripts/chemistry-transfer/). Retain current history | Independent metering, schedules, initial states and temperature order |
 | Can we estimate available energy after storage? | [Check incomplete histories](manuscripts/energy-transfer/) and keep full tests | Reserve errors across lots, loads, rest times and independent instruments |
 | Can charge timing help at fixed speed? | [Check charge balance and current history](manuscripts/pulse-accounting/) before comparing rates | Multi-lot life, temperature and measured energy |

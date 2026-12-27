@@ -8,6 +8,9 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 
 | Track | Best next step | Why |
 |---|---|---|
+| A31–A32 · A123 histories | [Test changed schedules and partial records](../manuscripts/a123-ageing/) | Within-file separation improved but predictive gains failed in a different laboratory |
+| A28–A30 · Voltage during rest | [Vary load and timing independently](../manuscripts/rest-information/) | The early HAIDI forecast agreed with known pulse position 449 times in 456 |
+| C39 · Effective diffusivity | [Obtain independent kinetic bounds](../manuscripts/diffusivity-order/) | An intermediate reversal can escape both short- and long-time checks |
 | A24–A27 · Other cell models | [Test known and uncertain starting states with a separate meter](../manuscripts/chemistry-transfer/) | Rate scaling failed on two more models. Equal LFP voltage readings can imply different remaining Wh |
 | A18–A23 · Intermittent energy | [Test two-rate extrapolation](../manuscripts/rate-change/) across lots and schedules | The four-cell result survived three added temperatures. [A retrospective alternative](../manuscripts/intermittent-energy/) is sensitive to measurement offsets |
 | A16–A17 · Timing of exclusions | [Separate interruptions from completed discharges](../manuscripts/forecast-timing/) | One file changes the worst small-change error on the pooled cycling archive |

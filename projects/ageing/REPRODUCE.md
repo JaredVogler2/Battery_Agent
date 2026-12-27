@@ -186,3 +186,42 @@ OPENBLAS_NUM_THREADS=1 python3 projects/ageing/scripts/chemistry.py --raw /tmp/r
 ~~~
 
 Omit --fetch on subsequent runs. Append --write to the raw comparison to regenerate extracts and results. Then use --write on plateau.py and energy_budget.py before regenerating the figure. The tests include prefix conflicts, interpolation ties, counter timing, forecast independence from upcoming energy, exhaustive small interval problems and equal weighting of serials.
+
+## Voltage during rest
+
+[A28–A30 study](../../manuscripts/rest-information/) · [Plan](MEMORY_PLAN.md) · [Rehm measurements](https://doi.org/10.14459/2024mp1762675), CC BY 4.0. Run from the repository root with Python 3.11 or newer.
+
+~~~sh
+python3 projects/ageing/scripts/rest_bounds.py
+python3 projects/ageing/scripts/rest_transfer.py
+python3 manuscripts/rest-information/figure.py
+~~~
+
+For raw verification, supply the 24 CY and 48 HAIDI/HAKADI exports together outside Git. The first two commands retrieve missing files. Use the original repeated prefix on the affected HAIDI file.
+
+~~~sh
+python3 projects/ageing/scripts/intermittent.py --raw /tmp/rehm-ocv --fetch
+python3 projects/ageing/scripts/chemistry.py --raw /tmp/rehm-ocv --fetch
+python3 projects/ageing/scripts/pause_times.py --raw /tmp/rehm-ocv
+~~~
+
+The first two programs check the target energy extracts. The third reconstructs 1,355 windows. Omit --fetch for cached copies. Append --write to the relevant Python analyses to replace derived tables after review. Regenerate the SVG last.
+
+## A123 checks
+
+[A31–A32 study](../../manuscripts/a123-ageing/) · [Plan](A123_PLAN.md) · [Archive, terms and audit](A123_DATA.md). Default offline checks read the committed audit and observations.
+
+~~~sh
+python3 projects/ageing/scripts/a123.py
+python3 projects/ageing/scripts/test_memory.py
+~~~
+
+For the optional source replay, use empty external directories. The downloader reads ZIP directories and compressed member ranges for 118 HPPC CSVs. The extract runs offline on those files. The optional last command fetches three MATLAB files, compares them to the initial CSVs, and requires NumPy and SciPy. Drop --fetch for local verification of the format pairs.
+
+~~~sh
+python3 projects/ageing/scripts/borealis.py /tmp/borealis-csv
+python3 projects/ageing/scripts/a123_extract.py --raw /tmp/borealis-csv
+python3 projects/ageing/scripts/a123_formats.py --raw /tmp/borealis-mat --csv /tmp/borealis-csv --fetch
+~~~
+
+The downloader compares source identity with [a123.tsv](a123.tsv). Only use its --write option when intentionally replacing the pinned manifest after a source review. The MATLAB check uses [a123_formats.tsv](a123_formats.tsv). To rebuild derived CSVs use --write on a123_extract.py and then a123.py. The tests cover clock resets, offset geometry, excluded future energies, ties, interior extrema, chronological donors and the released tables.

@@ -292,3 +292,13 @@ python3 projects/charging/scripts/powder_curve.py --pdf /path/to/PMC13658891.1.p
 ### Numerical powder channels
 
 Run `python3 projects/charging/tests/test_channel_order.py` for the synthetic extrema and aggregate checks. The [C38 methods note](../../manuscripts/channel-order/#reproduction) gives the source, checksum, permission limits and optional openpyxl replay. The original workbook stays outside the checkout.
+
+### Diffusivity and size ordering
+
+Run `python3 projects/charging/tests/test_diffusivity_order.py` for the C39 analytical cases and checks against C38. For a full proof replay use the same unmodified source workbook as C38 and openpyxl 3.1.5.
+
+~~~sh
+python3 projects/charging/scripts/diffusivity_order.py --workbook /path/to/41467_2025_65068_MOESM5_ESM.xlsx
+~~~
+
+The [paper](../../manuscripts/diffusivity-order/) gives the source and hash, mathematical certificate and assumptions. The program verifies the threshold by rational bounds, checks the 1,981-point sweep against a direct series at the reported lengths, and compares the aggregate CSV. Use --write only to regenerate that table.

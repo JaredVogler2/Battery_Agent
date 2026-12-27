@@ -1,4 +1,8 @@
-# Long-term sodium-ion ageing
+# Ageing and usable energy in sodium-ion and LFP cells
+
+[Voltage timing](../../manuscripts/rest-information/) compares 1,355 readings at seven times during each original rest. On HAIDI the early estimate usually reproduced the pulse-position baseline. The [A123 follow-up](../../manuscripts/a123-ageing/) tested a different laboratory and three driving histories. Both timing comparisons failed the planned improvement criterion there. [A123 audit and license](A123_DATA.md) · [Reproduction](REPRODUCE.md#voltage-during-rest)
+
+## Sodium-ion life benchmark
 
 **Decision on 2026-12-27** — Use the complete cycle-ageing collection and keep each serial in one fold. No cycle-life estimate has yet been made. [Methods note](../../manuscripts/archive-audit/README.md) · [Evidence register](../../research/claims.csv)
 

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 510" role="img">
+<title>Voltage timing and remaining energy in HAIDI LFP tests</title>
+<desc>Ambiguity grows during the one-hour rest. A forecast at 10 seconds beats the end voltage in all six chambers, closely tracking the position baseline.</desc>
+<rect width="1100" height="510" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="30" y="38" text-anchor="start" font-size="25" font-weight="700" fill="#132f47">HAIDI lithium iron phosphate   /   24 files, 456 pauses</text>
+<text x="30" y="68" text-anchor="start" font-size="17" font-weight="400" fill="#485f72">Each pause still lasts one hour. Only the time of the voltage reading changes.</text>
+<path d="M30.00 87.00 L1070.00 87.00" stroke="#d5dfe3" stroke-width="1"/>
+<text x="30" y="119" text-anchor="start" font-size="19" font-weight="700" fill="#132f47">A    Within-file ambiguity (Wh)</text>
+<text x="565" y="119" text-anchor="start" font-size="19" font-weight="700" fill="#132f47">B    Held-file mean absolute error (Wh)</text>
+<path d="M34.00 146.00 L54.00 146.00" stroke="#00796f" stroke-width="3"/>
+<circle cx="44.00" cy="146.00" r="5" fill="#00796f" stroke="white"/>
+<text x="61" y="151" text-anchor="start" font-size="15" font-weight="400" fill="#00796f">Median</text>
+<path d="M154.00 146.00 L174.00 146.00" stroke="#ba471c" stroke-width="3"/>
+<circle cx="164.00" cy="146.00" r="5" fill="#ba471c" stroke="white"/>
+<text x="181" y="151" text-anchor="start" font-size="15" font-weight="400" fill="#ba471c">Maximum</text>
+<path d="M573.00 146.00 L589.00 146.00" stroke="#00796f" stroke-width="9"/>
+<text x="598" y="151" text-anchor="start" font-size="15" font-weight="400" fill="#00796f">10 s</text>
+<path d="M675.00 146.00 L691.00 146.00" stroke="#ba471c" stroke-width="9"/>
+<text x="700" y="151" text-anchor="start" font-size="15" font-weight="400" fill="#ba471c">End</text>
+<path d="M785.00 146.00 L809.00 146.00" stroke="#132f47" stroke-width="3"/>
+<text x="816" y="151" text-anchor="start" font-size="15" font-weight="400" fill="#132f47">Known position</text>
+<path d="M84.00 403.00 L506.00 403.00" stroke="#d5dfe3" stroke-width="1"/>
+<text x="73" y="408" text-anchor="end" font-size="14" font-weight="400" fill="#485f72">0.0</text>
+<path d="M633.00 403.00 L1055.00 403.00" stroke="#d5dfe3" stroke-width="1"/>
+<text x="622" y="408" text-anchor="end" font-size="14" font-weight="400" fill="#485f72">0.00</text>
+<path d="M84.00 348.00 L506.00 348.00" stroke="#d5dfe3" stroke-width="1"/>
+<text x="73" y="353" text-anchor="end" font-size="14" font-weight="400" fill="#485f72">0.2</text>
+<path d="M633.00 348.00 L1055.00 348.00" stroke="#d5dfe3" stroke-width="1"/>
+<text x="622" y="353" text-anchor="end" font-size="14" font-weight="400" fill="#485f72">0.05</text>
+<path d="M84.00 293.00 L506.00 293.00" stroke="#d5dfe3" stroke-width="1"/>
+<text x="73" y="298" text-anchor="end" font-size="14" font-weight="400" fill="#485f72">0.4</text>
+<path d="M633.00 293.00 L1055.00 293.00" stroke="#d5dfe3" stroke-width="1"/>
+<text x="622" y="298" text-anchor="end" font-size="14" font-weight="400" fill="#485f72">0.10</text>
+<path d="M84.00 238.00 L506.00 238.00" stroke="#d5dfe3" stroke-width="1"/>
+<text x="73" y="243" text-anchor="end" font-size="14" font-weight="400" fill="#485f72">0.6</text>
+<path d="M633.00 238.00 L1055.00 238.00" stroke="#d5dfe3" stroke-width="1"/>
+<text x="622" y="243" text-anchor="end" font-size="14" font-weight="400" fill="#485f72">0.15</text>
+<path d="M84.00 183.00 L506.00 183.00" stroke="#d5dfe3" stroke-width="1"/>
+<text x="73" y="188" text-anchor="end" font-size="14" font-weight="400" fill="#485f72">0.8</text>
+<path d="M633.00 183.00 L1055.00 183.00" stroke="#d5dfe3" stroke-width="1"/>
+<text x="622" y="188" text-anchor="end" font-size="14" font-weight="400" fill="#485f72">0.20</text>
+<text x="84" y="428" text-anchor="middle" font-size="13" font-weight="400" fill="#485f72">1</text>
+<text x="203" y="428" text-anchor="middle" font-size="13" font-weight="400" fill="#485f72">10</text>
+<text x="295" y="428" text-anchor="middle" font-size="13" font-weight="400" fill="#485f72">60</text>
+<text x="378" y="428" text-anchor="middle" font-size="13" font-weight="400" fill="#485f72">300</text>
+<text x="435" y="428" text-anchor="middle" font-size="13" font-weight="400" fill="#485f72">900</text>
+<text x="470" y="428" text-anchor="middle" font-size="13" font-weight="400" fill="#485f72">1.8k</text>
+<text x="506" y="428" text-anchor="middle" font-size="13" font-weight="400" fill="#485f72">3.6k</text>
+<path d="M84.00 403.00 L202.66 361.22" stroke="#ba471c" stroke-width="2.8"/>
+<path d="M202.66 361.22 L295.00 360.78" stroke="#ba471c" stroke-width="2.8"/>
+<path d="M295.00 360.78 L377.94 277.00" stroke="#ba471c" stroke-width="2.8"/>
+<path d="M377.94 277.00 L434.56 235.13" stroke="#ba471c" stroke-width="2.8"/>
+<path d="M434.56 235.13 L470.28 193.04" stroke="#ba471c" stroke-width="2.8"/>
+<path d="M470.28 193.04 L506.00 192.41" stroke="#ba471c" stroke-width="2.8"/>
+<circle cx="84.00" cy="403.00" r="5" fill="#ba471c" stroke="white"/>
+<circle cx="202.66" cy="361.22" r="5" fill="#ba471c" stroke="white"/>
+<circle cx="295.00" cy="360.78" r="5" fill="#ba471c" stroke="white"/>
+<circle cx="377.94" cy="277.00" r="5" fill="#ba471c" stroke="white"/>
+<circle cx="434.56" cy="235.13" r="5" fill="#ba471c" stroke="white"/>
+<circle cx="470.28" cy="193.04" r="5" fill="#ba471c" stroke="white"/>
+<circle cx="506.00" cy="192.41" r="5" fill="#ba471c" stroke="white"/>
+<path d="M84.00 403.00 L202.66 403.00" stroke="#00796f" stroke-width="2.8"/>
+<path d="M202.66 403.00 L295.00 361.44" stroke="#00796f" stroke-width="2.8"/>
+<path d="M295.00 361.44 L377.94 319.66" stroke="#00796f" stroke-width="2.8"/>
+<path d="M377.94 319.66 L434.56 238.03" stroke="#00796f" stroke-width="2.8"/>
+<path d="M434.56 238.03 L470.28 196.96" stroke="#00796f" stroke-width="2.8"/>
+<path d="M470.28 196.96 L506.00 195.87" stroke="#00796f" stroke-width="2.8"/>
+<circle cx="84.00" cy="403.00" r="5" fill="#00796f" stroke="white"/>
+<circle cx="202.66" cy="403.00" r="5" fill="#00796f" stroke="white"/>
+<circle cx="295.00" cy="361.44" r="5" fill="#00796f" stroke="white"/>
+<circle cx="377.94" cy="319.66" r="5" fill="#00796f" stroke="white"/>
+<circle cx="434.56" cy="238.03" r="5" fill="#00796f" stroke="white"/>
+<circle cx="470.28" cy="196.96" r="5" fill="#00796f" stroke="white"/>
+<circle cx="506.00" cy="195.87" r="5" fill="#00796f" stroke="white"/>
+<path d="M658.00 403.00 L658.00 385.49" stroke="#00796f" stroke-width="17"/>
+<path d="M678.00 403.00 L678.00 270.79" stroke="#ba471c" stroke-width="17"/>
+<path d="M646.00 385.49 L690.00 385.49" stroke="#132f47" stroke-width="3"/>
+<text x="668" y="428" text-anchor="middle" font-size="14" font-weight="400" fill="#485f72">10</text>
+<path d="M728.00 403.00 L728.00 383.70" stroke="#00796f" stroke-width="17"/>
+<path d="M748.00 403.00 L748.00 257.69" stroke="#ba471c" stroke-width="17"/>
+<path d="M716.00 388.86 L760.00 388.86" stroke="#132f47" stroke-width="3"/>
+<text x="738" y="428" text-anchor="middle" font-size="14" font-weight="400" fill="#485f72">20</text>
+<path d="M798.00 403.00 L798.00 378.59" stroke="#00796f" stroke-width="17"/>
+<path d="M818.00 403.00 L818.00 215.24" stroke="#ba471c" stroke-width="17"/>
+<path d="M786.00 381.07 L830.00 381.07" stroke="#132f47" stroke-width="3"/>
+<text x="808" y="428" text-anchor="middle" font-size="14" font-weight="400" fill="#485f72">25</text>
+<path d="M868.00 403.00 L868.00 389.35" stroke="#00796f" stroke-width="17"/>
+<path d="M888.00 403.00 L888.00 282.06" stroke="#ba471c" stroke-width="17"/>
+<path d="M856.00 389.35 L900.00 389.35" stroke="#132f47" stroke-width="3"/>
+<text x="878" y="428" text-anchor="middle" font-size="14" font-weight="400" fill="#485f72">30</text>
+<path d="M938.00 403.00 L938.00 385.64" stroke="#00796f" stroke-width="17"/>
+<path d="M958.00 403.00 L958.00 287.31" stroke="#ba471c" stroke-width="17"/>
+<path d="M926.00 385.64 L970.00 385.64" stroke="#132f47" stroke-width="3"/>
+<text x="948" y="428" text-anchor="middle" font-size="14" font-weight="400" fill="#485f72">35</text>
+<path d="M1008.00 403.00 L1008.00 393.22" stroke="#00796f" stroke-width="17"/>
+<path d="M1028.00 403.00 L1028.00 299.68" stroke="#ba471c" stroke-width="17"/>
+<path d="M996.00 393.22 L1040.00 393.22" stroke="#132f47" stroke-width="3"/>
+<text x="1018" y="428" text-anchor="middle" font-size="14" font-weight="400" fill="#485f72">45</text>
+<text x="295" y="456" text-anchor="middle" font-size="15" font-weight="600" fill="#132f47">Seconds into pause (log scale)</text>
+<text x="844" y="456" text-anchor="middle" font-size="15" font-weight="600" fill="#132f47">Chamber setting (°C)</text>
+<text x="30" y="491" text-anchor="start" font-size="14" font-weight="400" fill="#485f72">A uses ±1 mV independent error. B uses the recorded values and three other files per chamber.  •  Rehm et al. (2025)</text>
+</g></svg>
