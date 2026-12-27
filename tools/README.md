@@ -61,3 +61,23 @@ The commands compare generated results with committed files. The last four accep
 - [M01 and M02](../projects/materials/) use literature values transcribed from the linked abstracts. The script checks charge closure and sensitivity to alternative mass assumptions. It cannot verify unreported loadings or the full methods.
 
 On 27 December 2026 we evaluated the JavaScript in V8 against files read through GitHub, with an in-memory file interface. We checked the 224 policy rows against the pinned upstream table. Native Node.js execution, the Python suite and fresh raw trace extraction remain unverified for this milestone.
+
+## Finite particles and storage measurements
+
+Use Node.js 18 or later from the root with no package installation.
+
+```sh
+node projects/charging/scripts/transport.cjs
+node projects/charging/scripts/sphere.cjs
+node projects/charging/scripts/sphere_proof.cjs
+node projects/charging/scripts/sphere_pde.cjs
+node projects/stationary/scripts/auxiliary.cjs
+node projects/stationary/scripts/measurement.cjs
+```
+
+Each command compares regenerated outputs to disk by default. To regenerate, append `--write` to the individual research scripts and review the diff. Regenerate the sphere summary before checking the finite-volume comparisons. The proof verifier is independent of the summary and PDE solver.
+
+- [C25–C27](../manuscripts/sphere-limits/) use the [pinned grid](../projects/charging/REPRODUCE.md#transport-and-resistive-loss). The 224 planar peaks provide a cross-check with C05. The scenario table gives quadrature brackets in floating point. Separate integer calculations verify two exclusion ranges, the peak-current bracket and the near-limit energy case.
+- [S07](../projects/stationary/MEASUREMENT.md) uses the same [cold extract](../projects/stationary/results/cold_cycles.csv) and per-cell bounds as S06. The extra seven-hour values are constructed examples. Labels in the interval table refer to the error allowed on each new input or output measurement.
+
+The 27 December 2026 check ran the JavaScript in V8 with an in-memory file interface against GitHub content. Native Node.js and Python execution and new raw-data extraction were unavailable.

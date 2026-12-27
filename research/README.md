@@ -8,6 +8,8 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 
 | Track | Best next step | Why |
 |---|---|---|
+| C25–C27 · Finite particles | [Check a higher-order solver](../manuscripts/sphere-limits/) and test particle distributions | At a sharp diffusion limit the energy cost grows logarithmically and discretization can change feasibility |
+| S07 · Storage measurements | [Verify error allowances](../projects/stationary/MEASUREMENT.md) and include uncertain historical values | Under exact historical data the worst remaining uncertainty after a 6–7 h observation occurs near 3.28 h |
 | C23–C24 · Resistance and diffusion | [Measure resistance against delivered charge](../manuscripts/resistance-bound/) with temperature controls | A loss bound survives limited resistance variation while rank depends on the direction of change |
 | S05–S06 · Auxiliary energy | [Compare matched six-hour output at 10 °C](../projects/stationary/AUXILIARY.md) and meter standby demand | The same measurements allow either model to use less input |
 | M01–M02 · Sodium compensation | [Verify mass and absolute charge](../projects/materials/) | Missing denominators prevent a finished-cell comparison |

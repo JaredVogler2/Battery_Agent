@@ -28,5 +28,7 @@ GitHub reported public visibility for JaredVogler2/Battery_Agent on the review d
 | C23–C24 | [Resistance and diffusion](../manuscripts/resistance-bound/) | Analytical inequalities and retrospective comparisons on a public grid. No new operating schedule. |
 | S05–S06 | [Auxiliary demand](../projects/stationary/AUXILIARY.md) | Conditional energy accounting and interpolation counterexamples from published traces. |
 | M01–M02 | [Sodium inventory](../projects/materials/) | Mass and charge constraints on public abstract values. No new preparation process. |
+| C25–C27 | [Plan](https://github.com/JaredVogler2/Battery_Agent/commit/ff2c10fd46b9320a7397e8b99871fbe7f8815d32) and [working paper](../manuscripts/sphere-limits/) | Finite-particle limits, mathematical comparison functions and numerical verification. No cell protocol. |
+| S07 | [Measurement design](../projects/stationary/MEASUREMENT.md) | Worst-case interpolation uncertainty and constructed scenarios on public records. |
 
 Public disclosure can affect filing options, which vary by jurisdiction. See [EPO guidance on absolute novelty](https://www.epo.org/en/legal/guidelines-epc/2025/g_vi_1.html) and [USPTO guidance on exceptions](https://www.uspto.gov/web/offices/pac/mpep/s2153.html). Do not assume a grace period applies. A scientific result, an inventive contribution and a patent claim require separate assessments.

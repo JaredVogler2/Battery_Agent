@@ -2,6 +2,8 @@
 
 [Research log](../../README.md) · [Evidence](SOURCES.md) · [Reproduce](REPRODUCE.md)
 
+The [finite-sphere study](../../manuscripts/sphere-limits/) gives the exact peak limit, the cost of approaching it and a numerical convergence counterexample. See the [calculation plan](SPHERE_PLAN.md).
+
 The [resistance study](../../manuscripts/resistance-bound/) tests when lowering the diffusion peak must cost Joule energy and when a shared resistance trend can reverse the ordering of two schedules.
 
 The [voltage response study](../../manuscripts/voltage-response/) measures how far an increasing voltage function must depart from a linear response in four archived rests. See the [retrospective plan](RESPONSE_PLAN.md).

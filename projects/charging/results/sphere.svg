@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 956 508" width="956" height="508" role="img" aria-labelledby="title desc">
+<title id="title">Reduction in peak surface rise under three current constraints</title>
+<desc id="desc">At dimensionless time 0.1 the unrestricted reduction approaches 20.01 percent, a finite ceiling permits 16.55 percent, and the grid achieves 12.62 percent.</desc>
+<rect width="956" height="508" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="15" fill="#23354b">
+<text x="32" y="34" font-size="22" font-weight="bold">How much can the peak surface rise fall?</text>
+<text x="32" y="61">Reduction relative to constant current at equal total charge and time (%)</text>
+<path d="M92 423H862" stroke="#a7b5bf"/>
+<text x="71" y="428" text-anchor="end">0</text>
+<path d="M92 358H862" stroke="#d7dfe6"/>
+<text x="71" y="363" text-anchor="end">5</text>
+<path d="M92 293H862" stroke="#a7b5bf"/>
+<text x="71" y="298" text-anchor="end">10</text>
+<path d="M92 228H862" stroke="#d7dfe6"/>
+<text x="71" y="233" text-anchor="end">15</text>
+<path d="M92 163H862" stroke="#a7b5bf"/>
+<text x="71" y="168" text-anchor="end">20</text>
+<text x="92.00" y="450" text-anchor="middle">0.0001</text>
+<text x="246.00" y="450" text-anchor="middle">0.001</text>
+<text x="400.00" y="450" text-anchor="middle">0.01</text>
+<text x="554.00" y="450" text-anchor="middle">0.1</text>
+<text x="708.00" y="450" text-anchor="middle">1</text>
+<text x="862.00" y="450" text-anchor="middle">10</text>
+<text x="477" y="485" text-anchor="middle">Dimensionless diffusion time DT/a² (log scale)</text>
+<path d="M92 96h36" stroke="#00676b" stroke-width="3"/>
+<text x="138" y="101">Unrestricted infimum</text>
+<polyline points="92.00,144.03 246.00,144.14 400.00,145.40 473.48,148.59 554.00,162.89 627.48,221.43 708.00,341.79 781.48,394.74 862.00,414.39" fill="none" stroke="#00676b" stroke-width="2.5"/>
+<circle cx="92.00" cy="144.03" r="5" fill="#00676b"/>
+<circle cx="246.00" cy="144.14" r="5" fill="#00676b"/>
+<circle cx="400.00" cy="145.40" r="5" fill="#00676b"/>
+<circle cx="473.48" cy="148.59" r="5" fill="#00676b"/>
+<circle cx="554.00" cy="162.89" r="5" fill="#00676b"/>
+<circle cx="627.48" cy="221.43" r="5" fill="#00676b"/>
+<circle cx="708.00" cy="341.79" r="5" fill="#00676b"/>
+<circle cx="781.48" cy="394.74" r="5" fill="#00676b"/>
+<circle cx="862.00" cy="414.39" r="5" fill="#00676b"/>
+<path d="M372 96h36" stroke="#80549a" stroke-width="3" stroke-dasharray="8 4"/>
+<text x="418" y="101">Ceiling of 5/3 times mean</text>
+<polyline points="92.00,188.89 246.00,189.36 400.00,191.55 473.48,195.28 554.00,207.90 627.48,249.30 708.00,343.01 781.48,394.74 862.00,414.39" fill="none" stroke="#80549a" stroke-width="2.5" stroke-dasharray="8 4"/>
+<circle cx="92.00" cy="188.89" r="4" fill="#80549a"/>
+<circle cx="246.00" cy="189.36" r="4" fill="#80549a"/>
+<circle cx="400.00" cy="191.55" r="4" fill="#80549a"/>
+<circle cx="473.48" cy="195.28" r="4" fill="#80549a"/>
+<circle cx="554.00" cy="207.90" r="4" fill="#80549a"/>
+<circle cx="627.48" cy="249.30" r="4" fill="#80549a"/>
+<circle cx="708.00" cy="343.01" r="4" fill="#80549a"/>
+<circle cx="781.48" cy="394.74" r="4" fill="#80549a"/>
+<circle cx="862.00" cy="414.39" r="4" fill="#80549a"/>
+<path d="M677 96h36" stroke="#b54817" stroke-width="3" stroke-dasharray="3 4"/>
+<text x="723" y="101">Best of 224</text>
+<polyline points="92.00,235.10 246.00,237.75 400.00,230.90 473.48,246.01 554.00,258.91 627.48,318.83 708.00,385.50 781.48,409.96 862.00,419.03" fill="none" stroke="#b54817" stroke-width="2.5" stroke-dasharray="3 4"/>
+<circle cx="92.00" cy="235.10" r="3" fill="#b54817"/>
+<circle cx="246.00" cy="237.75" r="3" fill="#b54817"/>
+<circle cx="400.00" cy="230.90" r="3" fill="#b54817"/>
+<circle cx="473.48" cy="246.01" r="3" fill="#b54817"/>
+<circle cx="554.00" cy="258.91" r="3" fill="#b54817"/>
+<circle cx="627.48" cy="318.83" r="3" fill="#b54817"/>
+<circle cx="708.00" cy="385.50" r="3" fill="#b54817"/>
+<circle cx="781.48" cy="409.96" r="3" fill="#b54817"/>
+<circle cx="862.00" cy="419.03" r="3" fill="#b54817"/>
+</g>
+</svg>

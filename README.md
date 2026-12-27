@@ -6,6 +6,8 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [Finite particles and the cost of approaching a concentration limit](manuscripts/sphere-limits/) shows when peak reduction becomes impossible and how rapidly the energy cost grows near the limit.
+- [One more storage measurement](projects/stationary/MEASUREMENT.md) identifies where an extra observation can cut worst-case energy uncertainty by about 30%.
 - [Resistance during fast charging](manuscripts/resistance-bound/) proves a lower bound on Joule loss even when resistance varies with delivered charge.
 - [Standby demand and usable output](projects/stationary/AUXILIARY.md) shows why two curves through the same measured data can reverse a six-hour comparison.
 - [From sodium inventory to cell energy](projects/materials/) separates the charge supplied by added sodium from gains due to a change in counted mass.
@@ -64,6 +66,8 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-27 · [Resistance and diffusion](manuscripts/resistance-bound/) — In the planar model with a shared resistance profile spanning at most a factor of 1.2, lowering the peak surface concentration rise by 10% or 20% requires at least 1.10% or 28.33% more Joule energy.
 - 2026-12-27 · [Storage auxiliaries](projects/stationary/AUXILIARY.md) — At 10 °C and six hours, curves through the same data give opposite energy rankings for CY and LFP under a hypothetical 1.71 mW per cell.
 - 2026-12-27 · [Sodium balance](projects/materials/) — The unknown mass basis changes how much extra charge needs explaining. A separate 112 to 130 Wh/kg result uses cell-core mass.
+- 2026-12-27 · [Finite particles](manuscripts/sphere-limits/) — At dimensionless diffusion time 0.1, reducing peak surface rise by 20% requires more than 3.115 times the reference Joule energy for a shared resistance profile spanning at most a factor of 1.2. At 0.1005 and above this target is impossible in the model. A coarse time step can reverse the feasibility decision.
+- 2026-12-27 · [Storage measurement design](projects/stationary/MEASUREMENT.md) — One common observation per cell in the 6–7 h range cuts worst-case uncertainty by about 30% in the 10 °C comparison under the stated shape and error assumptions. The remaining maximum is near 3.28 h.
 
 ## Research decisions
 

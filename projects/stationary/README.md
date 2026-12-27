@@ -1,5 +1,7 @@
 # Four-hour storage with sodium-ion or lithium iron phosphate
 
+**Measurement design** · [Where one extra duration helps most](MEASUREMENT.md) compares the worst uncertainty left after an additional observation at each cell.
+
 **Auxiliary energy** · [How standby power affects the comparison](AUXILIARY.md) includes two six-hour counterexamples and a measurement priority.
 
 **Follow-up** · [Cold tests and cycle boundaries](COLD.md) show a substantial efficiency drop at higher power for one sodium model.
