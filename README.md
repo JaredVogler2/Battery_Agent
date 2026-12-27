@@ -14,6 +14,8 @@ A reproducible battery research program. Each project records the decision, evid
 
 - 2026-12-27 · [Cold storage](projects/stationary/COLD.md) — At 10 °C four high-energy sodium cells lost efficiency at higher power. One fell from 81.5% to 54.3% on repetition. The high-power model passed a separate test for sensitivity to where cycle accounting starts.
 
+- 2026-12-27 · [Thermal warning and charge audit](projects/stationary/WARNING.md) — Four cold high-energy sodium cells accumulated a 4.13–5.10 Ah gap each over 16 pairs. The warning caught 61 of 64 test events but failed to beat the chamber-temperature comparison. Verify current independently before controller trials.
+
 ## Research decisions
 
 | Question | Current decision | Evidence still needed |

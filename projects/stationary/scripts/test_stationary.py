@@ -38,3 +38,22 @@ class Tests(unittest.TestCase):
         self.assertGreater(result['gain_pp'],0)
         self.assertEqual(result['shared_input_gap_pp'],0)
         self.assertAlmostEqual(result['trimmed_gap_pp'],0)
+
+    def test_warning_cutoff(self):
+        from warning import detect
+        self.assertEqual(detect([(0,0,14),(1,.4,10),(2,.59,15)],1), (2,True))
+        self.assertEqual(detect([(0,0,10),(1,.61,20)],1), (None,True))
+        self.assertEqual(detect([(0,0,10),(1,.5,11)],1), (None,False))
+
+    def test_warning_metrics(self):
+        from warning import metrics
+        rows = [dict(temp=10,scored=1,flag=i,target=j,lead_minutes=20)
+                for i in (0,1) for j in (0,1)]
+        self.assertEqual(metrics(rows)['balanced_accuracy'],.5)
+        self.assertEqual(metrics(rows, True)['fp'],2)
+        self.assertIsNone(metrics(rows[:1])['sensitivity'])
+
+    def test_capacity_allowance(self):
+        from balance import excess
+        self.assertEqual(excess(10,9),0.)
+        self.assertAlmostEqual(excess(20,15),2.85)

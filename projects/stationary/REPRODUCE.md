@@ -37,3 +37,18 @@ The boundary analysis checks both manifests and the order of each constant-curre
 The additional charge-balance calculation uses measured cumulative Wh-Step against Ah-Step from the start of the first constant-power charge. For positive excess net Ah in the first pair relative to the second, subtract the corresponding initial Wh using piecewise linear interpolation. Recompute the first efficiency using that reduced input. Negative excess is omitted from this one sensitivity only. No charge is removed from the original observations. The primary transfer test uses every pair.
 
 Run `python scripts/audit.py` after the boundary analysis to regenerate cold_audit.csv and influence.csv offline. The audit is exploratory. It reports each high-energy sodium cell at the three higher power settings and recomputes the mean repeat gain and interpolated efficiencies with each cell left out in turn.
+
+## Thermal warning and cumulative charge
+
+Use the same credited source and both existing downloads. Add the four HAKADI 4_20Cel traces (about 206 MB). Run from this folder.
+
+```sh
+python scripts/fetch.py /tmp/tum-battery --mild
+python scripts/warning.py /tmp/tum-battery
+python scripts/balance.py /tmp/tum-battery
+python -m unittest discover -s scripts
+```
+
+The replay uses charge lines 34, 38, 53, 57 for the sweep and 110, 114 for later blocks with immediately following discharge steps. Index counts pairs within mode and block. Test 0 denotes development and 1 denotes test. The 432 rows include 160 previously analyzed sweep pairs. No interpolation enters the warning. The first sampled threshold crossing determines lead time. Balanced accuracy averages sensitivity and specificity. Empty rates have no denominator.
+
+The balance check reads the uninterrupted region from the first line 108 pause through the last line 118 command. It integrates current using right endpoints, verifies negligible current outside selected steps, and compares against step totals and the cumulative Ah column. Expected maximum disagreement is under 0.006 Ah. The script rejects disagreement above or equal to 0.01 Ah. Use Python without optimization so assertions remain enabled.
