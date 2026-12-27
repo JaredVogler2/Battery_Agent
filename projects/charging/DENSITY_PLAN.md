@@ -1,0 +1,7 @@
+# C13 · Can denser early voltage sampling overcome the timing limit?
+
+27 December 2026 · Additional mathematical check after computing [C11–C12](TIMING_PLAN.md). The single-extra-reading result leaves open whether more frequent readings could support a materially earlier forecast. We already know the archive includes large changes in the highest charge blocks and two large five-reading forecast errors. This check is exploratory.
+
+Assume the same nonnegative sums of exponentials, unrestricted baseline, total initial amplitude at most 200 mV and ±0.1 mV deterministic measurement error. Target the underlying voltage at 60 minutes. Look for pairs of admissible curves differing by at most 0.2 mV **throughout** the interval from zero to each even-numbered minute from 10 through 58. Seek separations above 2 mV at 60 minutes. Require a check over the entire interval using rational polynomial enclosures, including times between samples. A witness establishes a worst-case limitation on earlier sampling even if time selection adapts to previous results. Failure to find a witness proves no guarantee. Compare with existing bounds for schedules, and derive an upper certificate from additional discrete samples if feasible. No hardware application is proposed.
+
+Separately check a simple necessary condition on the amplitude cap from the measured two-minute to one-hour drop. Use actual times and allow 0.1 mV error at both readings. Show where the analytical assumptions cannot hold simultaneously. This does not identify the source of a discrepancy.
