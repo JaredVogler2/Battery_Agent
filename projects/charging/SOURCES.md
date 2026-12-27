@@ -30,3 +30,7 @@ The [source reader](scripts/aged.cjs) pins all four April objects and uses the [
 ### Intermediate readings and timing limits
 
 C11–C13 use the January and April sources pinned above. The [later observations](results/timing_samples.csv) store time deviations and voltage changes for the same 248 eligible rests used in C10. The [working paper](../../manuscripts/voltage-timing/) identifies the mathematical and battery literature consulted. The hypothetical reading tolerances and amplitude cap are analysis assumptions. Instrument calibration and initial charge are unverified.
+
+### Whole-curve compatibility
+
+C14–C16 use the C10 and C12 observations from the same seven files. The [reproduction guide](REPRODUCE.md#model-compatibility) links each fit to the source row. The [working paper](../../manuscripts/voltage-compatibility/) distinguishes planned checks from the exploratory four-reading calculation and the joint parameter argument. The 60-point bin describes reconstructed charge input, with actual starting inventory unknown.

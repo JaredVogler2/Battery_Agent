@@ -18,6 +18,8 @@ node projects/charging/scripts/recovery.cjs
 node projects/charging/scripts/ambiguity.cjs
 node projects/charging/scripts/timing_bounds.cjs
 node projects/charging/scripts/timing.cjs
+node projects/charging/scripts/compatibility.cjs
+node projects/charging/scripts/calibration.cjs
 ```
 
 See the [transport guide](../projects/charging/REPRODUCE.md#transport-and-resistive-loss) for raw input checks and the exact allocation comparison.
@@ -29,3 +31,5 @@ Use the [pulse audit guide](../projects/charging/REPRODUCE.md#pulse-charge-audit
 The [aged-cell and voltage forecast guide](../projects/charging/REPRODUCE.md#aged-cells-and-forecast-limits) covers C09–C10, including the exact bound, curve checks and the full search.
 
 The [voltage timing guide](../projects/charging/REPRODUCE.md#voltage-timing) covers the C11–C13 integer proofs, numerical search, historical comparisons and amplitude checks.
+
+The [model compatibility guide](../projects/charging/REPRODUCE.md#model-compatibility) covers the C14–C16 evidence for each rest and the joint limits on fixed-schedule forecasts.

@@ -2,6 +2,8 @@
 
 [Research log](../../README.md) · [Evidence](SOURCES.md) · [Reproduce](REPRODUCE.md)
 
+The [compatibility study](../../manuscripts/voltage-compatibility/) tests whether the model underlying a forecast can also match the archived voltage curves. Four rests remain incompatible at ±0.1 mV regardless of amplitude. Two already show the discrepancy by minute 14. See the [retrospective plan](COMPATIBILITY_PLAN.md).
+
 The [voltage timing paper](../../manuscripts/voltage-timing/) compares the benefit of one extra reading with a mathematical limit for continuous sampling. The estimator reduced the largest observed errors but lost to the last reading on average. See the [comparison plan](TIMING_PLAN.md) and [density plan](DENSITY_PLAN.md).
 
 The [April transfer check](AGED.md) found large voltage forecast errors and pulse voltages up to 4.579 V. The [mathematical working paper](../../manuscripts/voltage-recovery/) examines whether any predictor using five early readings could guarantee a small error under stated assumptions.

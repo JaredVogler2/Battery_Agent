@@ -81,11 +81,11 @@ function extrema(k,c) {
     }
     return points;
 }
-function candidate(j,uv) {
+function candidate(j,uv,amplitude=200) {
     const k=times(j);
     let xs=Array.from({length:63},(_,i)=>(i+1)/64), fit;
     for(let step=0;step<=12;step++){
-        fit=simplex(xs,k,uv/100000);
+        fit=simplex(xs,k,uv/(500*amplitude));
         const d=1/(128*2**step);
         const add=fit.mass.flatMap(({x})=>[x-d,x+d]).filter(x=>x>0 && x<1);
         if(step===0 || step===3 || step===7)add.push(...extrema(k,fit.c));
@@ -94,7 +94,7 @@ function candidate(j,uv) {
     const coeff=fit.c.map(x=>Math.round(x*S));
     coeff[coeff.length-1]+=S-sum(coeff);
     const support=fit.mass.map(({x,w})=>[Math.round(x*S),Math.round(w*S)]);
-    return {uv,minute:2*j,b:Math.round(fit.b*S),coeff,support};
+    return {...(amplitude===200?{}:{amplitude}),uv,minute:2*j,b:Math.round(fit.b*S),coeff,support};
 }
 
 // C11. Exact verification of each candidate, independent of LP convergence.
@@ -119,13 +119,14 @@ function lowerBound(record) {
         return v*scale**BigInt(30-k);
     }
     // All masses and baseline shrink by the same factor den/divisor.
-    const h=safe(uv);
+    const h=safe(uv),A=safe(record.amplitude??200);
+    check(A>0n && A%2n===0n,'positive even amplitude');
     let divisor=max(den,max(positive,negative)*scale**30n);
-    for(const k of grid)divisor=max(divisor,ceil(abs(gap(k))*100000n,h));
-    check(grid.every(k=>abs(gap(k))*100000n<=divisor*h),'overlap');
+    for(const k of grid)divisor=max(divisor,ceil(abs(gap(k))*500n*A,h));
+    check(grid.every(k=>abs(gap(k))*500n*A<=divisor*h),'overlap');
     check(max(positive,negative)*scale**30n<=divisor,'mass cap');
-    // The worst-case error is at least 200 mV times half the indistinguishable gap.
-    return abs(gap(30))*100n*scale/divisor;
+    // The worst-case error is at least the cap times half the indistinguishable gap.
+    return abs(gap(30))*A*scale/(2n*divisor);
 }
 
 function choose(n,k) {
@@ -184,7 +185,7 @@ function certify(r) {
     const {lo,hi,leaves}=enclose(powers,c);
     const l1=c.reduce((p,v)=>p+abs(v),0n);
     const lower=lowerBound(r);
-    const upper=100n*(hi-lo)+ceil(l1*safe(r.uv),1000n);
+    const upper=safe(r.amplitude??200)*(hi-lo)/2n+ceil(l1*safe(r.uv),1000n);
     check(lower<=upper,'inconsistent limits');
     return {uv:r.uv,minute:r.minute,lo:Number(lo),hi:Number(hi),l1:Number(l1)/S,leaves,
         lower_mV:Number(lower)/S,upper_mV:Number(upper)/S,width_mV:Number(upper-lower)/S,
@@ -255,7 +256,7 @@ function interpolationCheck({p,b,terms,minute}){
 function verifyCandidates({fixed,dense}){
     const budgets=[50,100,250,500];
     check(fixed.length===100 && dense.length===25,'candidate count');
-    fixed.forEach((r,i)=>check(r.uv===budgets[Math.floor(i/25)] &&
+    fixed.forEach((r,i)=>check((r.amplitude??200)===200 && r.uv===budgets[Math.floor(i/25)] &&
         r.minute===(i%25?10+2*(i%25):0),'fixed design order'));
     dense.forEach((r,i)=>check(r.minute===10+2*i,'continuous design order'));
     const limits=fixed.map(certify),density=dense.map(continuous);
@@ -309,5 +310,5 @@ function main(args){
     console.log('Verified 100 fixed-schedule brackets and 25 continuous-time lower bounds.');
     console.log('Minute 46 interpolation cross-check in mV '+independent.lower_mV);
 }
-module.exports={certify,times,verifyCandidates};
+module.exports={certify,times,verifyCandidates,choose,hull,candidate};
 if(require.main===module)main(process.argv.slice(2));

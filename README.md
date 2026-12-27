@@ -6,6 +6,7 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [Where a battery voltage model fails](manuscripts/voltage-compatibility/) explains why four historical rests defy a common relaxation assumption even with no amplitude limit.
 - [How long must a battery rest?](manuscripts/voltage-timing/) tests the limits of denser readings and compares forecasts with seven historical records.
 - [What five voltage readings can tell us](manuscripts/voltage-recovery/) bounds the best possible one-hour forecast under explicit assumptions and checks 248 historical rests.
 - [Pulse charge audit](manuscripts/pulse-accounting/) explains a missing return of about 220 mAh in three historical files and the effect on voltage comparisons.
@@ -51,8 +52,8 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-27 · [Finite-particle forecast](projects/charging/PARTICLES.md) — On 107 slower-pulse rests, a sphere model missed one-hour voltage by 6.04 mV on average. All 27 predictions above the calibration range were high. The model failed the transfer criteria.
 - 2026-12-27 · [April pulse records](projects/charging/AGED.md) — A model calibrated in January missed one-hour voltage by 4.08 mV on average in the primary April file. A smaller charge imbalance recurred. Pulse voltage reached 4.579 V despite passing the charge label check. Do not use these data as operating instructions.
 - 2026-12-27 · [Limits on voltage forecasts](manuscripts/voltage-recovery/) — Two mathematical curves can agree exactly on five early readings and differ by 40.24 mV after an hour under an assumed 200 mV cap. At ±0.1 mV tolerance, 190 of 248 archived rests admitted competing fits more than 2 mV apart.
-
 - 2026-12-27 · [Voltage timing](manuscripts/voltage-timing/) — Even continuous readings through minute 46 cannot guarantee a one-hour forecast within 1 mV under the model. A fixed six-reading comparison met that bound at minute 58 but missed its average-error goal in all seven files. Five rests challenged the model assumptions.
+- 2026-12-27 · [Model compatibility](manuscripts/voltage-compatibility/) — Four of 248 rests still conflict with the positive exponential model at ±0.1 mV after removing the amplitude cap. Tuning the cap and tolerance together cannot guarantee 1 mV on the tested schedules while covering the archive.
 
 ## Research decisions
 
@@ -60,7 +61,7 @@ The studies use mathematical models and published measurements. We have not buil
 |---|---|---|
 | Can we estimate available energy after storage? | [Compare history and voltage](projects/ageing/HISTORY.md) and keep full tests | Reserve errors across lots, loads, rest times and independent instruments |
 | Can charge timing help at fixed speed? | [Check charge balance and current history](manuscripts/pulse-accounting/) before comparing rates | Multi-lot life, temperature and measured energy |
-| Can testing end earlier? | Keep full tests and [verify the amplitude and measurement limits](manuscripts/voltage-timing/) | Instrument repeatability, false rejects and test cost |
+| Can testing end earlier? | Keep full tests and [investigate the four shape discrepancies](manuscripts/voltage-compatibility/) | Instrument repeatability, false rejects and test cost |
 | Can a different chemistry deliver more useful energy per dollar? | [Test sodium-ion lifetime and variable loads](projects/stationary/) | Calendar aging, standby losses, yield and installed cost |
 
 Charge timing and early screening share [scripts and results](projects/charging/REPRODUCE.md). Charging rates describe historical tests only. They are unsuitable as operating instructions for other cells.

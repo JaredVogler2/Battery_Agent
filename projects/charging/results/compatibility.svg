@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="464" viewBox="0 0 1060 464" role="img" aria-labelledby="title desc">
+<title id="title">Where the relaxation model fails</title>
+<desc id="desc">Four of 248 measured rests remain inconsistent at 0.1 mV even with no amplitude limit. Two are first rests in matching January blocks.</desc>
+<rect width="1060" height="464" fill="#fafbf9"/>
+<g font-family="sans-serif">
+<text x="30" y="40" font-size="26" fill="#142d42" text-anchor="start" font-weight="700">Four rests remain incompatible at any amplitude</text>
+<text x="30" y="70" font-size="16" fill="#48606e" text-anchor="start" font-weight="400">Seven historical files, 248 rests. Each reading is allowed to differ from the model by up to 0.1 mV.</text>
+<line x1="30" y1="90" x2="1030" y2="90" stroke="#ccdade" stroke-width="1.2"/>
+<line x1="514" y1="111" x2="514" y2="435" stroke="#ccdade" stroke-width="1.2"/>
+<text x="30" y="130" font-size="19" fill="#142d42" text-anchor="start" font-weight="700">A   Excluded rests by amplitude cap</text>
+<text x="539" y="130" font-size="19" fill="#142d42" text-anchor="start" font-weight="700">B   Minimum required tolerance</text>
+<text x="30" y="158" font-size="14" fill="#48606e" text-anchor="start" font-weight="400">Counts at the same assumed measurement error</text>
+<text x="539" y="158" font-size="14" fill="#48606e" text-anchor="start" font-weight="400">Lower bounds in mV without an amplitude cap</text>
+<line x1="140" y1="184" x2="140" y2="388" stroke="#ccdade" stroke-width="1.2"/>
+<text x="140" y="409" font-size="14" fill="#48606e" text-anchor="middle" font-weight="400">0</text>
+<line x1="245" y1="184" x2="245" y2="388" stroke="#ccdade" stroke-width="1.2"/>
+<text x="245" y="409" font-size="14" fill="#48606e" text-anchor="middle" font-weight="400">5</text>
+<line x1="350" y1="184" x2="350" y2="388" stroke="#ccdade" stroke-width="1.2"/>
+<text x="350" y="409" font-size="14" fill="#48606e" text-anchor="middle" font-weight="400">10</text>
+<line x1="455" y1="184" x2="455" y2="388" stroke="#ccdade" stroke-width="1.2"/>
+<text x="455" y="409" font-size="14" fill="#48606e" text-anchor="middle" font-weight="400">15</text>
+<line x1="701" y1="176" x2="701" y2="388" stroke="#ccdade" stroke-width="1.2"/>
+<text x="701" y="409" font-size="14" fill="#48606e" text-anchor="middle" font-weight="400">0</text>
+<line x1="791" y1="176" x2="791" y2="388" stroke="#142d42" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="791" y="409" font-size="14" fill="#48606e" text-anchor="middle" font-weight="400">0.1</text>
+<line x1="881" y1="176" x2="881" y2="388" stroke="#ccdade" stroke-width="1.2"/>
+<text x="881" y="409" font-size="14" fill="#48606e" text-anchor="middle" font-weight="400">0.2</text>
+<line x1="971" y1="176" x2="971" y2="388" stroke="#ccdade" stroke-width="1.2"/>
+<text x="971" y="409" font-size="14" fill="#48606e" text-anchor="middle" font-weight="400">0.3</text>
+<text x="30" y="210" font-size="15" fill="#142d42" text-anchor="start" font-weight="400">200 mV</text>
+<rect x="140" y="191" width="294.00" height="26" fill="#296c89"/>
+<rect x="140" y="191" width="84.00" height="26" fill="#ab432a"/>
+<text x="443" y="210" font-size="16" fill="#142d42" text-anchor="start" font-weight="700">14</text>
+<text x="30" y="264" font-size="15" fill="#142d42" text-anchor="start" font-weight="400">302 mV</text>
+<rect x="140" y="245" width="147.00" height="26" fill="#296c89"/>
+<rect x="140" y="245" width="84.00" height="26" fill="#ab432a"/>
+<text x="296" y="264" font-size="16" fill="#142d42" text-anchor="start" font-weight="700">7</text>
+<text x="30" y="318" font-size="15" fill="#142d42" text-anchor="start" font-weight="400">400 mV</text>
+<rect x="140" y="299" width="126.00" height="26" fill="#296c89"/>
+<rect x="140" y="299" width="84.00" height="26" fill="#ab432a"/>
+<text x="275" y="318" font-size="16" fill="#142d42" text-anchor="start" font-weight="700">6</text>
+<text x="30" y="372" font-size="15" fill="#142d42" text-anchor="start" font-weight="400">Unlimited</text>
+<rect x="140" y="353" width="84.00" height="26" fill="#296c89"/>
+<rect x="140" y="353" width="84.00" height="26" fill="#ab432a"/>
+<text x="233" y="372" font-size="16" fill="#142d42" text-anchor="start" font-weight="700">4</text>
+<text x="539" y="210" font-size="14" fill="#142d42" text-anchor="start" font-weight="400">fast15  /  ID 18</text>
+<rect x="701" y="191" width="229.95" height="26" fill="#ab432a"/>
+<text x="940.94622" y="210" font-size="15" fill="#ab432a" text-anchor="start" font-weight="700">0.255</text>
+<text x="539" y="264" font-size="14" fill="#142d42" text-anchor="start" font-weight="400">fast16  /  ID 52</text>
+<rect x="701" y="245" width="256.38" height="26" fill="#ab432a"/>
+<text x="967.37931" y="264" font-size="15" fill="#ab432a" text-anchor="start" font-weight="700">0.285</text>
+<text x="539" y="318" font-size="14" fill="#142d42" text-anchor="start" font-weight="400">fast16  /  ID 59</text>
+<rect x="701" y="299" width="100.57" height="26" fill="#ab432a"/>
+<text x="811.57392" y="318" font-size="15" fill="#ab432a" text-anchor="start" font-weight="700">0.112</text>
+<text x="539" y="372" font-size="14" fill="#142d42" text-anchor="start" font-weight="400">aged33  /  ID 230</text>
+<rect x="701" y="353" width="114.81" height="26" fill="#ab432a"/>
+<text x="825.81003" y="372" font-size="15" fill="#ab432a" text-anchor="start" font-weight="700">0.128</text>
+<text x="30" y="442" font-size="15" fill="#ab432a" text-anchor="start" font-weight="400">■  Remain excluded</text>
+<text x="226" y="442" font-size="15" fill="#296c89" text-anchor="start" font-weight="400">■  Additional exclusions</text>
+<text x="539" y="442" font-size="14" fill="#48606e" text-anchor="start" font-weight="400">The dashed line marks the assumed 0.1 mV limit.</text>
+</g>
+</svg>

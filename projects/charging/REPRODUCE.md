@@ -190,3 +190,27 @@ Append `--write` only when intentionally replacing results. Use the bounds comma
 - [Comparison](results/timing_summary.csv) uses the same 247 complete rests or all available rests per time. File groups and charge bins overlap. The id field identifies a largest absolute error. The within count and fraction use 1 mV. Bias is forecast minus measured endpoint. The estimate method is the model-based estimator. Violations apply only to it.
 - [Individual errors](results/timing_errors.csv) and [decisions](results/timing_gates.csv) concern the first qualifying time at ±0.1 mV. [Allowance failures](results/timing_violations.csv) cover all schedules. The [amplitude and shape checks](results/timing_caps.csv) use actual times and list time indices in the pair and triple columns. The [figure](results/timing.svg) uses the certified upper limits and complete-cohort errors.
 - The first run used V8 with in-memory file adapters and GitHub object IDs from pinned trees. Source matching was checked against those IDs. Native Node file operations and independent local digest computation remain to be verified.
+
+## Model compatibility
+
+Use Node.js 20 or later in `projects/charging`. Start with the [timing source steps](#voltage-timing) to recover the centered voltages and logged timestamps from the two original archives. For an offline proof check the two committed sample tables suffice.
+
+```sh
+node scripts/compatibility.cjs
+node scripts/calibration.cjs
+```
+
+The first command verifies curves, signed contrasts and the four-reading example, including the recorded deviations from exact intervals. The second checks the C15 bounds and C16 parameter argument. Both compare regenerated tables with committed results. No package installation is required.
+
+```sh
+node scripts/compatibility.cjs --search
+node scripts/calibration.cjs --search
+```
+
+The optional searches also compare newly generated numerical evidence. For C14 a linear program starts from a finite grid of decay factors and adds neighbors around active nodes for six refinements. A fallback to a coarser pass is available if a pivot fails. All original searches completed at full depth. Allow several minutes. Floating-point solver paths can differ by runtime. The integer checks of saved candidates are independent of the search. Use `--write` to replace derived results intentionally. Regeneration of the evidence files requires both `--search` and `--write`. Run compatibility before calibration.
+
+- [Fit evidence](results/compatibility_evidence.json) uses the zero-based row order in [early](results/ambiguity_samples.csv) and [later](results/timing_samples.csv) observations. Each record stores four models in order of cap 200, 302, 400 and 0 (unrestricted). Divide the baseline b and each term's second entry by 10⁷ to obtain mV. Divide its first entry by 10¹⁵ to obtain a decay factor per 0.0001 s. Each entry of a gives an index k in units of 120 seconds and a signed coefficient scaled by 10¹². Weights precede the polynomial and timing corrections.
+- [Individual checks](results/compatibility_cases.csv) give the direct lower and upper error bounds in mV, proposed total initial amplitude, and tighter bounds shared across nested models. Columns u50 through u500 indicate fit, excluded or open at the indicated microvolt tolerance. [Grouped results](results/compatibility_groups.csv) give counts for all files combined and separately. [Four observations](results/compatibility_four.csv) retain the centered voltages in mV and a lower bound using only those times. The [figure](results/compatibility.svg) uses these model checks at ±0.1 mV.
+- [Calibration evidence](results/calibration_evidence.json) stores the same fixed-schedule integer format as C11 with optional amplitude in mV (default 200). It includes two additional C14-format checks on January ID 167 and April ID 203. The [schedule limits](results/calibration_limits.csv) contain 75 planned comparisons and 100 exploratory comparisons at four further combinations. Minute zero denotes only the first five readings.
+- In the [joint checks](results/calibration_joint.csv), shape_id and shape_cap identify the tolerance floor that justifies the lower edge of the band. In the single_high row this is the preceding band's capped test. The cap_id record rules out the stated cap up through the ceiling. Except for uv in microvolts and minute in minutes, physical entries are mV. The [paper](../../manuscripts/voltage-compatibility/) explains the split into cases and the constant-signal argument.
+- Original verification used V8 with in-memory file adapters. The checks use previously extracted observations, with a separate C12 source rerun against pinned GitHub objects. Native Node file and digest operations still need independent verification.

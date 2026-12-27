@@ -230,4 +230,5 @@ function main(args) {
     }
     console.log('Checked 247 complete and 248 total rests. Zero of seven files passed both forecast criteria.');
 }
+module.exports={prepare};
 if(require.main===module)main(process.argv.slice(2));
