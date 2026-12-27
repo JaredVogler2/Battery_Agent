@@ -6,11 +6,14 @@ To rebuild results from primary inputs, follow the individual instructions for [
 
 For a local snapshot of **tracked public material** use `git archive --format=zip --output=../battery-review.zip HEAD` then `sha256sum ../battery-review.zip`. Record the commit and checksum together. An archive is a reproducibility aid. It does not establish priority, protect a design or grant redistribution rights.
 
-Run the two independent JavaScript checks from the repository root with Node.js 20 or later. The Python command above does not invoke them.
+Run the independent JavaScript checks from the repository root with Node.js 20 or later. The Python command above does not invoke them.
 
 ```sh
 node projects/ageing/scripts/history.cjs
 node projects/charging/scripts/transport.cjs
+node projects/charging/scripts/relaxation.cjs
 ```
 
 See the [transport guide](../projects/charging/REPRODUCE.md#transport-and-resistive-loss) for raw input checks and the exact allocation comparison.
+
+The [rest voltage guide](../projects/charging/REPRODUCE.md#rest-voltage) covers pulse timing, the source-based fits and the derived forecasts.

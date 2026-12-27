@@ -58,3 +58,30 @@ The source mode checks Git blob IDs embedded in [the script](scripts/transport.c
 - `step`, `bin`, `terminal` and `heating` are ratios to the constant-current reference. `bound` limits absolute terminal deviation. `peak_floor` is a lower limit on the peak at that resistive cost. `peak_slack` is the peak minus that floor. `peak_rate` and `last_rate` use C, `inverse_min` uses reciprocal minutes.
 - `accuracy` is a fraction, `pp` denotes percentage points and `ties` counts pairs earning half credit. `all_times` includes every profile in that file. `median` retains the primary time window. Allocation extremes include ties. Omission limits are sensitivity ranges.
 - `drop_pct` is a percentage. Both loss floors and `grid_min_excess_H` are fractions above one. Blank minima indicate no qualifying policy. Read scaled moments as integers to preserve all digits. The script uses exact integer arithmetic for rounding each witness and floating point for the schedule comparisons.
+
+## Rest voltage
+
+From projects/charging with Node.js 20 or later, run the standard-library offline check.
+
+```sh
+node scripts/relaxation.cjs
+```
+
+It regenerates eight outputs in memory from [signed errors](results/relaxation_errors.csv). The errors are predicted minus observed mV, rounded to seven decimal places for deterministic aggregation. That precision supports rechecking the calculations and says nothing about instrument accuracy. The script checks a synthetic pulse solution, a known decay time, median handling, cohort counts and exact allocation counts. To repeat the timing audit and fit the models, including the check that removes both rests with invalid timestamps, fetch the two raw files outside this project.
+
+```sh
+archive=$(mktemp -d)
+revision=ec9508f9d2d6098f6e9a46dfaf79a222e65d7491
+folder="Validation/Overpotential analysis"
+mkdir -p "$archive/$folder"
+for channel in 15 16
+do
+  name="2019-01-14-GITT_CH$channel.csv"
+  curl -fsSL "https://raw.githubusercontent.com/petermattia/battery-parameter-spaces/$revision/Validation/Overpotential%20analysis/$name" -o "$archive/$folder/$name" || exit 1
+done
+node scripts/relaxation.cjs --source "$archive"
+```
+
+Use a POSIX shell and curl for this example. The [script](scripts/relaxation.cjs) checks the original Git blob IDs, then verifies eleven files. Use the optional `--write` flag to regenerate files instead of comparing. The first analysis used V8 with GitHub source contents and blob IDs, plus an in-memory adapter. Native Node filesystem and hash operations await local verification.
+
+Expect 72 candidate rests, 69 eligible, and 34 common conditions. Each error row identifies the early window (minutes), test channel, nominal end state (%), nominal rate (C) and exponential time constant (seconds). In the audit, times are seconds, pulse charge uses Ah, previous current uses A and invalid row IDs use the original Data_Point value. Matched rows use both state and rate. The first rate in each state is 3.6C. In the allocation table, `asClose` counts assignments with total absolute voltage disagreement at or below that of the actual pairing. No random seed is needed.

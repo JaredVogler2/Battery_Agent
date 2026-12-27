@@ -1,0 +1,3 @@
+channel,primary_mae,primary_max,best_control,control_mae,relative_gain,mean_pass,max_pass,gain_pass
+15,2.9353235,7.3401654,state,0.6078765,-3.8288158,false,false,false
+16,2.9769584,7.3623835,state,0.6254471,-3.7597281,false,false,false

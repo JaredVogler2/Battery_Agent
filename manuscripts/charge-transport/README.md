@@ -145,6 +145,6 @@ The mathematical question and empirical question have different answers. Timing 
 
 ## 6. Decision and reproducibility
 
-Retain C05 as a mathematical constraint for testing future models. Next compare measured interruption and relaxation voltages against constant-resistance and diffusion models at common charge states, then examine finite-particle predictions. Keep C03 closed as a standalone predictor. The results do not authorize a hardware trial.
+Retain C05 as a mathematical constraint for testing future models. The [C06 follow-up](../../projects/charging/RELAXATION.md) found that extrapolating a single diffusion response underestimated voltage in all 69 eligible rests. Next examine finite-particle predictions and the role of earlier current. Keep C03 closed as a standalone predictor. The results do not authorize a hardware trial.
 
 The [dated plan](https://github.com/JaredVogler2/Battery_Agent/blob/20a16cbccea8bbc180e479afa1509390b3326d82/projects/charging/TRANSPORT_PLAN.md) covered C03–C04. C05 and the peak proof are subsequent theory. This AI-assisted working draft is for technical review. Independent human reproduction, prior-art review, source rights, authorship, funding and competing interests remain to be verified before submission. No new experiments or filings were made.

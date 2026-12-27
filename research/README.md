@@ -14,7 +14,8 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 | A07–A08 · Usable energy | Test the frozen voltage lookup at intervening visits and independently | [Ninth-visit predictions](../projects/ageing/VOLTAGE.md) passed average error criteria but were usually optimistic |
 | A01–A04 · Validation methods | Test weak-cell errors on independent lots and verify lifetime time axes | A reproducible overlap finding now has a [working paper](../manuscripts/archive-audit/) and a benchmark index |
 | S01–S04 · Storage and temperature | Repeat reference tests after common-temperature recovery on randomized channels | Distinguishes persistent change from reversible differences and instrument effects |
-| C03–C05 · Charge timing | [Compare relaxation with the transport model](../projects/charging/TRANSPORT.md) | A [necessary loss bound](../manuscripts/charge-transport/) holds in the model, yet peak concentration failed both life comparisons |
+| C06 · Voltage after interruption | [Vary the pulse order and preceding current](../projects/charging/RELAXATION.md) | The ten-minute fit failed in both channels and the first pulse had a different history |
+| C03–C05 · Charge timing | [Examine finite-particle corrections](../projects/charging/TRANSPORT.md) | A [necessary loss bound](../manuscripts/charge-transport/) holds in the model, yet peak concentration failed both life comparisons |
 | C01–C02 · Manufacturing and charging | Keep full testing and seek matched lots for independent replication | The short screening rule failed transfer and the order comparison has five cells per schedule |
 
 ## Record a candidate

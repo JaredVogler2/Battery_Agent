@@ -4,6 +4,8 @@
 
 The [transport comparison](TRANSPORT.md) found that the modeled diffusion peak failed both life-ranking tests. A [working paper](../../manuscripts/charge-transport/) gives a lower bound on resistive cost when that peak is constrained. Both use published schedules.
 
+The [one-hour voltage comparison](RELAXATION.md) tests the model against observed voltage after charge pulses and documents where early extrapolation failed.
+
 ## What changes when the charging time stays fixed?
 
 Attia and colleagues tested nine schedules with five cells each. Each targets 0–80% charge in ten minutes. A C-rate expresses current relative to nominal capacity. We reconstructed the fourth rate from the time left after three equal 20 percentage point steps. The results below use the first of two successive discharges below 0.88 Ah as the end of life.

@@ -53,4 +53,6 @@ The [previous comparison](README.md) identified groups 2 and 3 in zero-based sou
 
 ## What to test next
 
+[Follow-up C06](RELAXATION.md) tested the slower voltage response. The first normal reading came 120 s after the interruption, leaving the instantaneous drop unresolved.
+
 Validate the model against a measurement closer to transport than lifetime. Compare immediate voltage changes and slower relaxation after interruptions at common charge states. Separate instrument timing and ohmic drop from gradual changes. Compare a constant resistance baseline against a diffusion response with independently evaluated parameters. Whole-cell voltage alone cannot identify the graphite potential or lithium plating. Any later physical comparison of charge order needs replicated lots, randomized channels, measured temperature and input energy, and independent safety review.
