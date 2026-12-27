@@ -123,3 +123,44 @@ The [script](scripts/particles.cjs) checks the Git object IDs of the raw files a
 - [Timing](results/particle_audit.csv) and [counts](results/particle_counts.csv) include the first return and the interval from the previous rest end to the next pulse onset. A clock discrepancy of 90 s in fast CH15 concerns the final rest, which is excluded from voltage scoring. [Voltage ranges](results/particle_ranges.csv) show full-block voltage extrema and hour coverage.
 - [Reference levels](results/particle_refs.csv) and [paired differences](results/particle_comparisons.csv) use mV. Distances in the [comparison summary](results/particle_voltage.csv) are absolute values. Unchanged, missing or unmatched observations have blank paired fields.
 - [Forecast errors](results/particle_errors.csv) are prediction minus observation in mV. Numeric suffixes 15 and 16 identify single-channel calibration. A blank adjusted value means no matching charge reference. Mean and maximum errors in the [decisions](results/particle_gates.csv) are absolute. Gain is one minus the ratio of MAEs. Omissions change scoring only. Seven decimal places in the derived tables support recomputation and carry no claim of sensor precision.
+
+## Aged cells and forecast limits
+
+From projects/charging, use Node.js 20 or newer without extra dependencies. Run these checks offline against the tracked evidence.
+
+```sh
+node scripts/aged.cjs
+node scripts/recovery.cjs
+node scripts/ambiguity.cjs
+```
+
+The first checks six derived tables using the April audit, positions, forecast errors and the January particle counts. The second proves both sides of the mathematical bracket and compares three tables, using BigInt arithmetic for the certificate. The third verifies 1,806 saved curves, tests early and hour feasibility independently by clipping the two-amplitude triangle, and checks the summary and figure. To repeat the full vertex search on the centered inputs, run `node scripts/ambiguity.cjs --solve`.
+
+### Rebuild from the original files
+
+First run the [pulse charge audit](#pulse-charge-audit) source commands in the same shell. Keep its temporary archive folder. The next commands add four files from a separate publication repository under their original paths. Verify Git blob identities with the built-in source checks. The pulse audit supplies the saved calibration and count tables used by C09.
+
+```sh
+test -n "$archive" && test -d "$archive/Validation/Overpotential analysis" || exit 1
+revision=0068fd0136bcd65884f5cd94b2b967c1ba73a668
+folder=figures/SI/cell_char
+base="https://raw.githubusercontent.com/chueh-ermon/battery-fast-charging-optimization/$revision/$folder"
+mkdir -p "$archive/$folder/unused"
+for name in 2019-04-19-GITT_aged_CH34.csv unused/2019-04-19-GITT_aged_CH33.csv \
+  unused/2019-04-19-GITT_aged_CH33_Metadata.csv unused/2019-04-19-GITT_aged_CH34_Metadata.csv
+do
+  curl -fsSL "$base/$name" -o "$archive/$folder/$name" || exit 1
+done
+node scripts/aged.cjs --source "$archive"
+node scripts/recovery.cjs
+node scripts/ambiguity.cjs --source "$archive"
+```
+
+Source mode checks 11 C09 outputs, 3 exact-example files and 5 empirical C10 outputs. Append `--write` to the corresponding commands to replace derived files. The first analysis used V8 and in-memory file adapters. We checked source object IDs against GitHub's pinned trees. Native Node filesystem and hashing calls await local verification.
+
+### Read the evidence
+
+- [April forecasts](results/aged_errors.csv) store predicted minus observed mV. The last column is blank where no eligible January reference at the same rate and nominal block exists. The detailed comparison and file selection appear in [C09](AGED.md).
+- The [certificate](results/recovery_certificate.csv) gives the normalized minimax bracket. Polynomial numerators are exact decimal integers. Read them as strings or BigInt. In [the nodes](results/recovery_nodes.csv) only the x coordinates define the exact construction. Printed amplitudes, times and sample values are rounded for display.
+- [Centered measurements](results/ambiguity_samples.csv) use seconds and mV relative to the measured ten-minute value. The zero-based row index after the header is the ID in [cases](results/ambiguity_cases.csv) and [curve coefficients](results/ambiguity_witnesses.csv). For a curve evaluate `d + m*exp(-t/a) + n*exp(-t/b)`. Each feasible case has two rows marking its lower and upper forecasts. The two fitted curves can use different time constants.
+- The per-reading tolerance and gap are in mV. The pairs column counts feasible choices among 78 time-constant pairs. A blank gap means the search found no fit. The compatible field checks whether some feasible pair also agrees with the hour measurement. The additional short_gap field excludes times longer than 3600 s. The [summary](results/ambiguity_summary.csv) contains overlapping groups. Upper refers to the 100-point January charge bin. Do not sum across groups. Theoretical and empirical assumptions are detailed in the [working paper](../../manuscripts/voltage-recovery/).

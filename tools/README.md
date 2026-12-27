@@ -13,6 +13,9 @@ node projects/ageing/scripts/history.cjs
 node projects/charging/scripts/transport.cjs
 node projects/charging/scripts/relaxation.cjs
 node projects/charging/scripts/particles.cjs
+node projects/charging/scripts/aged.cjs
+node projects/charging/scripts/recovery.cjs
+node projects/charging/scripts/ambiguity.cjs
 ```
 
 See the [transport guide](../projects/charging/REPRODUCE.md#transport-and-resistive-loss) for raw input checks and the exact allocation comparison.
@@ -20,3 +23,5 @@ See the [transport guide](../projects/charging/REPRODUCE.md#transport-and-resist
 The [rest voltage guide](../projects/charging/REPRODUCE.md#rest-voltage) covers pulse timing, the source-based fits and the derived forecasts.
 
 Use the [pulse audit guide](../projects/charging/REPRODUCE.md#pulse-charge-audit) to reproduce C07–C08 from five historical files.
+
+The [aged-cell and voltage forecast guide](../projects/charging/REPRODUCE.md#aged-cells-and-forecast-limits) covers C09–C10, including the exact bound, curve checks and the full search.

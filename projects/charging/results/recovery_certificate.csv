@@ -1,0 +1,16 @@
+quantity,value
+lower_per_unit,0.100598372745
+upper_per_unit,0.100598372746
+lower_at_200_mV,20.119674549000
+upper_at_200_mV,20.119674549200
+leaves,86
+max_depth,19
+q_lo_times_1e12,-1
+q_hi_times_1e12,201196745491
+q1_times_1e15,5452669718065234
+q2_times_1e15,-47288873567626844
+q3_times_1e15,143553951165504500
+q4_times_1e15,-177900446282702550
+q5_times_1e15,77182698966759660
+lower_baseline_mV,-85.303979091
+upper_baseline_mV,0

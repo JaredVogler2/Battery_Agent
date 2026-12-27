@@ -32,8 +32,8 @@ function readTable(s) {
 }
 
 function parse(text,file) {
-    const series=file.includes('slow')?'slow':'fast';
-    const rates=series==='fast'?fast:slow, channel=+file.match(/CH(\d+)\.csv/)[1];
+    const series=file.includes('aged')?'aged':file.includes('slow')?'slow':'fast';
+    const rates=series==='slow'?slow:fast, channel=+file.match(/CH(\d+)\.csv/)[1];
     const lines=text.trim().split(/\r?\n/);
     check(lines.shift().startsWith('Data_Point,Test_Time,DateTime,Step_Time,Step_Index,Cycle_Index,Current,Voltage,Charge_Capacity,Discharge_Capacity,'),'header');
     const parts=[];
@@ -47,7 +47,7 @@ function parse(text,file) {
         parts.at(-1).rows.push({id,clock,t,I,v,qc,qd});
     }
     const start=parts.findIndex(s=>s.block===0 && s.k===3);
-    check(start===3,'first pulse');
+    check(start===(series==='aged'?1:3) && parts[start-1].k===2,'first pulse');
     const history=[], rests=[], exposure=[];
     let right=0,left=0,counter=0,invalid=0,gap=0;
     const stepEnd=i=>parts[i].rows.at(-1);
@@ -455,4 +455,6 @@ function main(args) {
     console.log((write?'Wrote ':'Verified ')+pending.size+' outputs. 180 rests, 78 changed labels with references, 107 forecasts.');
     if(!args.length)console.log('Use --source to repeat raw charge integration, voltage extraction and model fitting.');
 }
-main(process.argv.slice(2));
+module.exports={parse,chargeCheck,check,mean,median,peak,sum,csv,readTable,metrics,fast,levels,
+                pulseFits,simpleFits,inputs};
+if(require.main===module)main(process.argv.slice(2));

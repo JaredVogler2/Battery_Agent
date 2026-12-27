@@ -1,0 +1,3 @@
+series,channel,pre_discharge_mAh,return_s,return_mAh,counter_return_mAh,between_s,bad_rest_rows,max_transition_error_s,eligible,first_pp,later_min_pp,later_max_pp,left_max_mAh,counter_max_mAh,flagged,later_one_step
+aged,34,34.859437,666.9334,185.1467195,185.142203,667.1308,0,0.145,36,0.00057,3.1700232,3.2068296,0.3192658,0.1304556,0,0
+aged,33,26.675554,695.6091,193.3552249,193.331706,695.8075,0,0.1469,36,0.0013223,2.4210876,2.4603957,0.1312262,0.1770009,0,0

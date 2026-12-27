@@ -6,6 +6,7 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [What five voltage readings can tell us](manuscripts/voltage-recovery/) bounds the best possible one-hour forecast under explicit assumptions and checks 248 historical rests.
 - [Pulse charge audit](manuscripts/pulse-accounting/) explains a missing return of about 220 mAh in three historical files and the effect on voltage comparisons.
 - [Voltage after a charge pulse](projects/charging/RELAXATION.md) shows how the first pulse in a test series can change the apparent accuracy of a forecast.
 - [Fast charging and resistive loss](manuscripts/charge-transport/) derives a peak concentration limit and checks it against 224 published schedules.
@@ -47,6 +48,8 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-27 · [Voltage relaxation](projects/charging/RELAXATION.md) — A diffusion fit underestimated the one-hour voltage on all 69 eligible rests. The voltage changes on two channels agreed within 0.353 mV across 34 matched conditions. Fixed pulse order makes the effect of current hard to separate from test history.
 - 2026-12-27 · [Pulse series audit](manuscripts/pulse-accounting/) — In 105 of 108 slower-pulse rests, net input was about one charge step above the original label. Matching by net input reduced mean one-hour voltage disagreement from 26.16 to 0.93 mV across 78 comparisons. The upper group lacked a fast reference and reached 4.196 V during a pulse. Do not use these records as charging instructions.
 - 2026-12-27 · [Finite-particle forecast](projects/charging/PARTICLES.md) — On 107 slower-pulse rests, a sphere model missed one-hour voltage by 6.04 mV on average. All 27 predictions above the calibration range were high. The model failed the transfer criteria.
+- 2026-12-27 · [April pulse records](projects/charging/AGED.md) — A model calibrated in January missed one-hour voltage by 4.08 mV on average in the primary April file. A smaller charge imbalance recurred. Pulse voltage reached 4.579 V despite passing the charge label check. Do not use these data as operating instructions.
+- 2026-12-27 · [Limits on voltage forecasts](manuscripts/voltage-recovery/) — Two mathematical curves can agree exactly on five early readings and differ by 40.24 mV after an hour under an assumed 200 mV cap. At ±0.1 mV tolerance, 190 of 248 archived rests admitted competing fits more than 2 mV apart.
 
 ## Research decisions
 
@@ -54,7 +57,7 @@ The studies use mathematical models and published measurements. We have not buil
 |---|---|---|
 | Can we estimate available energy after storage? | [Compare history and voltage](projects/ageing/HISTORY.md) and keep full tests | Reserve errors across lots, loads, rest times and independent instruments |
 | Can charge timing help at fixed speed? | [Check charge balance and current history](manuscripts/pulse-accounting/) before comparing rates | Multi-lot life, temperature and measured energy |
-| Can testing end earlier? | Keep full tests and [evaluate errors on weak cells](projects/ageing/BENCHMARK.md) | Instrument repeatability, false rejects and test cost |
+| Can testing end earlier? | Keep full tests and [verify what early readings determine](manuscripts/voltage-recovery/) | Instrument repeatability, false rejects and test cost |
 | Can a different chemistry deliver more useful energy per dollar? | [Test sodium-ion lifetime and variable loads](projects/stationary/) | Calendar aging, standby losses, yield and installed cost |
 
 Charge timing and early screening share [scripts and results](projects/charging/REPRODUCE.md). Charging rates describe historical tests only. They are unsuitable as operating instructions for other cells.

@@ -69,6 +69,10 @@ The worst miss in every channel occurred on the first pulse of the final block. 
 
 [Signed errors](results/particle_errors.csv) · [Pooled and individual results](results/particle_results.csv) · [Criteria](results/particle_gates.csv) · [Position and charge groups](results/particle_sections.csv) · [Rate omissions](results/particle_dropped.csv) · [Calibration sensitivity](results/particle_sensitivity.csv)
 
+## Follow-up
+
+The [April transfer](AGED.md) repeated the test without recalibrating the shared parameters. The [recovery analysis](../../manuscripts/voltage-recovery/) investigates what the voltage samples alone can determine.
+
 ## Prior work and next test
 
 [Parhizi and Jain](https://doi.org/10.1149/1945-7111/ab847c) treated spherical diffusion with time-dependent flux. [Bharathraj et al.](https://doi.org/10.1016/j.isci.2025.113769) solved spherical relaxation with a prescribed initial profile. [Kang and Chueh](https://doi.org/10.1149/1945-7111/ac3940) review pitfalls in extracting diffusion coefficients from intermittent titration. [Kirk et al.](https://doi.org/10.1149/1945-7111/ac0bf7) show how particle-size distributions can affect slow relaxation. [Tuchel et al.](https://doi.org/10.1149/1945-7111/aea7e1) study extrapolation in half-cells. This analysis applies established ideas to a specific transfer problem. It does not establish a new transport law.

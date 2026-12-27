@@ -1,0 +1,3 @@
+channel,n,mae,worst,best,best_mae,mean_pass,max_pass,gain_pass
+34,36,4.0757969,52.1899745,history,3.6391202,false,false,false
+33,36,3.6142358,40.8923625,history,3.198185,false,false,false
