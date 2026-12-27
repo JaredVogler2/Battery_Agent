@@ -1,0 +1,22 @@
+# C07–C08 · Particle size, charge accounting and transfer to slower pulses
+
+27 December 2026 · Analysis plan before evaluating sphere forecasts or comparing January 18 voltage endpoints. We know the earlier [C06 results](RELAXATION.md). We inspected timing, current, initial counters and nominal labels and found an unexpected first return step. The charge observation is exploratory. The voltage comparisons below are specified after that observation. Shared hardware or cells are possible.
+
+## C08 · Are test positions comparable?
+
+Use the pinned [Attia archive](https://github.com/petermattia/battery-parameter-spaces/tree/ec9508f9d2d6098f6e9a46dfaf79a222e65d7491/Validation/Overpotential%20analysis). Use January 14 channels 15 and 16 and January 18 slow gitt channels 14–16. Compare the scripts' nominal 20, 40, 60 and 80 percent end states (cycles 0–3) to **net charge from the beginning of the first charge pulse** divided by nominal 1.1 Ah. Unknown initial inventory, usable capacity and efficiency prevent identification of absolute state of charge.
+
+1. From step 3 of cycle 0, integrate current by right endpoints with each step clock starting at zero. Repeat by left endpoints using the first current for the first interval. Reconstruct from step-end capacity counters respecting resets and the initial discharge counter. Include returns and block transitions. Audit clocks, resting current and gaps. Flag discrepancies with labels above five percentage points.
+2. The January 18 first return step lasts about 0.009 s. Test whether all subsequent rests accumulate one additional 0.22 Ah step. Require a 19–21 percentage point excess for each by both right integration and counter reconstruction with agreement within 0.5 percentage points. Check the first rest separately. Measure January 14 likewise.
+3. For a separate voltage check take the median voltage near 3600 s in each fast channel and nominal state excluding the first rate, then average the two channels. Compare slow readings to this reference under the original labels and nearest 20-point net charge bins. Require a sample within 0.1 s. Compare only cases where the labels differ and both lie in the reference range. Keep the missing upper bin explicit. Seek at least 50% lower mean absolute deviation and improvement in two of three blocks per slow file. Repeat with only the ninth rate position in each file where recorded. Do not infer absolute charge state from voltage.
+
+## C07 · Does finite geometry improve the one-hour forecast?
+
+Follow [C06](RELAXATION_PLAN.md) timing rules for 120, 240, 360, 480, 600 and 3600 seconds. Retain all eligible slow rests regardless of state. Fit voltage intercept and amplitude using five actual early times and predict at 3600 seconds. Record signed and absolute error in mV. The primary model assumes an initially uniform spherical particle, constant diffusivity, a constant-flux pulse of measured length and zero flux during rest. Voltage is affine in surface concentration.
+
+- Compare to last reading, semi-infinite pulse, inverse square root, log time, exponential, and the C06 state median correction pooled across faster channels by original label. Show the state median correction under net charge bins too where covered.
+- For sphere and exponential separately choose the dominant decay time minimizing mean absolute error on all 69 eligible fast rests from 60 to 3600 s in 30 s steps, choosing the shorter in a tie. Freeze across slow files. Repeat using each fast channel separately as a sensitivity. Check the series with a longer truncation. Do not infer material diffusivity.
+- As a secondary test include previous current steps in the sphere using each step's integrated average current and duration, from the first charge pulse onward. Begin at uniform concentration. Calibrate separately by the same rule. Report sensitivity to first pulse per block, nominal state and missing timestamps.
+- Advance the single-pulse sphere only if each slow channel has mean absolute error at most 1 mV, maximum at most 3 mV and mean error at least 20% below the strongest full-coverage comparator including the history model. Rescore after omitting each rate without recalibration. Other outcomes remain exploratory.
+
+Fixed order confounds current with history. Separate cell identity, instrument calibration and absolute charge state are unverified. This estimates later voltage without physically shortening a rest. No safety or control conclusions follow.
