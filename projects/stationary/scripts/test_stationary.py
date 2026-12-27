@@ -73,3 +73,20 @@ class Tests(unittest.TestCase):
         groups = [dict(model='Na_HE',temp=t,mean_change_Ah_pct_2=c,mean_efficiency=e)
                   for t,c,e in [(25,-4,.8),(30,-2,.9),(35,-1,.9),(45,2,.95)]]
         self.assertEqual([r['both'] for r in trend(groups)],[True,False,False])
+
+    def test_energy_factors(self):
+        from energy import factors
+        self.assertEqual(factors(2,1,8,3),(.5,.75))
+        with self.assertRaises(ValueError):
+            factors(1,0,1,1)
+
+    def test_symmetric_contrast(self):
+        from energy import split, compare
+        a,b=(.8,.9),(.9,.8)
+        q,v=split(a,b)
+        self.assertAlmostEqual(q,8.5)
+        self.assertAlmostEqual(v,-8.5)
+        self.assertAlmostEqual(q,-split(b,a)[0])
+        r=compare([a,b],[(1,1)])
+        self.assertAlmostEqual(r['gap_pp'],28)
+        self.assertAlmostEqual(r['charge_pp'],(r['charge_first_pp']+r['charge_last_pp'])/2)

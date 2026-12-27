@@ -27,6 +27,8 @@ These are computational analyses of published measurements. We have not built a 
 - 2026-12-27 · [Research program](research/README.md) — Added candidate IDs, evidence and disclosure records, an invention record template and offline verification.
 - 2026-12-27 · [Ageing archive audit](manuscripts/archive-audit/) — 1,135 MATLAB paths map to 818 distinct digests from 33 inferred cell identifiers. Three cell-disjoint folds each cover nine protocols. Effect on prediction error remains untested.
 
+- 2026-12-27 · [Energy accounting](projects/stationary/ENERGY.md) — At 10 °C the output-to-input charge ratio accounts for 16.51 of the 17.95 percentage points separating the two sodium models during high-load tests. The physical mechanism remains unresolved.
+
 ## Research decisions
 
 | Question | Current decision | Evidence still needed |

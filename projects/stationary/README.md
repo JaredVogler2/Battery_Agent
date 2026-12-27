@@ -10,6 +10,8 @@
 
 **Prioritize usable energy per cell and lifetime testing for high-power sodium-ion.** Its second-cycle efficiency approached LFP at four hours. Its lower output per cell would require about 76% more cells for the same energy. This comparison covers three specific 18650 models at 25 °C, four cells each. Other formats, temperatures and chemistries may differ.
 
+[Charge and voltage contributions to high-load efficiency](ENERGY.md)
+
 ## What did the cells deliver?
 
 We extracted [240 charge/discharge pairs](results/cycles.csv) from [Rehm et al.](https://doi.org/10.14459/2024mp1762675). Integrating voltage times current agreed with the recorded energy to within 0.043% for every step. The table estimates performance at equal discharge duration by interpolation between measured constant-power settings, using the second pair at each setting. Efficiencies are discharge Wh divided by charge Wh at the cell terminals.

@@ -70,3 +70,7 @@ The warm manifest adds only HAKADI at 30, 35 and 45 °C (12 files, approximately
 - For the later load block use 110–111 and 114–115 in order twice per mode per group, across four groups. Use measured energy throughout. Verify the constant-current charge setting near 1C. The power-controlled steps can encounter current limiting. An initial check assuming all their average powers were within 2% of nominal failed on HAKADI 054 at 10 °C. We retain all records and report each cell's range of measured average charge power divided by nominal Wh in cp_min_per_h and cp_max_per_h.
 - Net nominal is signed cumulative input minus output Ah divided by rated Ah. Excess Ah is max(0, 0.99 × input − 1.01 × output − 1.2 × rated Ah). These are stress assumptions. The earlier balance audit independently integrated the recorded current only for the 12 HAKADI files at 10–25 °C. Other records use the instrument step totals.
 - The cell summary reports means, minima and maxima by chamber and model. The warm comparison is defined in [REFERENCE_PLAN.md](REFERENCE_PLAN.md). All serial identifiers should be read as strings.
+
+## Energy ratio decomposition
+
+Run `python scripts/energy.py` offline after the reference extraction. It regenerates energy_factors.csv and energy_contrasts.csv from reference_cells.csv. [S04](ENERGY.md) gives the identity, group weighting, order sensitivity and limitations. The inventory allowance is specific to HAKADI. Missing values in that sensitivity column for other models are intentional.
