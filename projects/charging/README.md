@@ -24,6 +24,8 @@ At a stricter 0.99 Ah cutoff, group 3 still leads on mean life at 789 cycles, bu
 
 ## Early screening
 
+**Update 2026-12-27** · The [second transfer test](REPLICATION.md) failed. Keep both rules out of production sorting.
+
 Within each schedule, we compared mean discharge capacity over readings 16–20 against 6–10. A **larger increase** predicted **shorter life**. The discovery set scored 64.5/90 pairs with half credit for ties. We explored multiple windows on those cells. We then [fixed the test](transfer.md) before scoring a separate 43-cell file, using its column positions as supplied.
 
 The second set scored **86/120 (71.7%)** across eight identical-profile groups. Shuffling scores within each group 50,000 times gave one-sided p ≈ 0.00050 including the observed ordering. This preserves shared cells across comparisons. It assumes exchangeability within groups. Three groups supply 84 pairs. Even excluding the strongest 25/28 group leaves 61/92. This is a ranking result, with 34 incorrect comparisons and no calibrated prediction of cycles remaining. Batch, temperature and channel differences could explain part of the association.

@@ -9,8 +9,8 @@ BASE = 'https://raw.githubusercontent.com/petermattia/battery-parameter-spaces/e
 OUT = Path('results')
 
 
-def load():
-    for line in Path('inputs.sha256').read_text().splitlines():
+def load(manifest='inputs.sha256'):
+    for line in Path(manifest).read_text().splitlines():
         digest, name = line.split()
         data = urllib.request.urlopen(BASE + name, timeout=60).read()
         if hashlib.sha256(data).hexdigest() != digest:
