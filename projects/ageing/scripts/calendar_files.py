@@ -13,13 +13,23 @@ def sources(folder):
                   if '/calendar_ageing/10_CheckUp/' in p and p.endswith('.txt'))
 
 
-def main(folder):
+def initial(folder):
+    return sorted((p,h) for p,h in manifest(folder).items()
+                  if '/calendar_ageing/00_' in p and p.endswith('.txt'))
+
+
+def main(folder,include_initial=False):
     folder.mkdir(exist_ok=True,parents=True)
     files=sources(folder)
     assert len(files)==len({Path(p).name for p,h in files})==35
+    if include_initial:
+        files+=initial(folder)
     def fetch(pair):
         path,digest=pair
         dst=folder/Path(path).name
+        if '/00_' in path:
+            dst=folder/Path(path).parent.name/Path(path).name
+            dst.parent.mkdir(exist_ok=True)
         for attempt in range(4):
             try:
                 data=dst.read_bytes() if dst.exists() else download(path)
@@ -37,4 +47,4 @@ def main(folder):
 
 
 if __name__=='__main__':
-    main(Path(sys.argv[1]))
+    main(Path(sys.argv[1]),'--initial' in sys.argv[2:])
