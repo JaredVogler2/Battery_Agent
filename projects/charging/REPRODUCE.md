@@ -164,3 +164,29 @@ Source mode checks 11 C09 outputs, 3 exact-example files and 5 empirical C10 out
 - The [certificate](results/recovery_certificate.csv) gives the normalized minimax bracket. Polynomial numerators are exact decimal integers. Read them as strings or BigInt. In [the nodes](results/recovery_nodes.csv) only the x coordinates define the exact construction. Printed amplitudes, times and sample values are rounded for display.
 - [Centered measurements](results/ambiguity_samples.csv) use seconds and mV relative to the measured ten-minute value. The zero-based row index after the header is the ID in [cases](results/ambiguity_cases.csv) and [curve coefficients](results/ambiguity_witnesses.csv). For a curve evaluate `d + m*exp(-t/a) + n*exp(-t/b)`. Each feasible case has two rows marking its lower and upper forecasts. The two fitted curves can use different time constants.
 - The per-reading tolerance and gap are in mV. The pairs column counts feasible choices among 78 time-constant pairs. A blank gap means the search found no fit. The compatible field checks whether some feasible pair also agrees with the hour measurement. The additional short_gap field excludes times longer than 3600 s. The [summary](results/ambiguity_summary.csv) contains overlapping groups. Upper refers to the 100-point January charge bin. Do not sum across groups. Theoretical and empirical assumptions are detailed in the [working paper](../../manuscripts/voltage-recovery/).
+
+## Voltage timing
+
+Run from `projects/charging` with Node.js 20 or later. The default commands read the saved evidence, validate the mathematics and regenerate downstream results in memory.
+
+```sh
+node scripts/timing_bounds.cjs
+node scripts/timing.cjs
+```
+
+The following optional checks repeat the numerical search and rebuild the intermediate measurements. For the latter use the two pinned source folders described [above](#aged-cells-and-forecast-limits), including both April metadata files. Use the same archive root and run the C10 source check first.
+
+```sh
+node scripts/timing_bounds.cjs --search
+node scripts/ambiguity.cjs --source "$archive"
+node scripts/timing.cjs --source "$archive"
+```
+
+Append `--write` only when intentionally replacing results. Use the bounds command before the empirical command. Only `--search --write` replaces the numerical candidates and only `--source "$archive" --write` replaces the later observations. Floating-point pivots and rounding can vary by runtime. Compare certified intervals and decisions before accepting any changes. The default integer proof does not rerun the optimizer.
+
+- [Candidates](results/timing_candidates.json) use integer scale $10^{12}$. The fixed array stores tolerance in microvolts, minute of extra reading (0 means none), baseline difference, predictor coefficients and pairs of node and signed mass. The dense array gives the cutoff minute, scaled lower endpoint p, baseline and pairs of integer exponent and scaled signed mass. See [the derivation](../../manuscripts/voltage-timing/).
+- [Fixed schedule limits](results/timing_limits.csv) report residual bounds lo and hi in scaled units, sum of absolute weights l1, subdivision leaf counts and outward-rounded error brackets in mV. [Continuous limits](results/timing_density.csv) give numerator bounds before normalization, the common divisor for baseline and signed masses and the lower error bound in mV. A second calculation checks minute 46 using linear interpolation and a curvature bound.
+- [Later observations](results/timing_samples.csv) join to [C10 samples](results/ambiguity_samples.csv) by zero-based data row. For index k, dtk is the timestamp minus 120k seconds in **milliseconds**. vk is the measured voltage minus the ten-minute reference in **mV**. C10 supplies the observed endpoint. Blanks indicate missing times outside ±0.1 second. The source check repeats the match to the C10 file, position, early samples and target.
+- [Comparison](results/timing_summary.csv) uses the same 247 complete rests or all available rests per time. File groups and charge bins overlap. The id field identifies a largest absolute error. The within count and fraction use 1 mV. Bias is forecast minus measured endpoint. The estimate method is the model-based estimator. Violations apply only to it.
+- [Individual errors](results/timing_errors.csv) and [decisions](results/timing_gates.csv) concern the first qualifying time at ±0.1 mV. [Allowance failures](results/timing_violations.csv) cover all schedules. The [amplitude and shape checks](results/timing_caps.csv) use actual times and list time indices in the pair and triple columns. The [figure](results/timing.svg) uses the certified upper limits and complete-cohort errors.
+- The first run used V8 with in-memory file adapters and GitHub object IDs from pinned trees. Source matching was checked against those IDs. Native Node file operations and independent local digest computation remain to be verified.

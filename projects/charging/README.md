@@ -2,6 +2,8 @@
 
 [Research log](../../README.md) · [Evidence](SOURCES.md) · [Reproduce](REPRODUCE.md)
 
+The [voltage timing paper](../../manuscripts/voltage-timing/) compares the benefit of one extra reading with a mathematical limit for continuous sampling. The estimator reduced the largest observed errors but lost to the last reading on average. See the [comparison plan](TIMING_PLAN.md) and [density plan](DENSITY_PLAN.md).
+
 The [April transfer check](AGED.md) found large voltage forecast errors and pulse voltages up to 4.579 V. The [mathematical working paper](../../manuscripts/voltage-recovery/) examines whether any predictor using five early readings could guarantee a small error under stated assumptions.
 
 The [pulse charge audit](../../manuscripts/pulse-accounting/) found a short return step in three slower-pulse records. The [finite-particle test](PARTICLES.md) shows why voltage transfer should be checked across the actual charge range. Some archived pulse voltages reach 4.196 V. Treat these records as research evidence only.

@@ -92,7 +92,7 @@ function parse(text,file) {
                        counter_mAh:1000*counter,net_pct:r,bin,offset_pp:r-nominal,
                        counter_offset_pp:100*counter/1.1-nominal,flag:+(Math.abs(r-nominal)>5),
                        missing_s:missing.join('/'),eligible:+!missing.length};
-            rests.push({row,history:history.slice(),early:targets.slice(0,5).map(near),
+            rests.push({row,restRows:rows,history:history.slice(),early:targets.slice(0,5).map(near),
                         target:missing.includes(3600)?null:near(3600).v});
             if(rests.length===36)break;
         }

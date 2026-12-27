@@ -1,0 +1,15 @@
+minute,cohort,group,n,worst,mae,last,line,max_pass,mae_pass,pass
+58,complete,fast15,34,0.4453276,0.351242,0.0437824,0.053682,true,false,false
+58,complete,fast16,35,0.4790735,0.3680784,0.04112,0.0723768,true,false,false
+58,complete,slow14,35,0.438812,0.2972929,0.2124943,0.3518904,true,false,false
+58,complete,slow15,35,0.471402,0.3108933,0.1837371,0.2600896,true,false,false
+58,complete,slow16,36,0.4757724,0.312639,0.2201944,0.3228666,true,false,false
+58,complete,aged34,36,0.482792,0.2994896,0.1283667,0.2167587,true,false,false
+58,complete,aged33,36,0.5187366,0.2867764,0.1556472,0.1512986,true,false,false
+58,available,fast15,34,0.4453276,0.351242,0.0437824,0.053682,true,false,false
+58,available,fast16,35,0.4790735,0.3680784,0.04112,0.0723768,true,false,false
+58,available,slow14,36,0.4391043,0.3012321,0.2073861,0.3450624,true,false,false
+58,available,slow15,35,0.471402,0.3108933,0.1837371,0.2600896,true,false,false
+58,available,slow16,36,0.4757724,0.312639,0.2201944,0.3228666,true,false,false
+58,available,aged34,36,0.482792,0.2994896,0.1283667,0.2167587,true,false,false
+58,available,aged33,36,0.5187366,0.2867764,0.1556472,0.1512986,true,false,false
