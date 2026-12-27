@@ -1,0 +1,7 @@
+id,date,status,claim,evidence,limitation,next_test
+C01,2026-12-27,negative,Early ranking failed a second transfer gate,projects/charging/REPLICATION.md,Only six pairs within the new files,Use matched lots and frozen ten-reading comparator
+C02,2026-12-27,exploratory,Two consecutive low readings reproduce all 45 life labels,projects/charging/results/protocols.csv,Endpoint selected retrospectively,Check against independent traces with interruption logs
+S01,2026-12-27,exploratory,Cold HAKADI high-load charge gap exceeds the sensitivity allowance in four cells,projects/stationary/results/balance.csv,All checks share instrument channels,Independent current sensing and counterbalanced loads
+S02,2026-12-27,negative,Early thermal warning failed to outperform a chamber rule,projects/stationary/results/warning_summary.csv,Temperature separates all test labels,Validate on mixed outcomes within each temperature
+S03,2026-12-27,exploratory,HAKADI reference change worsens from 35 to 45 degrees C despite improved efficiency,projects/stationary/results/reference_summary.csv,No common-temperature recovery measure,Randomized reference recovery with matched throughput
+A01,2026-12-27,methods-draft,All 251 curated cycle-ageing digests recur in the complete set,projects/ageing/results/coverage.csv,Publisher inventory with one downloaded triplet,Verify identifiers and measure grouped versus random prediction error

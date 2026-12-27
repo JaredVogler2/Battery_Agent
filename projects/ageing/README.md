@@ -1,0 +1,29 @@
+# A01 · Long-term sodium-ion ageing
+
+**Decision on 2026-12-27** — Use the complete cycle-ageing collection and keep each serial in one fold. No cycle-life estimate has yet been made. [Methods note](../../manuscripts/archive-audit/README.md) · [Evidence register](../../research/claims.csv)
+
+## Use the index
+
+[folds.csv](results/folds.csv) maps each unique MATLAB file to its source path, checksum, normalized cell identifier, protocol, multiplicity and test fold. For each outer run select one fold for evaluation and the other two for training. Fit preprocessing and any model selection within the training cells only. Preserve the test cells as unseen units. Use an additional protocol holdout to evaluate new schedules. An outer fold contains all nine protocols, so this index alone cannot test that claim.
+
+[coverage.csv](results/coverage.csv) counts paths and identifiers. Read expected overlap as probabilities under independent file-level assignment. [sample.csv](results/sample.csv) records one downloaded triplet. The duplicate paths reflect the source's multiple ways to organize the same records. No issue with the source study is alleged.
+
+## Reproduce
+
+With Python 3.11+ from the repository root, run
+
+```sh
+python projects/ageing/scripts/audit.py --verify-sample
+python -m unittest discover -s projects/ageing/scripts
+git diff -- projects/ageing/results
+```
+
+The first command downloads the public TUM checksum manifest and three sample files (~8.5 MB total). A changed manifest fails closed. Omit --verify-sample for a manifest-only refresh. The tests work offline. No MATLAB objects are executed. Results use the cycle_ageing branch only and exclude text exports, calendar data and degradation mode fits.
+
+## Next scientific question
+
+Can protocol-matched early measurements improve prediction of later usable energy over a simple initial capacity baseline? Before estimating performance, verify sequence order, check-up definitions, temperature, cumulative throughput and reasons for missing records against the source documentation. File counts cannot stand in for cycles survived. Audit whether protocols have follow-up at a common horizon. If they do, freeze that horizon, metric, censoring treatment and a cell-level comparison before scoring. Stop if there is no comparable endpoint. Do not treat the nine curated serials as independent replication.
+
+## Source
+
+Julius Bahrke et al., [Ageing data for commercial sodium-ion batteries, including Check-ups and degradation mode analysis](https://doi.org/10.14459/2026mp1840745), Technical University of Munich, 2026. [Associated article](https://doi.org/10.1039/D6EB00020G). The index and calculations are derived from the supplied file inventory. The source retains its own terms.

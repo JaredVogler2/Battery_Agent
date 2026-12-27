@@ -1,22 +1,31 @@
 # Battery Agent
 
-A reproducible battery research program. Each project records the decision, evidence, uncertainty and next experiment, following the [Agentic Maths problem template](https://github.com/JaredVogler2/agentic_maths/blob/449424e432df32061da2b1daf8223dc614ded4e7/problems/TEMPLATE.md).
+We investigate battery designs and test methods that could improve useful life, charging, efficiency and manufacturing. We aim to produce evidence that other researchers can reproduce, methods worth publishing and technical advances suitable for invention review.
+
+**[Research portfolio](research/README.md) · [Claim register](research/claims.csv) · [Prior work](research/prior-work.md) · [Verify results](tools/README.md)**
+
+## Start here
+
+- [Working methods paper](manuscripts/archive-audit/) and [cell-grouped benchmark index](projects/ageing/) for commercial sodium-ion ageing.
+- [Charging and screening](projects/charging/) documents which early-life prediction failed to transfer.
+- [Storage and thermal performance](projects/stationary/) covers three commercial cell models and the limits of short-term measurements.
+
+These are computational analyses of published measurements. We have not built a prototype, established novelty or filed a patent. The structure adapts the [Agentic Maths problem template](https://github.com/JaredVogler2/agentic_maths/blob/449424e432df32061da2b1daf8223dc614ded4e7/problems/TEMPLATE.md).
+
+**This repository is public.** Keep unpublished inventions and restricted materials outside this checkout. See [disclosure history](research/disclosures.md) and [review workflow](research/README.md) before sharing new work.
 
 ## Dated changelog
 
 - 2026-12-27 · Started with fast charging and service life using published cell measurements. No physical experiments performed here.
 - 2026-12-27 · [Fast charging and life](projects/charging/) — Two temporary capacity drops changed the ranking of the leading schedules. Confirming the drop on the following cycle reproduced all 45 published lifetimes.
 - 2026-12-27 · [Manufacturing screen](projects/charging/#early-screening) — A small early capacity increase flagged the shorter-lived cell in 86 of 120 matched comparisons in a separate 43-cell dataset. Measurement precision matters. Evaluate on trial lots before using for sorting.
-
 - 2026-12-27 · [Screening follow-up](projects/charging/REPLICATION.md) — The 20-reading rule ranked 19 of 31 additional pairs correctly. A shorter rule won only across files and lagged on earlier data. Neither is ready for sorting.
-
 - 2026-12-27 · [Stationary storage](projects/stationary/) — High-power sodium-ion and LFP both reached an estimated 96.4% second-cycle efficiency over four hours. The sodium model required about 76% more cells per usable kWh. First-cycle differences warrant testing under changing loads.
-
 - 2026-12-27 · [Cold storage](projects/stationary/COLD.md) — At 10 °C four high-energy sodium cells lost efficiency at higher power. One fell from 81.5% to 54.3% on repetition. The high-power model passed a separate test for sensitivity to where cycle accounting starts.
-
 - 2026-12-27 · [Thermal warning and charge audit](projects/stationary/WARNING.md) — Four cold high-energy sodium cells accumulated a 4.13–5.10 Ah gap each over 16 pairs. The warning caught 61 of 64 test events but failed to beat the chamber-temperature comparison. Verify current independently before controller trials.
-
 - 2026-12-27 · [Reference capacity before and after testing](projects/stationary/REFERENCE.md) — At 10 °C the high-energy sodium model returned 16.08% less charge on average after testing, versus under 1% reductions for high-power sodium and LFP. At 45 °C the high-energy model had higher efficiency but a larger reduction than at 35 °C. Recovery remains unmeasured.
+- 2026-12-27 · [Research program](research/README.md) — Added candidate IDs, evidence and disclosure records, an invention record template and offline verification.
+- 2026-12-27 · [Ageing archive audit](manuscripts/archive-audit/) — 1,135 MATLAB paths map to 818 distinct digests from 33 inferred cell identifiers. Three cell-disjoint folds each cover nine protocols. Effect on prediction error remains untested.
 
 ## Research decisions
 

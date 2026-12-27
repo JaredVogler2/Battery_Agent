@@ -1,0 +1,15 @@
+# Public disclosure inventory · 2026-12-27
+
+GitHub reported public visibility for JaredVogler2/Battery_Agent on the review date. These are repository milestones. Commit dates are not independently verified first-publication dates, conception dates or proof of priority. Check hosting history, earlier presentations, prior repositories and third-party sources with counsel before relying on dates.
+
+| Public artifact | Reference | Contents to include in review |
+|---|---|---|
+| Early screening and charge order | [f47c63c](https://github.com/JaredVogler2/Battery_Agent/commit/f47c63c) | Window definitions, ranking and measurement noise |
+| Screening transfer | [fecb23d](https://github.com/JaredVogler2/Battery_Agent/commit/fecb23d) | Failed transfer and study design |
+| Stationary comparison | [b1fa3e3](https://github.com/JaredVogler2/Battery_Agent/commit/b1fa3e3) | Duration matching, break-even calculation |
+| Cold behavior | [8ac0929](https://github.com/JaredVogler2/Battery_Agent/commit/8ac0929) | Charge accounting and load comparisons |
+| Warning rule | [0ec4ab3](https://github.com/JaredVogler2/Battery_Agent/commit/0ec4ab3) | Rule, cutoffs, negative results and audit |
+| Reference changes | [928e943](https://github.com/JaredVogler2/Battery_Agent/commit/928e943) | Six-temperature analysis |
+| A01 | [Methods draft](../manuscripts/archive-audit/) | Public archive inventory, grouped splits and overlap probabilities |
+
+Public disclosure can affect filing options, which vary by jurisdiction. See [EPO guidance on absolute novelty](https://www.epo.org/en/legal/guidelines-epc/2025/g_vi_1.html) and [USPTO guidance on exceptions](https://www.uspto.gov/web/offices/pac/mpep/s2153.html). Do not assume a grace period applies. A scientific result, an inventive contribution and a patent claim require separate assessments.

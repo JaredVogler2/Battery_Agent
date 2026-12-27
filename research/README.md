@@ -1,0 +1,32 @@
+# Research and disclosure workflow
+
+The program seeks advances that improve batteries in practice. A useful outcome can be a validated design, a publishable measurement method, a reusable benchmark or a result that rules out a costly design choice.
+
+## Current portfolio
+
+The [claim register](claims.csv) is the decision record. IDs link to source data, evidence, counterevidence and the next experiment. Candidates are provisional. No patent search, patentability opinion, formal submission or new physical experiment has been completed.
+
+| Track | Best next step | Why |
+|---|---|---|
+| A01 · Validation methods | Quantify changes in lifetime prediction error from grouped evaluation | A reproducible overlap finding now has a [working paper](../manuscripts/archive-audit/) and a benchmark index |
+| S01–S03 · Storage and temperature | Repeat reference tests after common-temperature recovery on randomized channels | Distinguishes persistent change from reversible differences and instrument effects |
+| C01–C02 · Manufacturing and charging | Keep full testing and seek matched lots for independent replication | The short screening rule failed transfer and the order comparison has five cells per schedule |
+
+## Record a candidate
+
+1. Give it a stable ID. Copy the [study record](templates/study.md) for a **disclosure-cleared** project. Identify the application, metric, minimum useful change, strongest baseline, competing explanations and stopping condition. Record which outcomes have already been inspected.
+2. Record sources, versioned inputs and rights, scripts, environment, units, serial and batch grouping, uncertainties and exclusions. Freeze confirmatory decisions before reviewing outcomes. Mark later analyses exploratory. Preserve negative results. Put raw restricted files outside Git.
+3. Reproduce independently where possible. Compare with the closest published approach, a simple baseline and failure conditions. Record equipment, calibration, operator, lot and safety review for physical experiments. Distinguish observed outcomes from simulation and extrapolation.
+4. Update the register, dated root log and plain-language summary. Report the denominator, limits, failures, decision and direct link. Use the [release checklist](templates/release.md) and run the [offline checks](../tools/verify.py). Every paper figure should have a data source and regeneration command. Archive a versioned snapshot at review milestones.
+
+## Publication and invention review
+
+**This repository is public.** Before posting a new design, screen disclosures including code, figures, issues, commits, conference abstracts and preprints. Do not put unpublished implementations, private claim mappings, inventor interviews or restricted datasets in any branch here. A later deletion cannot reliably withdraw a public disclosure.
+
+For a potentially protectable idea, keep a dated record outside this repository in access-controlled storage. Use the blank [invention record](templates/invention.md) there. Preserve originals, contribution history and correspondence. Seek qualified patent counsel before release. Record the user's decision and scope. Publishing a public analysis does not authorize publication of an associated unpublished design. No filing, journal submission or external outreach is implied.
+
+For a paper, map each claim to the relevant figure, source, code and uncertainty. Check originality against the source paper and follow-up literature. Record authorship, funding, conflicts, data permissions and assistance accurately. A draft becomes a submission candidate only after technical reproduction, human review and disclosure clearance.
+
+## Existing disclosures and prior work
+
+[Disclosure inventory](disclosures.md) · [Source and prior-work map](prior-work.md) · [Reproduction guide](../tools/README.md)

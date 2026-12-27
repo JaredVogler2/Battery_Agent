@@ -1,0 +1,7 @@
+# Reproduce a research milestone
+
+From the root, install NumPy as described in the charging guide and run `python tools/verify.py`. This runs project tests, checks the claim register and relative Markdown file paths and regenerates the archive audit SVG. It does not validate external URLs, patent status, source licenses, scientific novelty or the raw experiments.
+
+To rebuild results from primary inputs, follow the individual instructions for [charging](../projects/charging/REPRODUCE.md), [stationary storage](../projects/stationary/REPRODUCE.md) and [ageing](../projects/ageing/README.md). Run `python manuscripts/archive-audit/figure.py` and inspect `git diff` after a rebuild.
+
+For a local snapshot of **tracked public material** use `git archive --format=zip --output=../battery-review.zip HEAD` then `sha256sum ../battery-review.zip`. Record the commit and checksum together. An archive is a reproducibility aid. It does not establish priority, protect a design or grant redistribution rights.
