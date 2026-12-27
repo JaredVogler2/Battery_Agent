@@ -5,3 +5,12 @@ From the root, install NumPy as described in the charging guide and run `python 
 To rebuild results from primary inputs, follow the individual instructions for [charging](../projects/charging/REPRODUCE.md), [stationary storage](../projects/stationary/REPRODUCE.md) and [ageing](../projects/ageing/README.md). Follow the [capacity benchmark steps](../projects/ageing/REPRODUCE.md) for the second study. Run `python manuscripts/archive-audit/figure.py` and inspect `git diff` after a rebuild.
 
 For a local snapshot of **tracked public material** use `git archive --format=zip --output=../battery-review.zip HEAD` then `sha256sum ../battery-review.zip`. Record the commit and checksum together. An archive is a reproducibility aid. It does not establish priority, protect a design or grant redistribution rights.
+
+Run the two independent JavaScript checks from the repository root with Node.js 20 or later. The Python command above does not invoke them.
+
+```sh
+node projects/ageing/scripts/history.cjs
+node projects/charging/scripts/transport.cjs
+```
+
+See the [transport guide](../projects/charging/REPRODUCE.md#transport-and-resistive-loss) for raw input checks and the exact allocation comparison.

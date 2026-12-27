@@ -22,3 +22,39 @@ python scripts/design.py
 ```
 
 The first uses replication.sha256, the second reuses inputs.sha256 and the last runs offline. Expect 19/31 and 26/31, then 86/120 for the test2 change rule and 93 pairs for the 65% design. Exact enumeration is intended for these small groups (maximum eight cells).
+
+## Transport and resistive loss
+
+Use Node.js 20 or newer with only its standard library. From projects/charging run
+
+```sh
+node scripts/transport.cjs
+```
+
+This verifies nine files offline. It reads [profile ranks](results/transport_ranks.csv), recomputes the rankings, all single omissions, the published grid, family ranges and numerical lower bounds, then compares them and the SVG to disk. It exercises constant and reordered currents, ties, exact allocations with synthetic labels, transport identities, agreement between bin and step peaks, and composite Simpson quadrature of the kernel moments. It also checks every grid point against the sampled analytical envelope. Add `--write` to regenerate these nine files.
+
+To rebuild the ranks and the exact two-group comparison as well, use the exact files from the [original archive](https://github.com/petermattia/battery-parameter-spaces/tree/ec9508f9d2d6098f6e9a46dfaf79a222e65d7491) with unmodified line endings and byte order marks. The following example fetches only the ten data files from the pinned commit. It requires curl in a POSIX shell.
+
+```sh
+archive=$(mktemp -d)
+revision=ec9508f9d2d6098f6e9a46dfaf79a222e65d7491
+mkdir -p "$archive/domhan_comparison" "$archive/Validation"
+for path in policies_all.csv Validation/final_results.csv \
+  domhan_comparison/IvsSOC_train.csv domhan_comparison/y_train.csv \
+  domhan_comparison/IvsSOC_test1.csv domhan_comparison/y_test1.csv \
+  domhan_comparison/IvsSOC_test2.csv domhan_comparison/y_test2.csv \
+  domhan_comparison/IvsSOC_validation.csv domhan_comparison/y_validation.csv
+do
+  curl -fsSL "https://raw.githubusercontent.com/petermattia/battery-parameter-spaces/$revision/$path" -o "$archive/$path" || exit 1
+done
+node scripts/transport.cjs --source "$archive"
+```
+
+The source mode checks Git blob IDs embedded in [the script](scripts/transport.cjs), 171 paired rows, all nine validation groups, 224 policy rows and all eleven output files. Add `--write` to this command for a full rebuild. Keep the source directory outside the public repository. Expected results include 95 within-file profiles, 186 of 252 allocations, both required ranking comparisons failing, and seven numerical bounds. The initial analysis ran in V8 using archive contents and object IDs from GitHub. File reads and writes used an in-memory adapter. Native Node filesystem and hash calls still need a separate local run.
+
+### Field guide
+
+- `profile` is a sequence of rate × number of one-percentage-point bins. The validation `group` and grid `index` start at zero and refer to different source files. Mean and median ranks equal one plus the number of strictly shorter-lived profiles in the same file. Group totals and cell-level labels are unnecessary for rechecking the ranking.
+- `step`, `bin`, `terminal` and `heating` are ratios to the constant-current reference. `bound` limits absolute terminal deviation. `peak_floor` is a lower limit on the peak at that resistive cost. `peak_slack` is the peak minus that floor. `peak_rate` and `last_rate` use C, `inverse_min` uses reciprocal minutes.
+- `accuracy` is a fraction, `pp` denotes percentage points and `ties` counts pairs earning half credit. `all_times` includes every profile in that file. `median` retains the primary time window. Allocation extremes include ties. Omission limits are sensitivity ranges.
+- `drop_pct` is a percentage. Both loss floors and `grid_min_excess_H` are fractions above one. Blank minima indicate no qualifying policy. Read scaled moments as integers to preserve all digits. The script uses exact integer arithmetic for rounding each witness and floating point for the schedule comparisons.

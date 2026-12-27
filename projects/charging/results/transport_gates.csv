@@ -1,0 +1,5 @@
+set,required,step,heating,delta_pp,omit_low_pp,omit_high_pp,accuracy_pass,gain_pass,deletion_pass
+train,false,0.6233333333,0.555,6.8333333333,1.0869565217,11.4130434783,false,true,true
+test1,false,0.5562770563,0.5303030303,2.5974025974,-4.7619047619,10.4761904762,false,false,false
+test2,true,0.6428571429,0.8214285714,-17.8571428571,-28.5714285714,4.7619047619,false,false,false
+validation,true,0.3888888889,0.9583333333,-56.9444444444,-66.0714285714,-48.2142857143,false,false,false

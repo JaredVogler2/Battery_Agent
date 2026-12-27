@@ -6,6 +6,7 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [Fast charging and resistive loss](manuscripts/charge-transport/) derives a peak concentration limit and checks it against 224 published schedules.
 - [When past measurements help](projects/ageing/HISTORY.md) compares four energy estimates and shows how one unusual cell changed the conclusion.
 - [Usable energy after storage](projects/ageing/VOLTAGE.md) tests a rested voltage estimate against 22 later measurements.
 - [Calendar storage paper](manuscripts/calendar-checks/) compares energy before recharging with full capacity after recharging.
@@ -13,7 +14,7 @@ We investigate battery designs and test methods that could improve useful life, 
 - [Charging and screening](projects/charging/) documents which early-life prediction failed to transfer.
 - [Storage and thermal performance](projects/stationary/) covers three commercial cell models and the limits of short-term measurements.
 
-These are computational analyses of published measurements. We have not built a prototype, established novelty or filed a patent. The structure adapts the [Agentic Maths problem template](https://github.com/JaredVogler2/agentic_maths/blob/449424e432df32061da2b1daf8223dc614ded4e7/problems/TEMPLATE.md).
+The studies use mathematical models and published measurements. We have not built a prototype, established novelty or filed a patent. The structure adapts the [Agentic Maths problem template](https://github.com/JaredVogler2/agentic_maths/blob/449424e432df32061da2b1daf8223dc614ded4e7/problems/TEMPLATE.md).
 
 **This repository is public.** Keep unpublished inventions and restricted materials outside this checkout. See [disclosure history](research/disclosures.md) and [review workflow](research/README.md) before sharing new work.
 
@@ -40,13 +41,14 @@ These are computational analyses of published measurements. We have not built a 
 
 - 2026-12-27 · [Voltage uncertainty](projects/ageing/VOLTAGE_LIMITS.md) — Two cells only 1.79 mV apart differed by 0.322 Wh before recharge. At a hypothetical ±1 mV reading tolerance, any fixed voltage-only curve faces at least 0.161 Wh worst-case error on the pooled later checks.
 - 2026-12-27 · [Cell history](projects/ageing/HISTORY.md) — Using the last prediction error reduced mean error to 0.026 Wh versus 0.044 Wh for repeating the previous energy on 22 cells. The advantage disappeared without cell 009. [Transfer to cycling](projects/ageing/CYCLING_ENERGY_PLAN.md) awaits raw-data access.
+- 2026-12-27 · [Charging tradeoff](manuscripts/charge-transport/) — At fixed time and charge, a 10% reduction in modeled peak surface concentration rise requires at least 2.14% more resistive loss under ideal diffusion and fixed resistance. Of 224 schedules, 33 reached that target in the model. [The peak failed to predict life reliably](projects/charging/TRANSPORT.md). No new cell was tested.
 
 ## Research decisions
 
 | Question | Current decision | Evidence still needed |
 |---|---|---|
 | Can we estimate available energy after storage? | [Compare history and voltage](projects/ageing/HISTORY.md) and keep full tests | Reserve errors across lots, loads, rest times and independent instruments |
-| Can charge timing help at fixed speed? | Replicate the two low-loss schedules with the same currents in different order | Multi-lot life, temperature and measured energy |
+| Can charge timing help at fixed speed? | [Check voltage relaxation](projects/charging/TRANSPORT.md) before using a diffusion proxy for schedule selection | Multi-lot life, temperature and measured energy |
 | Can testing end earlier? | Keep full tests and [evaluate errors on weak cells](projects/ageing/BENCHMARK.md) | Instrument repeatability, false rejects and test cost |
 | Can a different chemistry deliver more useful energy per dollar? | [Test sodium-ion lifetime and variable loads](projects/stationary/) | Calendar aging, standby losses, yield and installed cost |
 
