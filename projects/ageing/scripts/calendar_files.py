@@ -18,13 +18,13 @@ def initial(folder):
                   if '/calendar_ageing/00_' in p and p.endswith('.txt'))
 
 
-def intermediate(folder):
+def intermediate(folder,visits=("01","09")):
     return sorted((p,h) for p,h in manifest(folder).items()
-                  if any('/calendar_ageing/'+n+'_CheckUp/' in p for n in ('01','09'))
+                  if any('/calendar_ageing/'+n+'_CheckUp/' in p for n in visits)
                   and p.endswith('.txt'))
 
 
-def main(folder,include_initial=False,include_intermediate=False):
+def main(folder,include_initial=False,include_intermediate=False,sequence=False):
     folder.mkdir(exist_ok=True,parents=True)
     files=sources(folder)
     assert len(files)==len({Path(p).name for p,h in files})==35
@@ -32,6 +32,8 @@ def main(folder,include_initial=False,include_intermediate=False):
         files+=initial(folder)
     if include_intermediate:
         files+=intermediate(folder)
+    if sequence:
+        files+=intermediate(folder,tuple(f'{n:02}' for n in range(2,9)))
     def fetch(pair):
         path,digest=pair
         dst=folder/Path(path).name
@@ -55,4 +57,5 @@ def main(folder,include_initial=False,include_intermediate=False):
 
 
 if __name__=='__main__':
-    main(Path(sys.argv[1]),'--initial' in sys.argv[2:],'--intermediate' in sys.argv[2:])
+    main(Path(sys.argv[1]),'--initial' in sys.argv[2:],'--intermediate' in sys.argv[2:],
+         '--sequence' in sys.argv[2:])
