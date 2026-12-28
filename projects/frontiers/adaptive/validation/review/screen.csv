@@ -1,0 +1,38 @@
+shard,identifier,screen,date,sha256,title
+1,US-5914609-A,plan,19990622,946770f7cf686295440e9fe6d86576008130b7ff7e38b36bd9d47bbabee8bb64,Method and system for battery charging and testing with semi-automatic calibration
+2,US-6300763-B1,trial,20011009,4a749ab7036b80f47edb832d4b96c97439fc26fa5d4226ad7bcd49d956c9447b,Method of calculating dynamic state-of-charge within a battery
+3,US-8589110-B2,plan,20131119,5b68170c4087a75269a762f49b7a5cffb54e5bf48e09ac56dda200791d4afc45,System and method for programmable automatic testing of power supplied
+4,US-9496720-B2,plan,20161115,ba8c587694bd7da894f6b6a948ab7b3a6c23a737ae0692c30e179a1eae1b0c33,System for automatically gathering battery information
+5,US-10992156-B2,plan,20210427,e5c590c7de12e25dda01dcc173463c0914790d9e0c7637a141ecfc6d9753b905,Autonomous screening and optimization of battery formation and cycling procedures
+5,US-11259386-B2,plan,20220222,0b46b87b0586ccbccea59265b89630875570470c9ed993a2787aeb123eb68a6a,Solid-state lighting with auto-tests and data communications
+5,US-11264830-B2,plan,20220301,85b0bb21c6daf70b65a66cd58ffe196d2bb7d93508180491f40efb000db36865,Solid-state lighting with auto-tests and communications
+5,US-11265991-B2,plan,20220301,3b257c176543ff4e34d35473e68a2038c4f2cbcd5a288c2e1fdd59ab6bc3c48d,Solid-state lighting with auto-tests and data transfers
+5,US-11271388-B2,plan,20220308,827e27724f7905b40adb7f99e4895c5574417fe6e3503abc5eb483a9f78593fe,Solid-state lighting with auto-tests and responses
+5,US-11303151-B2,plan,20220412,fdd9ce7358c40af61547ae959320ae7cfd38a2ad6acf4553baad2c9bd6dc6967,Solid-state lighting with integrated test data
+5,US-11526639-B2,trial,20221213,e44031138440366edd309c06cca52fc583cd4afd646e158ee920399b401c34d9,Fractional-order KiBaM battery model considering nonlinear capacity characteristics and parameter identification method
+5,US-11529887-B2,plan,20221220,0bc323ad36a24ce00976a91311b08b3093f0a7678cfdf018ba7342ade1b17364,System and method for controlling a battery management system
+5,US-11874333-B2,trial,20240116,48f6bcdf69bd4178f03680d0a5f0bdde3a3688203072d6e62d9ef6fc513e0bf9,State of health of a battery
+5,US-12092699-B1,bound,20240917,a5ca012f34c709eee7f2194fb1a932da376280bacb39fd098156382b92501d0f,Systems and methods for state of health assessment in rechargeable batteries
+6,US-12411181-B2,plan,20250909,dab86afad156f48ce53021adf6d6b8abb8b1e2d7ff39ce8998a290147cfb6e6f,Hybrid serial battery testing system
+6,US-12474238-B2,plan,20251118,abba0d45d4c4bd4a766ed2300906a084b428a799b9e50cfa086a01fedf975563,High throughput materials screening
+6,US-2005040789-A1,trial,20050224,a58f204b9d949d7d9cb65583a2ac175953595f684922fc904336663aa894562c,Vehicle energy storage system control methods and method for determining battery cycle life projection for heavy duty hybrid vehicle applications
+7,US-2005149280-A1,plan,20050707,9bbbff3114b7d8b002955fed9855c1cd003d379d748269726295a93c43f36892,Remote battery discharge testing method and apparatus
+10,US-2019115778-A1,plan,20190418,2b53fc0fab3200822bec305e5d98c57d911e52c304785f34ead7ac1ab50075ce,Autonomous screening and optimization of battery formation and cycling procedures
+10,US-2020175212-A1,trial,20200604,dcf8d2e60a808a933d3cd64c235fba1111fc41fde0add9459ca08f795e23f7dd,FRACTIONAL-ORDER KiBaM BATTERY MODEL CONSIDERING NONLINEAR CAPACITY CHARACTERISTICS AND PARAMETER IDENTIFICATION METHOD
+10,US-2021044103-A1,plan,20210211,d67eab31c67f39996cd7402dc661bd5b889f1c3b898f0dd66f4a8c8a6e46ea03,Solid-State Lighting With Auto-Tests And Responses
+10,US-2021105880-A1,plan,20210408,670854f3a5b4425e70ff051fc9e8bccb85cabacfac561fe476066758a099fde0,Solid-State Lighting With Auto-Tests And Data Transfers
+10,US-2021144831-A1,plan,20210513,937afff354bd176b37e86ae12063d7b7d22b22f823148a131f2c23ba977b5ffa,Solid-State Lighting With Auto-Tests And Data Communications
+10,US-2021159725-A1,plan,20210527,f9d5ea6506e32ba03380b12d9fe0d4cbaecfccf2e83f6e2b35de0c2891cf5a59,Solid-State Lighting With Auto-Tests And Communications
+10,US-2021229568-A1,plan,20210729,46c471026cc0b4620aac0dcff4806446243a7e1b4a406a4710394a34669fefe1,System and method for controlling a battery management system
+10,US-2021281107-A1,plan,20210909,e57e9f251196868f879337755b8734e35c23f0d1cc083b016402525b33caef11,Solid-State Lighting With Integrated Test Data
+10,US-2022065942-A1,trial,20220303,581425f32cbaaf0badeab23ecff65ef6f808336934f4a6b04534823d22e9287e,State of health of a battery
+11,US-2023261188-A1,plan,20230817,b4dd8b22ceded2efd41eb39a7aac4ff26d4b369df15d3b0413c2ac70ebba81ae,Battery production workflow optimization
+11,US-2023314262-A1,plan,20231005,ab1e18a438fbd7d10471f74d043ca606d7da391dc5227ebe902586e7765c09f1,Wireless battery leak detection
+11,US-2024070349-A1,plan,20240229,ea8bf2fcdad4dbbf8abb3b453ddb1a41ec565e6df345f561dc721f1964becab4,System and Method for Energy Storage Device Generative Design
+11,US-2024091808-A1,plan,20240321,d78a23962234ac1f76c85689f5493e11c1715805a03acf6e945f63e68d132651,High throughput materials screening
+11,US-2024280642-A1,plan,20240822,bbbb2c3d5d031fb4d074bae202d60eccb4efaeb72bd5fb0c5bb08e186e080b93,Hybrid Serial Battery Testing System
+11,US-2025053143-A1,plan,20250213,cbd01e2b87fda4ec67b18768fbb4cb2bb7affe29bd3618a90ad87729035d1cc7,Determining Controllable Process Parameters for a Battery Production System
+11,US-2025077729-A1,bound,20250306,7130704f4232d076e8e0e19bb99749bff0ff98c8ca0100dc4adcdec65acffe1c,Electrical-thermal-hydrogen Multi-Energy Device Planning Method for Zero Energy Buildings
+11,US-2025093235-A1,plan,20250320,b9274ab36ffd51182b1e917e10b2687edb9756c135976857cf9d8ba703d9d58b,"Vehicle element response learning method, vehicle element response calculation method, vehicle element response learning system, and vehicle element response learning program"
+11,US-2026066658-A1,plan,20260305,768a376e7144512f04a83ebde04087ce9924fd21d7852e6e69fa7a55b6a77aa1,Large-scale battery energy storage system siting and sizing for participation in wholesale energy market using hyperparameter optimization
+12,US-2026153096-A1,plan,20260604,df0a59abc078fc9e055b9e80d678177a047ce1fa1ce7508544d5538c791b0d08,Rotary Propeller Featuring Enhanced Slot Effect Through Staggered Blade Configurations
