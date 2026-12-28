@@ -1,0 +1,26 @@
+{
+  "240": {
+    "loaded_high": 16.542486,
+    "loaded_low": 13.625831,
+    "normal_high": 8.243104,
+    "pixels": 2176
+  },
+  "300": {
+    "loaded_high": 18.867757,
+    "loaded_low": 15.546451,
+    "normal_high": 8.719553,
+    "pixels": 2831
+  },
+  "600": {
+    "loaded_high": 24.702395,
+    "loaded_low": 21.63522,
+    "normal_high": 8.23849,
+    "pixels": 2228
+  },
+  "840": {
+    "loaded_high": 27.803687,
+    "loaded_low": 24.83327,
+    "normal_high": 8.296516,
+    "pixels": 2946
+  }
+}
