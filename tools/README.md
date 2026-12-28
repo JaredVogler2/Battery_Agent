@@ -44,6 +44,8 @@ The [temperature and current guide](../projects/charging/REPRODUCE.md#temperatur
 
 The [response and lag guide](../projects/charging/REPRODUCE.md#response-and-temperature-lag) covers the C20–C22 slope and temperature filter bounds.
 
+The [shared-window analysis](../manuscripts/shared-windows/) adds a figure, observed-temperature checks and synthetic trace tests. The full suite recomputes the linked bounds, visit influence, independent voltage projections and coefficient limits. [Raw replays](../projects/ageing/REPRODUCE.md#shared-windows-and-temperature-audit) need the original Samsung files. The [uptake horizon](../manuscripts/uptake-horizon/) certificates run under --all. The [sodium loading checks](../manuscripts/sodium-loading/) use the standard library by default. Replaying the PDF coordinates separately needs the original supplement and pypdf.
+
 ## Energy comparisons
 
 From the repository root, use Node.js 18 or later with its standard library. Run these separately from the Python checks.

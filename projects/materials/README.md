@@ -5,9 +5,11 @@
 
 Two published sodium-ion full-cell results raise different questions. Can additional sodium alone supply an apparent gain in specific capacity? How much of a cell-core energy gain survives packaging and cycling? The calculations below use **indexed primary abstracts**. The full methods, supplementary tables, individual cell masses and absolute capacity traces were unavailable for this analysis. Each paper describes a different system. We keep their values separate.
 
+**28 December follow-up.** [M03–M04](../../manuscripts/sodium-loading/) uses Fang et al.'s supporting information to bound the electrode area ratio and check the initial half-cell charge balance. Kai Fang and Yonglin Tang contributed equally. The original comparison below used the abstract alone.
+
 ## M01 · Sodium inventory and hard-carbon mass
 
-[Tang et al., Nano Letters (2023)](https://scispace.com/papers/injecting-excess-na-into-a-p2-type-layered-oxide-cathode-to-2evamz9n?utm_source=chatgpt&utm_medium=tool), [DOI 10.1021/acs.nanolett.3c01890](https://doi.org/10.1021/acs.nanolett.3c01890), report 61 and 125 mAh/g in hard-carbon full cells with an oxide of nominal composition $\mathrm{Na_{0.67}Li_{0.1}Fe_{0.37}Mn_{0.53}O_2}$ before and after adding 0.32 Na per formula unit. The indexed abstract reports a P2 to P′2 conversion. It leaves the mass denominator unspecified. We test an inventory-only interpretation before assigning a mechanism.
+[Fang et al., Nano Letters (2023)](https://scispace.com/papers/injecting-excess-na-into-a-p2-type-layered-oxide-cathode-to-2evamz9n?utm_source=chatgpt&utm_medium=tool), [DOI 10.1021/acs.nanolett.3c01890](https://doi.org/10.1021/acs.nanolett.3c01890), report 61 and 125 mAh/g in hard-carbon full cells with an oxide of nominal composition $\mathrm{Na_{0.67}Li_{0.1}Fe_{0.37}Mn_{0.53}O_2}$ before and after adding 0.32 Na per formula unit. The indexed abstract reports a P2 to P′2 conversion. It leaves the mass denominator unspecified. We test an inventory-only interpretation before assigning a mechanism.
 
 Use one mole of original oxide as the basis. Fixed atomic masses in g/mol for Na, Li, Fe, Mn and O are 22.98977, 6.94, 55.845, 54.938044 and 15.999. The oxide weighs $M=97.875$ g and extra sodium weighs 7.357 g. At most one electron per additional Na gives
 

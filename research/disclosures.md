@@ -48,5 +48,8 @@ GitHub reported public visibility for JaredVogler2/Battery_Agent on the review d
 | C43 | [Two uptake times](../manuscripts/uptake-timing/) | Abstract spherical diffusion model, proof and synthetic benchmarks |
 | A46–A53 | [Matched diagnostic rates](../manuscripts/rate-visits/), [temperature tests](../manuscripts/rate-visits/thermal.md) | Public data adaptations under CC BY-SA 4.0, retrospective analysis and bounds for existing measurements |
 | C44 | [Calibration study](../manuscripts/uptake-amplitude/) | Synthetic calculations and a mathematical comparison of classical diffusion models |
+| A54–A59 | [Thermal sensitivity and record audit](../manuscripts/shared-windows/) | Adapted public Samsung tables and figure under CC BY-SA 4.0, numerical bounds and model tests |
+| C45 | [Finite observation times](../manuscripts/uptake-horizon/) | Mathematical proof and synthetic examples under a classical spherical boundary condition |
+| M03–M04 | [Mass balance and electrode areas](../manuscripts/sodium-loading/) | Numerical readings and calculations from cited public evidence. Supplement listed as CC BY-NC 4.0, original PDF and figures excluded |
 
 Public disclosure can affect filing options, which vary by jurisdiction. See [EPO guidance on absolute novelty](https://www.epo.org/en/legal/guidelines-epc/2025/g_vi_1.html) and [USPTO guidance on exceptions](https://www.uspto.gov/web/offices/pac/mpep/s2153.html). Do not assume a grace period applies. A scientific result, an inventive contribution and a patent claim require separate assessments.

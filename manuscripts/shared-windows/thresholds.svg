@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="630" viewBox="0 0 1160 630" role="img" aria-labelledby="title desc">
+<title id="title">Two sensitivities of the shared voltage model</title>
+<desc id="desc">Local voltage checks exclude BOOST and CC at half a degree of temperature error. Omitting visits with jumps restores all six histories, with minimum positive coefficients from 3.84 to 25.47 millivolts per kelvin.</desc>
+<rect width="1160" height="630" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="35" y="45" font-size="26" font-weight="700" fill="#172c42" text-anchor="start">How much temperature correction does the voltage model need?</text>
+<text x="35" y="77" font-size="16" font-weight="400" fill="#52657a" text-anchor="start">Samsung 30T    /    Three discharge rates per visit    /    One coefficient per history</text>
+<line x1="35" y1="97" x2="1125" y2="97" stroke="#cedeeb" stroke-width="1" stroke-dasharray="none"/>
+<text x="35" y="134" font-size="20" font-weight="700" fill="#172c42" text-anchor="start">A    Minimum temperature allowance (°C)</text>
+<text x="651" y="134" font-size="20" font-weight="700" fill="#172c42" text-anchor="start">B    Minimum coefficient (mV/K)</text>
+<text x="35" y="162" font-size="15" font-weight="400" fill="#52657a" text-anchor="start">All 282 visits</text>
+<text x="651" y="162" font-size="15" font-weight="400" fill="#52657a" text-anchor="start">277 visits after the jump screen, at ±0.5 °C</text>
+<circle cx="50" cy="193" r="5" fill="white" stroke="#52657a" stroke-width="2.5"/>
+<text x="66" y="198" font-size="14" font-weight="400" fill="#52657a" text-anchor="start">Separate prefixes</text>
+<circle cx="237" cy="193" r="5" fill="#096768" stroke="#096768" stroke-width="2.5"/>
+<text x="251" y="198" font-size="14" font-weight="400" fill="#096768" text-anchor="start">Linked windows + local checks</text>
+<text x="651" y="198" font-size="14" font-weight="400" fill="#096768" text-anchor="start">Common positive coefficient in each surviving fit</text>
+<line x1="620" y1="114" x2="620" y2="535" stroke="#cedeeb" stroke-width="1" stroke-dasharray="none"/>
+<line x1="166" y1="243" x2="166" y2="521" stroke="#cedeeb" stroke-width="1" stroke-dasharray="none"/>
+<text x="166" y="233" font-size="14" font-weight="400" fill="#52657a" text-anchor="middle">0.0</text>
+<line x1="678" y1="243" x2="678" y2="521" stroke="#cedeeb" stroke-width="1" stroke-dasharray="none"/>
+<text x="678" y="233" font-size="14" font-weight="400" fill="#52657a" text-anchor="middle">0</text>
+<line x1="248" y1="243" x2="248" y2="521" stroke="#cedeeb" stroke-width="1" stroke-dasharray="none"/>
+<text x="248" y="233" font-size="14" font-weight="400" fill="#52657a" text-anchor="middle">0.2</text>
+<line x1="754" y1="243" x2="754" y2="521" stroke="#cedeeb" stroke-width="1" stroke-dasharray="none"/>
+<text x="754" y="233" font-size="14" font-weight="400" fill="#52657a" text-anchor="middle">5</text>
+<line x1="330" y1="243" x2="330" y2="521" stroke="#cedeeb" stroke-width="1" stroke-dasharray="none"/>
+<text x="330" y="233" font-size="14" font-weight="400" fill="#52657a" text-anchor="middle">0.4</text>
+<line x1="830" y1="243" x2="830" y2="521" stroke="#cedeeb" stroke-width="1" stroke-dasharray="none"/>
+<text x="830" y="233" font-size="14" font-weight="400" fill="#52657a" text-anchor="middle">10</text>
+<line x1="412" y1="243" x2="412" y2="521" stroke="#cedeeb" stroke-width="1" stroke-dasharray="none"/>
+<text x="412" y="233" font-size="14" font-weight="400" fill="#52657a" text-anchor="middle">0.6</text>
+<line x1="906" y1="243" x2="906" y2="521" stroke="#cedeeb" stroke-width="1" stroke-dasharray="none"/>
+<text x="906" y="233" font-size="14" font-weight="400" fill="#52657a" text-anchor="middle">15</text>
+<line x1="494" y1="243" x2="494" y2="521" stroke="#cedeeb" stroke-width="1" stroke-dasharray="none"/>
+<text x="494" y="233" font-size="14" font-weight="400" fill="#52657a" text-anchor="middle">0.8</text>
+<line x1="982" y1="243" x2="982" y2="521" stroke="#cedeeb" stroke-width="1" stroke-dasharray="none"/>
+<text x="982" y="233" font-size="14" font-weight="400" fill="#52657a" text-anchor="middle">20</text>
+<line x1="576" y1="243" x2="576" y2="521" stroke="#cedeeb" stroke-width="1" stroke-dasharray="none"/>
+<text x="576" y="233" font-size="14" font-weight="400" fill="#52657a" text-anchor="middle">1.0</text>
+<line x1="1058" y1="243" x2="1058" y2="521" stroke="#cedeeb" stroke-width="1" stroke-dasharray="none"/>
+<text x="1058" y="233" font-size="14" font-weight="400" fill="#52657a" text-anchor="middle">25</text>
+<line x1="371" y1="244" x2="371" y2="527" stroke="#ac411f" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="371" y="548" font-size="14" font-weight="700" fill="#ac411f" text-anchor="middle">0.5 °C test</text>
+<text x="35" y="273" font-size="16" font-weight="700" fill="#172c42" text-anchor="start">BCNP1s</text>
+<line x1="208.56286752" y1="267" x2="283.763849" y2="267" stroke="#52657a" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="208.56286752" cy="267" r="8" fill="white" stroke="#52657a" stroke-width="2.5"/>
+<circle cx="283.763849" cy="267" r="4.5" fill="#096768" stroke="#096768" stroke-width="2.5"/>
+<text x="298.763849" y="272" font-size="14" font-weight="700" fill="#096768" text-anchor="start">0.287</text>
+<line x1="678" y1="267" x2="1065.075144" y2="267" stroke="#096768" stroke-width="9" stroke-dasharray="none"/>
+<text x="1075.075144" y="272" font-size="14" font-weight="700" fill="#096768" text-anchor="start">25.47</text>
+<text x="35" y="320" font-size="16" font-weight="700" fill="#172c42" text-anchor="start">BOOST</text>
+<line x1="361.94826436" y1="314" x2="479.240123" y2="314" stroke="#52657a" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="361.94826436" cy="314" r="8" fill="white" stroke="#52657a" stroke-width="2.5"/>
+<circle cx="479.240123" cy="314" r="4.5" fill="#ac411f" stroke="#ac411f" stroke-width="2.5"/>
+<text x="494.240123" y="319" font-size="14" font-weight="700" fill="#ac411f" text-anchor="start">0.764</text>
+<line x1="678" y1="314" x2="979.3541359999999" y2="314" stroke="#096768" stroke-width="9" stroke-dasharray="none"/>
+<text x="989.3541359999999" y="319" font-size="14" font-weight="700" fill="#096768" text-anchor="start">19.83</text>
+<text x="35" y="367" font-size="16" font-weight="700" fill="#172c42" text-anchor="start">CC</text>
+<line x1="349.22236579" y1="361" x2="523.357845" y2="361" stroke="#52657a" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="349.22236579" cy="361" r="8" fill="white" stroke="#52657a" stroke-width="2.5"/>
+<circle cx="523.357845" cy="361" r="4.5" fill="#ac411f" stroke="#ac411f" stroke-width="2.5"/>
+<text x="538.357845" y="366" font-size="14" font-weight="700" fill="#ac411f" text-anchor="start">0.872</text>
+<line x1="678" y1="361" x2="993.228848" y2="361" stroke="#096768" stroke-width="9" stroke-dasharray="none"/>
+<text x="1003.228848" y="366" font-size="14" font-weight="700" fill="#096768" text-anchor="start">20.74</text>
+<text x="35" y="414" font-size="16" font-weight="700" fill="#172c42" text-anchor="start">CC2</text>
+<line x1="332.86802912999997" y1="408" x2="332.86803199999997" y2="408" stroke="#52657a" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="332.86802912999997" cy="408" r="8" fill="white" stroke="#52657a" stroke-width="2.5"/>
+<circle cx="332.86803199999997" cy="408" r="4.5" fill="#096768" stroke="#096768" stroke-width="2.5"/>
+<text x="379.86803199999997" y="413" font-size="14" font-weight="700" fill="#096768" text-anchor="start">0.407</text>
+<line x1="678" y1="408" x2="855.322136" y2="408" stroke="#096768" stroke-width="9" stroke-dasharray="none"/>
+<text x="865.322136" y="413" font-size="14" font-weight="700" fill="#096768" text-anchor="start">11.67</text>
+<text x="35" y="461" font-size="16" font-weight="700" fill="#172c42" text-anchor="start">NEGPulse</text>
+<line x1="336.72029401" y1="455" x2="340.355288" y2="455" stroke="#52657a" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="336.72029401" cy="455" r="8" fill="white" stroke="#52657a" stroke-width="2.5"/>
+<circle cx="340.355288" cy="455" r="4.5" fill="#096768" stroke="#096768" stroke-width="2.5"/>
+<text x="387.355288" y="460" font-size="14" font-weight="700" fill="#096768" text-anchor="start">0.425</text>
+<line x1="678" y1="455" x2="835.122704" y2="455" stroke="#096768" stroke-width="9" stroke-dasharray="none"/>
+<text x="845.122704" y="460" font-size="14" font-weight="700" fill="#096768" text-anchor="start">10.34</text>
+<text x="35" y="508" font-size="16" font-weight="700" fill="#172c42" text-anchor="start">RESTPulse</text>
+<line x1="274.48140144" y1="502" x2="274.481408" y2="502" stroke="#52657a" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="274.48140144" cy="502" r="8" fill="white" stroke="#52657a" stroke-width="2.5"/>
+<circle cx="274.481408" cy="502" r="4.5" fill="#096768" stroke="#096768" stroke-width="2.5"/>
+<text x="289.481408" y="507" font-size="14" font-weight="700" fill="#096768" text-anchor="start">0.265</text>
+<line x1="678" y1="502" x2="736.29732" y2="502" stroke="#096768" stroke-width="9" stroke-dasharray="none"/>
+<text x="746.29732" y="507" font-size="14" font-weight="700" fill="#096768" text-anchor="start">3.84</text>
+<line x1="35" y1="564" x2="1125" y2="564" stroke="#cedeeb" stroke-width="1" stroke-dasharray="none"/>
+<text x="35" y="591" font-size="14" font-weight="400" fill="#52657a" text-anchor="start">A   Each marker uses the better of the two coefficient signs. Values to the right of the dashed line exclude the model.</text>
+<text x="35" y="614" font-size="14" font-weight="400" fill="#52657a" text-anchor="start">B   The sensitivity check omits a visit if any of its three traces has an adjacent temperature change above 2 °C in magnitude.</text>
+</g>
+</svg>

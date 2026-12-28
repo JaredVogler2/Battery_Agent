@@ -17,6 +17,7 @@ for project in sorted((root/'projects').iterdir()):
     # Python 3.12 exits with status 5 for a Node-only directory.
     if scripts.is_dir() and any(scripts.rglob('test*.py')):
         subprocess.run([sys.executable,'-m','unittest','discover','-s',str(scripts)],check=True,cwd=project)
+subprocess.run([sys.executable,str(root/'projects/materials/tests/test_sodium_loading.py')],check=True,cwd=root)
 with (root/'research/claims.csv').open() as file:
     claims=list(csv.DictReader(file))
 if len({r['id'] for r in claims})!=len(claims):
@@ -40,7 +41,9 @@ rest=root/'manuscripts/rest-information'
 capacity=root/'manuscripts/capacity-energy'
 transfer=root/'manuscripts/window-transfer'
 rates=root/'manuscripts/rate-visits'
-figures=[(rates/'figure.py',rates/'rate-gaps.svg'),
+shared=root/'manuscripts/shared-windows'
+figures=[(shared/'figure.py',shared/'thresholds.svg'),
+         (rates/'figure.py',rates/'rate-gaps.svg'),
          (transfer/'figure.py',transfer/'crossings.svg'),
          (capacity/'figure.py',capacity/'windows.svg'),
          (rest/'figure.py',rest/'timing.svg'),
@@ -76,15 +79,17 @@ if args.all:
             subprocess.run(['node', str(script)], check=True, cwd=root)
             count += 1
     print(f'Checked {count} Node.js analyses.')
-    subprocess.run([sys.executable, str(ageing/'scripts/check_rate_lp.py')], check=True, cwd=root,
-                   env=dict(os.environ, OPENBLAS_NUM_THREADS='1'))
+    for name in ('check_rate_lp','shared_rate','visit_influence','check_projection','rate_coefficient'):
+        subprocess.run([sys.executable,str(ageing/'scripts'/f'{name}.py')],check=True,cwd=root,
+                       env=dict(os.environ,OPENBLAS_NUM_THREADS='1'))
     for name in ('scripts/check_interface.py','scripts/check_nonlinear.py',
                  'scripts/quantiles.py','tests/test_quantiles.py',
                  'scripts/area_moment.py','tests/test_area_moment.py',
                  'scripts/powder_curve.py','tests/test_powder_curve.py',
                  'tests/test_channel_order.py','tests/test_diffusivity_order.py',
                  'tests/test_diffusivity_bins.py','tests/test_path_spread.py',
-                 'tests/test_size_moments.py','tests/test_uptake_timing.py','tests/test_uptake_amplitude.py'):
+                 'tests/test_size_moments.py','tests/test_uptake_timing.py','tests/test_uptake_amplitude.py',
+                 'tests/test_uptake_horizon.py'):
         script = root / 'projects/charging' / name
         subprocess.run([sys.executable, str(script)], check=True, cwd=root,
                        env=dict(os.environ,OPENBLAS_NUM_THREADS='1'))

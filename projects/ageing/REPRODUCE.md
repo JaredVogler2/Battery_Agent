@@ -296,3 +296,32 @@ python3 projects/ageing/scripts/rate_extract.py --raw /tmp/duque-1c
 Both fetchers accept --offline. Each analysis compares to disk by default. To regenerate, add --write to rate_extract.py, rate_visits.py and rate_thermal.py in that order and rerun the offline checks. The figure script rewrites its SVG.
 
 The rates_ files distinguish input screening (audit), test matching (visits), full and partial work (parts and prefix), events (life), normalized gaps (retention), fixed-charge differences (contrast and summary), model contradictions (current), coefficient constraints (thermal) and independent temperature error thresholds (threshold). Join by record name, or by case and schedule folder. In the life and model results cycle refers to the corresponding 1C label. First selects the earliest initial half-rate test per visit. Second moves the baseline to the second matched visit. Matched requires valid temperature and a starting spread at most 2 °C. Compact limits between-test gaps to 4 hours. Both requires two clean distinct initial half-rate tests. Adjacent requires the next original schedule folder for confirmation. See the [supplement](../../manuscripts/rate-visits/thermal.md) for sign conventions and limiting values.
+
+## Shared windows and temperature audit
+
+[A54–A59](../../manuscripts/shared-windows/) use the same manifests and external source folder as the matched discharge analysis above. For raw replay, first check rates_audit.csv and rates_prefix.csv as above. Then run both extractors against all 1,713 files. Each checks the source manifest and audit again.
+
+~~~sh
+python3 projects/ageing/scripts/shared_extract.py --raw /tmp/duque-1c
+python3 projects/ageing/scripts/rate_jumps.py --raw /tmp/duque-1c
+~~~
+
+For offline checks use NumPy and SciPy with HiGHS. We used Python 3.12, NumPy 2.3.5 and SciPy 1.17.0. Solvers and rounding can vary across versions.
+
+~~~sh
+export OPENBLAS_NUM_THREADS=1
+python3 projects/ageing/scripts/shared_rate.py
+python3 projects/ageing/scripts/visit_influence.py
+python3 projects/ageing/scripts/check_projection.py
+python3 projects/ageing/scripts/rate_coefficient.py
+python3 projects/ageing/scripts/test_shared.py
+python3 projects/ageing/scripts/test_rate_jumps.py
+python3 manuscripts/shared-windows/figure.py
+~~~
+
+Each extractor and analysis compares against disk by default. To regenerate, add --write in order to both extractors, shared_rate.py, visit_influence.py and rate_coefficient.py. Repeat the checks. The figure script always writes its SVG. Adapted shared_ CSVs, manuscript tables and SVG use the [source attribution and terms](../../manuscripts/shared-windows/#data-and-terms).
+
+- windows gives 36 entries per usable trace. Equal x_Ah and y_Ah indicate a local bound. Otherwise the row bounds a charge-weighted mean. Entries precede the intersection with rates_prefix and numerical padding.
+- models compares sign, cohort, window and drift assumptions. Blank drift fields mean untested or already excluded. support gives the limiting grid inequalities before the temperature allowance. projection gives a compact coefficient interval per visit, sign and test. Empty branches have no endpoints.
+- influence gives the smallest number of whole visits that must be omitted at ±0.5 °C, one example, any unique single omission and the remaining omissions after a specified removal. jumps counts adjacent temperature changes by rate and repeat. coefficient compares minimum absolute common coefficients with the worst separate-visit minimum. Blank common values denote infeasibility. The fail columns allow individual coefficients of either sign.
+- Cycle numbers refer to the 1C filename. Use cohort, cell and cycle together. Compact is a subset of primary and reuses its temperature audit. Repeat cohorts overlap.

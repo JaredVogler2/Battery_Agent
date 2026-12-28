@@ -343,3 +343,14 @@ python3 projects/charging/tests/test_uptake_amplitude.py
 ~~~
 
 Use --write on the first command to replace results/uptake_amplitude.csv. The tolerance columns use fractions of the reference step and allow reading error under each competing model. The free-offset examples include a zero-time reading.
+
+## Finite duration and calibration
+
+[C45](../../manuscripts/uptake-horizon/) extends the amplitude calculation to finite durations. Run from the repository root with Python 3.11+.
+
+~~~sh
+python3 projects/charging/scripts/uptake_horizon.py
+python3 projects/charging/tests/test_uptake_horizon.py
+~~~
+
+Add --write to the first command to regenerate results/uptake_horizon.csv. The 84 rows cover 60 fixed horizons and paired brackets for 12 tolerance crossings. The horizon and the diffusion times use the same reference unit. Time zero enters the free-baseline comparison. The methods paper includes the error convention, short-time proof and numerical certificate details.

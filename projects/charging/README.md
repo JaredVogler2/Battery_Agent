@@ -2,6 +2,8 @@
 
 [Research log](../../README.md) · [Evidence](SOURCES.md) · [Reproduce](REPRODUCE.md)
 
+[How long to observe diffusion](../../manuscripts/uptake-horizon/) gives the shortest observation window that can distinguish a specified mixture at a given reading tolerance. The result assumes an ideal surface step with known onset.
+
 [Calibration and the number of observations](../../manuscripts/uptake-amplitude/) shows why two readings cannot reject a homogeneous spherical model if its amplitude can vary freely.
 
 [Timing two uptake readings](../../manuscripts/uptake-timing/) bounds the measurement precision needed to distinguish a known mixture of diffusion times from a homogeneous fit. Scale uncertainty can sharply reduce the allowable error.

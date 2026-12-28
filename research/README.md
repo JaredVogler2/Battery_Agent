@@ -2,12 +2,17 @@
 
 The program seeks advances that improve batteries in practice. A useful outcome can be a validated design, a publishable measurement method, a reusable benchmark or a result that rules out a costly design choice.
 
+[Publication assessment and draft abstract](publication-review.md) · 28 December 2026
+
 ## Current portfolio
 
 The [claim register](claims.csv) is the decision record. IDs link to source data, evidence, counterevidence and the next experiment. Candidates are provisional. No patent search, patentability opinion, formal submission or new physical experiment has been completed.
 
 | Track | Best next step | Why |
 |---|---|---|
+| C45 · Diffusion experiment duration | [Review the finite-duration result](../manuscripts/uptake-horizon/) alongside C44 and test finite observation delay | Freeing the baseline increases one critical duration by 58% |
+| A54–A59 · Temperature records | [Check two influential visits and calibrate the voltage response](../manuscripts/shared-windows/) | Five histories still need a coefficient above 10 mV/K after a jump screen |
+| M03–M04 · Sodium inventory | [Establish full-cell normalization](../manuscripts/sodium-loading/) and measure absolute capacities | At equal areas the two-active mass basis exceeds the nominal sodium budget |
 | A46–A53 · Diagnostic rates | [Separate order from rate](../manuscripts/rate-visits/) and [measure temperature drift](../manuscripts/rate-visits/thermal.md) | Mean voltage separates even at equal delivered charge |
 | C44 · Calibration | [Test uncertain amplitude with limited follow-up](../manuscripts/uptake-amplitude/) | A homogeneous response can match two exact observations or three with a free baseline |
 | A39–A45 · Discharge endpoints | [Compare rates within the same histories](../manuscripts/window-transfer/) and [check crossing support](../manuscripts/cutoff-sensitivity/) | The same 80% rule gives different results for Wh and Ah |

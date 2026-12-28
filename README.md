@@ -2,10 +2,13 @@
 
 We investigate battery designs and test methods that could improve useful life, charging, efficiency and manufacturing. We aim to produce evidence that other researchers can reproduce, methods worth publishing and technical advances suitable for invention review.
 
-**[Research portfolio](research/README.md) · [Claim register](research/claims.csv) · [Prior work](research/prior-work.md) · [Verify results](tools/README.md)**
+**[Publication assessment](research/publication-review.md) · [Research portfolio](research/README.md) · [Claim register](research/claims.csv) · [Prior work](research/prior-work.md) · [Verify results](tools/README.md)**
 
 ## Start here
 
+- [How long to observe diffusion](manuscripts/uptake-horizon/) gives the measurement duration needed to distinguish two ideal uptake models. In one example, having to estimate the baseline adds 58% at 2% reading error.
+- [Voltage and temperature](manuscripts/shared-windows/) traces two apparent model failures to individual visits with abrupt temperature changes. The coefficient required elsewhere remains a separate constraint.
+- [Added sodium and electrode area](manuscripts/sodium-loading/) shows why the mass counted in a reported capacity changes what added sodium alone could explain.
 - [Discharge rate and useful energy](manuscripts/rate-visits/) follows six cells through 287 visits. The voltage difference between 0.5C and 2C widened in every history. [Temperature sensitivity](manuscripts/rate-visits/thermal.md) tests one possible explanation.
 - [How many diffusion readings are needed?](manuscripts/uptake-amplitude/) shows how unknown amplitude and baseline change what a measurement can establish.
 - [Does capacity track usable energy?](manuscripts/window-transfer/) Six Samsung 30T histories lost 20% of measured 1C energy before losing 20% of capacity. [Meter error bounds](manuscripts/window-transfer/order.md) preserve a strict lead in four cases.
@@ -110,11 +113,15 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-28 · [Matched discharge rates](manuscripts/rate-visits/) — All six Samsung 30T histories reached the 80% energy threshold earlier under the 2C diagnostic than under 0.5C. The difference was 75–113 recorded labels. Over the first 1.50 Ah the mean voltage gap grew at least 95 mV in each history under the chosen errors.
 - 2026-12-28 · [Current and temperature](manuscripts/rate-visits/thermal.md) — Allowing current variation still left 112 of 287 tests inconsistent with a common voltage curve and nonnegative resistance. Independent temperature uncertainty can make a thermal correction hard to rule out.
 - 2026-12-28 · [Calibration and diffusion](manuscripts/uptake-amplitude/) — A homogeneous model with adjustable amplitude fits any two exact spherical uptake readings from a mixture. A third distinguishes the models if the baseline is known. With an adjustable baseline too, four are needed.
+- 2026-12-28 · [Local voltage and temperature](manuscripts/shared-windows/) — Two histories fail at ±0.5 °C. Each rejection depends on one visit with abrupt changes. After a separate jump screen, 27 of 277 visits still fail if allowed an individual correction of up to 10 mV/K.
+- 2026-12-28 · [Finite diffusion measurements](manuscripts/uptake-horizon/) — Proved the duration dependence for known mixtures with free gain, computed 12 critical-duration brackets and tested short-time estimates with an independent high-precision solver.
+- 2026-12-28 · [Sodium inventory](manuscripts/sodium-loading/) — At nominal equal-area loadings the two-active mass interpretation needs 8.37–17.77 mAh/g more than the added sodium supplies. A cathode-only interpretation fits that budget. The full-cell denominator remains unresolved.
 
 ## Research decisions
 
 | Question | Current decision | Evidence still needed |
 |---|---|---|
+| Which result should lead a paper? | Combine [calibration](manuscripts/uptake-amplitude/) and [finite duration](manuscripts/uptake-horizon/) as a theoretical methods study | Independent proof review, comparison to earlier approximation results and uptake traces on characterized powders |
 | Can two rates predict a third? | [Check interpolation on matched Ah](manuscripts/rate-visits/) | Reversed order, independent metering and controlled temperatures |
 | Can capacity stand in for energy? | [Keep both thresholds](manuscripts/window-transfer/) for a specified load and cutoff | Matched current rates, paired metering and more cells |
 | Does rising mean voltage indicate improvement? | [Compare equal delivered charge](manuscripts/capacity-energy/) | Repeat at matched temperatures and controlled starting states |

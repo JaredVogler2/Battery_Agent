@@ -1,0 +1,181 @@
+cohort,cell,visits,sign,mode,baseline_C,required_C,constant_C,drift_C,decision
+primary,BCNP1s,48,positive,linked,0.103811872,0.1051788,0.1157767,0.0,fixed offset possible
+primary,BCNP1s,48,positive,grid,0.103811872,0.2872289,,,within cap
+primary,BCNP1s,48,positive,combined,0.103811872,0.2872289,0.3274692,0.0,fixed offset possible
+primary,BCNP1s,48,positive,coarse,0.103811872,0.2872289,,,within cap
+primary,BCNP1s,48,positive,later,0.103811872,0.1051788,,,within cap
+primary,BCNP1s,48,negative,linked,0.239547691,0.485524,0.485524,0.0,fixed offset possible
+primary,BCNP1s,48,negative,grid,0.239547691,0.6418275,,,over cap
+primary,BCNP1s,48,negative,combined,0.239547691,0.6418275,0.6418275,,over cap
+primary,BCNP1s,48,negative,coarse,0.239547691,0.6418275,,,over cap
+primary,BCNP1s,48,negative,later,0.239547691,0.6418275,,,over cap
+compact,BCNP1s,47,positive,linked,0.103811872,0.1051788,0.1157767,0.0,fixed offset possible
+compact,BCNP1s,47,positive,grid,0.103811872,0.2872289,,,within cap
+compact,BCNP1s,47,positive,combined,0.103811872,0.2872289,0.3274692,0.0,fixed offset possible
+compact,BCNP1s,47,positive,coarse,0.103811872,0.2872289,,,within cap
+compact,BCNP1s,47,positive,later,0.103811872,0.1051788,,,within cap
+compact,BCNP1s,47,negative,linked,0.239547691,0.485524,0.485524,0.0,fixed offset possible
+compact,BCNP1s,47,negative,grid,0.239547691,0.6418275,,,over cap
+compact,BCNP1s,47,negative,combined,0.239547691,0.6418275,0.6418275,,over cap
+compact,BCNP1s,47,negative,coarse,0.239547691,0.6418275,,,over cap
+compact,BCNP1s,47,negative,later,0.239547691,0.6418275,,,over cap
+first,BCNP1s,48,positive,linked,0.113923892,0.116746,0.1255869,0.0,fixed offset possible
+first,BCNP1s,48,positive,grid,0.113923892,0.204529,,,within cap
+first,BCNP1s,48,positive,combined,0.113923892,0.2056252,0.2056252,0.0,fixed offset possible
+first,BCNP1s,48,positive,coarse,0.113923892,0.2056252,,,within cap
+first,BCNP1s,48,positive,later,0.113923892,0.116746,,,within cap
+first,BCNP1s,48,negative,linked,0.263852478,0.4155644,0.4858844,0.0,fixed offset possible
+first,BCNP1s,48,negative,grid,0.263852478,0.7602178,,,over cap
+first,BCNP1s,48,negative,combined,0.263852478,0.7602178,8.3152595,,over cap
+first,BCNP1s,48,negative,coarse,0.263852478,0.7602178,,,over cap
+first,BCNP1s,48,negative,later,0.263852478,0.7602178,,,over cap
+primary,BOOST,51,positive,linked,0.477922596,0.4779226,0.4779226,0.0,fixed offset possible
+primary,BOOST,51,positive,grid,0.477922596,0.7597681,,,over cap
+primary,BOOST,51,positive,combined,0.477922596,0.7640003,14.0465457,,over cap
+primary,BOOST,51,positive,coarse,0.477922596,0.7133808,,,over cap
+primary,BOOST,51,positive,later,0.477922596,0.4779226,,,within cap
+primary,BOOST,51,negative,linked,0.546704023,0.8365901,0.8365901,,over cap
+primary,BOOST,51,negative,grid,0.546704023,0.9269039,,,over cap
+primary,BOOST,51,negative,combined,0.546704023,0.9326563,32.1700372,,over cap
+primary,BOOST,51,negative,coarse,0.546704023,0.9326563,,,over cap
+primary,BOOST,51,negative,later,0.546704023,0.9058587,,,over cap
+compact,BOOST,51,positive,linked,0.477922596,0.4779226,0.4779226,0.0,fixed offset possible
+compact,BOOST,51,positive,grid,0.477922596,0.7597681,,,over cap
+compact,BOOST,51,positive,combined,0.477922596,0.7640003,14.0465457,,over cap
+compact,BOOST,51,positive,coarse,0.477922596,0.7133808,,,over cap
+compact,BOOST,51,positive,later,0.477922596,0.4779226,,,within cap
+compact,BOOST,51,negative,linked,0.546704023,0.8365901,0.8365901,,over cap
+compact,BOOST,51,negative,grid,0.546704023,0.9269039,,,over cap
+compact,BOOST,51,negative,combined,0.546704023,0.9326563,32.1700372,,over cap
+compact,BOOST,51,negative,coarse,0.546704023,0.9326563,,,over cap
+compact,BOOST,51,negative,later,0.546704023,0.9058587,,,over cap
+first,BOOST,50,positive,linked,0.40667779,0.4066778,0.4066778,0.0,fixed offset possible
+first,BOOST,50,positive,grid,0.40667779,0.7470804,,,over cap
+first,BOOST,50,positive,combined,0.40667779,0.7470804,42.7476133,,over cap
+first,BOOST,50,positive,coarse,0.40667779,0.7465863,,,over cap
+first,BOOST,50,positive,later,0.40667779,0.4066778,,,within cap
+first,BOOST,50,negative,linked,0.616142313,0.8075932,4.4682148,,over cap
+first,BOOST,50,negative,grid,0.616142313,1.1225962,,,over cap
+first,BOOST,50,negative,combined,0.616142313,1.1225962,52.9019719,,over cap
+first,BOOST,50,negative,coarse,0.616142313,1.1225962,,,over cap
+first,BOOST,50,negative,later,0.616142313,1.1225962,,,over cap
+primary,CC,48,positive,linked,0.446883819,0.4468838,0.4468838,0.0,fixed offset possible
+primary,CC,48,positive,grid,0.446883819,1.2405538,,,over cap
+primary,CC,48,positive,combined,0.446883819,1.2405538,4.4111708,,over cap
+primary,CC,48,positive,coarse,0.446883819,1.2399055,,,over cap
+primary,CC,48,positive,later,0.446883819,1.2405538,,,over cap
+primary,CC,48,negative,linked,0.537975333,0.6278046,0.6278046,,over cap
+primary,CC,48,negative,grid,0.537975333,0.8248851,,,over cap
+primary,CC,48,negative,combined,0.537975333,0.8716045,15.5567974,,over cap
+primary,CC,48,negative,coarse,0.537975333,0.8716045,,,over cap
+primary,CC,48,negative,later,0.537975333,0.8716045,,,over cap
+compact,CC,48,positive,linked,0.446883819,0.4468838,0.4468838,0.0,fixed offset possible
+compact,CC,48,positive,grid,0.446883819,1.2405538,,,over cap
+compact,CC,48,positive,combined,0.446883819,1.2405538,4.4111708,,over cap
+compact,CC,48,positive,coarse,0.446883819,1.2399055,,,over cap
+compact,CC,48,positive,later,0.446883819,1.2405538,,,over cap
+compact,CC,48,negative,linked,0.537975333,0.6278046,0.6278046,,over cap
+compact,CC,48,negative,grid,0.537975333,0.8248851,,,over cap
+compact,CC,48,negative,combined,0.537975333,0.8716045,15.5567974,,over cap
+compact,CC,48,negative,coarse,0.537975333,0.8716045,,,over cap
+compact,CC,48,negative,later,0.537975333,0.8716045,,,over cap
+first,CC,49,positive,linked,0.39449913,0.3944991,0.3944991,0.0,fixed offset possible
+first,CC,49,positive,grid,0.39449913,1.187162,,,over cap
+first,CC,49,positive,combined,0.39449913,1.187162,38.3034432,,over cap
+first,CC,49,positive,coarse,0.39449913,1.1867205,,,over cap
+first,CC,49,positive,later,0.39449913,1.187162,,,over cap
+first,CC,49,negative,linked,0.578099486,0.6488688,0.9545789,,over cap
+first,CC,49,negative,grid,0.578099486,0.8789984,,,over cap
+first,CC,49,negative,combined,0.578099486,0.8789984,43.1877417,,over cap
+first,CC,49,negative,coarse,0.578099486,0.8746142,,,over cap
+first,CC,49,negative,later,0.578099486,0.8789984,,,over cap
+primary,CC2,51,positive,linked,0.406995193,0.4069952,0.4069952,0.0,fixed offset possible
+primary,CC2,51,positive,grid,0.406995193,0.3417689,,,within cap
+primary,CC2,51,positive,combined,0.406995193,0.4069952,0.4069952,0.0,fixed offset possible
+primary,CC2,51,positive,coarse,0.406995193,0.4069952,,,within cap
+primary,CC2,51,positive,later,0.406995193,0.4069952,,,within cap
+primary,CC2,51,negative,linked,0.482406261,0.5015643,0.5025341,,over cap
+primary,CC2,51,negative,grid,0.482406261,0.5439559,,,over cap
+primary,CC2,51,negative,combined,0.482406261,0.5781895,2.7408541,,over cap
+primary,CC2,51,negative,coarse,0.482406261,0.5781895,,,over cap
+primary,CC2,51,negative,later,0.482406261,0.5781895,,,over cap
+compact,CC2,50,positive,linked,0.406995193,0.4069952,0.4069952,0.0,fixed offset possible
+compact,CC2,50,positive,grid,0.406995193,0.3417689,,,within cap
+compact,CC2,50,positive,combined,0.406995193,0.4069952,0.4069952,0.0,fixed offset possible
+compact,CC2,50,positive,coarse,0.406995193,0.4069952,,,within cap
+compact,CC2,50,positive,later,0.406995193,0.4069952,,,within cap
+compact,CC2,50,negative,linked,0.482406261,0.5015643,0.5015643,,over cap
+compact,CC2,50,negative,grid,0.482406261,0.5271831,,,over cap
+compact,CC2,50,negative,combined,0.482406261,0.5676279,0.7541878,,over cap
+compact,CC2,50,negative,coarse,0.482406261,0.5676279,,,over cap
+compact,CC2,50,negative,later,0.482406261,0.5676279,,,over cap
+first,CC2,51,positive,linked,0.344729424,0.3447294,0.3447294,0.0,fixed offset possible
+first,CC2,51,positive,grid,0.344729424,0.303812,,,within cap
+first,CC2,51,positive,combined,0.344729424,0.3447294,3.503886,0.0369424,drift needed
+first,CC2,51,positive,coarse,0.344729424,0.3447294,,,within cap
+first,CC2,51,positive,later,0.344729424,0.3447294,,,within cap
+first,CC2,51,negative,linked,0.595703892,0.6390051,3.4532578,,over cap
+first,CC2,51,negative,grid,0.595703892,0.6359059,,,over cap
+first,CC2,51,negative,combined,0.595703892,0.7471917,13.7939943,,over cap
+first,CC2,51,negative,coarse,0.595703892,0.7471917,,,over cap
+first,CC2,51,negative,later,0.595703892,0.7471917,,,over cap
+primary,NEGPulse,47,positive,linked,0.416390961,0.416391,0.416391,0.0,fixed offset possible
+primary,NEGPulse,47,positive,grid,0.416390961,0.3865786,,,within cap
+primary,NEGPulse,47,positive,combined,0.416390961,0.4252568,0.4252568,0.0,fixed offset possible
+primary,NEGPulse,47,positive,coarse,0.416390961,0.4252568,,,within cap
+primary,NEGPulse,47,positive,later,0.416390961,0.4252568,,,within cap
+primary,NEGPulse,47,negative,linked,0.500020928,0.5297315,0.5297315,,over cap
+primary,NEGPulse,47,negative,grid,0.500020928,0.5365537,,,over cap
+primary,NEGPulse,47,negative,combined,0.500020928,0.5503857,0.7857817,,over cap
+primary,NEGPulse,47,negative,coarse,0.500020928,0.5503857,,,over cap
+primary,NEGPulse,47,negative,later,0.500020928,0.5503857,,,over cap
+compact,NEGPulse,47,positive,linked,0.416390961,0.416391,0.416391,0.0,fixed offset possible
+compact,NEGPulse,47,positive,grid,0.416390961,0.3865786,,,within cap
+compact,NEGPulse,47,positive,combined,0.416390961,0.4252568,0.4252568,0.0,fixed offset possible
+compact,NEGPulse,47,positive,coarse,0.416390961,0.4252568,,,within cap
+compact,NEGPulse,47,positive,later,0.416390961,0.4252568,,,within cap
+compact,NEGPulse,47,negative,linked,0.500020928,0.5297315,0.5297315,,over cap
+compact,NEGPulse,47,negative,grid,0.500020928,0.5365537,,,over cap
+compact,NEGPulse,47,negative,combined,0.500020928,0.5503857,0.7857817,,over cap
+compact,NEGPulse,47,negative,coarse,0.500020928,0.5503857,,,over cap
+compact,NEGPulse,47,negative,later,0.500020928,0.5503857,,,over cap
+first,NEGPulse,47,positive,linked,0.309915915,0.3099159,0.3099159,0.0,fixed offset possible
+first,NEGPulse,47,positive,grid,0.309915915,0.3850471,,,within cap
+first,NEGPulse,47,positive,combined,0.309915915,0.3850471,5.1017121,0.108565,drift needed
+first,NEGPulse,47,positive,coarse,0.309915915,0.3850471,,,within cap
+first,NEGPulse,47,positive,later,0.309915915,0.3219771,,,within cap
+first,NEGPulse,47,negative,linked,0.626134992,0.6769886,0.7152033,,over cap
+first,NEGPulse,47,negative,grid,0.626134992,0.7594775,,,over cap
+first,NEGPulse,47,negative,combined,0.626134992,0.7594775,14.2071542,,over cap
+first,NEGPulse,47,negative,coarse,0.626134992,0.7594775,,,over cap
+first,NEGPulse,47,negative,later,0.626134992,0.7594775,,,over cap
+primary,RESTPulse,37,positive,linked,0.264588784,0.2645888,0.2645888,0.0,fixed offset possible
+primary,RESTPulse,37,positive,grid,0.264588784,0.2261861,,,within cap
+primary,RESTPulse,37,positive,combined,0.264588784,0.2645888,0.2645888,0.0,fixed offset possible
+primary,RESTPulse,37,positive,coarse,0.264588784,0.2645888,,,within cap
+primary,RESTPulse,37,positive,later,0.264588784,0.2645888,,,within cap
+primary,RESTPulse,37,negative,linked,0.490793023,0.490793,0.490793,0.0,fixed offset possible
+primary,RESTPulse,37,negative,grid,0.490793023,0.5299309,,,over cap
+primary,RESTPulse,37,negative,combined,0.490793023,0.5299309,0.5643986,,over cap
+primary,RESTPulse,37,negative,coarse,0.490793023,0.490793,,,within cap
+primary,RESTPulse,37,negative,later,0.490793023,0.490793,,,within cap
+compact,RESTPulse,36,positive,linked,0.264588784,0.2645888,0.2645888,0.0,fixed offset possible
+compact,RESTPulse,36,positive,grid,0.264588784,0.2261861,,,within cap
+compact,RESTPulse,36,positive,combined,0.264588784,0.2645888,0.2645888,0.0,fixed offset possible
+compact,RESTPulse,36,positive,coarse,0.264588784,0.2645888,,,within cap
+compact,RESTPulse,36,positive,later,0.264588784,0.2645888,,,within cap
+compact,RESTPulse,36,negative,linked,0.490793023,0.490793,0.490793,0.0,fixed offset possible
+compact,RESTPulse,36,negative,grid,0.490793023,0.5299309,,,over cap
+compact,RESTPulse,36,negative,combined,0.490793023,0.5299309,0.5643986,,over cap
+compact,RESTPulse,36,negative,coarse,0.490793023,0.490793,,,within cap
+compact,RESTPulse,36,negative,later,0.490793023,0.490793,,,within cap
+first,RESTPulse,36,positive,linked,0.282196293,0.2821963,0.2821963,0.0,fixed offset possible
+first,RESTPulse,36,positive,grid,0.282196293,0.2839134,,,within cap
+first,RESTPulse,36,positive,combined,0.282196293,0.290993,0.290993,0.0,fixed offset possible
+first,RESTPulse,36,positive,coarse,0.282196293,0.290993,,,within cap
+first,RESTPulse,36,positive,later,0.282196293,0.290993,,,within cap
+first,RESTPulse,36,negative,linked,0.664108795,0.6688517,0.6740133,,over cap
+first,RESTPulse,36,negative,grid,0.664108795,0.4787576,,,within cap
+first,RESTPulse,36,negative,combined,0.664108795,0.6688517,6.4173794,,over cap
+first,RESTPulse,36,negative,coarse,0.664108795,0.6688517,,,over cap
+first,RESTPulse,36,negative,later,0.664108795,0.6688517,,,over cap
