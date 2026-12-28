@@ -1,0 +1,2 @@
+group,files,excluded,analysed,missing_span,terminal_failures,repeated_clock,max_gap_s,normal_n,normal_zero_origin,normal_nonzero_gap,normal_common,strong_n,strong_zero_origin,strong_nonzero_gap,strong_common,weak_n,weak_zero_origin,weak_nonzero_gap,weak_common
+RT811,28,0,28,0,26,28,10.00000000,14,4,0,1,5,5,0,0,9,9,0,0

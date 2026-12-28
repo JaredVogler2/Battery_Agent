@@ -1,0 +1,7 @@
+method,cutoff,value_mS,ordinary_total,ordinary_above,alternate_total,alternate_above,min_alternate_mS,median_alternate_mS
+full_meter_mS,ordinary_max,8.717875349,63,0,55,42,6.874086843,11.414431662
+full_meter_mS,fixed_11,11.000000000,63,0,55,29,6.874086843,11.414431662
+largest_pair_mS,ordinary_max,98.166053251,63,0,55,32,73.612793525,98.772416580
+largest_pair_mS,fixed_11,11.000000000,63,29,55,55,73.612793525,98.772416580
+history_peak_floor_mS,ordinary_max,0.000000000,63,0,55,55,1.901804391,20.290666637
+history_peak_floor_mS,fixed_11,11.000000000,63,0,55,52,1.901804391,20.290666637

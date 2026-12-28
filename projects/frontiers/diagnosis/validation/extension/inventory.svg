@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 574" role="img" aria-labelledby="title desc">
+<title id="title">Excluding a persistent bypass and finding a large extra loss</title>
+<desc id="desc">Left, 48 of 50 transfer files excluded a steady 10 mS bypass with multiple inventory checkpoints, versus 42 using the whole record. Right, under an extra limit on ordinary losses, 52 of 55 alternating sequences show a peak over 11 mS. Only 18 have crossed by the end of cycle 27. These tests answer different questions.</desc>
+<rect width="1160" height="574" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="34" y="42" font-size="28" font-weight="700" fill="#17324a" text-anchor="start">What can the measured charge rule out?</text>
+<text x="34" y="71" font-size="17" font-weight="400" fill="#526579" text-anchor="start">Two different laboratory questions • Every limit depends on the allowed charge inventory.</text>
+<line x1="34" y1="90" x2="1126" y2="90" stroke="#d6e0e7" stroke-width="1"/>
+<text x="34" y="125" font-size="20" font-weight="700" fill="#17324a" text-anchor="start">A   Sustained bypass excluded</text>
+<text x="34" y="151" font-size="15" font-weight="400" fill="#526579" text-anchor="start">50 ordinary CALCE transfer files, 10 cells</text>
+<text x="616" y="125" font-size="20" font-weight="700" fill="#17324a" text-anchor="start">B   A large extra loss is required</text>
+<text x="616" y="151" font-size="15" font-weight="400" fill="#526579" text-anchor="start">55 Cui cells with alternating bypasses • secondary test</text>
+<line x1="580" y1="104" x2="580" y2="502" stroke="#d6e0e7" stroke-width="1"/>
+<line x1="80" y1="412" x2="542" y2="412" stroke="#d6e0e7" stroke-width="1"/>
+<text x="70" y="417" font-size="14" font-weight="400" fill="#526579" text-anchor="end">0</text>
+<line x1="80" y1="366.4" x2="542" y2="366.4" stroke="#d6e0e7" stroke-width="1"/>
+<text x="70" y="371.4" font-size="14" font-weight="400" fill="#526579" text-anchor="end">10</text>
+<line x1="80" y1="320.8" x2="542" y2="320.8" stroke="#d6e0e7" stroke-width="1"/>
+<text x="70" y="325.8" font-size="14" font-weight="400" fill="#526579" text-anchor="end">20</text>
+<line x1="80" y1="275.2" x2="542" y2="275.2" stroke="#d6e0e7" stroke-width="1"/>
+<text x="70" y="280.2" font-size="14" font-weight="400" fill="#526579" text-anchor="end">30</text>
+<line x1="80" y1="229.6" x2="542" y2="229.6" stroke="#d6e0e7" stroke-width="1"/>
+<text x="70" y="234.6" font-size="14" font-weight="400" fill="#526579" text-anchor="end">40</text>
+<line x1="80" y1="184" x2="542" y2="184" stroke="#d6e0e7" stroke-width="1"/>
+<text x="70" y="189" font-size="14" font-weight="400" fill="#526579" text-anchor="end">50</text>
+<line x1="80" y1="184" x2="80" y2="412" stroke="#8699a8" stroke-width="1"/>
+<line x1="80" y1="412" x2="542" y2="412" stroke="#8699a8" stroke-width="1"/>
+<line x1="659" y1="412" x2="1121" y2="412" stroke="#d6e0e7" stroke-width="1"/>
+<text x="649" y="417" font-size="14" font-weight="400" fill="#526579" text-anchor="end">0</text>
+<line x1="659" y1="370.5" x2="1121" y2="370.5" stroke="#d6e0e7" stroke-width="1"/>
+<text x="649" y="375.5" font-size="14" font-weight="400" fill="#526579" text-anchor="end">10</text>
+<line x1="659" y1="329" x2="1121" y2="329" stroke="#d6e0e7" stroke-width="1"/>
+<text x="649" y="334" font-size="14" font-weight="400" fill="#526579" text-anchor="end">20</text>
+<line x1="659" y1="287.5" x2="1121" y2="287.5" stroke="#d6e0e7" stroke-width="1"/>
+<text x="649" y="292.5" font-size="14" font-weight="400" fill="#526579" text-anchor="end">30</text>
+<line x1="659" y1="246" x2="1121" y2="246" stroke="#d6e0e7" stroke-width="1"/>
+<text x="649" y="251" font-size="14" font-weight="400" fill="#526579" text-anchor="end">40</text>
+<line x1="659" y1="183.75" x2="1121" y2="183.75" stroke="#d6e0e7" stroke-width="1"/>
+<text x="649" y="188.75" font-size="14" font-weight="400" fill="#526579" text-anchor="end">55</text>
+<line x1="659" y1="184" x2="659" y2="412" stroke="#8699a8" stroke-width="1"/>
+<line x1="659" y1="412" x2="1121" y2="412" stroke="#8699a8" stroke-width="1"/>
+<text x="35" y="174" font-size="13" font-weight="400" fill="#526579" text-anchor="start">Files</text>
+<text x="615" y="174" font-size="13" font-weight="400" fill="#526579" text-anchor="start">Cells</text>
+<line x1="80" y1="412" x2="80" y2="417" stroke="#17324a" stroke-width="1"/>
+<text x="80" y="435" font-size="14" font-weight="400" fill="#526579" text-anchor="middle">0</text>
+<line x1="195.5" y1="412" x2="195.5" y2="417" stroke="#17324a" stroke-width="1"/>
+<text x="195.5" y="435" font-size="14" font-weight="400" fill="#526579" text-anchor="middle">5</text>
+<line x1="311" y1="412" x2="311" y2="417" stroke="#17324a" stroke-width="1"/>
+<text x="311" y="435" font-size="14" font-weight="400" fill="#526579" text-anchor="middle">10</text>
+<line x1="426.5" y1="412" x2="426.5" y2="417" stroke="#17324a" stroke-width="1"/>
+<text x="426.5" y="435" font-size="14" font-weight="400" fill="#526579" text-anchor="middle">15</text>
+<line x1="542" y1="412" x2="542" y2="417" stroke="#17324a" stroke-width="1"/>
+<text x="542" y="435" font-size="14" font-weight="400" fill="#526579" text-anchor="middle">20</text>
+<line x1="311" y1="178" x2="311" y2="412" stroke="#818d99" stroke-width="1.5" stroke-dasharray="4 5"/>
+<path d="M80,412 H107.80 V407.44 H107.87 V402.88 H108.58 V398.32 H115.12 V393.76 H121.28 V389.20 H121.64 V384.64 H126.73 V380.08 H129.99 V375.52 H131.78 V370.96 H131.82 V366.40 H133.83 V361.84 H136.08 V357.28 H136.19 V352.72 H136.81 V348.16 H137.10 V343.60 H137.66 V339.04 H137.74 V334.48 H139.61 V329.92 H139.84 V325.36 H140.36 V320.80 H140.64 V316.24 H140.89 V311.68 H144.44 V307.12 H149.16 V302.56 H150.13 V298.00 H154.11 V293.44 H154.17 V288.88 H155.33 V284.32 H156.64 V279.76 H163.58 V275.20 H163.78 V270.64 H165.23 V266.08 H166.98 V261.52 H167.96 V256.96 H168.32 V252.40 H180.38 V247.84 H182.80 V243.28 H184.05 V238.72 H189.03 V234.16 H202.28 V229.60 H204.25 V225.04 H247.15 V220.48 H315.42 V215.92 H327.72 V211.36 H328.04 V206.80 H335.96 V202.24 H337.28 V197.68 H341.10 V193.12 H542" fill="none" stroke="#a7410b" stroke-width="2.7"/>
+<circle cx="311" cy="220.48" r="5" fill="#a7410b" stroke="white"/>
+<text x="320" y="239.48" font-size="16" font-weight="700" fill="#a7410b" text-anchor="start">42</text>
+<path d="M80,412 H88.65 V407.44 H90.42 V402.88 H92.72 V398.32 H99.95 V393.76 H100.84 V389.20 H101.97 V384.64 H102.03 V380.08 H102.15 V375.52 H102.43 V370.96 H102.59 V366.40 H103.98 V361.84 H105.10 V357.28 H105.34 V352.72 H106.10 V348.16 H107.37 V343.60 H108.22 V339.04 H108.67 V334.48 H109.54 V329.92 H110.65 V325.36 H111.64 V320.80 H115.22 V316.24 H117.34 V311.68 H118.35 V307.12 H119.46 V302.56 H119.59 V298.00 H119.64 V293.44 H120.03 V288.88 H120.03 V284.32 H122.08 V279.76 H125.33 V275.20 H125.91 V270.64 H125.95 V266.08 H126.69 V261.52 H130.08 V256.96 H130.36 V252.40 H133.08 V247.84 H133.21 V243.28 H134.34 V238.72 H137.00 V234.16 H141.52 V229.60 H143.29 V225.04 H144.56 V220.48 H144.99 V215.92 H149.46 V211.36 H155.39 V206.80 H162.66 V202.24 H169.42 V197.68 H171.08 V193.12 H334.27 V188.56 H524.91 V184.00 H542" fill="none" stroke="#006a63" stroke-width="2.7"/>
+<circle cx="311" cy="193.12" r="5" fill="#006a63" stroke="white"/>
+<text x="300" y="184.12" font-size="16" font-weight="700" fill="#006a63" text-anchor="end">48</text>
+<text x="311" y="459" font-size="15" font-weight="400" fill="#17324a" text-anchor="middle">Conductance threshold (mS)</text>
+<line x1="69" y1="487" x2="97" y2="487" stroke="#006a63" stroke-width="3"/>
+<text x="105" y="492" font-size="15" font-weight="600" fill="#006a63" text-anchor="start">All intervals</text>
+<line x1="265" y1="487" x2="293" y2="487" stroke="#a7410b" stroke-width="3"/>
+<text x="301" y="492" font-size="15" font-weight="600" fill="#a7410b" text-anchor="start">Whole record only</text>
+<rect x="673" y="412" width="38" height="0" fill="#25587d"/>
+<text x="692" y="404" font-size="15" font-weight="700" fill="#25587d" text-anchor="middle">0</text>
+<text x="692" y="435" font-size="14" font-weight="400" fill="#526579" text-anchor="middle">22</text>
+<rect x="739" y="412" width="38" height="0" fill="#25587d"/>
+<text x="758" y="404" font-size="15" font-weight="700" fill="#25587d" text-anchor="middle">0</text>
+<text x="758" y="435" font-size="14" font-weight="400" fill="#526579" text-anchor="middle">23</text>
+<rect x="805" y="407.85" width="38" height="4.15" fill="#25587d"/>
+<text x="824" y="399.85" font-size="15" font-weight="700" fill="#25587d" text-anchor="middle">1</text>
+<text x="824" y="435" font-size="14" font-weight="400" fill="#526579" text-anchor="middle">24</text>
+<rect x="871" y="403.7" width="38" height="8.3" fill="#25587d"/>
+<text x="890" y="395.7" font-size="15" font-weight="700" fill="#25587d" text-anchor="middle">2</text>
+<text x="890" y="435" font-size="14" font-weight="400" fill="#526579" text-anchor="middle">25</text>
+<rect x="937" y="399.55" width="38" height="12.45" fill="#25587d"/>
+<text x="956" y="391.55" font-size="15" font-weight="700" fill="#25587d" text-anchor="middle">3</text>
+<text x="956" y="435" font-size="14" font-weight="400" fill="#526579" text-anchor="middle">26</text>
+<rect x="1003" y="337.3" width="38" height="74.7" fill="#25587d"/>
+<text x="1022" y="329.3" font-size="15" font-weight="700" fill="#25587d" text-anchor="middle">18</text>
+<text x="1022" y="435" font-size="14" font-weight="400" fill="#526579" text-anchor="middle">27</text>
+<rect x="1069" y="196.2" width="38" height="215.8" fill="#25587d"/>
+<text x="1088" y="188.2" font-size="15" font-weight="700" fill="#25587d" text-anchor="middle">52</text>
+<text x="1088" y="435" font-size="14" font-weight="400" fill="#526579" text-anchor="middle">28</text>
+<text x="890" y="459" font-size="15" font-weight="400" fill="#17324a" text-anchor="middle">Cycle reached</text>
+<text x="890" y="492" font-size="15" font-weight="600" fill="#25587d" text-anchor="middle">First 21 cycles at zero. Threshold 11 mS.</text>
+<line x1="34" y1="512" x2="1126" y2="512" stroke="#d6e0e7" stroke-width="1"/>
+<text x="34" y="537" font-size="14" font-weight="400" fill="#526579" text-anchor="start">A allows arbitrary additional consumption. B caps ordinary consumption at 1% of charge input plus 1 mA over time.</text>
+<text x="34" y="559" font-size="14" font-weight="400" fill="#526579" text-anchor="start">F16 extension • CALCE CS2 and Cui et al. (2023) • The measurements do not establish an internal defect.</text>
+</g></svg>

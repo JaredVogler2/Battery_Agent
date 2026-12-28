@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 562" role="img" aria-labelledby="title desc">
+<title id="title">Charge fraction and measured bypass conductance</title>
+<desc id="desc">Fifty cycles on ten NCM811 cells with external bypass resistors. The lost fraction ranks cell 1 at 50 mS above cell 32 at 100 mS. Net charge divided by integrated voltage gives 49.5 and 104.1 mS respectively. Mean absolute error is 2.59 mS, with substantial scatter.</desc>
+<rect width="1100" height="562" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#16334a">
+<text x="40" y="40" font-size="26" font-weight="700" text-anchor="start" fill="#16334a">Cycle duration changes what the missing charge means</text>
+<text x="40" y="71" font-size="17" font-weight="400" text-anchor="start" fill="#516678">10 held-out NCM811 cells   /   5 external bypasses per cell   /   constant-current discharge</text>
+<text x="75" y="115" font-size="19" font-weight="700" text-anchor="start" fill="#16334a">A   Charge lost over the cycle (%)</text>
+<line x1="75.00" y1="425.00" x2="526.50" y2="425.00" stroke="#d9e1e9" stroke-width="1"/>
+<text x="63" y="430.0" font-size="14" font-weight="400" text-anchor="end" fill="#16334a">0</text>
+<line x1="75.00" y1="366.40" x2="526.50" y2="366.40" stroke="#d9e1e9" stroke-width="1"/>
+<text x="63" y="371.4" font-size="14" font-weight="400" text-anchor="end" fill="#16334a">10</text>
+<line x1="75.00" y1="307.80" x2="526.50" y2="307.80" stroke="#d9e1e9" stroke-width="1"/>
+<text x="63" y="312.8" font-size="14" font-weight="400" text-anchor="end" fill="#16334a">20</text>
+<line x1="75.00" y1="249.20" x2="526.50" y2="249.20" stroke="#d9e1e9" stroke-width="1"/>
+<text x="63" y="254.2" font-size="14" font-weight="400" text-anchor="end" fill="#16334a">30</text>
+<line x1="75.00" y1="190.60" x2="526.50" y2="190.60" stroke="#d9e1e9" stroke-width="1"/>
+<text x="63" y="195.6" font-size="14" font-weight="400" text-anchor="end" fill="#16334a">40</text>
+<line x1="75.00" y1="132.00" x2="526.50" y2="132.00" stroke="#d9e1e9" stroke-width="1"/>
+<text x="63" y="137.0" font-size="14" font-weight="400" text-anchor="end" fill="#16334a">50</text>
+<line x1="75.00" y1="132.00" x2="75.00" y2="425.00" stroke="#738697" stroke-width="1"/>
+<line x1="75.00" y1="425.00" x2="526.50" y2="425.00" stroke="#738697" stroke-width="1"/>
+<line x1="75.00" y1="425.00" x2="75.00" y2="431.00" stroke="#738697" stroke-width="1"/>
+<text x="75.0" y="449" font-size="14" font-weight="400" text-anchor="middle" fill="#16334a">0</text>
+<line x1="118.00" y1="425.00" x2="118.00" y2="431.00" stroke="#738697" stroke-width="1"/>
+<text x="118.0" y="449" font-size="14" font-weight="400" text-anchor="middle" fill="#16334a">10</text>
+<line x1="161.00" y1="425.00" x2="161.00" y2="431.00" stroke="#738697" stroke-width="1"/>
+<text x="161.0" y="449" font-size="14" font-weight="400" text-anchor="middle" fill="#16334a">20</text>
+<line x1="218.33" y1="425.00" x2="218.33" y2="431.00" stroke="#738697" stroke-width="1"/>
+<text x="218.333319" y="449" font-size="14" font-weight="400" text-anchor="middle" fill="#16334a">33⅓</text>
+<line x1="290.00" y1="425.00" x2="290.00" y2="431.00" stroke="#738697" stroke-width="1"/>
+<text x="290.0" y="449" font-size="14" font-weight="400" text-anchor="middle" fill="#16334a">50</text>
+<line x1="397.50" y1="425.00" x2="397.50" y2="431.00" stroke="#738697" stroke-width="1"/>
+<text x="397.5" y="449" font-size="14" font-weight="400" text-anchor="middle" fill="#16334a">75</text>
+<line x1="505.00" y1="425.00" x2="505.00" y2="431.00" stroke="#738697" stroke-width="1"/>
+<text x="505.0" y="449" font-size="14" font-weight="400" text-anchor="middle" fill="#16334a">100</text>
+<text x="300.75" y="476" font-size="15" font-weight="400" text-anchor="middle" fill="#16334a">Nominal bypass conductance (mS)</text>
+<circle cx="118.00" cy="404.11" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="161.00" cy="382.23" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="218.33" cy="351.59" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="290.00" cy="319.50" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="505.00" cy="224.30" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="118.00" cy="407.99" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="161.00" cy="391.31" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="218.33" cy="364.09" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="290.00" cy="328.92" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="505.00" cy="256.05" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="118.00" cy="409.02" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="161.00" cy="394.78" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="218.33" cy="374.31" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="290.00" cy="351.41" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="505.00" cy="267.80" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="118.00" cy="409.99" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="161.00" cy="389.84" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="218.33" cy="367.15" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="290.00" cy="342.39" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="505.00" cy="257.40" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="118.00" cy="392.73" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="161.00" cy="369.56" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="218.33" cy="341.76" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="290.00" cy="321.53" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="505.00" cy="220.12" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="118.00" cy="409.49" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="161.00" cy="403.08" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="218.33" cy="409.77" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="290.00" cy="360.72" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="505.00" cy="291.08" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="118.00" cy="409.01" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="161.00" cy="390.63" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="218.33" cy="369.61" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="290.00" cy="360.10" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="505.00" cy="262.58" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="118.00" cy="409.59" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="161.00" cy="395.70" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="218.33" cy="387.61" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="290.00" cy="363.43" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="505.00" cy="298.90" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<path d="M118.00,388.94 l7,13 h-14 z" fill="#b04700" stroke="white" stroke-width="1"/>
+<path d="M161.00,358.79 l7,13 h-14 z" fill="#b04700" stroke="white" stroke-width="1"/>
+<path d="M218.33,320.36 l7,13 h-14 z" fill="#b04700" stroke="white" stroke-width="1"/>
+<path d="M290.00,280.42 l7,13 h-14 z" fill="#b04700" stroke="white" stroke-width="1"/>
+<path d="M505.00,167.61 l7,13 h-14 z" fill="#b04700" stroke="white" stroke-width="1"/>
+<rect x="112.50" y="404.44" width="11" height="11" fill="#004f8a" stroke="white"/>
+<rect x="155.50" y="394.27" width="11" height="11" fill="#004f8a" stroke="white"/>
+<rect x="212.83" y="379.95" width="11" height="11" fill="#004f8a" stroke="white"/>
+<rect x="284.50" y="357.22" width="11" height="11" fill="#004f8a" stroke="white"/>
+<rect x="499.50" y="303.33" width="11" height="11" fill="#004f8a" stroke="white"/>
+<text x="600" y="115" font-size="19" font-weight="700" text-anchor="start" fill="#16334a">B   Net charge / voltage integral (mS)</text>
+<line x1="600.00" y1="425.00" x2="1051.50" y2="425.00" stroke="#d9e1e9" stroke-width="1"/>
+<text x="588" y="430.0" font-size="14" font-weight="400" text-anchor="end" fill="#16334a">0</text>
+<line x1="600.00" y1="376.17" x2="1051.50" y2="376.17" stroke="#d9e1e9" stroke-width="1"/>
+<text x="588" y="381.1666666666667" font-size="14" font-weight="400" text-anchor="end" fill="#16334a">20</text>
+<line x1="600.00" y1="327.33" x2="1051.50" y2="327.33" stroke="#d9e1e9" stroke-width="1"/>
+<text x="588" y="332.3333333333333" font-size="14" font-weight="400" text-anchor="end" fill="#16334a">40</text>
+<line x1="600.00" y1="278.50" x2="1051.50" y2="278.50" stroke="#d9e1e9" stroke-width="1"/>
+<text x="588" y="283.5" font-size="14" font-weight="400" text-anchor="end" fill="#16334a">60</text>
+<line x1="600.00" y1="229.67" x2="1051.50" y2="229.67" stroke="#d9e1e9" stroke-width="1"/>
+<text x="588" y="234.66666666666666" font-size="14" font-weight="400" text-anchor="end" fill="#16334a">80</text>
+<line x1="600.00" y1="180.83" x2="1051.50" y2="180.83" stroke="#d9e1e9" stroke-width="1"/>
+<text x="588" y="185.83333333333334" font-size="14" font-weight="400" text-anchor="end" fill="#16334a">100</text>
+<line x1="600.00" y1="132.00" x2="1051.50" y2="132.00" stroke="#d9e1e9" stroke-width="1"/>
+<text x="588" y="137.0" font-size="14" font-weight="400" text-anchor="end" fill="#16334a">120</text>
+<line x1="600.00" y1="132.00" x2="600.00" y2="425.00" stroke="#738697" stroke-width="1"/>
+<line x1="600.00" y1="425.00" x2="1051.50" y2="425.00" stroke="#738697" stroke-width="1"/>
+<line x1="600.00" y1="425.00" x2="600.00" y2="431.00" stroke="#738697" stroke-width="1"/>
+<text x="600.0" y="449" font-size="14" font-weight="400" text-anchor="middle" fill="#16334a">0</text>
+<line x1="643.00" y1="425.00" x2="643.00" y2="431.00" stroke="#738697" stroke-width="1"/>
+<text x="643.0" y="449" font-size="14" font-weight="400" text-anchor="middle" fill="#16334a">10</text>
+<line x1="686.00" y1="425.00" x2="686.00" y2="431.00" stroke="#738697" stroke-width="1"/>
+<text x="686.0" y="449" font-size="14" font-weight="400" text-anchor="middle" fill="#16334a">20</text>
+<line x1="743.33" y1="425.00" x2="743.33" y2="431.00" stroke="#738697" stroke-width="1"/>
+<text x="743.333319" y="449" font-size="14" font-weight="400" text-anchor="middle" fill="#16334a">33⅓</text>
+<line x1="815.00" y1="425.00" x2="815.00" y2="431.00" stroke="#738697" stroke-width="1"/>
+<text x="815.0" y="449" font-size="14" font-weight="400" text-anchor="middle" fill="#16334a">50</text>
+<line x1="922.50" y1="425.00" x2="922.50" y2="431.00" stroke="#738697" stroke-width="1"/>
+<text x="922.5" y="449" font-size="14" font-weight="400" text-anchor="middle" fill="#16334a">75</text>
+<line x1="1030.00" y1="425.00" x2="1030.00" y2="431.00" stroke="#738697" stroke-width="1"/>
+<text x="1030.0" y="449" font-size="14" font-weight="400" text-anchor="middle" fill="#16334a">100</text>
+<text x="825.75" y="476" font-size="15" font-weight="400" text-anchor="middle" fill="#16334a">Nominal bypass conductance (mS)</text>
+<line x1="600.00" y1="425.00" x2="1051.50" y2="168.62" stroke="#9aaaba" stroke-width="2"/>
+<text x="862.3" y="205.25" font-size="14" font-weight="400" text-anchor="start" fill="#52677b">Equality</text>
+<circle cx="643.00" cy="402.24" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="686.00" cy="377.78" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="743.33" cy="341.87" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="815.00" cy="305.34" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="1030.00" cy="186.77" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="643.00" cy="402.32" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="686.00" cy="379.78" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="743.33" cy="341.93" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="815.00" cy="301.10" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="1030.00" cy="187.47" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="643.00" cy="400.52" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="686.00" cy="378.46" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="743.33" cy="346.82" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="815.00" cy="311.41" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="1030.00" cy="186.91" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="643.00" cy="404.71" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="686.00" cy="377.01" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="743.33" cy="344.98" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="815.00" cy="310.97" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="1030.00" cy="186.77" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="643.00" cy="391.95" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="686.00" cy="366.93" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="743.33" cy="335.32" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="815.00" cy="310.82" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="1030.00" cy="182.10" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="643.00" cy="396.40" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="686.00" cy="384.58" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="743.33" cy="396.38" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="815.00" cy="306.13" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="1030.00" cy="180.33" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="643.00" cy="400.98" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="686.00" cy="373.25" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="743.33" cy="340.62" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="815.00" cy="323.14" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="1030.00" cy="183.11" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="643.00" cy="392.74" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="686.00" cy="363.61" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="743.33" cy="346.27" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="815.00" cy="297.46" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<circle cx="1030.00" cy="167.77" r="4.8" fill="#006f6c" fill-opacity=".58" stroke="white" stroke-width=".6"/>
+<path d="M643.00,394.56 l7,13 h-14 z" fill="#b04700" stroke="white" stroke-width="1"/>
+<path d="M686.00,369.11 l7,13 h-14 z" fill="#b04700" stroke="white" stroke-width="1"/>
+<path d="M743.33,334.88 l7,13 h-14 z" fill="#b04700" stroke="white" stroke-width="1"/>
+<path d="M815.00,297.09 l7,13 h-14 z" fill="#b04700" stroke="white" stroke-width="1"/>
+<path d="M1030.00,177.43 l7,13 h-14 z" fill="#b04700" stroke="white" stroke-width="1"/>
+<rect x="637.50" y="384.26" width="11" height="11" fill="#004f8a" stroke="white"/>
+<rect x="680.50" y="360.08" width="11" height="11" fill="#004f8a" stroke="white"/>
+<rect x="737.83" y="327.17" width="11" height="11" fill="#004f8a" stroke="white"/>
+<rect x="809.50" y="275.48" width="11" height="11" fill="#004f8a" stroke="white"/>
+<rect x="1024.50" y="165.35" width="11" height="11" fill="#004f8a" stroke="white"/>
+<line x1="40.00" y1="497.00" x2="1060.00" y2="497.00" stroke="#d9e1e9" stroke-width="1"/>
+<path d="M49,516 l7,13 h-14 z" fill="#b04700"/><rect x="354" y="517" width="11" height="11" fill="#004f8a"/><circle cx="682" cy="523" r="5" fill="#006f6c"/>
+<text x="66" y="529" font-size="16" font-weight="400" text-anchor="start" fill="#16334a">Cell 1, nominal 0.5C / 0.5C</text>
+<text x="375" y="529" font-size="16" font-weight="400" text-anchor="start" fill="#16334a">Cell 32, nominal 2C / 2C</text>
+<text x="696" y="529" font-size="16" font-weight="400" text-anchor="start" fill="#16334a">Other policies, points may overlap</text>
+<text x="40" y="552" font-size="13" font-weight="400" text-anchor="start" fill="#53697d">F16   •   Cui et al. (2023), DOI 10.5281/zenodo.7703318   •   Derived from recorded currents and voltages</text>
+</g></svg>

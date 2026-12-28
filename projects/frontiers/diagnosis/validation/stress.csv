@@ -1,0 +1,7 @@
+group,normal_n,normal_certain,normal_observed,normal_possible,strong_n,strong_certain,strong_observed,strong_possible,weak_n,weak_certain,weak_observed,weak_possible
+CC811_fit,284,0,2,10,110,94,99,104,176,16,23,36
+CC811,130,0,1,6,50,43,45,48,80,3,5,12
+CC523,52,22,25,25,20,18,20,20,32,13,14,14
+DST811,0,0,0,0,0,0,0,0,0,0,0,0
+DST523,10,0,0,1,5,5,5,5,4,1,1,2
+DST811_no45,0,0,0,0,0,0,0,0,0,0,0,0
