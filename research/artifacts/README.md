@@ -2,7 +2,13 @@
 
 The owner requested public release of all research outputs on 28 December 2026. Earlier files marked **private**, **restricted** or **withhold** describe their status when written. Those labels no longer apply. We preserved the original files so their hashes and earlier decisions remain verifiable. Public disclosure can affect patent rights. No filing, peer review, proof of novelty or hardware validation follows from this release.
 
-## Start with the five investigations
+## Five follow-ups · 28 December 2026
+
+[Illustrated brief](3bee18b6/Testing-five-battery-ideas.pdf) · [Methods and findings](../../projects/frontiers/round-two.md) · [Measurement proposal](3bee18b6/measurement.md) · [Study download and verification records](3bee18b6/)
+
+The [second-round archive](3bee18b6/) has a separate checksum list. The historical collection and manifest below cover the first 26 revisions.
+
+## First round of the five investigations
 
 - [Six-page illustrated brief](8eb7f62c/Five-battery-questions.pdf) and [complete reproduction package](8eb7f62c/Battery-review-8eb7f62c.zip)
 - [Engineering proposals and invention review BA-F-01](8eb7f62c/PRIVATE-REVIEW.md) covers electrical contact repair, thermal recovery, ion screening and oxygen accounting. The proposals are unbuilt. The original brief and reproduction ZIP predate the release of this separate note.

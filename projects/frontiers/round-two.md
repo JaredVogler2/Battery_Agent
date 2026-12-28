@@ -2,6 +2,8 @@
 
 28 December 2026 · [Previous round](README.md) · [Methods manuscript](adaptive/next/) · [Publication assessment](../../research/publication-review.md) · [Claim register](../../research/claims.csv)
 
+[Six-page visual summary](../../research/artifacts/3bee18b6/Testing-five-battery-ideas.pdf) · [Finite-window measurement proposal](../../research/artifacts/3bee18b6/measurement.md) · [Reproduction package](../../research/artifacts/3bee18b6/)
+
 ## Decisions from this round
 
 | Study | What changed | Experiment worth doing |

@@ -1,0 +1,417 @@
+..................................................................................................................
+----------------------------------------------------------------------
+Ran 114 tests in 30.151s
+
+OK
+Checked 115 pairs, 0 pulse-first visits, 830 forecasts including sensitivities.
+Checked 220 matched charge windows.
+Checked 1003 1C readings on 48 OCV histories across two cell models.
+Checked 2304 worst-error bounds for 48 pulse sequences.
+Checked 1499 forecasts using energy delivered before the target pulse.
+Checked forecast-time and retrospective rules across 503 remaining and 818 pooled files.
+Checked 1471 rested discharge forecasts in 24 OCV exports.
+Checked A20 on 496 1C targets in 24 files.
+Checked 23 minimax certificates and 248 held-cell forecasts.
+Checked 5184 rest_history bounds.
+Checked 2880 rest_timing bounds.
+Checked 1792 matched target rows including the repaired-file sensitivity.
+Checked initial, chronological and sensitivity results for three A123 serials.
+Checked 2175 visits rows.
+Checked 1584 final rows.
+Checked 792 screen rows.
+Checked 318 summary rows.
+Checked 132 sampled cycling exports and 46 calendar inputs.
+Checked separate histories from 132 and 183 cycling records.
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.020s
+
+OK
+.................................
+----------------------------------------------------------------------
+Ran 33 tests in 29.441s
+
+OK
+Verified 10 inventory_budgets rows.
+Verified 208 inventory_contrasts rows.
+Checked 12 output_match rows.
+Checked 40 output_match_witnesses rows.
+Checked 18 output_match_gaps rows.
+Checked 348 output_match_cells rows.
+Checked 40 mode comparisons over continuous discharge duration.
+.....................................
+----------------------------------------------------------------------
+Ran 37 tests in 0.105s
+
+OK
+Checking diagnosis/test_diagnosis.py
+test_enclosures (__main__.Diagnosis.test_enclosures) ... ok
+test_free_offset_and_rejections (__main__.Diagnosis.test_free_offset_and_rejections) ... ok
+test_full_replay_and_independent_zero_drift (__main__.Diagnosis.test_full_replay_and_independent_zero_drift) ... ok
+test_pure_line_optimum (__main__.Diagnosis.test_pure_line_optimum) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 6.746s
+
+OK
+Checking healing/test_healing.py
+test_breakpoint (__main__.Tests.test_breakpoint) ... ok
+test_fading_only (__main__.Tests.test_fading_only) ... ok
+test_mass_balance_lp (__main__.Tests.test_mass_balance_lp) ... ok
+test_source (__main__.Tests.test_source) ... skipped 'original figure and study required'
+test_tables (__main__.Tests.test_tables) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.287s
+
+OK (skipped=1)
+Checked ten SHC10 and SHC25 comparisons.
+Checking multivalent/test_spinel.py
+test_controls (__main__.Spinel.test_controls) ... ok
+test_hop_rankings (__main__.Spinel.test_hop_rankings) ... ok
+test_independent_sparse_lp (__main__.Spinel.test_independent_sparse_lp) ... ok
+test_negative_cycle (__main__.Spinel.test_negative_cycle) ... ok
+test_pairwise_equality_and_sharpness (__main__.Spinel.test_pairwise_equality_and_sharpness) ... ok
+test_pairwise_offsets_cancel (__main__.Spinel.test_pairwise_offsets_cancel) ... ok
+test_sources (__main__.Spinel.test_sources) ... skipped 'raw files not provided'
+test_stored_tables (__main__.Spinel.test_stored_tables) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.579s
+
+OK (skipped=1)
+contrasts 3 rows
+sensitivity 24 rows
+rankings 108 rows
+completion 3 rows
+Checking oxygen/test_balance.py
+test_central_balances (__main__.Oxygen.test_central_balances) ... ok
+test_design (__main__.Oxygen.test_design) ... ok
+test_gain_and_baseline (__main__.Oxygen.test_gain_and_baseline) ... ok
+test_perturbed_coordinates (__main__.Oxygen.test_perturbed_coordinates) ... ok
+test_primary_source (__main__.Oxygen.test_primary_source) ... skipped 'set MARIE_PDF for original vector paths'
+test_replay (__main__.Oxygen.test_replay) ... ok
+test_witness_and_independent_program (__main__.Oxygen.test_witness_and_independent_program) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.080s
+
+OK (skipped=1)
+Checked 8 intervals rows
+Checked 24 bounds rows
+Checked 4 sensitivity rows
+Checked 38 precision rows
+Checking adaptive/test_adaptive.py
+test_clock_origin (__main__.Checks.test_clock_origin) ... ok
+test_grid_against_proof (__main__.Checks.test_grid_against_proof) ... ok
+test_latest_onset (__main__.Checks.test_latest_onset) ... ok
+test_original (__main__.Checks.test_original) ... skipped 'supply Lan article and supplement'
+test_reference (__main__.Checks.test_reference) ... ok
+test_screen (__main__.Checks.test_screen) ... ok
+test_stored (__main__.Checks.test_stored) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.885s
+
+OK (skipped=1)
+Verified four continuous-rate bounds, alternative curve and reference intervals.
+At 1 point tolerance and a 100% cap, the minimum latest onset exceeds 50 min and is at most 51 min.
+Four-stage lower bound 1.730279, five-stage upper bound 0.923835 points.
+Checking diagnosis/next/test_next.py
+test_noisy_doppelgangers (__main__.MatchedPairs.test_noisy_doppelgangers) ... ok
+test_rate_matching (__main__.MatchedPairs.test_rate_matching) ... ok
+test_replay (__main__.MatchedPairs.test_replay) ... ok
+test_two_observations (__main__.MatchedPairs.test_two_observations) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 3.642s
+
+OK
+Checking healing/next/test_next.py
+test_control (__main__.TestReturn.test_control) ... ok
+test_full_lp (__main__.TestReturn.test_full_lp) ... ok
+test_limits (__main__.TestReturn.test_limits) ... ok
+test_no_switch_center_fit (__main__.TestReturn.test_no_switch_center_fit) ... ok
+test_source (__main__.TestReturn.test_source) ... skipped 'set YUCA_SOURCE for image replay'
+test_tables (__main__.TestReturn.test_tables) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.078s
+
+OK (skipped=1)
+Checking multivalent/next/test_next.py
+test_affine_fit_via_linear_program (__main__.TransferTest.test_affine_fit_via_linear_program) ... ok
+test_exclusion_and_uniqueness (__main__.TransferTest.test_exclusion_and_uniqueness) ... ok
+test_inversion_ties (__main__.TransferTest.test_inversion_ties) ... ok
+test_monotone_via_endpoint_program (__main__.TransferTest.test_monotone_via_endpoint_program) ... ok
+test_no_leakage (__main__.TransferTest.test_no_leakage) ... ok
+test_results_and_weighting (__main__.TransferTest.test_results_and_weighting) ... ok
+test_saved (__main__.TransferTest.test_saved) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.143s
+
+OK
+Checked scores 45 rows
+Checked performance 29 rows
+Checked limits 121 rows
+Checked influence 10 rows
+Checking oxygen/next/test_next.py
+test_control_and_order (__main__.Attribution.test_control_and_order) ... ok
+test_crosscheck (__main__.Attribution.test_crosscheck) ... ok
+test_integral (__main__.Attribution.test_integral) ... ok
+test_lp (__main__.Attribution.test_lp) ... ok
+test_mixture_attainment (__main__.Attribution.test_mixture_attainment) ... ok
+test_original (__main__.Attribution.test_original) ... skipped 'optional path to original article'
+test_outputs (__main__.Attribution.test_outputs) ... ok
+test_robustness (__main__.Attribution.test_robustness) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.129s
+
+OK (skipped=1)
+Verified 2 crosschecks
+Checked 45 attribution rows
+Checked 16 extremes rows
+Checked 2 opposition rows
+Checked 25 stress rows
+Checking adaptive/next/test_next.py
+test_all_integer_competitors (__main__.Recovery.test_all_integer_competitors) ... ok
+test_grid (__main__.Recovery.test_grid) ... ok
+test_independent_convolution (__main__.Recovery.test_independent_convolution) ... ok
+test_reject_corruption (__main__.Recovery.test_reject_corruption) ... ok
+test_replay (__main__.Recovery.test_replay) ... ok
+test_thresholds (__main__.Recovery.test_thresholds) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.414s
+
+OK
+All-rate separation, first-hour equivalence and sensitivity checks passed.
+Checked five battery studies and all five follow-ups.
+Verified A07 calibration sensitivity and A11, including 6 outputs.
+Verified 9 files. 95 profile groups, 224 policies, 7 lower bounds.
+Use --source to check the raw inputs, lifetime ranks and group 3 minus 2 contrast.
+Verified 8 outputs for 69 rests, 34 shared conditions.
+Use --source to fit the models and check timing against the original records.
+Verified 9 outputs. 180 rests, 78 changed labels with references, 107 forecasts.
+Use --source to repeat raw charge integration, voltage extraction and model fitting.
+Verified 6 outputs from two April channels.
+Proved minimax error ratio between 0.100598372745 and 0.100598372746.
+Checked 1806 curves on 248 rests and four error budgets.
+Use --solve for the full search, or --source to also rebuild centered observations.
+Verified 100 fixed-schedule brackets and 25 continuous-time lower bounds.
+Minute 46 interpolation cross-check in mV 1.107302631017
+Checked 247 complete and 248 total rests. Zero of seven files passed both forecast criteria.
+Verified 992 model comparisons across 248 rests. Four exclusions persist at 100 microvolts with no amplitude cap.
+Verified 175 schedule bounds and three incompatibility results for common model parameters.
+Checked 248 current histories and 7438 temperature observations. All four C14 exceptions have nonnegative forced response.
+Verified four unbounded-slope tests and 48 temperature sensitivity checks.
+Checked 12 slope-ratio brackets and 244 linear controls.
+Verified both coefficient signs and all retention factors in eight model checks.
+Checked 224 profiles and 256 equal-multiset pairs with 4 exact ties.
+Checked 4 diffusion and resistance certificates.
+Numerical residual 0.00127670
+Numerical residual 0.00117275
+Numerical residual 0.00452833
+Numerical residual 0.01723769
+Verified 54 ceiling comparisons and 2016 finite-sphere peaks.
+Verified 838 + 795 intervals and the near-limit loss floor.
+Checked twelve radial PDE discretizations and six separate refinements.
+Checked 54 size cases and 48 common-surface solves.
+Checked 30 linear interface cases at two resolutions.
+Checked 27 diffusivity cases, 3 with wider bounds, and a terminal-value counterexample.
+Checked 72 nonlinear cases at two resolutions and the C31 linear limit.
+Checked 544 continuous comparisons and 96 fixed durations.
+Checked 68 shape envelopes and 16 inserted points.
+Checked three loads, eight pairs of completions and 900 interval bounds.
+Checked two mass conventions, ten throughput cases and eight core scenarios.
+Verified 36 rate-temperature bounds using independent linear programs.
+Verified 180 temperature bounds, including offset and drift tests.
+Verified 72 support rows.
+Verified 3368 projection rows.
+Verified 72 influence rows.
+Checked 3368 visit projections in voltage units, maximum endpoint error 5e-10.
+Checked 36 coefficient comparisons at ±0.5 °C.
+Verified 32 discrete linear programs and dual residuals.
+Checked 54 spectral solutions. Largest FV difference 0.00040367328583723605 and largest spectral refinement 0.0013401159334378576
+Constant-current witness, upper 2.6393425454052304 versus linear lower 2.865329512893983
+Verified C35, 7 rows at 8 diffusion lengths.
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.404s
+
+OK
+Verified C36, 168 hypothetical D32 cases.
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.318s
+
+OK
+Verified C37, 24 conditional cases and 16 stroke checks.
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.363s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.009s
+
+OK
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.044s
+
+OK
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.058s
+
+OK
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.187s
+
+OK
+Checked two spherical diffusion mixtures and two-time error thresholds.
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.009s
+
+OK
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 4.161s
+
+OK
+Checked eight global timing certificates and fixed-time comparisons.
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.114s
+
+OK
+Verified amplitude fits, finite alternations and full-curve bounds.
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 6.645s
+
+OK
+Verified 84 finite-horizon brackets including both sides of each crossing.
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 2.105s
+
+OK
+Verified 176 delayed uptake bounds including infinite horizons.
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 4.356s
+
+OK
+Checked 23 uptake cases with uncertain or known onset.
+...
+----------------------------------------------------------------------
+Ran 3 tests in 1.143s
+
+OK
+Checked the full window, five observations and all four-observation designs.
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 6.375s
+
+OK
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 1.749s
+
+OK
+.......s
+----------------------------------------------------------------------
+Ran 8 tests in 0.075s
+
+OK (skipped=1)
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.075s
+
+OK
+......s..
+----------------------------------------------------------------------
+Ran 9 tests in 0.476s
+
+OK (skipped=1)
+...s...
+----------------------------------------------------------------------
+Ran 7 tests in 0.003s
+
+OK (skipped=1)
+...........ssssss
+----------------------------------------------------------------------
+Ran 17 tests in 0.292s
+
+OK (skipped=6)
+.....s.
+----------------------------------------------------------------------
+Ran 7 tests in 0.063s
+
+OK (skipped=1)
+......s
+----------------------------------------------------------------------
+Ran 7 tests in 0.023s
+
+OK (skipped=1)
+.s....
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK (skipped=1)
+....s.
+----------------------------------------------------------------------
+Ran 6 tests in 0.112s
+
+OK (skipped=1)
+..s..
+----------------------------------------------------------------------
+Ran 5 tests in 0.029s
+
+OK (skipped=1)
+contact_storage_window.csv 60 rows
+.......ss
+----------------------------------------------------------------------
+Ran 9 tests in 0.061s
+
+OK (skipped=2)
+s....
+----------------------------------------------------------------------
+Ran 5 tests in 0.003s
+
+OK (skipped=1)
+.....s.
+----------------------------------------------------------------------
+Ran 7 tests in 1.035s
+
+OK (skipped=1)
+......ss
+----------------------------------------------------------------------
+Ran 8 tests in 0.081s
+
+OK (skipped=2)
+.........
+----------------------------------------------------------------------
+Ran 9 tests in 0.238s
+
+OK
+.....s.....
+----------------------------------------------------------------------
+Ran 11 tests in 0.149s
+
+OK (skipped=1)
+.......s......
+----------------------------------------------------------------------
+Ran 14 tests in 3.329s
+
+OK (skipped=1)
+rest_forecast_design.csv 60 rows
+Checked 211 claim records, relative Markdown paths and 13 figures.
+Checked 26 Node.js analyses.
