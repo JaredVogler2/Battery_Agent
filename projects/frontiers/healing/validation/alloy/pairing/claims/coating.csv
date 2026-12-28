@@ -1,0 +1,5 @@
+row,shape,coverage_pct,reference,dQ_mAh_g,dR50_ohm,dR80_ohm
+Ex1,plate,89,CE1,1,-5,-15
+Ex2,plate,17,CE1,1,-5,-11
+CE2,sphere,23,CE3,2,5,7
+Ex2-CE1 minus CE2-CE3,interaction,,,-1,-10,-18

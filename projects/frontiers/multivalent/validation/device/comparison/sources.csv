@@ -1,0 +1,10 @@
+id,cache,bytes,sha256,url
+Mg0,11458587.xml,173095,430febb921efe9e27e9163824804904bf30eca8fb4db5a75583213062c9fcf8d,https://pmc-oa-opendata.s3.amazonaws.com/PMC11458587.1/PMC11458587.1.xml
+Mg1,11458587_1.pdf,5897752,016909b46e46da616cd2de545ec2daa5b01d5db3e5d260548e2319bde246b829,https://pmc-oa-opendata.s3.amazonaws.com/PMC11458587.1/41467_2024_52949_MOESM1_ESM.pdf
+Mg6,11458587_6.xlsx,44028807,624dbfb3b6d7384891a47c4ac1418fa497b9b4c86f7b010a8811749ac6ec3992,https://pmc-oa-opendata.s3.amazonaws.com/PMC11458587.1/41467_2024_52949_MOESM6_ESM.xlsx
+S0,13106819.xml,116856,e747f376bd25268ae64e2c3dc5ac8466d847cfcd34010f7918383e8d1441ad2b,https://pmc-oa-opendata.s3.amazonaws.com/PMC13106819.1/PMC13106819.1.xml
+S1,sulfur.pdf,5550551,ea6cda42a0f77cb98a92565dd66ae6ef0430e50fb2595b4f9a043817c1b001b8,https://pmc-oa-opendata.s3.amazonaws.com/PMC13106819.1/41467_2026_70598_MOESM1_ESM.pdf
+S2,article.pdf,2967035,33f2d590ad22a1f477006f6be900faa7a77b0dd0651ec9e55f1277f6d31ae831,https://pmc-oa-opendata.s3.amazonaws.com/PMC13106819.1/PMC13106819.1.pdf
+S3,sulfur.xlsx,21405327,d7f40c69c78b3eece8e30ec78fec933d645532d9e1c501963923b45656817840,https://ndownloader.figshare.com/files/61358674
+P1,US9799919.pdf,981000,9c052ffec026ea37ad0cb426c3725b775467e45d0e38e9e0e263ab139eab562c,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9799919
+P2,EP3826095.pdf,658220,b241472c47eb071e4d811ca954bc46aa36384e4999ec94c2e2c23b7a955d022c,https://data.epo.org/publication-server/rest/v1.2/publication-dates/20210526/patents/EP3826095NWA1/document.pdf

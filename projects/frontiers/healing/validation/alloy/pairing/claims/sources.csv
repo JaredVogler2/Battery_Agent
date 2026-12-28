@@ -1,0 +1,6 @@
+name,bytes,sha256,url
+7497172.xml,94051,f9ce7ca9c121b5c928bdd9a9f7403b1718848ed2e8240ef9ed8fd982bbb587d9,https://pmc-oa-opendata.s3.amazonaws.com/PMC7497172.1/PMC7497172.1.xml
+j2.jpg,79566,d7033b93ca8109469cb334dcdd1e34a8305e3eeddfbb6258d0bd30d56b80e912,https://pmc-oa-opendata.s3.amazonaws.com/PMC7497172.1/CSSC-13-3928-g002.jpg
+12679462.xml,73824,8988c089cad480c95477d28dcdac03cebe99ce134965fb3c1cd9fd54bb12c0c2,https://pmc-oa-opendata.s3.amazonaws.com/PMC12679462.2/PMC12679462.2.xml
+dma2py,35107,0021931969781f6f110db4cfcfc443d5c1f0be7dbd577e24a4e6a344dd148cfd,https://raw.githubusercontent.com/ImperialCollegeLondon/PyProBE/755bb00aa883f3b0cbaf3c225a975701fdcb08ca/pyprobe/analysis/degradation_mode_analysis.py
+esohpy,44245,bc809edb8747ba2b56a79598961494d470a9f37a445a55f27f3aca4d78e75b0b,https://raw.githubusercontent.com/pybamm-team/PyBaMM/v25.8.0/src/pybamm/models/full_battery_models/lithium_ion/electrode_soh.py
