@@ -2,16 +2,18 @@
 
 28 December 2026 · [Previous timing bounds](../deadlines/) · [Lower proof](necessity.md) · [Schedule proof](schedule.md) · [Measured inputs](../../variation/evidence.md)
 
-**Five assays require at least 196 min 49.68 s between the first and last recovery origins. A plan spanning 266 min 20 s suffices.** The exact optimum remains open. This narrows the previous 166.4178–285 minute bracket by about 41%. Time to the last readout is longer. An origin is the cutoff of the first discharge on a fresh specimen. The later trial measures recovery through a second discharge.
+**The [stronger lower bound](lower/) requires at least 215 min 14.55 s between the first and last recovery origins. A plan spanning 266 min 20 s suffices.** The exact optimum remains open. The latest bounds narrow the original 166.4178–285 minute bracket by about 57%. Time to the last readout is longer. An origin is the cutoff of the first discharge on a fresh specimen. The later trial measures recovery through a second discharge.
 
 | Quantity | Necessary | Sufficient |
 |---|---:|---:|
-| Origin span, minutes | 196.828034… | 266.333333… |
+| Origin span, minutes | 215.242551… | 266.333333… |
 | Nominal start resolution used in proof | Continuous | 1 s |
 | Stop timestamp error used in proof | Exact | ±30 s |
 | Feedback | All returned data and pending status | Use a moving deadline for the current group |
 
-The **lower bound** couples two possible histories through the very same five origin times. For a short campaign the first useful probe cannot even begin until all origins have been assigned. One high-target subfamily then forces several origins to be relatively late. A different admissible history demands several feedback rounds on those same specimens. The result allows deterministic adaptive decisions, unequal gaps, overlapping tests, arbitrarily many channels and exact clocks on the lower-bound side. [Eight rational cases](branches.csv)
+The [earlier 196.828034 minute lower bound](necessity.md) couples two possible histories through the very same five origin times. For a short campaign the first useful probe cannot even begin until all origins have been assigned. One high-target subfamily then forces several origins to be relatively late. A different admissible history demands several feedback rounds on those same specimens. The result allows deterministic adaptive decisions, unequal gaps, overlapping tests, arbitrarily many channels and exact clocks on the lower-bound side. [Eight rational cases](branches.csv)
+
+The [215.242551 minute proof](lower/proof.md) further limits the order of assays on the same five physical specimens. It checks whether the adjacent laboratory decisions can actually use the preceding results. [Fifteen alternatives](lower/bounds.csv)
 
 The **positive plan** retains the earlier 2 / 1 / 1 / 1 grouping. Whenever a report lowers the current upper limit on inventory, the earliest necessary decision in the next group moves later. Recheck the pending channel at this later deadline. In particular, a controller can use a second reading that would have missed the original deadline. Set the origin gaps to 5,313, 5,371 and 5,296 s. The two first-group commands are at 15,213 and 16,189 s from the first origin. Subsequent ages depend on the reports. The same mathematical certificate also works with gaps of 89, 90 and 89 whole minutes and a one-second command grid. [Schedules](policies.csv)
 
