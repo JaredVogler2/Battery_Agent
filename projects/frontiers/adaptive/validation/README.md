@@ -1,6 +1,6 @@
 # Can a clock replace more battery tests?
 
-F20 · Thermal recovery · [Plan](plan.md) · [Observation law](first-stop.md) · [Optimal schedules](sequence.md) · [End timing](endpoint.md) · [Measured controls](rates/) · [Independent review](check/)
+F20 · Thermal recovery · [Plan](plan.md) · [Observation law](first-stop.md) · [Optimal schedules](sequence.md) · [End timing](endpoint.md) · [Measured controls](rates/) · [Three lithium–sulfur studies](physical/) · [Independent review](check/)
 
 Imagine trying to measure how much water is in a tank while a tap is filling it. If you drain the tank for ten minutes, the collected water includes some that came in **during** the measurement. A cell recovering from shutdown might do something similar. A capacity reading that starts at minute 81 could describe a much later state.
 
@@ -55,6 +55,12 @@ When the actual rate is known, [a second planner](planner.py) allows accessible 
 
 **Controls matter more than a narrow interval.** On synthetic trajectories P and E from F15, after six trials the correct model contains the true target in both cases. Introducing a hidden rate penalty made both intervals miss before the fourth trial rejected the data. Allowing only a third of the true penalty left errors of about 1.85 and 0.29 points, without rejection. Making recovery advance at a quarter of its normal pace under load led to misses of 2.41 and 0.51 points without rejection. A shared three-minute clock delay also misled both fits. [All trial logs](challenge.csv) · [Trajectory definitions](simulate.py). These are deliberately adverse simulations.
 
+## Can one clock describe a real cell?
+
+[Three lithium–sulfur studies](physical/) let us ask a stronger question. In one published experiment the shorter-pulse test reached the other schedule’s final charge **190 minutes earlier** and continued. A nondecreasing inventory determined entirely by elapsed time cannot explain that ordering if the reference and initial state match. An independent shift of the baseline can reverse this result.
+
+Six uninterrupted readouts in a second study do admit a common clock. Its average recovery slope has to accelerate almost twentyfold between the last two intervals. A competing model with a slowing fast-current branch needs at least **0.471 Ah** extra accessibility at the slow readout. [A proposed additional measurement](physical/clock.md#how-to-schedule-the-missing-readout) separates these explanations under specified errors. These are separate chemistry and protocol checks. The heat-responsive experiment has yet to be run with a synchronized clock.
+
 ## Which part might merit publication?
 
 **Established result.** We checked the source of a close mathematical precedent. Equation (2.13) of [Chernous'ko (1968)](https://www.mathnet.ru/eng/zvmmf7252) gives exactly the fixed-rate, exact-clock minimax rule after a change of variables. [Comparison and references](design.md#5-what-might-be-new) · [48 calculations](classical.csv). We make no priority claim for that rule.
@@ -90,10 +96,11 @@ The first example has no existing readings. To update, append rows to the CSV an
 python3 -B test_validation.py -v
 F20_EXTENSIVE=1 python3 -B test_sequence.py -v
 (cd rates && python3 -B test_rates.py -v)
+(cd physical && python3 -B test_physical.py -v)
 (cd check && python3 -B test_check.py -v && python3 -B bellman.py --full)
 ~~~
 
-All four suites can run offline. The extended test enumerates report breakpoints or constructs common endpoints over 2,200 synthetic settings, two clock models and five budgets. [Original figure and supplemental data audit](rates/sources.md) uses optional dependencies. To regenerate tables and artwork, run the following in a separate checkout.
+All five suites can run offline. The extended test enumerates report breakpoints or constructs common endpoints over 2,200 synthetic settings, two clock models and five budgets. [Original figure and supplemental data audit](rates/sources.md) uses optional dependencies. To regenerate tables and artwork, run the following in a separate checkout.
 
 ~~~sh
 for program in solve simulate sequence_trials timed_trials classical figure
