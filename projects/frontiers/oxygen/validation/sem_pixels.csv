@@ -1,0 +1,15 @@
+panel,method,scale_y,scale_start,scale_end,scale_um,chord_y,chord_start,chord_end
+Li_3b,threshold_80,350,528,630,2,180,513,959
+Li_3b,threshold_80,350,528,630,2,210,509,963
+Li_3b,threshold_80,350,528,630,2,242,510,962
+Li_3b,threshold_80,350,528,630,2,255,508,966
+Zhang_S5c,threshold_125,403,913,1140,5,180,695,1066
+Zhang_S5c,threshold_125,403,913,1140,5,210,689,1087
+Zhang_S5c,threshold_125,403,913,1140,5,242,639,1081
+Zhang_S5c,threshold_125,403,913,1140,5,255,637,1082
+Zhang_S5c,threshold_125,403,913,1140,5,310,657,1047
+Zhang_S5d,visual,839,981,1140,1,521,954,1032
+Zhang_S5d,visual,839,981,1140,1,555,910,966
+Zhang_S5d,visual,839,981,1140,1,641,985,1033
+Zhang_S5d,visual,839,981,1140,1,665,655,705
+Zhang_S5d,visual,839,981,1140,1,780,728,785
