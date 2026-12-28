@@ -1,0 +1,9 @@
+# C73–76 · Does a causal common impedance preserve the phase prediction?
+
+28 December 2026. Follow-up to [C69–72](../optical-controls/phase.md). The amplitudes, prior intervals, proposed 0.4 and 0.2 Hz checks and the paper's approximate ratio of 20 are already known.
+
+C73. Keep the same 16 amplified and normalized contact pairs in Niu et al., Supplementary Figure 19. Retain the earlier 5% of each observed peak allowance, with 3%, 7.5% and 10% stresses. Model the particle as a blocking storage term in series with common positive RC relaxations and the condition-dependent series resistance. No constant hidden resistance is allowed. Test whether a positive mixture can make resistance ratios of at most five and at least twenty produce amplitudes within the data boxes and phases that are arbitrarily similar. Evaluate a concrete finite example. Distinguish finite-rate attainment from approximation and calculate actual paired lag differences.
+
+C74. Test exact equality on a finite frequency set under this passive family. Examine whether additional high-frequency information or an independent bound on the number, size or rates of the hidden relaxations can change the conclusion. Quantify the cost of a construction and limits on any interpretation of the fitted contact resistor.
+
+C75–76. Use the dimensionless total relaxation strength relative to inverse blocking capacitance as an auxiliary budget. Seek lower bounds valid for any common mixture conditional on that budget and compare to constructive upper bounds using explicit circuits. Explore implications for designing a timing or impedance measurement. Report if finite common diffusion models or alternative gain assumptions give different decisions. No new experimental trace is available. Compare with earlier work on incomplete frequency coverage, equivalent circuits and structural identifiability before making any priority claim.
