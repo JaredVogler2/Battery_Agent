@@ -15,3 +15,9 @@ The nominal ±5 mΩ calculations left lower fractions above 29% for all 44 sodiu
 ## Suffix averages after the first waveform check
 
 A 2 ms delay with the minimum current gives a positive fraction in 21 of 22 cold HAKADI cases and none on CY. Test a refinement using the minimum time-weighted average over every interval ending at a target sample, for each of the five target samples. Use the smaller adjacent measured current between samples and the time to the earliest target as the common duration. Evaluate the same three allowances. Check the argument with a differential equation comparison. This refinement was motivated by the CY current transient and is not an independent validation.
+
+## Voltage sensitivity after the waveform comparison
+
+The ±5 mΩ allowance gives the larger pulse a much larger absolute voltage tolerance. A voltmeter with a fixed error floor may behave differently. For each matched pair derive the smallest common allowance in mV on each voltage **change** that removes the strict separation of the two one-sided reference bounds. Keep measured currents, timing, selection of the representative repeat and the suffix construction fixed. This is a sensitivity analysis of the same data after the resistance result was known.
+
+Report minimum, median and maximum thresholds by cell and temperature, along with counts still strictly separated for allowances of 0, 0.5, 1, 2, 3 and 5 mV. Include all temperatures and both chemistries. Validate against an independent calculation. A vanishing separation is inconclusive because the waveform inequalities give necessary conditions. Distinguish uncertainty in each voltage change from uncertainty in individual voltage readings. The archive alone does not calibrate either.
