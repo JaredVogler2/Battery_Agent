@@ -2,6 +2,8 @@
 
 [Research log](../../README.md) · [Evidence](SOURCES.md) · [Reproduce](REPRODUCE.md)
 
+[After partial rest](../../manuscripts/pulse-history/), what can two current pulses establish about a battery? The analysis includes the [optimal single-measurement correction](../../manuscripts/pulse-history/bounds.md) for free decay.
+
 [NMC811 at high rate](../../manuscripts/facet-kinetics/) compares ten half-cell histories with a size-only prediction. The [variation analysis](../../manuscripts/size-response/) provides an exact lower limit on how sharply capacity must change with size. [Uncertain size channels](../../manuscripts/channel-design/) tests the diffusion schedule separately.
 
 [Gradual starts and rounded powder shares](../../manuscripts/uptake-ramp/) extend the observation-count test to linear concentration ramps. The fifth reading helps in both powder models only at the larger of two tested onset uncertainties to the resolution used.

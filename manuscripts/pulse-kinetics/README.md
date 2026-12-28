@@ -4,6 +4,8 @@
 
 [Analysis sequence](PLAN.md) · [Source and pulse detection](../impedance-pulses/) · [Code](../../projects/charging/scripts/pulse_kinetics.py) · [Tests](../../projects/charging/tests/test_pulse_kinetics.py)
 
+**Update after a rest audit.** The small discharges followed a charge by about five seconds. The long discharges followed much longer rests. The [follow-up](../pulse-history/) bounds residual polarization and compares two long discharges. See also [prior work](../../research/prior-work.md) on the static reaction transformation.
+
 ## What changed with current?
 
 At 10 °C, in **44 of 44** retained comparisons on two commercial sodium-ion models, a larger discharge gave a smaller voltage drop **per ampere** at 100 ms. Each difference exceeded the 10th–90th percentile range across the smaller repeats. A larger current can still cause a much larger absolute voltage drop. The comparisons comprise five serials, with multiple charge states per cell.
@@ -74,7 +76,7 @@ The first relation uses comparison and time concavity. The second follows from t
 
 ## Application to commercial cells
 
-Mathias Rehm, Marco Fischer, Manuel Rubio-Gomez, Moritz Schütte, Dirk Uwe Sauer and Andreas Jossen, [*Comparing the electrical performance of commercial sodium-ion and lithium-iron-phosphate batteries*](https://doi.org/10.1016/j.jpowsour.2025.236290), 2025, [TUM archive](https://doi.org/10.14459/2024mp1762675), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We transformed GEIS_RDC current and voltage traces into comparisons at nominal 100 ms. See [selection and timing](../impedance-pulses/) for all 347 matched comparisons and the pulse eligibility rules. Temperature is the label, without a measured uncertainty. Only two CY serials and three HAKADI serials contribute at 10 °C.
+Mathias Rehm, Marco Fischer, Manuel Rubio Gomez, Moritz Schütte, Dirk Uwe Sauer and Andreas Jossen, [*Comparing the electrical performance of commercial sodium-ion and lithium-iron-phosphate batteries*](https://doi.org/10.1016/j.jpowsour.2025.236290), 2025, [TUM archive](https://doi.org/10.14459/2024mp1762675), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We transformed GEIS_RDC current and voltage traces into comparisons at nominal 100 ms. See [selection and timing](../impedance-pulses/) for all 347 matched comparisons and the pulse eligibility rules. Temperature is the label, without a measured uncertainty. Only two CY serials and three HAKADI serials contribute at 10 °C.
 
 The median large-minus-small resistance difference at 10 °C was **−29.35 mΩ for CY**, **−42.08 mΩ for HAKADI** and **+0.076 mΩ for HAIDI**. For the nominal step analysis we represent each pulse type by its median resistance and plateau current magnitude. The smaller sodium-ion steps were 0.123–0.126 A, the larger 1.143–1.260 A to rounding. Differences at 20 °C were substantially smaller in both sodium models.
 

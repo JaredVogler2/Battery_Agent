@@ -10,6 +10,7 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 
 | Track | Best next step | Why |
 |---|---|---|
+| C91–C94 · Rest history | [Pulse comparisons with residual voltage](../manuscripts/pulse-history/) | Compare two long discharges and test a drift correction when the battery rests only briefly |
 | C89–C90 · Cold pulses | [Test the two-current reaction bound](../manuscripts/pulse-kinetics/) | At 10 °C, 43 of 44 sodium comparisons exclude the linear background alone at 1 mV per dip. At 5 mV the test is inconclusive for all 44. |
 | C81–C84, C87–C88 · Step prediction | [Check waveform and timing](../manuscripts/impedance-pulses/) | A six-reading rule beats an angular-frequency estimate but loses to a trained frequency at 100 ms |
 | C85–C86 · Frequency transfer | [Calibrate high frequencies](../manuscripts/impedance-extrapolation/) | A real-only limit can fail before the measured real part reaches zero |

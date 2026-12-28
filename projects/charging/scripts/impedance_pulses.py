@@ -81,7 +81,7 @@ def pulses(time,voltage,current,discharge):
                         tau = local[j-2]
                         lower['suffix'] = min(suffix_floor(local,mag,g,tau)
                                               for g in range(j-2,j+3))
-                    return dict(norm=-change,lo=lower,hi=float(max(mag)),
+                    return dict(norm=-change,lo=lower,hi=float(max(mag)),indices=(a,b),
                                 earliest=local[j-2],latest=local[j+2]+gap)
                 return 1000*(median(voltage[w])-(voltage[a-1] if last else v0))/change
             z = read(ms)

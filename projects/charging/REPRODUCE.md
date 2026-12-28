@@ -472,3 +472,14 @@ python3 -B scripts/impedance_extrapolation.py --root "$REHM_GEIS"
 ~~~
 
 Only use the write flag to regenerate. The [pulse](../../manuscripts/impedance-pulses/), [frequency](../../manuscripts/impedance-extrapolation/) and [kinetic](../../manuscripts/pulse-kinetics/) studies document the selections and error assumptions.
+
+## C91–94 · Rest history and charge comparison
+
+Use the same three files and environment as C81–90. From projects/charging run
+
+~~~sh
+python3 -B tests/test_pulse_history.py -v
+python3 -B scripts/pulse_history.py "$REHM_GEIS"
+~~~
+
+The optional test replays all five tables so the second command is only needed for direct inspection. Omit REHM_GEIS for ten offline tests. The script checks the stored CSVs by default. Add --write to regenerate. Read the [study](../../manuscripts/pulse-history/) for units and screens. In pulse_history_primary.csv, max_step is the maximum rest sample interval in seconds and stress_mV is the signed margin under the higher current and polarization allowances. Compare it to 5 mV. The matched table uses the original timing selection before the additional rest gap screen. For the screened match also restrict max_step to at most 61 in both temperatures, then pair by model, cell and soc.
