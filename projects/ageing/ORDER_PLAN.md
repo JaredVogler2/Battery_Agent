@@ -1,0 +1,7 @@
+# A45 · Can measurement error reverse the observed order of life thresholds?
+
+**28 December 2026.** A43 is known. Across the six Duque 1C cases the first Wh event occurred 75–225 filename cycle labels before the corresponding Ah event. Both events require confirmation at the next observed check. This is an exploratory follow-up using the same data. No scores for this error model have been computed yet.
+
+For each reading perturb discharge current magnitude within ±24 mA and voltage within ±2 mV independently. Keep the integration intervals and full recorded endpoints fixed. These limits are drawn from the protocol PDF for the original four cases. Treat them as scenarios for all six. Preserve the use of the same current for energy and capacity and one shared reference per case. Require both confirmed events to occur in every realization. Test whether the first Wh event must strictly precede the first Ah event. Compare to the simpler sufficient condition that the latest possible Wh event precedes the earliest possible Ah event under separate marginal bounds. Report how many remain undecided, distinguishing a demonstrated counterexample from failure of a bound.
+
+Use A43's right endpoints and first reference. Check second-reference and temperature sensitivities. The goal is to bound ordering at observed visits only. Exclude clock, thermal, interpolation, missed-visit and controller errors. No use as a charge setting, operating limit, warranty or service-life estimate.
