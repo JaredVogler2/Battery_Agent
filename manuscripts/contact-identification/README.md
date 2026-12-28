@@ -4,6 +4,8 @@
 
 [Plan](PLAN.md) · [Mathematical proofs](bounds.md) · [Source audit](../contact-provenance/) · [Finite diffusion](../contact-diffusion/) · [Earlier prediction](../optical-controls/phase.md)
 
+**[Finite electrical test, C103–105, C107](../contact-band/)** · Two frequencies can now test the large-ratio explanation without a lower rate cutoff. The result needs a ceiling on rates, an independent constraint on the unresolved real impedance or a limit on total dispersion.
+
 ## Finding
 
 Can timing tell whether a particle's resistance fell fivefold or twentyfold? Two passive circuits give **exactly the same complex response at 0.2 and 0.4 Hz** in both conditions. Each also fits all 32 published amplitudes within 5% of the corresponding observed peak. The two circuits use only two additional relaxation times each. The earlier predicted phase gap depends on the assumed loss mechanism.
