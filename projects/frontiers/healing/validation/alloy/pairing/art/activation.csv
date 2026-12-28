@@ -1,0 +1,4 @@
+case,pre_mAh,plain_mAh,effect_mAh,display_low,display_high
+immediate,1501,1464,37,36,38
+extra_charge,1410,1465,-55,-56,-54
+difference,91,-1,92,90,94
