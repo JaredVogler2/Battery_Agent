@@ -1,0 +1,19 @@
+clock,point_mV,earliest_slot_s,deadline,fixed,adaptive,one_fixed_schedule_s,latest_adaptive_start_s,disjoint_pairs
+index,1.0,0,individual,3,2,0 30 2580,3240,3-5 10-15
+index,1.0,60,common,3,2,60 3030 4800,3240,3-5 15-18
+index,2.0,0,individual,4,3,0 4320 4560 4710,0,3-5 2-4 15-18 6-10
+index,2.0,60,common,none,none,,,blocked 3-5
+index,2.0,0,common,4,3,0 4320 4560 4710,0,3-5 2-4 15-18 5-11
+index,2.4,0,individual,none,none,,,blocked 2-4
+index,2.4,60,common,none,none,,,blocked 2-4
+index,2.5,0,individual,none,none,,,blocked 2-4
+index,2.5,60,common,none,none,,,blocked 2-4
+grid,1.0,0,individual,2,2,2760 4830,3240,3-5 10-13
+grid,1.0,60,common,2,2,2760 4830,3240,3-5 15-18
+grid,2.0,0,individual,4,3,0 4320 4560 4710,0,3-5 2-4 15-18 6-10
+grid,2.0,60,common,none,none,,,blocked 3-5
+grid,2.0,0,common,4,3,0 4320 4560 4710,0,3-5 2-4 15-18 5-11
+grid,2.4,0,individual,4,3,0 4020 4650 4710,0,2-4 3-5 15-18 7-10
+grid,2.4,60,common,none,none,,,blocked 3-5
+grid,2.5,0,individual,none,none,,,blocked 2-4
+grid,2.5,60,common,none,none,,,blocked 2-4
