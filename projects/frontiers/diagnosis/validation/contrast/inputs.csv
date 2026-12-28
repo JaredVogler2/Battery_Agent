@@ -1,0 +1,11 @@
+file,sha256
+../challenge/training.csv,35417dc0004f4f1f5c1094fada6c5c00de3816894c98389ac6cd42b65ac0c29f
+../source.csv,316c3c11dcb32e5fc3ae6a4f1bd2893589eb0aaadcdc80220d24594a654017d7
+../replay.py,bfd3fcd661485ee44d100f1ed861a12eae207391459935de31e063693e9de682
+../challenge/life.csv,12132b1b793e777abeebd1f52591b1d26c8fb5165654b1807f1e68966deaf0b9
+../challenge/files.csv,79f5828be58ca25b640e20fb7703f66d8ea393ee6e043d876eeb07d22324776b
+../intervention/markers.csv,b1a4132b40888fe44a13a24248d06a75b1b224f231afe6d36b96d8be01e3f574
+../intervention/comparison.py,40a78a779d5672751d452407fff4de933c3351436f4c3cac4185ab85f77aaccf
+../intervention/voltage.py,e750b100326bb8d0fcc30919599aa48ffbd07738453bdf4f197770a28bc679f6
+../intervention/readout.csv,e33ffaf996a0afd668487651b703352f4174012c6f85f82faa80c75703c5dfbb
+../features.csv,ae26f0c0c21ab6d3f32c0a1ff405d0c68a5c5b853e8945a3ecf67e7de0adde55
