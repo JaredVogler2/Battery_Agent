@@ -1,0 +1,9 @@
+# Comparing gradual and abrupt inputs
+
+28 December 2026 · C50–C52 · Investigation plan
+
+**C50–C51 preliminary work.** C47–C49 used an ideal instantaneous step. Initial exploratory calculations at equal weights for diffusion times 0.5 and 1.5, clock interval [0,1] and end-of-ramp age in [0,0.0002] suggest a five-reading advantage at short ramp widths. The four-reading calculation with zero competing age violates the whole-curve tolerance near the first observation for widths below about 0.000019. Verify selected cases with interval bounds. Test a linear ramp of surface concentration ending before the clock begins. Examine whether the best starting time remains positive when both width and age allowance tend to zero.
+
+**C52 before scoring powder fits.** Use both [C38](../../manuscripts/channel-order/) volume histograms from Li et al. with the same point-label assumption, reference diameter 10 µm, common constant diffusivity, and normalized diffusion times equal to squared diameter divided by 100 µm². The occupied sizes and several raw moments are known. Use clock [0,1], age allowance 0.0002 and primary ramp width 0.00001. Compare with the same settings for the two-time reference. Can we establish a strict advantage over every four-reading schedule on either powder? If the four-point fit instead matches the full tolerance to within 0.000001 of the step, report this negative result. Test a second age allowance of 0.001 as sensitivity. Seek proof over the entire observation interval. Mark any numerically unresolved case. Check how rounding or tails can affect the practical interpretation before drawing conclusions.
+
+These are model predictions based on existing size data. Diffusion times, ramp shapes and responses have not been measured. No chemistry, manufacturing or control change follows directly.
