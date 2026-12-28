@@ -1,0 +1,13 @@
+run,method,threshold_mV,edges,status,first_s,last_s,on_mS,off_mS,Vh,first_mAh,two_mAh
+B3a,pair,1.0,83,ambiguous,,,,,,,
+B3a,pair,2.0,53,ambiguous,,,,,,,
+B3a,joint,1.0,11,ambiguous,,,,,,,
+B3a,joint,2.0,2,pair,1805.7,5318.8,331.1200574744,-353.1903572919,3.0938509514,1024.436104843,1058.5772138869
+B3b,pair,1.0,83,ambiguous,,,,,,,
+B3b,pair,2.0,52,ambiguous,,,,,,,
+B3b,joint,1.0,9,ambiguous,,,,,,,
+B3b,joint,2.0,2,pair,1810.1,5368.0,104.1486009738,-110.7819306629,3.1465690999,327.7107696248,338.1468847394
+B4,pair,1.0,84,ambiguous,,,,,,,
+B4,pair,2.0,54,ambiguous,,,,,,,
+B4,joint,1.0,10,ambiguous,,,,,,,
+B4,joint,2.0,0,quiet,,,,,,0.0,0.0
