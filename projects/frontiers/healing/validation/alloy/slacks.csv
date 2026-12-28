@@ -1,0 +1,13 @@
+basis,stock,additive_each,fractional_each,binding_additive_start,binding_additive_end,min_ratio_spread_if_r_can_fall_to_low
+dry,named,9.882410640,0.054298960,Reference Example 1A,Example 2A,
+dry,retained,7.381642594,0.039077023,Example 1A,Example 2A,
+dry,pure_limit,6.002360714,0.029208568,Example 1A,Example 2A,1.157851075
+wet,named,15.514180139,0.085242748,Reference Example 1A,Example 2A,
+wet,retained,13.433614160,0.073811067,Reference Example 1A,Example 2A,
+wet,pure_limit,6.748771538,0.032840737,Example 1A,Example 2A,1.256449839
+low,named,20.818105154,0.114385193,Reference Example 1A,Example 2A,
+low,retained,19.387208489,0.106523124,Reference Example 1A,Example 2A,
+low,pure_limit,8.211533906,0.045118318,Reference Example 1A,Example 2A,
+high,named,6.903640324,0.033594357,Example 1A,Example 2A,1.289016774
+high,retained,6.646860571,0.032344820,Example 1A,Example 2A,1.238111782
+high,pure_limit,4.641344013,0.022585616,Example 1A,Example 2A,1.078168141

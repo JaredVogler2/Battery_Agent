@@ -1,0 +1,253 @@
+basis,stock,start,end,min_D_increase,max_extra_Li,min_other_increase
+dry,named,Reference Example 1A,Example 1A,46.000000000,42.712101022,3.287898978
+dry,named,Reference Example 1A,Example 2A,65.000000000,45.235178719,19.764821281
+dry,named,Reference Example 1A,Example 3A,82.000000000,180.400055370,-98.400055370
+dry,named,Reference Example 1A,Example 4A,95.000000000,225.455014254,-130.455014254
+dry,named,Reference Example 1A,Example 5A,87.000000000,266.905576426,-179.905576426
+dry,named,Reference Example 1A,Reference Example 2A,-149.500000000,318.088009718,-467.588009718
+dry,named,Example 1A,Example 2A,18.000000000,2.883517369,15.116482631
+dry,named,Example 1A,Example 3A,35.000000000,138.048394019,-103.048394019
+dry,named,Example 1A,Example 4A,48.000000000,183.103352903,-135.103352903
+dry,named,Example 1A,Example 5A,40.000000000,224.553915076,-184.553915076
+dry,named,Example 1A,Reference Example 2A,-196.500000000,275.736348368,-472.236348368
+dry,named,Example 2A,Example 3A,16.000000000,135.525316322,-119.525316322
+dry,named,Example 2A,Example 4A,29.000000000,180.580275205,-151.580275205
+dry,named,Example 2A,Example 5A,21.000000000,222.030837378,-201.030837378
+dry,named,Example 2A,Reference Example 2A,-215.500000000,273.213270670,-488.713270670
+dry,named,Example 3A,Example 4A,12.000000000,45.415398555,-33.415398555
+dry,named,Example 3A,Example 5A,4.000000000,86.865960728,-82.865960728
+dry,named,Example 3A,Reference Example 2A,-232.500000000,138.048394019,-370.548394019
+dry,named,Example 4A,Example 5A,-9.000000000,41.811001844,-50.811001844
+dry,named,Example 4A,Reference Example 2A,-245.500000000,92.993435136,-338.493435136
+dry,named,Example 5A,Reference Example 2A,-237.500000000,51.542872963,-289.042872963
+dry,retained,Reference Example 1A,Example 1A,46.000000000,47.943838144,-1.943838144
+dry,retained,Reference Example 1A,Example 2A,65.000000000,50.775963604,14.224036396
+dry,retained,Reference Example 1A,Example 3A,82.000000000,202.496970387,-120.496970387
+dry,retained,Reference Example 1A,Example 4A,95.000000000,253.070639315,-158.070639315
+dry,retained,Reference Example 1A,Example 5A,87.000000000,299.598414728,-212.598414728
+dry,retained,Reference Example 1A,Reference Example 2A,-149.500000000,357.050102630,-506.550102630
+dry,retained,Example 1A,Example 2A,18.000000000,3.236714811,14.763285189
+dry,retained,Example 1A,Example 3A,35.000000000,154.957721595,-119.957721595
+dry,retained,Example 1A,Example 4A,48.000000000,205.531390523,-157.531390523
+dry,retained,Example 1A,Example 5A,40.000000000,252.059165936,-212.059165936
+dry,retained,Example 1A,Reference Example 2A,-196.500000000,309.510853838,-506.010853838
+dry,retained,Example 2A,Example 3A,16.000000000,152.125596135,-136.125596135
+dry,retained,Example 2A,Example 4A,29.000000000,202.699265063,-173.699265063
+dry,retained,Example 2A,Example 5A,21.000000000,249.227040476,-228.227040476
+dry,retained,Example 2A,Reference Example 2A,-215.500000000,306.678728378,-522.178728378
+dry,retained,Example 3A,Example 4A,12.000000000,50.978258279,-38.978258279
+dry,retained,Example 3A,Example 5A,4.000000000,97.506033693,-93.506033693
+dry,retained,Example 3A,Reference Example 2A,-232.500000000,154.957721595,-387.457721595
+dry,retained,Example 4A,Example 5A,-9.000000000,46.932364765,-55.932364765
+dry,retained,Example 4A,Reference Example 2A,-245.500000000,104.384052667,-349.884052667
+dry,retained,Example 5A,Reference Example 2A,-237.500000000,57.856277253,-295.356277253
+dry,pure_limit,Reference Example 1A,Example 1A,46.000000000,88.805063834,-42.805063834
+dry,pure_limit,Reference Example 1A,Example 2A,65.000000000,94.050932584,-29.050932584
+dry,pure_limit,Reference Example 1A,Example 3A,82.000000000,375.079615603,-293.079615603
+dry,pure_limit,Reference Example 1A,Example 4A,95.000000000,468.755843276,-373.755843276
+dry,pure_limit,Reference Example 1A,Example 5A,87.000000000,554.937972735,-467.937972735
+dry,pure_limit,Reference Example 1A,Reference Example 2A,-149.500000000,661.354167372,-810.854167372
+dry,pure_limit,Example 1A,Example 2A,18.000000000,5.995278571,12.004721429
+dry,pure_limit,Example 1A,Example 3A,35.000000000,287.023961590,-252.023961590
+dry,pure_limit,Example 1A,Example 4A,48.000000000,380.700189263,-332.700189263
+dry,pure_limit,Example 1A,Example 5A,40.000000000,466.882318723,-426.882318723
+dry,pure_limit,Example 1A,Reference Example 2A,-196.500000000,573.298513359,-769.798513359
+dry,pure_limit,Example 2A,Example 3A,16.000000000,281.778092841,-265.778092841
+dry,pure_limit,Example 2A,Example 4A,29.000000000,375.454320514,-346.454320514
+dry,pure_limit,Example 2A,Example 5A,21.000000000,461.636449973,-440.636449973
+dry,pure_limit,Example 2A,Reference Example 2A,-215.500000000,568.052644609,-783.552644609
+dry,pure_limit,Example 3A,Example 4A,12.000000000,94.425637494,-82.425637494
+dry,pure_limit,Example 3A,Example 5A,4.000000000,180.607766954,-176.607766954
+dry,pure_limit,Example 3A,Reference Example 2A,-232.500000000,287.023961590,-519.523961590
+dry,pure_limit,Example 4A,Example 5A,-9.000000000,86.931539281,-95.931539281
+dry,pure_limit,Example 4A,Reference Example 2A,-245.500000000,193.347733917,-438.847733917
+dry,pure_limit,Example 5A,Reference Example 2A,-237.500000000,107.165604458,-344.665604458
+wet,named,Reference Example 1A,Example 1A,46.000000000,32.076807227,13.923192773
+wet,named,Reference Example 1A,Example 2A,65.000000000,33.971639721,31.028360279
+wet,named,Reference Example 1A,Example 3A,82.000000000,135.480523350,-53.480523350
+wet,named,Reference Example 1A,Example 4A,95.000000000,169.316817893,-74.316817893
+wet,named,Reference Example 1A,Example 5A,87.000000000,200.446208872,-113.446208872
+wet,named,Reference Example 1A,Reference Example 2A,-149.500000000,238.884239473,-388.384239473
+wet,named,Example 1A,Example 2A,18.000000000,2.165522851,15.834477149
+wet,named,Example 1A,Example 3A,35.000000000,103.674406480,-68.674406480
+wet,named,Example 1A,Example 4A,48.000000000,137.510701023,-89.510701023
+wet,named,Example 1A,Example 5A,40.000000000,168.640092002,-128.640092002
+wet,named,Example 1A,Reference Example 2A,-196.500000000,207.078122603,-403.578122603
+wet,named,Example 2A,Example 3A,16.000000000,101.779573985,-85.779573985
+wet,named,Example 2A,Example 4A,29.000000000,135.615868528,-106.615868528
+wet,named,Example 2A,Example 5A,21.000000000,166.745259508,-145.745259508
+wet,named,Example 2A,Reference Example 2A,-215.500000000,205.183290108,-420.683290108
+wet,named,Example 3A,Example 4A,12.000000000,34.106984899,-22.106984899
+wet,named,Example 3A,Example 5A,4.000000000,65.236375879,-61.236375879
+wet,named,Example 3A,Reference Example 2A,-232.500000000,103.674406480,-336.174406480
+wet,named,Example 4A,Example 5A,-9.000000000,31.400081336,-40.400081336
+wet,named,Example 4A,Reference Example 2A,-245.500000000,69.838111937,-315.338111937
+wet,named,Example 5A,Reference Example 2A,-237.500000000,38.708720957,-276.208720957
+wet,retained,Reference Example 1A,Example 1A,46.000000000,36.005844177,9.994155823
+wet,retained,Reference Example 1A,Example 2A,65.000000000,38.132771681,26.867228319
+wet,retained,Reference Example 1A,Example 3A,82.000000000,152.075316543,-70.075316543
+wet,retained,Reference Example 1A,Example 4A,95.000000000,190.056164831,-95.056164831
+wet,retained,Reference Example 1A,Example 5A,87.000000000,224.998545255,-137.998545255
+wet,retained,Reference Example 1A,Reference Example 2A,-149.500000000,268.144788910,-417.644788910
+wet,retained,Example 1A,Example 2A,18.000000000,2.430774290,15.569225710
+wet,retained,Example 1A,Example 3A,35.000000000,116.373319153,-81.373319153
+wet,retained,Example 1A,Example 4A,48.000000000,154.354167441,-106.354167441
+wet,retained,Example 1A,Example 5A,40.000000000,189.296547865,-149.296547865
+wet,retained,Example 1A,Reference Example 2A,-196.500000000,232.442791520,-428.942791520
+wet,retained,Example 2A,Example 3A,16.000000000,114.246391649,-98.246391649
+wet,retained,Example 2A,Example 4A,29.000000000,152.227239936,-123.227239936
+wet,retained,Example 2A,Example 5A,21.000000000,187.169620361,-166.169620361
+wet,retained,Example 2A,Reference Example 2A,-215.500000000,230.315864016,-445.815864016
+wet,retained,Example 3A,Example 4A,12.000000000,38.284695074,-26.284695074
+wet,retained,Example 3A,Example 5A,4.000000000,73.227075498,-69.227075498
+wet,retained,Example 3A,Reference Example 2A,-232.500000000,116.373319153,-348.873319153
+wet,retained,Example 4A,Example 5A,-9.000000000,35.246227211,-44.246227211
+wet,retained,Example 4A,Reference Example 2A,-245.500000000,78.392470865,-323.892470865
+wet,retained,Example 5A,Reference Example 2A,-237.500000000,43.450090441,-280.950090441
+wet,pure_limit,Reference Example 1A,Example 1A,46.000000000,66.692643191,-20.692643191
+wet,pure_limit,Reference Example 1A,Example 2A,65.000000000,70.632292999,-5.632292999
+wet,pure_limit,Reference Example 1A,Example 3A,82.000000000,281.684961324,-199.684961324
+wet,pure_limit,Reference Example 1A,Example 4A,95.000000000,352.035850766,-257.035850766
+wet,pure_limit,Reference Example 1A,Example 5A,87.000000000,416.758669052,-329.758669052
+wet,pure_limit,Reference Example 1A,Reference Example 2A,-149.500000000,496.677279458,-646.177279458
+wet,pure_limit,Example 1A,Example 2A,18.000000000,4.502456924,13.497543076
+wet,pure_limit,Example 1A,Example 3A,35.000000000,215.555125249,-180.555125249
+wet,pure_limit,Example 1A,Example 4A,48.000000000,285.906014691,-237.906014691
+wet,pure_limit,Example 1A,Example 5A,40.000000000,350.628832977,-310.628832977
+wet,pure_limit,Example 1A,Reference Example 2A,-196.500000000,430.547443383,-627.047443383
+wet,pure_limit,Example 2A,Example 3A,16.000000000,211.615475441,-195.615475441
+wet,pure_limit,Example 2A,Example 4A,29.000000000,281.966364882,-252.966364882
+wet,pure_limit,Example 2A,Example 5A,21.000000000,346.689183169,-325.689183169
+wet,pure_limit,Example 2A,Reference Example 2A,-215.500000000,426.607793574,-642.107793574
+wet,pure_limit,Example 3A,Example 4A,12.000000000,70.913696557,-58.913696557
+wet,pure_limit,Example 3A,Example 5A,4.000000000,135.636514844,-131.636514844
+wet,pure_limit,Example 3A,Reference Example 2A,-232.500000000,215.555125249,-448.055125249
+wet,pure_limit,Example 4A,Example 5A,-9.000000000,65.285625402,-74.285625402
+wet,pure_limit,Example 4A,Reference Example 2A,-245.500000000,145.204235808,-390.704235808
+wet,pure_limit,Example 5A,Reference Example 2A,-237.500000000,80.481417521,-317.981417521
+low,named,Reference Example 1A,Example 1A,46.000000000,22.060630107,23.939369893
+low,named,Reference Example 1A,Example 2A,65.000000000,23.363789691,41.636210309
+low,named,Reference Example 1A,Example 3A,82.000000000,93.175910282,-11.175910282
+low,named,Reference Example 1A,Example 4A,95.000000000,116.446617146,-21.446617146
+low,named,Reference Example 1A,Example 5A,87.000000000,137.855667460,-50.855667460
+low,named,Reference Example 1A,Reference Example 2A,-149.500000000,164.291190457,-313.791190457
+low,named,Example 1A,Example 2A,18.000000000,1.489325239,16.510674761
+low,named,Example 1A,Example 3A,35.000000000,71.301445830,-36.301445830
+low,named,Example 1A,Example 4A,48.000000000,94.572152694,-46.572152694
+low,named,Example 1A,Example 5A,40.000000000,115.981203008,-75.981203008
+low,named,Example 1A,Reference Example 2A,-196.500000000,142.416726006,-338.916726006
+low,named,Example 2A,Example 3A,16.000000000,69.998286246,-53.998286246
+low,named,Example 2A,Example 4A,29.000000000,93.268993110,-64.268993110
+low,named,Example 2A,Example 5A,21.000000000,114.678043424,-93.678043424
+low,named,Example 2A,Reference Example 2A,-215.500000000,141.113566421,-356.613566421
+low,named,Example 3A,Example 4A,12.000000000,23.456872519,-11.456872519
+low,named,Example 3A,Example 5A,4.000000000,44.865922833,-40.865922833
+low,named,Example 3A,Reference Example 2A,-232.500000000,71.301445830,-303.801445830
+low,named,Example 4A,Example 5A,-9.000000000,21.595215969,-30.595215969
+low,named,Example 4A,Reference Example 2A,-245.500000000,48.030738967,-293.530738967
+low,named,Example 5A,Reference Example 2A,-237.500000000,26.621688652,-264.121688652
+low,retained,Reference Example 1A,Example 1A,46.000000000,24.762801498,21.237198502
+low,retained,Reference Example 1A,Example 2A,65.000000000,26.225583022,38.774416978
+low,retained,Reference Example 1A,Example 3A,82.000000000,104.588878903,-22.588878903
+low,retained,Reference Example 1A,Example 4A,95.000000000,130.709977530,-35.709977530
+low,retained,Reference Example 1A,Example 5A,87.000000000,154.741388267,-67.741388267
+low,retained,Reference Example 1A,Reference Example 2A,-149.500000000,184.414956307,-333.914956307
+low,retained,Example 1A,Example 2A,18.000000000,1.671750312,16.328249688
+low,retained,Example 1A,Example 3A,35.000000000,80.035046193,-45.035046193
+low,retained,Example 1A,Example 4A,48.000000000,106.156144821,-58.156144821
+low,retained,Example 1A,Example 5A,40.000000000,130.187555557,-90.187555557
+low,retained,Example 1A,Reference Example 2A,-196.500000000,159.861123598,-356.361123598
+low,retained,Example 2A,Example 3A,16.000000000,78.572264670,-62.572264670
+low,retained,Example 2A,Example 4A,29.000000000,104.693363297,-75.693363297
+low,retained,Example 2A,Example 5A,21.000000000,128.724774034,-107.724774034
+low,retained,Example 2A,Reference Example 2A,-215.500000000,158.398342075,-373.898342075
+low,retained,Example 3A,Example 4A,12.000000000,26.330067416,-14.330067416
+low,retained,Example 3A,Example 5A,4.000000000,50.361478153,-46.361478153
+low,retained,Example 3A,Reference Example 2A,-232.500000000,80.035046193,-312.535046193
+low,retained,Example 4A,Example 5A,-9.000000000,24.240379526,-33.240379526
+low,retained,Example 4A,Reference Example 2A,-245.500000000,53.913947566,-299.413947566
+low,retained,Example 5A,Reference Example 2A,-237.500000000,29.882536829,-267.382536829
+low,pure_limit,Reference Example 1A,Example 1A,46.000000000,45.867461867,0.132538133
+low,pure_limit,Reference Example 1A,Example 2A,65.000000000,48.576932188,16.423067812
+low,pure_limit,Reference Example 1A,Example 3A,82.000000000,193.727127968,-111.727127968
+low,pure_limit,Reference Example 1A,Example 4A,95.000000000,242.110526561,-147.110526561
+low,pure_limit,Reference Example 1A,Example 5A,87.000000000,286.623253267,-199.623253267
+low,pure_limit,Reference Example 1A,Reference Example 2A,-149.500000000,341.586794069,-491.086794069
+low,pure_limit,Example 1A,Example 2A,18.000000000,3.096537510,14.903462490
+low,pure_limit,Example 1A,Example 3A,35.000000000,148.246733290,-113.246733290
+low,pure_limit,Example 1A,Example 4A,48.000000000,196.630131883,-148.630131883
+low,pure_limit,Example 1A,Example 5A,40.000000000,241.142858589,-201.142858589
+low,pure_limit,Example 1A,Reference Example 2A,-196.500000000,296.106399391,-492.606399391
+low,pure_limit,Example 2A,Example 3A,16.000000000,145.537262969,-129.537262969
+low,pure_limit,Example 2A,Example 4A,29.000000000,193.920661562,-164.920661562
+low,pure_limit,Example 2A,Example 5A,21.000000000,238.433388268,-217.433388268
+low,pure_limit,Example 2A,Reference Example 2A,-215.500000000,293.396929070,-508.896929070
+low,pure_limit,Example 3A,Example 4A,12.000000000,48.770465782,-36.770465782
+low,pure_limit,Example 3A,Example 5A,4.000000000,93.283192488,-89.283192488
+low,pure_limit,Example 3A,Reference Example 2A,-232.500000000,148.246733290,-380.746733290
+low,pure_limit,Example 4A,Example 5A,-9.000000000,44.899793895,-53.899793895
+low,pure_limit,Example 4A,Reference Example 2A,-245.500000000,99.863334697,-345.363334697
+low,pure_limit,Example 5A,Reference Example 2A,-237.500000000,55.350607991,-292.850607991
+high,named,Reference Example 1A,Example 1A,46.000000000,62.104655402,-16.104655402
+high,named,Reference Example 1A,Example 2A,65.000000000,65.773284835,-0.773284835
+high,named,Reference Example 1A,Example 3A,82.000000000,262.307004460,-180.307004460
+high,named,Reference Example 1A,Example 4A,95.000000000,327.818244335,-232.818244335
+high,named,Reference Example 1A,Example 5A,87.000000000,388.088585020,-301.088585020
+high,named,Reference Example 1A,Reference Example 2A,-149.500000000,462.509353518,-612.009353518
+high,named,Example 1A,Example 2A,18.000000000,4.192719352,13.807280648
+high,named,Example 1A,Example 3A,35.000000000,200.726438977,-165.726438977
+high,named,Example 1A,Example 4A,48.000000000,266.237678852,-218.237678852
+high,named,Example 1A,Example 5A,40.000000000,326.508019537,-286.508019537
+high,named,Example 1A,Reference Example 2A,-196.500000000,400.928788035,-597.428788035
+high,named,Example 2A,Example 3A,16.000000000,197.057809544,-181.057809544
+high,named,Example 2A,Example 4A,29.000000000,262.569049419,-233.569049419
+high,named,Example 2A,Example 5A,21.000000000,322.839390104,-301.839390104
+high,named,Example 2A,Reference Example 2A,-215.500000000,397.260158602,-612.760158602
+high,named,Example 3A,Example 4A,12.000000000,66.035329794,-54.035329794
+high,named,Example 3A,Example 5A,4.000000000,126.305670479,-122.305670479
+high,named,Example 3A,Reference Example 2A,-232.500000000,200.726438977,-433.226438977
+high,named,Example 4A,Example 5A,-9.000000000,60.794430604,-69.794430604
+high,named,Example 4A,Reference Example 2A,-245.500000000,135.215199102,-380.715199102
+high,named,Example 5A,Reference Example 2A,-237.500000000,74.944858417,-312.444858417
+high,retained,Reference Example 1A,Example 1A,46.000000000,69.711755575,-23.711755575
+high,retained,Reference Example 1A,Example 2A,65.000000000,73.829749576,-8.829749576
+high,retained,Reference Example 1A,Example 3A,82.000000000,294.436571017,-212.436571017
+high,retained,Reference Example 1A,Example 4A,95.000000000,367.972178164,-272.972178164
+high,retained,Reference Example 1A,Example 5A,87.000000000,435.624936739,-348.624936739
+high,retained,Reference Example 1A,Reference Example 2A,-149.500000000,519.161386458,-668.661386458
+high,retained,Example 1A,Example 2A,18.000000000,4.706278857,13.293721143
+high,retained,Example 1A,Example 3A,35.000000000,225.313100298,-190.313100298
+high,retained,Example 1A,Example 4A,48.000000000,298.848707445,-250.848707445
+high,retained,Example 1A,Example 5A,40.000000000,366.501466021,-326.501466021
+high,retained,Example 1A,Reference Example 2A,-196.500000000,450.037915740,-646.537915740
+high,retained,Example 2A,Example 3A,16.000000000,221.195106298,-205.195106298
+high,retained,Example 2A,Example 4A,29.000000000,294.730713445,-265.730713445
+high,retained,Example 2A,Example 5A,21.000000000,362.383472020,-341.383472020
+high,retained,Example 2A,Reference Example 2A,-215.500000000,445.919921739,-661.419921739
+high,retained,Example 3A,Example 4A,12.000000000,74.123892004,-62.123892004
+high,retained,Example 3A,Example 5A,4.000000000,141.776650579,-137.776650579
+high,retained,Example 3A,Reference Example 2A,-232.500000000,225.313100298,-457.813100298
+high,retained,Example 4A,Example 5A,-9.000000000,68.241043432,-77.241043432
+high,retained,Example 4A,Reference Example 2A,-245.500000000,151.777493151,-397.277493151
+high,retained,Example 5A,Reference Example 2A,-237.500000000,84.124734576,-321.624734576
+high,pure_limit,Reference Example 1A,Example 1A,46.000000000,129.125183623,-83.125183623
+high,pure_limit,Reference Example 1A,Example 2A,65.000000000,136.752831600,-71.752831600
+high,pure_limit,Reference Example 1A,Example 3A,82.000000000,545.376830406,-463.376830406
+high,pure_limit,Reference Example 1A,Example 4A,95.000000000,681.584830007,-586.584830007
+high,pure_limit,Reference Example 1A,Example 5A,87.000000000,806.896189641,-719.896189641
+high,pure_limit,Reference Example 1A,Reference Example 2A,-149.500000000,961.628477189,-1111.128477189
+high,pure_limit,Example 1A,Example 2A,18.000000000,8.717311975,9.282688025
+high,pure_limit,Example 1A,Example 3A,35.000000000,417.341310780,-382.341310780
+high,pure_limit,Example 1A,Example 4A,48.000000000,553.549310382,-505.549310382
+high,pure_limit,Example 1A,Example 5A,40.000000000,678.860670015,-638.860670015
+high,pure_limit,Example 1A,Reference Example 2A,-196.500000000,833.592957563,-1030.092957563
+high,pure_limit,Example 2A,Example 3A,16.000000000,409.713662802,-393.713662802
+high,pure_limit,Example 2A,Example 4A,29.000000000,545.921662404,-516.921662404
+high,pure_limit,Example 2A,Example 5A,21.000000000,671.233022038,-650.233022038
+high,pure_limit,Example 2A,Reference Example 2A,-215.500000000,825.965309585,-1041.465309585
+high,pure_limit,Example 3A,Example 4A,12.000000000,137.297663599,-125.297663599
+high,pure_limit,Example 3A,Example 5A,4.000000000,262.609023232,-258.609023232
+high,pure_limit,Example 3A,Reference Example 2A,-232.500000000,417.341310780,-649.841310780
+high,pure_limit,Example 4A,Example 5A,-9.000000000,126.401023630,-135.401023630
+high,pure_limit,Example 4A,Reference Example 2A,-245.500000000,281.133311178,-526.633311178
+high,pure_limit,Example 5A,Reference Example 2A,-237.500000000,155.821951544,-393.321951544

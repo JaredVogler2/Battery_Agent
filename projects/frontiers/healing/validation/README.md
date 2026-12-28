@@ -2,7 +2,7 @@
 
 F17 · Negative-electrode design and measurement · 28 December 2026
 
-[Full-cell challenge and evidence on the 5 nm surface layer](extension/) · [Bulk measurement and proof](assay.md) · [The proposed bilayer](design.md) · [100-cycle results](volume.md) · [Source audit](sources.md) · [Earlier work on silicon contact recovery](../prototype/)
+[Lithium inventory, matched controls and voltage profiles](alloy/) · [Full-cell challenge and evidence on the 5 nm surface layer](extension/) · [Bulk measurement and proof](assay.md) · [The proposed bilayer](design.md) · [100-cycle results](volume.md) · [Source audit](sources.md) · [Earlier work on silicon contact recovery](../prototype/)
 
 **First measure charge, return and silicon mass on the same 6 mm discs. Then test whether adding silicon increases the amount that actually reacts.** In two published high-loading cells, a model allowing 3.75 Li per Si atom gives more room than first discharge requires and less than first charge requires. Some of that input could have gone into irreversible reactions. We cannot tell from charge alone whether meaningful *reversible* storage occurred outside the silicon.
 

@@ -1,0 +1,9 @@
+study,fig,page,feature,axis_left,axis_right,max_angle,left,right,top,bottom
+matsuyama,2A,4,basal_low,645,1908,100,747,755,1020,1056
+matsuyama,2A,4,basal_high,645,1908,100,756,764,1020,1056
+matsuyama,2A,4,near_44,645,1908,100,1122,1135,1260,1320
+sugiyama,4,6,basal,607,1963,90,736,752,1540,1670
+sugiyama,4,6,near_44,607,1963,90,1182,1198,1965,2020
+sugiyama,3,5,basal_low,666,1979,90,791,800,1690,1760
+sugiyama,3,5,basal_high,666,1979,90,801,809,1690,1760
+sugiyama,3,5,near_44,666,1979,90,1224,1241,2000,2060
