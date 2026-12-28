@@ -1,5 +1,7 @@
 # Can a falling rest voltage identify microscopic battery damage?
 
+[Read the F06 follow-up](next/) · [All five follow-ups](../round-two.md)
+
 **Frontiers track 1 · 28 December 2026 · Exploratory diagnostic study**
 
 [Plan](PLAN.md) · [Analysis](diagnosis.py) · [Follow-up](followup.py) · [Counts](counts.csv) · [Individual decisions](cases.csv) · [Continuous drift checks](alternatives.csv)

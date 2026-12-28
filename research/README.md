@@ -13,6 +13,7 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 | Track | Best next step | Why |
 |---|---|---|
 | A33–A33b · Forecast drift | [Completed tests](artifacts/A33/) and [paired challenge](artifacts/A33b/) | Large underestimates increased despite smaller mean errors |
+| F06–F10 · Follow-up experiments | [Review the second round](../projects/frontiers/round-two.md) | Recheck recovery timing and distinguish lost access from changes in utilization |
 | F01–F05 · Future batteries | [Five studies and the experiments that could rule them out](../projects/frontiers/) | Prioritize the recovery proof and a blind multivalent transport benchmark |
 | C95–C102 · Voltage during rest | [Test the sampling limit](../manuscripts/rest-forecast/) and [duration effect](../manuscripts/rest-diffusion/) | Compare a guaranteed worst error with average performance on other cells |
 | C91–C94 · Rest history | [Pulse comparisons with residual voltage](../manuscripts/pulse-history/) | Compare two long discharges and test a drift correction when the battery rests only briefly |

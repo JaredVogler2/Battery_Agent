@@ -10,12 +10,13 @@ STUDIES = ('diagnosis/test_diagnosis.py','healing/test_healing.py',
 
 
 def verify():
-    for study in STUDIES:
+    followups = tuple(Path(name).parent/'next'/'test_next.py' for name in STUDIES)
+    for study in STUDIES + followups:
         path = HERE/study
         print(f'Checking {study}',flush=True)
         subprocess.run([sys.executable,'-B',str(path),'-v'],cwd=path.parent,check=True,
                        env=dict(os.environ,OPENBLAS_NUM_THREADS='1'))
-    print('Checked all five battery studies.')
+    print('Checked five battery studies and all five follow-ups.')
 
 
 if __name__=='__main__':

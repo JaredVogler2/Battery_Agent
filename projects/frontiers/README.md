@@ -4,6 +4,8 @@
 
 **Can a battery tell us when it is damaged, repair itself or recover after switching off? Could different ions or oxygen store more useful energy?** We tested one specific question in each direction using existing measurements and calculations. Two results look especially useful for research methods. None establishes a new working battery, a safe restart rule, legal novelty or a patentable invention.
 
+**[Read the five follow-up investigations](round-two.md)** · F06–F10 test the previous conclusions. The original 50-minute proposal distinguishes just two examples. Under the broader model comparison, the whole first hour can be ambiguous.
+
 ## What we learned
 
 | Question and evidence | Result in plain language | What remains unknown |

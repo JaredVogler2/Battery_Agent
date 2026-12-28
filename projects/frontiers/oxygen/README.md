@@ -1,5 +1,7 @@
 # Can the oxygen signal account for a whole discharge, one step at a time?
 
+[Read the F09 follow-up](next/) · [All five follow-ups](../round-two.md)
+
 Track 4 · Reversible oxygen storage · 28 December 2026
 
 **Candidate result.** A lithium-rich cathode experiment reports that oxygen accounts for 34% of charge at cycle 100. If each unit of its oxygen signal represents the same number of electrons throughout discharge, the plotted means assign **32.00% of the entire discharge to oxygen within a 25% interval**. This would require a compensating process of opposite sign, a change in the relation between signal and charge, or different true point values. Modest shifts within the published error bars restore a conventional charge balance. The early cycle passes the same test at the plotted means.

@@ -1,0 +1,5 @@
+# F06 · Can opposite polarization isolate a persistent voltage loss?
+
+28 December 2026. The F01 archive shows overlap between models with 0 and 1 mV/hour of voltage decline. It contains no paired sign-reversals at matched state. This follow-up is an analytical test with synthetic numerical examples. No new physical measurement is claimed.
+
+Consider two traces, both with the same persistent decline, free additive offsets, and opposite-sign positive relaxation spectra. Bound the total variation distance between the spectra of the two preparations. Do not assume that equal observed amplitudes imply spectral agreement. Determine how much mismatch hides a specified drift with independent bounded reading errors. Compare endpoints, additional observations and access to the entire continuous trace. Main challenge is a 1 mV fall and ±0.1 mV per reading over one normalized interval, with sensitivities for smaller errors. Contrast with an independent charge bound, discuss geometry and scope, and verify attainable examples and universal exclusions separately.

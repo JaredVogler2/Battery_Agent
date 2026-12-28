@@ -1,5 +1,7 @@
 # Can the extra binder account for the capacity advantage?
 
+[Read the F07 follow-up](next/) · [All five follow-ups](../round-two.md)
+
 F02 · Self-healing and degradation reversal · 28 December 2026
 
 **Result.** In a published comparison of two silicon electrodes, the formulation with 25% self-healing binder retains a capacity advantage over the 10% formulation even after counting the extra binder mass. At cycle 100 we estimate about **961 versus 462 mAh per gram of dry coating** under the silicon normalization described below. A test on binder and carbon controls could distinguish extra charge stored outside silicon from greater silicon utilization. Neither explanation by itself establishes repair.

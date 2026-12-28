@@ -1,0 +1,17 @@
+# F08 analysis plan
+
+28 December 2026. This is a follow-up to [F03](../README.md). The archive and many target values were viewed during F03. Before calculating paired transfer scores I checked source labels, stoichiometries, coordinate formats, displacement coverage and column availability. This is retrospective method development. The comparisons below have not been scored. F03 was an in-sample bound on one selected panel, with no predictor for previously unseen hosts.
+
+## Question and main panel
+
+Suppose an ion-hop barrier is available for magnesium in a host. Can the difference between two MACE-RELAX barriers help select a calcium analogue? Hold out all of canepa2017odyssey from the transfer panel, including its F03 cases. Evaluate all eligible externally sourced comparisons in the 619 records of the same pinned Devi compilation. Source separation concerns the target calculations. MACE training exposure is unknown.
+
+Identify the likely moving species by the largest displacement in the initial lattice with fractional components wrapped to the nearest unit cell. Require unchanged atom order by species, fractional coordinates, a displacement at least 0.5 angstrom and runner-up no more than half the largest. Match inside the same source key, structure class, space-group label, XC label and exact supercell element counts after substituting one species label for the moving species. No stoichiometry rescaling. Require one record per species in the group and numerical MACE-RELAX values. These are nominal analogues, without a guarantee of identical pathways. Keep SELF as one separate source group. List all included cases.
+
+## Comparisons fixed before scoring
+
+Take the reference calcium minus magnesium barrier in meV. Predict this difference with zero, the raw MACE difference, a constant calibrated shift and the raw MACE difference plus a calibrated offset. Also compare an affine nondecreasing correction with a free offset. For calibrated methods exclude the whole test source group. Fit absolute error weighted equally by training source and then by pair. Select the lower weighted median for an offset. For the affine fit minimize weighted absolute error over nonnegative slope, breaking ties toward smaller slopes. With no training groups leave learned predictions unavailable. Report signed errors by pair and mean absolute errors per source and across sources equally. The primary comparison is the raw difference versus zero. A lower average error alone does not establish reliable transport selection. Report direction errors, ties and cases where absolute target differences exceed 100 meV, an illustrative guard for ±50 meV uncertainty on each barrier.
+
+As controls repeat the procedure on all other pairs within the divalent set Mg, Ca, Zn, Sr and within Li, Na, K, Rb, keeping distinct species pairs separate. Check the Mg/Ca comparison with more stringent matching by requiring the longer inferred hop to be at most 1.10 times the shorter. Keep the original F03 source separate throughout.
+
+As an impossibility check, calculate the smallest possible worst absolute offset error over the test panel for *any* nondecreasing function of the MACE difference, using the largest reverse-ordered pair gap divided by two, including tied inputs. Identify witnesses and perturb both axes within specified bounds to test stability. This uses all scores and is an in-sample limit. It is distinct from the held-out transfer analysis.

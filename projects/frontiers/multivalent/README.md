@@ -1,5 +1,7 @@
 # Can a magnesium or calcium transport ranking survive a change of filling?
 
+[Read the F08 follow-up](next/) · [All five follow-ups](../round-two.md)
+
 F03 · 28 December 2026 · Computational reanalysis
 
 **Result.** In a cobalt oxide spinel the published migration barriers favor calcium at low filling and magnesium at high filling. Even allowing each barrier to move by 50 meV and the hop prefactors to differ tenfold, this reversal survives at 298.15 K. A matched chromium spinel favors calcium at high filling but is inconclusive at low filling under the same allowances.

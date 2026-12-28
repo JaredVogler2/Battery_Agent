@@ -1,5 +1,7 @@
 # What controls recovery after an electrolyte switches off?
 
+[Read the F10 follow-up](next/) · [All five follow-ups](../round-two.md)
+
 F05 · Adaptive electrolytes and electrode interfaces · 28 December 2026
 
 **Question.** Does the early recovery of a battery after thermal protection reflect a delay before transport resumes, or several processes that must finish in sequence? These mechanisms lead to different experiments. A clock discrepancy could mimic either.
