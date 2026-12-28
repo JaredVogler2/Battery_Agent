@@ -1,0 +1,17 @@
+# C91–94 · Can unequal rest explain the cold pulse comparison?
+
+28 December 2026. Exploratory follow-up to [C89–90](../pulse-kinetics/). Before scoring the long discharges we know the earlier 44-case result, the source paper's design and some example traces. Small discharges follow short charge pulses after about 5 s. The larger discharges in the examples follow roughly one hour of rest. Compare the long discharges with one another and explicitly allow residual polarization. The same archive and some of the same cells are reused.
+
+## Planned mathematical test
+
+Consider a passive linear resistance, any positive sum or distribution of parallel RC modes in series, and optional ideal blocking storage. Keep parameters fixed within a pair. Bound the sum of absolute mode voltages at each rest start and the rest current using its recorded magnitude. Bound the active current between samples, including the unknown start gap. Compare cumulative charges backwards from two target times. Derive a conservative response ratio over nonnegative decreasing memory kernels and the largest possible change from an initial RC mode. Report the error per voltage difference that erases strict separation. Check with exponential modes and irregular sample times.
+
+## Planned archive check
+
+Use [Rehm et al.](https://doi.org/10.1016/j.jpowsour.2025.236290), section 2.2, and the same [original files](../impedance-pulses/) at 10, 20, 25, 30, 35 and 45 °C. Examine nominal 15, 30, 45, 60 and 75% charge. Identify three long discharges in order and check that median currents approximate 1:2:3. Require ≥3000 s recorded rest before each pulse, allowing background currents up to 0.03 A. Use the last recorded rest voltage as baseline. Account for missing and rejected cases.
+
+- Primary test at nominal 100 ms between 0.5 C and 1.5 C. Use samples nearest 100 ms after each first active sample. Compare neighboring current pairs and repeat at 1 and 5 s. Separately read the smaller pull by the target time after the last resting sample, and the larger at or after the target time after the first active sample.
+- Use independent voltage-change uncertainty of 1 mV with 0, 0.5, 2 and 5 mV sensitivity. Assume 1000 mV total absolute polarization at each rest start and examine zero and 5000 mV. Vary absolute current uncertainty from 0 to 1 and 5 mA. Treat all as scenarios. Check opposite-direction failures. Report by model, serial, charge and temperature. Compare 10 and 20 °C on shared settings.
+- Stress-test the earlier small-versus-large comparison with short rest, using the small discharge nearest the prior median and the same 1 C step when eligible. Record changes to the plan.
+
+Order, initial state, hysteresis, temperature drift, current measurement and state dependence can confound the result. Do not assign a rejection to a chemical reaction or infer a power, safety or lifetime advantage.
