@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 436" role="img">
+<title>How much energy needs each voltage step, and can the comparison be resolved?</title>
+<desc>Model at 11.7 A. Most energy below 48 V needs one step. Measuring the added voltage and converter input current narrows predicted intervals against a 98 percent reference.</desc>
+<rect width="1080" height="436" fill="#fcfdff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#182432">
+<text x="26" y="36" text-anchor="start" font-size="20" font-weight="700">How many 5 V steps are active?</text>
+<text x="26" y="62" text-anchor="start" font-size="14" font-weight="400">Energy below 48 V per discharge (Wh)</text>
+<text x="546" y="36" text-anchor="start" font-size="20" font-weight="700">Can we distinguish a 98% alternative?</text>
+<text x="546" y="62" text-anchor="start" font-size="14" font-weight="400">Stepped output minus reference after costs (Wh)</text>
+<path d="M80.0 95.0L100.0 95.0" stroke="#006b6b" stroke-width="12"/>
+<text x="108" y="100" text-anchor="start" font-size="13" font-weight="400">1 step</text>
+<path d="M184.0 95.0L204.0 95.0" stroke="#2d8d9f" stroke-width="12"/>
+<text x="212" y="100" text-anchor="start" font-size="13" font-weight="400">2 steps</text>
+<path d="M288.0 95.0L308.0 95.0" stroke="#7cbcc2" stroke-width="12"/>
+<text x="316" y="100" text-anchor="start" font-size="13" font-weight="400">3 steps</text>
+<path d="M392.0 95.0L412.0 95.0" stroke="#d09a48" stroke-width="12"/>
+<text x="420" y="100" text-anchor="start" font-size="13" font-weight="400">4 steps</text>
+<path d="M595.0 95.0L621.0 95.0" stroke="#667989" stroke-width="5"/>
+<text x="627" y="100" text-anchor="start" font-size="13" font-weight="400">Terminal readings</text>
+<path d="M817.0 95.0L843.0 95.0" stroke="#bf5527" stroke-width="5"/>
+<text x="849" y="100" text-anchor="start" font-size="13" font-weight="400">Branch readings</text>
+<path d="M77.0 120.0L77.0 340.0" stroke="#d9dfe5" stroke-width="1"/>
+<text x="77" y="362" text-anchor="middle" font-size="13" font-weight="400">0</text>
+<path d="M177.0 120.0L177.0 340.0" stroke="#d9dfe5" stroke-width="1"/>
+<text x="177" y="362" text-anchor="middle" font-size="13" font-weight="400">100</text>
+<path d="M277.0 120.0L277.0 340.0" stroke="#d9dfe5" stroke-width="1"/>
+<text x="277" y="362" text-anchor="middle" font-size="13" font-weight="400">200</text>
+<path d="M377.0 120.0L377.0 340.0" stroke="#d9dfe5" stroke-width="1"/>
+<text x="377" y="362" text-anchor="middle" font-size="13" font-weight="400">300</text>
+<path d="M477.0 120.0L477.0 340.0" stroke="#d9dfe5" stroke-width="1"/>
+<text x="477" y="362" text-anchor="middle" font-size="13" font-weight="400">400</text>
+<path d="M628.0 120.0L628.0 340.0" stroke="#d9dfe5" stroke-width="1"/>
+<text x="628" y="362" text-anchor="middle" font-size="13" font-weight="400">-6</text>
+<path d="M734.0 120.0L734.0 340.0" stroke="#d9dfe5" stroke-width="1"/>
+<text x="734" y="362" text-anchor="middle" font-size="13" font-weight="400">-4</text>
+<path d="M840.0 120.0L840.0 340.0" stroke="#d9dfe5" stroke-width="1"/>
+<text x="840" y="362" text-anchor="middle" font-size="13" font-weight="400">-2</text>
+<path d="M946.0 120.0L946.0 340.0" stroke="#172432" stroke-width="2"/>
+<text x="946" y="362" text-anchor="middle" font-size="13" font-weight="400">0</text>
+<path d="M1052.0 120.0L1052.0 340.0" stroke="#d9dfe5" stroke-width="1"/>
+<text x="1052" y="362" text-anchor="middle" font-size="13" font-weight="400">2</text>
+<text x="63" y="154" text-anchor="end" font-size="15" font-weight="700">5</text>
+<text x="588" y="154" text-anchor="end" font-size="15" font-weight="700">5</text>
+<path d="M77.0 149.0L225.5 149.0" stroke="#006b6b" stroke-width="26"/>
+<path d="M225.5 149.0L271.7 149.0" stroke="#2d8d9f" stroke-width="26"/>
+<path d="M271.7 149.0L289.1 149.0" stroke="#7cbcc2" stroke-width="26"/>
+<path d="M289.1 149.0L293.6 149.0" stroke="#d09a48" stroke-width="26"/>
+<path d="M704.6 142.0L880.0 142.0" stroke="#667989" stroke-width="5"/>
+<path d="M704.6 137.0L704.6 147.0" stroke="#667989" stroke-width="2"/>
+<path d="M880.0 137.0L880.0 147.0" stroke="#667989" stroke-width="2"/>
+<path d="M773.7 156.0L810.8 156.0" stroke="#bf5527" stroke-width="5"/>
+<path d="M773.7 151.0L773.7 161.0" stroke="#bf5527" stroke-width="2"/>
+<path d="M810.8 151.0L810.8 161.0" stroke="#bf5527" stroke-width="2"/>
+<text x="63" y="208" text-anchor="end" font-size="15" font-weight="700">50</text>
+<text x="588" y="208" text-anchor="end" font-size="15" font-weight="700">50</text>
+<path d="M77.0 203.0L302.9 203.0" stroke="#006b6b" stroke-width="26"/>
+<path d="M302.9 203.0L368.7 203.0" stroke="#2d8d9f" stroke-width="26"/>
+<path d="M368.7 203.0L393.6 203.0" stroke="#7cbcc2" stroke-width="26"/>
+<path d="M393.6 203.0L398.0 203.0" stroke="#d09a48" stroke-width="26"/>
+<path d="M680.1 196.0L930.8 196.0" stroke="#667989" stroke-width="5"/>
+<path d="M680.1 191.0L680.1 201.0" stroke="#667989" stroke-width="2"/>
+<path d="M930.8 191.0L930.8 201.0" stroke="#667989" stroke-width="2"/>
+<path d="M779.5 210.0L831.3 210.0" stroke="#bf5527" stroke-width="5"/>
+<path d="M779.5 205.0L779.5 215.0" stroke="#bf5527" stroke-width="2"/>
+<path d="M831.3 205.0L831.3 215.0" stroke="#bf5527" stroke-width="2"/>
+<text x="63" y="262" text-anchor="end" font-size="15" font-weight="700">150</text>
+<text x="588" y="262" text-anchor="end" font-size="15" font-weight="700">150</text>
+<path d="M77.0 257.0L360.6 257.0" stroke="#006b6b" stroke-width="26"/>
+<path d="M360.6 257.0L436.4 257.0" stroke="#2d8d9f" stroke-width="26"/>
+<path d="M436.4 257.0L466.2 257.0" stroke="#7cbcc2" stroke-width="26"/>
+<path d="M466.2 257.0L471.1 257.0" stroke="#d09a48" stroke-width="26"/>
+<path d="M671.9 250.0L970.8 250.0" stroke="#667989" stroke-width="5"/>
+<path d="M671.9 245.0L671.9 255.0" stroke="#667989" stroke-width="2"/>
+<path d="M970.8 245.0L970.8 255.0" stroke="#667989" stroke-width="2"/>
+<path d="M791.7 264.0L851.0 264.0" stroke="#bf5527" stroke-width="5"/>
+<path d="M791.7 259.0L791.7 269.0" stroke="#bf5527" stroke-width="2"/>
+<path d="M851.0 259.0L851.0 269.0" stroke="#bf5527" stroke-width="2"/>
+<text x="63" y="316" text-anchor="end" font-size="15" font-weight="700">400</text>
+<text x="588" y="316" text-anchor="end" font-size="15" font-weight="700">400</text>
+<path d="M77.0 311.0L384.5 311.0" stroke="#006b6b" stroke-width="26"/>
+<path d="M384.5 311.0L466.4 311.0" stroke="#2d8d9f" stroke-width="26"/>
+<path d="M466.4 311.0L494.7 311.0" stroke="#7cbcc2" stroke-width="26"/>
+<path d="M494.7 311.0L499.1 311.0" stroke="#d09a48" stroke-width="26"/>
+<path d="M680.9 304.0L998.1 304.0" stroke="#667989" stroke-width="5"/>
+<path d="M680.9 299.0L680.9 309.0" stroke="#667989" stroke-width="2"/>
+<path d="M998.1 299.0L998.1 309.0" stroke="#667989" stroke-width="2"/>
+<path d="M808.6 318.0L870.5 318.0" stroke="#bf5527" stroke-width="5"/>
+<path d="M808.6 313.0L808.6 323.0" stroke="#bf5527" stroke-width="2"/>
+<path d="M870.5 313.0L870.5 323.0" stroke="#bf5527" stroke-width="2"/>
+<text x="26" y="398" text-anchor="start" font-size="14" font-weight="700">Song cycles 5, 50, 150 and 400  ·  16 matched cells  ·  11.7 A  ·  Steady-state projections</text>
+<text x="26" y="421" text-anchor="start" font-size="13" font-weight="400">Bars on the right show assumed channel errors. They exclude hardware variation, transition uncertainty and model error.</text>
+</g></svg>
