@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="970" height="442" viewBox="0 0 970 442" role="img" aria-labelledby="title desc">
+<title id="title">Two tests for the silicon inventory</title>
+<desc id="desc">The first charge exceeds the 3.75 Li per Si limit in two published cells. A separate measurement of underused silicon would be needed to bound the source of discharge.</desc>
+<rect width="970" height="442" fill="#f6f8f8"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#163549">
+<text x="32" y="40" font-size="25" fill="#163549" font-weight="700">Can silicon alone account for the charge?</text>
+<text x="33" y="69" font-size="15" fill="#163549" font-weight="400">Kim et al.   •   High-loading silicon / NMC811   •   First cycle   •   Material basis</text>
+<rect x="32.00" y="92.00" width="906.00" height="1.00" fill="#bdd0d2"/>
+<text x="32" y="127" font-size="18" fill="#163549" font-weight="700">A    First charge  (mAh/cm²)</text>
+<text x="512" y="127" font-size="18" fill="#163549" font-weight="700">B    Unused silicon needed for a signal</text>
+<text x="32" y="155" font-size="14" fill="#163549" font-weight="400">Assume up to 3.75 Li per Si atom</text>
+<text x="512" y="155" font-size="14" fill="#163549" font-weight="400">Minimum fraction under two sets of assumptions</text>
+<text x="32" y="205" font-size="15" fill="#163549" font-weight="700">25 °C</text>
+<rect x="95.00" y="185.00" width="260.26" height="27.00" fill="#15816d"/>
+<rect x="355.26" y="185.00" width="23.12" height="27.00" fill="#cc6137"/>
+<text x="104" y="204" font-size="15" fill="white" font-weight="700">10.01</text>
+<text x="388.38255033557044" y="204" font-size="15" fill="#163549" font-weight="700">10.90</text>
+<text x="95" y="235" font-size="14" fill="#163549" font-weight="400">0.89 above the host limit</text>
+<text x="512" y="197" font-size="14" fill="#163549" font-weight="400">Base</text>
+<rect x="578.00" y="184.00" width="93.95" height="15.00" fill="#397393"/>
+<text x="680.9533123399758" y="197" font-size="14" fill="#163549" font-weight="700">9.9%</text>
+<text x="512" y="223" font-size="14" fill="#163549" font-weight="400">Stress</text>
+<rect x="578.00" y="210.00" width="281.45" height="15.00" fill="#5a427a"/>
+<text x="868.4451536901211" y="223" font-size="14" fill="#163549" font-weight="700">29.6%</text>
+<text x="32" y="282" font-size="15" fill="#163549" font-weight="700">50 °C</text>
+<rect x="95.00" y="262.00" width="297.44" height="27.00" fill="#15816d"/>
+<rect x="392.44" y="262.00" width="25.76" height="27.00" fill="#cc6137"/>
+<text x="104" y="281" font-size="15" fill="white" font-weight="700">11.44</text>
+<text x="428.2068965517241" y="281" font-size="15" fill="#163549" font-weight="700">12.43</text>
+<text x="95" y="312" font-size="14" fill="#163549" font-weight="400">0.99 above the host limit</text>
+<text x="512" y="274" font-size="14" fill="#163549" font-weight="400">Base</text>
+<rect x="578.00" y="261.00" width="108.14" height="15.00" fill="#397393"/>
+<text x="695.1361979248605" y="274" font-size="14" fill="#163549" font-weight="700">11.4%</text>
+<text x="512" y="300" font-size="14" fill="#163549" font-weight="400">Stress</text>
+<rect x="578.00" y="287.00" width="289.49" height="15.00" fill="#5a427a"/>
+<text x="876.4943731114116" y="300" font-size="14" fill="#163549" font-weight="700">30.5%</text>
+<rect x="32.00" y="341.00" width="906.00" height="1.00" fill="#bdd0d2"/>
+<text x="32" y="373" font-size="15" fill="#163549" font-weight="400">A    The orange part can include irreversible reactions. It cannot establish lithium metal.</text>
+<text x="32" y="401" font-size="15" fill="#163549" font-weight="400">B    These are thresholds for a proposed measurement. No bulk fraction was inferred.</text>
+</g>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="594" viewBox="0 0 1020 594" role="img" aria-labelledby="title desc">
+<title id="title">How much charge came from MgCl+?</title>
+<desc id="desc">Adding chloride brings the estimate within 4 percent of the first charge in expanded TiS2. The same measurements support a wide range of carrier fractions. A hypothetical tracer limit narrows the range.</desc>
+<rect width="1020" height="594" fill="#f8fafb"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#142e46">
+<text x="36" y="42" font-size="26" font-weight="700" text-anchor="start" fill="#142e46">Expanded TiS₂    /    First charge, stages 3 to 4</text>
+<text x="36" y="73" font-size="19" font-weight="400" text-anchor="start" fill="#142e46">Published Mg and Cl data compared with charge read from the voltage profile</text>
+<line x1="302.0" x2="302.0" y1="106" y2="239" stroke="#d7dee7" stroke-width="1"/>
+<text x="302.0" y="259" font-size="15" font-weight="400" text-anchor="middle" fill="#142e46">0</text>
+<line x1="475.66666666666663" x2="475.66666666666663" y1="106" y2="239" stroke="#d7dee7" stroke-width="1"/>
+<text x="475.66666666666663" y="259" font-size="15" font-weight="400" text-anchor="middle" fill="#142e46">150</text>
+<line x1="649.3333333333333" x2="649.3333333333333" y1="106" y2="239" stroke="#d7dee7" stroke-width="1"/>
+<text x="649.3333333333333" y="259" font-size="15" font-weight="400" text-anchor="middle" fill="#142e46">300</text>
+<line x1="823.0" x2="823.0" y1="106" y2="239" stroke="#d7dee7" stroke-width="1"/>
+<text x="823.0" y="259" font-size="15" font-weight="400" text-anchor="middle" fill="#142e46">450</text>
+<text x="961" y="259" font-size="16" font-weight="400" text-anchor="end" fill="#142e46">mAh/g TiS₂</text>
+<text x="36" y="141" font-size="18" font-weight="400" text-anchor="start" fill="#142e46">Two electrons per Mg</text>
+<line x1="302" x2="778.5899074229758" y1="135" y2="135" stroke="#31587d" stroke-width="13"/>
+<text x="960" y="141" font-size="19" font-weight="700" text-anchor="end" fill="#31587d">411.6</text>
+<text x="36" y="183" font-size="18" font-weight="400" text-anchor="start" fill="#142e46">One electron per Mg</text>
+<line x1="302" x2="540.2949537114879" y1="177" y2="177" stroke="#31587d" stroke-width="13"/>
+<text x="960" y="183" font-size="19" font-weight="700" text-anchor="end" fill="#31587d">205.8</text>
+<text x="36" y="225" font-size="18" font-weight="400" text-anchor="start" fill="#142e46">Count Mg and Cl</text>
+<line x1="302" x2="575.1827455603686" y1="219" y2="219" stroke="#007467" stroke-width="13"/>
+<text x="960" y="225" font-size="19" font-weight="700" text-anchor="end" fill="#007467">236.0</text>
+<line x1="586.0466888195213" x2="586.0466888195213" y1="106" y2="239" stroke="#ae4b1b" stroke-width="3"/>
+<text x="586.0466888195213" y="102" font-size="16" font-weight="700" text-anchor="middle" fill="#ae4b1b">Electrical 245.3</text>
+<line x1="36" x2="977" y1="281" y2="281" stroke="#bfd0d9" stroke-width="1"/>
+<text x="36" y="318" font-size="24" font-weight="700" text-anchor="start" fill="#142e46">What fraction could MgCl⁺ carry?</text>
+<text x="36" y="345" font-size="18" font-weight="400" text-anchor="start" fill="#142e46">Two-carrier model with Mg error ±2%, Mg/Cl ±5% and charge ±1%</text>
+<line x1="302" x2="302" y1="363" y2="490" stroke="#d7dee7" stroke-width="1"/>
+<text x="302" y="512" font-size="15" font-weight="400" text-anchor="middle" fill="#142e46">0%</text>
+<line x1="432.25" x2="432.25" y1="363" y2="490" stroke="#d7dee7" stroke-width="1"/>
+<text x="432.25" y="512" font-size="15" font-weight="400" text-anchor="middle" fill="#142e46">25%</text>
+<line x1="562.5" x2="562.5" y1="363" y2="490" stroke="#ae4b1b" stroke-width="1"/>
+<text x="562.5" y="512" font-size="15" font-weight="400" text-anchor="middle" fill="#142e46">50%</text>
+<line x1="692.75" x2="692.75" y1="363" y2="490" stroke="#d7dee7" stroke-width="1"/>
+<text x="692.75" y="512" font-size="15" font-weight="400" text-anchor="middle" fill="#142e46">75%</text>
+<line x1="823" x2="823" y1="363" y2="490" stroke="#d7dee7" stroke-width="1"/>
+<text x="823" y="512" font-size="15" font-weight="400" text-anchor="middle" fill="#142e46">100%</text>
+<text x="36" y="390" font-size="18" font-weight="400" text-anchor="start" fill="#142e46">Stock liquid only</text>
+<line x1="479.57181363330847" x2="742.326763269572" y1="384" y2="384" stroke="#31587d" stroke-width="5"/>
+<circle cx="479.57181363330847" cy="384" r="7" fill="#31587d"/>
+<circle cx="742.326763269572" cy="384" r="7" fill="#31587d"/>
+<text x="974" y="390" font-size="17" font-weight="700" text-anchor="end" fill="#31587d">34.1% – 84.5%</text>
+<text x="36" y="432" font-size="18" font-weight="400" text-anchor="start" fill="#142e46">Salts can separate</text>
+<line x1="302.0" x2="780.079889834326" y1="426" y2="426" stroke="#31587d" stroke-width="5"/>
+<circle cx="302.0" cy="426" r="7" fill="#31587d"/>
+<circle cx="780.079889834326" cy="426" r="7" fill="#31587d"/>
+<text x="974" y="432" font-size="17" font-weight="700" text-anchor="end" fill="#31587d">0.0% – 91.8%</text>
+<text x="36" y="474" font-size="18" font-weight="400" text-anchor="start" fill="#142e46">With a tracer limit*</text>
+<line x1="568.7695088856333" x2="780.079889834326" y1="468" y2="468" stroke="#007467" stroke-width="5"/>
+<circle cx="568.7695088856333" cy="468" r="7" fill="#007467"/>
+<circle cx="780.079889834326" cy="468" r="7" fill="#007467"/>
+<text x="974" y="474" font-size="17" font-weight="700" text-anchor="end" fill="#007467">51.2% – 91.8%</text>
+<text x="36" y="548" font-size="17" font-weight="400" text-anchor="start" fill="#142e46">* Proposed test only. The third case limits residual Mg to 0.0544 per Ti at discharge.</text>
+<text x="36" y="574" font-size="16" font-weight="400" text-anchor="start" fill="#142e46">Yoo et al. (2017), Fig. 3a and SI Table 3. Ranges show feasible solutions under assumptions.</text>
+</g></svg>

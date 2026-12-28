@@ -1,0 +1,5 @@
+electrolyte,MgCl2_added,g_per_mol_e
+Mg(TFSI)2,yes,12.2
+Mg(TFSI)2,no,19.5
+Mg[B(hfip)4]2,yes,11.4
+Mg[B(hfip)4]2,no,12.2

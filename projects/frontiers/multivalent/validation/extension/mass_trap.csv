@@ -1,0 +1,5 @@
+electrolyte,MgCl2_added,g_per_mol_e,apparent_MgCl_fraction,DME_equivalent_per_e
+Mg(TFSI)2,yes,12.2,0.00099785,0.00052706
+Mg(TFSI)2,no,19.5,0.15435114,0.08152837
+Mg[B(hfip)4]2,yes,11.4,-0.01580799,-0.00834979
+Mg[B(hfip)4]2,no,12.2,0.00099785,0.00052706

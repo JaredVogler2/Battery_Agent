@@ -1,0 +1,15 @@
+name,value
+Kwon_pristine_A,8.3714
+Kwon_charged_A,8.3482
+Kwon_discharged_A,8.3928
+Mn_neutron_Rwp,3.973
+Mn_neutron_inversion,0.1876
+Mn_Xray_Rwp,6.769
+Mn_Xray_inversion,0.1833
+Cr_neutron_Rwp,3.973
+Cr_neutron_inversion,0.981
+Cr_Xray_Rwp,6.767
+Cr_Xray_inversion,0.1976
+nominal_mAh_g,280.0
+current_uA,4.43
+wavelength_A,0.2114

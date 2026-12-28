@@ -1,0 +1,17 @@
+source,cathode,Li_per_Si,loading_mg,axis,charge_x,discharge_x,origin_x,span_px,span_units,design_mAh_cm2
+S11a,LCO,1,22,area,293,284.5,124,451,12,3.7
+S11a,LCO,1,42,area,423,407,124,451,12,8
+S11a,LCO,1,57,area,521,503,124,451,12,10.8
+S11b,LCO,1,22,mass,1122,1100,701.5,399,150,3.7
+S11b,LCO,1,42,mass,1098,1076,701.5,399,150,8
+S11b,LCO,1,57,mass,1091,1074,701.5,399,150,10.8
+5c,LCO,0,21,mass,659,610,437.5,297,200,4
+5c,LCO,1,21,mass,659,649,437.5,297,200,4
+5b,NCM,0,,mass,337,273,69,298,250,
+5b,NCM,1,,mass,329,280,69,298,250,
+6a,LCO,0,21,area,211,174,51,283,7,4
+6b,LCO,1,21,area,572,564,414,283,7,4
+4a,LCO,0,21,normalized,365,302,72,293,1,4
+4a,LCO,0.25,21,normalized,365,342,72,293,1,4
+4a,LCO,1,21,normalized,365,352,72,293,1,4
+4a,LCO,2,21,normalized,365,352,72,293,1,4
