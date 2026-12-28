@@ -513,3 +513,10 @@ The download example uses Bash. With all three variables set the optional test r
 Times in columns L, T of the forecast scores and rest, ahead of diffusion scores are milliseconds. T in the diffusion temperature table is degrees Celsius. Voltage errors are in mV. The diffusion columns nominal, ten, duration and offset correspond to nominal timestamps, actual prior timestamps with fixed 10 s pulse, recorded duration and the additional A123 time-origin correction. Bias means prediction minus observation. The file-level and pulse-level counters use strict wins. The nearest anchor, past and target readings break ties toward earlier timestamps. Missing targets produce blank errors. See the paper for the 63 extended A123 protocol exclusions before grouping.
 
 For C101 run `python3 -B scripts/rest_four.py` from projects/charging with Python 3.11+ and no additional packages. The [four-reading proof](../../manuscripts/rest-forecast/four.md) gives the interval covering and the equations used to obtain the candidates. The script verifies the rational candidates without fitting or loading measurements.
+
+The exploratory [timestamp check](../../manuscripts/rest-forecast/rounded.md) reuses A123_ROOT and MONIKES_ROOT. From the repository root run the following commands. The comparison uses the three- and four-reading coefficients as given, without optimization at the observed times.
+
+~~~sh
+python3 -B manuscripts/rest-forecast/rounded.py > /tmp/rest-rounded.txt
+diff -u manuscripts/rest-forecast/rounded.txt /tmp/rest-rounded.txt
+~~~

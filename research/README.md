@@ -10,7 +10,7 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 
 | Track | Best next step | Why |
 |---|---|---|
-| C95–C101 · Voltage during rest | [Test the sampling limit](../manuscripts/rest-forecast/) and [duration effect](../manuscripts/rest-diffusion/) | Compare a guaranteed worst error with average performance on other cells |
+| C95–C102 · Voltage during rest | [Test the sampling limit](../manuscripts/rest-forecast/) and [duration effect](../manuscripts/rest-diffusion/) | Compare a guaranteed worst error with average performance on other cells |
 | C91–C94 · Rest history | [Pulse comparisons with residual voltage](../manuscripts/pulse-history/) | Compare two long discharges and test a drift correction when the battery rests only briefly |
 | C89–C90 · Cold pulses | [Test the two-current reaction bound](../manuscripts/pulse-kinetics/) | At 10 °C, 43 of 44 sodium comparisons exclude the linear background alone at 1 mV per dip. At 5 mV the test is inconclusive for all 44. |
 | C81–C84, C87–C88 · Step prediction | [Check waveform and timing](../manuscripts/impedance-pulses/) | A six-reading rule beats an angular-frequency estimate but loses to a trained frequency at 100 ms |
