@@ -1,6 +1,6 @@
 # Five battery ideas ready for a decisive test
 
-28 December 2026 · [Previous results](round-two.md) · [Experiments and code](README.md) · [Patent comparisons](../../research/patents/) · [Claim register](../../research/claims.csv)
+28 December 2026 · [Previous results](round-two.md) · [Experiments and code](README.md) · [Patent comparisons](../../research/patents/) · [Claim register](../../research/claims.csv) · [Illustrated report and portable studies](../../research/artifacts/4948611d/)
 
 **The best material experiment is a surface treatment for a cobalt-free cathode. The strongest candidate for a methods paper is a correction for how we measure a battery while it is recovering.** We also found a quantitative limit on how much charge a magnesium cathode can retain. These conclusions come from published measurements, calculations and software tests. No cell or fixture was built. The candidate materials, their individual ingredients and many of these methods have precedents.
 

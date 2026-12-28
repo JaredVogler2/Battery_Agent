@@ -2,6 +2,12 @@
 
 The owner requested public release of all research outputs on 28 December 2026. Earlier files marked **private**, **restricted** or **withhold** describe their status when written. Those labels no longer apply. We preserved the original files so their hashes and earlier decisions remain verifiable. Public disclosure can affect patent rights. No filing, peer review, proof of novelty or hardware validation follows from this release.
 
+## Five proposed experiments · 28 December 2026
+
+[Illustrated report](4948611d/Five-battery-experiments.pdf) · [Portable study package](4948611d/Battery-experiments.zip) · [Methods and source comparisons](../../projects/frontiers/round-three.md) · [Patent screen](../patents/) · [Verification records and checksums](4948611d/)
+
+The third release includes the previous investigations and the new F11–F15 work. The portable package supports offline replay of the research tests. Original data and grant sources are attributed separately.
+
 ## Five follow-ups · 28 December 2026
 
 [Illustrated brief](3bee18b6/Testing-five-battery-ideas.pdf) · [Methods and findings](../../projects/frontiers/round-two.md) · [Measurement proposal](3bee18b6/measurement.md) · [Study download and verification records](3bee18b6/)

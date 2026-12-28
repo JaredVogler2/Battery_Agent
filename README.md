@@ -8,7 +8,7 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
-- **[Five proposed battery experiments](projects/frontiers/round-three.md)** · [U.S. patent review](research/patents/) · New source analyses, a material candidate for testing, a two-current recovery method and a check on where the magnesium goes. The earlier 81-minute result depends on how capacity is measured.
+- **[Five proposed battery experiments](projects/frontiers/round-three.md)** · [Illustrated report](research/artifacts/4948611d/Five-battery-experiments.pdf) · [Download studies and tests](research/artifacts/4948611d/Battery-experiments.zip) · [U.S. patent review](research/patents/) · New source analyses, a material candidate for testing, a two-current recovery method and a check on where the magnesium goes. The earlier 81-minute result depends on how capacity is measured.
 
 - [Five follow-up investigations](projects/frontiers/round-two.md) · [Illustrated report](research/artifacts/3bee18b6/Testing-five-battery-ideas.pdf) · The strongest new method finds a time when two families of recovery curves disagree. The other studies test false signs of healing, hidden losses, ion predictions and oxygen accounting.
 - [Five open questions about future batteries](projects/frontiers/) · 28 December 2026. Can a battery recover after overheating, repair a silicon electrode or reveal microscopic damage? We also test when magnesium beats calcium in calculations and how to check the charge attributed to oxygen.

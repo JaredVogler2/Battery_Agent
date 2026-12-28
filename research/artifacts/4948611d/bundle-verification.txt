@@ -1,0 +1,229 @@
+Checking diagnosis/test_diagnosis.py
+test_enclosures (__main__.Diagnosis.test_enclosures) ... ok
+test_free_offset_and_rejections (__main__.Diagnosis.test_free_offset_and_rejections) ... ok
+test_full_replay_and_independent_zero_drift (__main__.Diagnosis.test_full_replay_and_independent_zero_drift) ... ok
+test_pure_line_optimum (__main__.Diagnosis.test_pure_line_optimum) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 8.080s
+
+OK
+Checking healing/test_healing.py
+test_breakpoint (__main__.Tests.test_breakpoint) ... ok
+test_fading_only (__main__.Tests.test_fading_only) ... ok
+test_mass_balance_lp (__main__.Tests.test_mass_balance_lp) ... ok
+test_source (__main__.Tests.test_source) ... skipped 'original figure and study required'
+test_tables (__main__.Tests.test_tables) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.386s
+
+OK (skipped=1)
+Checked ten SHC10 and SHC25 comparisons.
+Checking multivalent/test_spinel.py
+test_controls (__main__.Spinel.test_controls) ... ok
+test_hop_rankings (__main__.Spinel.test_hop_rankings) ... ok
+test_independent_sparse_lp (__main__.Spinel.test_independent_sparse_lp) ... ok
+test_negative_cycle (__main__.Spinel.test_negative_cycle) ... ok
+test_pairwise_equality_and_sharpness (__main__.Spinel.test_pairwise_equality_and_sharpness) ... ok
+test_pairwise_offsets_cancel (__main__.Spinel.test_pairwise_offsets_cancel) ... ok
+test_sources (__main__.Spinel.test_sources) ... skipped 'raw files not provided'
+test_stored_tables (__main__.Spinel.test_stored_tables) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.582s
+
+OK (skipped=1)
+contrasts 3 rows
+sensitivity 24 rows
+rankings 108 rows
+completion 3 rows
+Checking oxygen/test_balance.py
+test_central_balances (__main__.Oxygen.test_central_balances) ... ok
+test_design (__main__.Oxygen.test_design) ... ok
+test_gain_and_baseline (__main__.Oxygen.test_gain_and_baseline) ... ok
+test_perturbed_coordinates (__main__.Oxygen.test_perturbed_coordinates) ... ok
+test_primary_source (__main__.Oxygen.test_primary_source) ... skipped 'set MARIE_PDF for original vector paths'
+test_replay (__main__.Oxygen.test_replay) ... ok
+test_witness_and_independent_program (__main__.Oxygen.test_witness_and_independent_program) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.093s
+
+OK (skipped=1)
+Checked 8 intervals rows
+Checked 24 bounds rows
+Checked 4 sensitivity rows
+Checked 38 precision rows
+Checking adaptive/test_adaptive.py
+test_clock_origin (__main__.Checks.test_clock_origin) ... ok
+test_grid_against_proof (__main__.Checks.test_grid_against_proof) ... ok
+test_latest_onset (__main__.Checks.test_latest_onset) ... ok
+test_original (__main__.Checks.test_original) ... skipped 'supply Lan article and supplement'
+test_reference (__main__.Checks.test_reference) ... ok
+test_screen (__main__.Checks.test_screen) ... ok
+test_stored (__main__.Checks.test_stored) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.800s
+
+OK (skipped=1)
+Verified four continuous-rate bounds, alternative curve and reference intervals.
+At 1 point tolerance and a 100% cap, the minimum latest onset exceeds 50 min and is at most 51 min.
+Four-stage lower bound 1.730279, five-stage upper bound 0.923835 points.
+Checking diagnosis/next/test_next.py
+test_noisy_doppelgangers (__main__.MatchedPairs.test_noisy_doppelgangers) ... ok
+test_rate_matching (__main__.MatchedPairs.test_rate_matching) ... ok
+test_replay (__main__.MatchedPairs.test_replay) ... ok
+test_two_observations (__main__.MatchedPairs.test_two_observations) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 4.318s
+
+OK
+Checking healing/next/test_next.py
+test_control (__main__.TestReturn.test_control) ... ok
+test_full_lp (__main__.TestReturn.test_full_lp) ... ok
+test_limits (__main__.TestReturn.test_limits) ... ok
+test_no_switch_center_fit (__main__.TestReturn.test_no_switch_center_fit) ... ok
+test_source (__main__.TestReturn.test_source) ... skipped 'set YUCA_SOURCE for image replay'
+test_tables (__main__.TestReturn.test_tables) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.078s
+
+OK (skipped=1)
+Checking multivalent/next/test_next.py
+test_affine_fit_via_linear_program (__main__.TransferTest.test_affine_fit_via_linear_program) ... ok
+test_exclusion_and_uniqueness (__main__.TransferTest.test_exclusion_and_uniqueness) ... ok
+test_inversion_ties (__main__.TransferTest.test_inversion_ties) ... ok
+test_monotone_via_endpoint_program (__main__.TransferTest.test_monotone_via_endpoint_program) ... ok
+test_no_leakage (__main__.TransferTest.test_no_leakage) ... ok
+test_results_and_weighting (__main__.TransferTest.test_results_and_weighting) ... ok
+test_saved (__main__.TransferTest.test_saved) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.158s
+
+OK
+Checked scores 45 rows
+Checked performance 29 rows
+Checked limits 121 rows
+Checked influence 10 rows
+Checking oxygen/next/test_next.py
+test_control_and_order (__main__.Attribution.test_control_and_order) ... ok
+test_crosscheck (__main__.Attribution.test_crosscheck) ... ok
+test_integral (__main__.Attribution.test_integral) ... ok
+test_lp (__main__.Attribution.test_lp) ... ok
+test_mixture_attainment (__main__.Attribution.test_mixture_attainment) ... ok
+test_original (__main__.Attribution.test_original) ... skipped 'optional path to original article'
+test_outputs (__main__.Attribution.test_outputs) ... ok
+test_robustness (__main__.Attribution.test_robustness) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.827s
+
+OK (skipped=1)
+Verified 2 crosschecks
+Checked 45 attribution rows
+Checked 16 extremes rows
+Checked 2 opposition rows
+Checked 25 stress rows
+Checking adaptive/next/test_next.py
+test_all_integer_competitors (__main__.Recovery.test_all_integer_competitors) ... ok
+test_grid (__main__.Recovery.test_grid) ... ok
+test_independent_convolution (__main__.Recovery.test_independent_convolution) ... ok
+test_reject_corruption (__main__.Recovery.test_reject_corruption) ... ok
+test_replay (__main__.Recovery.test_replay) ... ok
+test_thresholds (__main__.Recovery.test_thresholds) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.475s
+
+OK
+All-rate separation, first-hour equivalence and sensitivity checks passed.
+Checking diagnosis/prototype/test_prototype.py
+test_actions (__main__.Tests.test_actions) ... ok
+test_alias (__main__.Tests.test_alias) ... ok
+test_archive (__main__.Tests.test_archive) ... ok
+test_clock_history (__main__.Tests.test_clock_history) ... ok
+test_clocks_and_noise (__main__.Tests.test_clocks_and_noise) ... ok
+test_envelope (__main__.Tests.test_envelope) ... ok
+test_shape (__main__.Tests.test_shape) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.054s
+
+OK
+Checking healing/prototype/test_prototype.py
+test_independent_shift (__main__.SpectrumTest.test_independent_shift) ... ok
+test_saved_table (__main__.SpectrumTest.test_saved_table) ... ok
+test_source (__main__.SpectrumTest.test_source) ... skipped 'set FOSS_SOURCE'
+test_source_gaps (__main__.SpectrumTest.test_source_gaps) ... ok
+test_axes_and_bounds (test_throughput.ThroughputTests.test_axes_and_bounds) ... ok
+test_discount (test_throughput.ThroughputTests.test_discount) ... ok
+test_offline (test_throughput.ThroughputTests.test_offline) ... ok
+test_order (test_throughput.ThroughputTests.test_order) ... ok
+test_pair_budget (test_throughput.ThroughputTests.test_pair_budget) ... ok
+test_rebound (test_throughput.ThroughputTests.test_rebound) ... ok
+test_source (test_throughput.ThroughputTests.test_source) ... skipped 'FOSS_SOURCE enables image replay'
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.313s
+
+OK (skipped=2)
+Checking multivalent/prototype/test_prototype.py
+test_hidden_sink (__main__.Inventory.test_hidden_sink) ... ok
+test_matched_charge (__main__.Inventory.test_matched_charge) ... ok
+test_peaks_and_branches (__main__.Inventory.test_peaks_and_branches) ... ok
+test_public_sources (__main__.Inventory.test_public_sources) ... skipped 'optional online source check'
+test_shared_axes (__main__.Inventory.test_shared_axes) ... ok
+test_stores (__main__.Inventory.test_stores) ... ok
+test_tables (__main__.Inventory.test_tables) ... ok
+test_two_rasters (__main__.Inventory.test_two_rasters) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.046s
+
+OK (skipped=1)
+Checked cycles 15
+Checked ceilings 5
+Checked stress 24
+Checked reservoir 32
+Checked candidates 4
+Checked calcium 3
+Checked windows 6
+Checked matched 6
+Checking oxygen/prototype/test_prototype.py
+test_all_scenarios_and_binding_lp (__main__.AllocationTests.test_all_scenarios_and_binding_lp) ... ok
+test_ledger_and_dose (__main__.AllocationTests.test_ledger_and_dose) ... ok
+test_matched_f09_shares (__main__.AllocationTests.test_matched_f09_shares) ... ok
+test_replay (__main__.AllocationTests.test_replay) ... ok
+test_source (__main__.AllocationTests.test_source) ... skipped 'set ZHANG_XLSX for source replay'
+test_stress_and_falsifier (__main__.AllocationTests.test_stress_and_falsifier) ... ok
+test_voltage (__main__.AllocationTests.test_voltage) ... ok
+test_witness_directly (__main__.AllocationTests.test_witness_directly) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.109s
+
+OK (skipped=1)
+Checking adaptive/prototype/test_prototype.py
+test_certificates (__main__.ReadoutTest.test_certificates) ... ok
+test_counterexamples (__main__.ReadoutTest.test_counterexamples) ... ok
+test_fail_closed (__main__.ReadoutTest.test_fail_closed) ... ok
+test_predictions (__main__.ReadoutTest.test_predictions) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.213s
+
+OK
+test_counts (__main__.PatentTest.test_counts) ... ok
+test_examples (__main__.PatentTest.test_examples) ... ok
+test_expansion (__main__.PatentTest.test_expansion) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.044s
+
+OK
+Checked fifteen battery investigations and the US patent screen.
