@@ -1,0 +1,945 @@
+shard,publication,published,priority,claims,tests,sha256,title
+0,EP-0070846-A1,19830209,19810205,0,title,b3d07533a2dbb2ab1d93923e8c0f399625dcc178348e0738e5afbffa836fe511,Series-parallel negative feedback circuit and use of that circuit for measuring the voltage on electrochemical cells.
+0,EP-0070846-B1,19870204,19810205,0,title,09710da199cefe06a97ef4c9bacf85f74029ff786c91de671c2aa4c4b72d0aa6,Series-parallel negative feedback circuit and use of that circuit for measuring the voltage on electrochemical cells
+0,EP-0566320-A2,19931020,19920416,0,title,cc02bd2d2fd4329856408f3fd605fe28cea6f3554383ef51d392671484cb1be1,Reconfigurable AC induction motor drive for battery-powered vehicle
+0,EP-0566320-A3,19940525,19920416,0,title,8e4440645ad2fce191beaaaf0a2c007485bde1fa49f39ae298f583baafc64cdf,Reconfigurable ac induction motor drive for battery-powered vehicle
+0,EP-0566320-B1,19980930,19920416,0,title,a3db069e966894356386c2ec19bc49ae8ea4e565cd6711bc72b9d5b8cf155eb4,Reconfigurable AC induction motor drive for battery-powered vehicle
+0,EP-0566321-A2,19931020,19920416,0,title,934f0f0ff22a134dd144d67fb8bfc59f79895ac6107e47cd0244a4b3764db64b,Reconfigurable inverter apparatus for battery-powdered vehicle drive
+0,EP-0566321-A3,19940608,19920416,0,title,0a67373f757fbfbf2352468cd5ab82f7ecc96d6958f2cc559b9b71bb2a4e9f64,Reconfigurable inverter apparatus for battery-powdered vehicle drive
+0,EP-1259702-A1,20021127,20000302,0,title,ec8976e5ef5338967749a34e27f5e47cc5d79275332f76579d884fdff95690bb,Power generation using batteries with reconfigurable discharge
+0,EP-1259702-B1,20060524,20000302,0,title,614f1f6eeff1a843cf2bdacbf6fd7fd41e1e389d56110a18fd463b30a094c2c6,Power generation using batteries with reconfigurable discharge
+0,EP-1732830-A1,20061220,20040326,0,title,2a796650295a6a2387f583344ba244237d7255958bc16089aaa9c3589595eb53,"Compact, reconfigurable load moving device, pneumatically or battery powered"
+0,EP-1732830-A4,20090121,20040326,0,title,2462bd1814c6a32a56ba0351c8c15207e4355e0768ab809a5d20690414c01a7e,"Compact, reconfigurable load moving device, pneumatically or battery powered"
+0,EP-2417666-A2,20120215,20090410,0,title,fddb8a7d339f62c3aee18dfff6c654eadba02ae31f43036968b52bf80eec1d3d,Dynamically reconfigurable framework for a large-scale battery system
+0,EP-2417666-A4,20141008,20090410,0,title,a6f45491b9822d3366a63944a4388a5893f3912a6a9834476e0f2f3418974faf,Dynamically reconfigurable framework for a large-scale battery system
+0,EP-2417666-B1,20190612,20090410,0,title,ed7f8b965c98b82bbe222dbe67a438c02653a7365499921a47271cdfc2d529b9,Dynamically reconfigurable framework for a large-scale battery system
+0,EP-2452391-A1,20120516,20090706,0,title,3109a560ef07c101c3b36297c96f7bf990e4836e14bb0e96e8ab8605cbaa2b24,Series-parallel battery system with buffer resistor
+0,EP-2452391-A4,20160525,20090706,0,title,12895261aa31792659419e7849a334a242efa884a0058f6a0dc84b68e5328c1a,Series-parallel battery system with buffer resistor
+0,EP-2452391-B1,20200226,20090706,0,title,53a5eda0902e3003e9ac9421e9dd008bf07af79265fc1023283ae45c2af7fb81,Series-parallel battery system with buffer resistor
+0,EP-2556579-A2,20130213,20100409,0,title,84f50f2173230dd8ee2bdd86911e3070b7174d9ca8bb91faa69e51b79087075e,Dynamically reconfigurable framework for a large-scale battery system
+0,EP-2556579-A4,20151125,20100409,0,title,fed23b950a9b13c9dcbeeb2b0db72a527e8e4a3604cd9125e10da402d9a4d28e,Dynamically reconfigurable framework for a large-scale battery system
+0,EP-2576342-A1,20130410,20100526,0,title,5f2d72dc07929c26bb820d11a81bb13f826e593a1daa73c09e17effd7eb35ac6,Reconfigurable battery-operated vehicle system
+0,EP-2576342-A4,20140820,20100526,0,title,1e701cba3a70b928409f81a1c942ff4f5afe6a1bb613f9c7bd6c58b952f6fd2a,Reconfigurable battery-operated vehicle system
+0,EP-2599185-A1,20130605,20100728,0,title,f9bbec7e96b8a98c459865716e2edd01a0772bc2e9acdebb7897624a389149db,Uninterruptible power supply apparatus and methods using reconfigurable energy storage networks
+0,EP-2645745-A2,20131002,20120327,0,title,a4b594f39c7055dbf9c36d59f856f42f2bdb5ff7d16ea44d23722a9e484e8d26,Automatic reconfiguration of a hearing assistance device based on battery characteristics
+0,EP-2645745-A3,20150318,20120327,0,title,e239a8fd925f99e76ca88cc2d784e417da303f844eba1efcae6de76f6ed8759e,Automatic reconfiguration of a hearing assistance device based on battery characteristics
+0,EP-2812992-A1,20141217,20120208,0,title,ac5ca6599a63987ec88127b94602a556f7e854219223e5374dd47d80b37e2057,Reconfigurable battery
+0,EP-2812992-A4,20151216,20120208,0,title,fddfdacdb92b8bd239292cb53f25226c3649350614a12e331291e983c01306da,Reconfigurable battery
+0,EP-2812992-B1,20210630,20120208,0,title,3a506079d0623898badd1c439aefd8aa6eef46d038afad5005ffb9a0d841fabe,Reconfigurable battery
+0,EP-2973935-A1,20160120,20130315,0,title,3232bd8f772ff919a772c05aee862dffe32b8a3cb81a8ab3fdba469d33a1033f,Method and apparatus for creating a dynamically reconfigurable energy storage device
+0,EP-2973935-A4,20160914,20130315,0,title,51b12cdb9f6d7bf730cc5efba48bfc2f24c9a32c11156df46ed69c0297c089d0,Method and apparatus for creating a dynamically reconfigurable energy storage device
+0,EP-2973935-B1,20181031,20130315,0,title,5682c6983bb8d2f44c4013ce9498c2b57fb08a01828e1540cad3b42394b24646,Method and apparatus for creating a dynamically reconfigurable energy storage device
+0,EP-3326188-A1,20180530,20150723,0,title,a6b98e853428ac4e0248b8e1ca36aa312694a429db784a652b7c675144e30f00,"Reconfigurable capacitive energy storage device, power supply system and electric vehicle incorporating said device"
+0,EP-3398239-A1,20181107,20151229,0,title,0627cbcfe49fd9f1cd9fd65f752abfe8e180fde0d74caa97ec778922662b17a8,Device and method for the reconfiguration of a rechargeable energy storage device into separate battery connection strings
+0,EP-3484042-A1,20190515,20171113,0,title,ca53fb7b39cc60a9345d20b286932e7d9163eeed642c2e179964facb37737c3b,Reconfigurable front end converter for full power energy storage applications
+0,EP-3484042-B1,20220316,20171113,0,title,939c7d667d8447e1a9529011f9b7fcbc73e93acb10a01997340d38ce56126f67,Reconfigurable front end converter for full power energy storage applications
+0,EP-3694015-A1,20200812,20180420,0,title,87457f5345d5028566be860141b52e6fcb4356e5d957e4607b0fe37687790260,Battery module having structure facilitating series-parallel connections and battery pack comprising same
+0,EP-3694015-A4,20210505,20180420,0,title,ea1cf46f6325f40701c4bdcd360fa83b9b7033a4ed5b64edef0b8469b36e9fa9,Battery module having structure facilitating series-parallel connections and battery pack comprising same
+0,EP-3815210-A1,20210505,20180626,0,title,6d2da98978bb2ab823ec0f5407e7811e1a979370bb4ba6f1a84aca9f3416c6bb,Enhanced multi voltage dip ride through for renewable energy power plant with battery storage system
+0,EP-3815210-B1,20240731,20180626,0,title,52f5e8f905763a1d18534659036d73f4d7472973a80980bf5017777c0026115e,Enhanced multi voltage dip ride through for renewable energy power plant with battery storage system
+0,EP-3815210-C0,20240731,20180626,0,title,eaa0ebd45e82ae43ec7401204b0a7f75c9c19f0401aa9b3cb72e424f151386e0,Enhanced multi voltage dip ride through for renewable energy power plant with battery storage system
+0,EP-3820733-A1,20210519,20180712,0,title,e9ae613774aa2c45c06cded0387ed07519bcbd118ff7e220b985dd30170b0a8f,Multi-voltage battery device and electrical system for a motor vehicle
+0,EP-3820733-B1,20230906,20180712,0,title,a51a1f3ea4c43f8aa882c421368b863a0c46db037ee65c1ed8a8957b1c8f504a,Multi-voltage battery device and electrical system for a motor vehicle
+0,EP-3837134-B1,20240925,20181003,0,title,b27b5e8def701346669b574403bc38fd0a8a0471b403f02f65391ccb6665bd85,Energy storage system comprising series-parallel switching circuit
+0,EP-3837134-C0,20240925,20181003,0,title,2853ff68e45957c9ab03ab6a548a838a7213c3ac6f72613f37271af38cfe00ff,Energy storage system comprising series-parallel switching circuit
+0,EP-3975374-A1,20220330,20200923,0,title,31b6e0d69eed609aacafbb3faa910c6cea51350651cceca62b65ff733df58f95,"Battery status parameter estimation of battery cells, modules or packs in a reconfigurable battery system or modular energy storage direct converter system"
+0,EP-4030581-A1,20220720,20210119,0,title,f04c231cd143a020d44a1f3d34b1640a3df9a9cbb3f1809c344f4f70c4b65b3b,Reconfigurable battery system for efficient charging and discharging
+0,EP-4052835-A1,20220907,20210217,0,title,88f037b9ca8cdf8b810ed9cfc84b8eec0163a06d8d7247d9eb9223022f089569,Reconfigurable networked energy storage module for utility power savings in a welding or cutting machine
+0,EP-4087755-A1,20221116,20200110,0,title,b6b923cb6ce83ce535e280c53037e4b5cbfb76e0438d7aa5565e85f1a4fea2d2,Quick charging multi-voltage battery management system
+0,EP-4087755-A4,20240515,20200110,0,title,63aeba3d5f701cdabdf732238cda302fb1cc822d54d6d968304e3f79120a155c,Quick charging multi-voltage battery management system
+0,EP-4138257-A2,20230222,20210817,0,title,6366bbcf0bbb38df1861ec89a70059ae33d6466336dd8295df8e5f9552c0786e,"Apparatus and methods for arc detection, fault isolation, and battery system reconfiguration"
+0,EP-4138257-A3,20230329,20210817,0,title,65510a6fa00b82509a2860eb6dfc3f845dab1777797d6c2236bd8dc1163e66ce,"Apparatus and methods for arc detection, fault isolation, and battery system reconfiguration"
+0,EP-4164083-A1,20230412,20200609,0,title,28deeb03fa6efee156ba38e1f92a54784eec40f9be7f006af8380b90f6b29a2a,"Charging and discharging method for series-parallel battery, and series-parallel battery system"
+0,EP-4164083-A4,20240710,20200609,0,title,2f6770efbca7a429d69c467e9d2503da97e7878d595d20c415548e3dae521a23,"Charging and discharging method for series-parallel battery, and series-parallel battery system"
+0,EP-4164083-B1,20260624,20200609,0,title,fb88baeeb84b91e11d6fe8564b99578225a42d6bfcf55850c2181d6695f22a84,"Charging and discharging method for series-parallel battery, and series-parallel battery system"
+0,EP-4195390-A1,20230614,20200804,0,title,b94ee5a73fa4fdf664821debf5964db14b8e7178928266d17ec1bdb8351bc112,"Multi-voltage battery pack, electric tool system, and charging system"
+0,EP-4195390-A4,20241030,20200804,0,title,ffae001adfd7448e4c611bc7d953b5e88dc561d1830342bba3dc11f404355b72,"Multi-voltage battery pack, electric tool system, and charging system"
+0,EP-4195390-B1,20260429,20200804,0,title,f06dac4e59444b31165c07a646623bdaf4f7b90420814c46271fd8e8785728a2,"Multi-voltage battery pack, electric tool system, and charging system"
+0,EP-4195390-C0,20260429,20200804,0,title,bfb3de85762a83166bd2fbc465112f49bd1edff801804e7acef1f145af5a2932,"Multi-voltage battery pack, electric tool system, and charging system"
+0,EP-4299370-A1,20240103,20220630,0,title,dba9eace298eaba9106c77da5e90191bafd823e9d3a9f343ede6898aa708039c,A method and system for reconfiguring an electrical energy storage system comprising multiple electrical energy storage packs
+0,EP-4708621-A1,20260311,20240703,0,title,d5c835d102b29f1edb642a5fca310aafe1759e171dbf6cb490f8803aec514067,Bus voltage modulation method for dynamically reconfigurable series-connected battery system
+0,EP-4749306-A1,20260527,20240710,0,title,4cd35bf2d4f747f995131d11d25b1d46056fd94d814766e57ef4f631f5e03db8,"Internal resistance consistency evaluation method for dynamic reconfigurable battery module, and system"
+0,EP-4751356-A1,20260603,20230725,0,title,3e145dc913f76435ae52386cb6d4cbb9ef40e1293dcb28d31fefd49aac16f49e,Reconfigurable battery management system
+0,EP-4778151-A1,20260722,20230913,0,title,090f5be1571ccfe6798a3347545736804a37685ae2eba248712b99520ac00f66,A reconfigurable battery system with fault management
+0,EP-4785401-A1,20260805,20230928,0,title,34803c221e43de61215497376152f1146f38b996de70f39c654076dccbe9357e,Reconfiguration of combustion engine powered haul truck with hybrid hydrogen fuel cell and/or battery power supply
+0,EP-4797386-A1,20260826,20250220,0,title,7c817cf796041bffe6d2f902dcf753e06d0495d3eb5f435aa91dbe3a083c7f39,"System and method for controlling the temperature of an electric battery pack by means of a temperature-regulating liquid, with automatic reconfiguration of the temperature-regulating liquid path based on the viscosity of the temperature-regulating liquid"
+0,EP-4806040-A1,20260916,20240729,0,title,84ccaaea7110ea55d6f4ab17cd11f8080c9cdf11abff9171bc59599ec76f8762,Self-reconfigurable system of energy storage elements
+0,US-2725488-A,19551129,19511003,0,title,5256c68605e80a41b566b76c9b252daf640aad190a153362762ec62544ce633d,Series-parallel switch and battery circuit
+0,US-3609502-A,19710928,19690724,1,control,20c288d6470f19f352a037a09244eacb90df8eaae322de74f411ea31d0618535,High frequency battery charger employing an inverter
+0,US-3660738-A,19720502,19700921,1,control,12d86fe49765b2fb898df5e5d78fe0ed7957bd43053cb7a92e7277315921415e,Direct current control circuit
+0,US-3718848-A,19730227,19710329,1,title,faa30b4f0243a56ef5377cd860a9037e9fc2e6e7c1bd919a8a004b4432cca882,Series-parallel battery system and switch therefore
+0,US-3748492-A,19730724,19720525,1,count|control,157b65f6df00df320bd81a45f02aacab10886459d77bc8859a441df7b291e442,Light-triggered electric power source
+0,US-3757721-A,19730911,19710224,1,balance,988d3410ca4aecd415415700fa2bcf5624ec93f89a1d640b962073f901c416c1,Underwater craft for transporting divers
+0,US-3875483-A,19750401,19720103,1,control|balance,bfa2cfebae2766f2a60236e4c269ceb1aca5de9e8555ae6666fabae1f7806f27,Power supply for refrigeration units
+0,US-3891917-A,19750624,19730329,1,control,4c2cae1fe135f6f21c27513cb8213728daa92220a13644fc8fb15ac7ff6e1cad,Capacitor discharge ignition testing apparatus
+0,US-3906191-A,19750916,19720602,1,count,70147d115e6805c9a2b437c63abe57b35b8e76ddf7651d8f668111d0719617bb,Electromechanical device for checking the validity of perforated cards
+0,US-3927361-A,19751216,19690523,1,count,1380e80147ca6dc6d29698565905a0a9584521211a2254be0952c2972af1294d,Battery chargers
+0,US-3986085-A,19761012,19741213,1,count|control,17256f65557e28d74408bf223db4e49a04cecab2de0dd200cf97ca26f7eb67f6,Corona power supply circuit
+0,US-3987353-A,19761019,19731221,1,control,56ad4c9bfad63d8a4a5098fd9899b92fcb70f7383dae842788be13818c951957,Control systems for battery chargers
+0,US-4016473-A,19770405,19751106,1,control|balance,83f680edc97f0a12ed9d60429c4c8bec3b242cd8ad58f928a24951329631044c,DC powered capacitive pulse charge and pulse discharge battery charger
+0,US-4081743-A,19780328,19760813,1,control,d327a221e9cc38f04f316786d215d75569ad308f86a67a05280632f2557b389b,Cell discharge voltage monitor circuit for cell capacity grading and method for grading
+0,US-4094137-A,19780613,19750927,1,control,005376890cd3a4b906fcbee02056a48e913999c523f2f32c8cda58a86bdde4b1,Voltage conversion system for electronic timepiece
+0,US-4135235-A,19790116,19771031,1,control,f863eaca80eab0605409f44077f2d29397b20f0c8c01a19612c8d0db0c662223,Synthesizer circuit for generating three-tier waveforms
+0,US-4140958-A,19790220,19770328,1,count|control,8adf095ff6f0ceedf6703091fbba948d0d1aafb066b922f952b3bf6b432ed302,Battery charging apparatus
+1,US-4259715-A,19810331,19750927,1,control,fee8489aadbd5c3ce6dfee21140f54434e9d55aeda850461c0437a657b039c7a,Voltage conversion system for electronic timepiece
+1,US-4264962-A,19810428,19780207,1,count,4ced1ec4cbcf1dc179fecae12d1f876db926dc71fa175dec33af0775bf04dc62,Small-sized electronic calculator
+1,US-4274043-A,19810616,19781221,1,count,94d8cd52c777a5118f5b350cc05332d7eccacade8f9fb5309f54fdd2fe89365c,"Efficient, high power battery module; D.C. transformers and multi-terminal D.C. power networks utilizing same"
+1,US-4303877-A,19811201,19780505,1,control,cf6be789a5a1752e9817c74191e730ff5849c1bb7303361f9f5213e3e7b3e381,Circuit for protecting storage cells
+1,US-4328456-A,19820504,19780224,1,count,92702c75a348fc943ac970edbc0d5bb7a000b5426e38636a9f0bd15981e8f465,Camera with solar batteries connected in series or parallel
+1,US-4342953-A,19820803,19800502,1,control,39284e3d634b0b3e586416db475a6a3741ae07ce2072834268ecf1a9a9e61140,Battery protection circuit
+1,US-4375593-A,19830301,19810717,1,count|control,9f124f9ce570664070c54c660acb2bde090f793c56d6ace462266ca459d5e971,Switching apparatus for load matching of wind-driven electrical generators
+1,US-4486689-A,19841204,19830218,1,control,a998f493e5f06325df7cbae0a604309b0c82dbecb811963938fcb767892c8fbb,Emergency lighting apparatus and systems
+1,US-4513248-A,19850423,19801117,1,control,afb1c7513b2850fe0ec3921ea6b2b781d701b193a36a01d1793e36916bcaaffc,Fluid conductivity sensor
+1,US-4540849-A,19850910,19830608,1,count,8c6aaa865effe02e23cfc8f3d58fff204f94ce51fc9ec35d244d6fdb6b703300,Meter interface unit for utility meter reading system
+1,US-4710685-A,19871201,19870217,1,control,9555fd08df66c1b1063c3f3ba6d6c74b62678b3a4a5214d78d3a1045db6b63be,Vehicle power window control circuit with reverse battery protection
+1,US-4775923-A,19881004,19820203,1,count,4782b883a6dc601cc64b03f98112ad7143c7db04b120f6e452aeeffb0176e007,Inverter for converting a direct voltage into an alternating voltage
+1,US-4825200-A,19890425,19870625,1,title,be397d215be664c1a00dae2c7e1e6b7a0bcc840ad17863497dc440ee2b67cf4f,Reconfigurable remote control transmitter
+1,US-4835453-A,19890530,19870707,1,control,ec06de8b0636712bedb8c5e6cb4090a59da15f76bd972f704c08218f5cc3c4a1,Battery-powered device
+1,US-4849681-A,19890718,19870707,1,control,ad72cdca5c1fefe96b3d3c417b1b24f049558f6896a3c65c660d3cd688540183,Battery-powered device
+1,US-4900990-A,19900213,19871006,1,control,1ac0278a749300128f10899ef22d003b60d8c005b937136de790d2832218e466,Method and apparatus for energizing a gaseous discharge lamp using switched energy storage capacitors
+1,US-4920884-A,19900501,19881012,1,count,6dfe7bcee0f169d0d0535fa72859f7200c1e414d86cb558e6720fe058b451419,Selectable lightweight attack munition
+1,US-4931367-A,19900605,19881028,1,count,aa718e13912ac907d35b17dfa3be6dd4a34fb2ebd4010dc36bdde885bbb4ea64,Low float technology battery
+1,US-5013991-A,19910507,19890427,1,title,445adc75f72275a90759ac7ede826d5acdcc96b0612f71c37147cb7e5f86a3e9,Multi-voltage alternator with integral bank switched bridge
+1,US-5130658-A,19920714,19900228,1,control,10aa491edd04c161e207590ae8ad0fb6181148f7228bdee8259ec95f4c4b60d8,Apparatus and method for indicating state of charge of a battery
+1,US-5151907-A,19920929,19900220,1,control|balance,ade69707c467c380eedf0050b23e09abea20b8d36001dd4c9fa25c5871d8f0ce,Auxiliary power supply for continuation of computer system operation during commercial AC power failure
+1,US-5164654-A,19921117,19890325,1,control,e46fbaf4447d487e1cd6d2594640887808aebf4cb99d0de409d997cfdcf2b66d,Solar energy operated automatic charge device for electric appliances
+1,US-5182508-A,19930126,19920416,1,title,5c61f791a9e1c860a253d529d24da48dbe28b9e5438869ee7a46b7a042b60f36,Reconfigurable AC induction motor drive for battery-powered vehicle
+1,US-5196781-A,19930323,19900914,1,control,0aff1a9f62db1473d5d17c63671c91446560f188b39a9ef39cc9184582e662cd,Method and apparatus for power control of solar powered display devices
+1,US-5227263-A,19930713,19920522,1,title,3c9b7c1db7b2b46c7c20b5e635934de200f0f9e68d6d625307bd4e1ef1547e45,Reconfigurable heavy duty battery holder
+1,US-5291388-A,19940301,19920416,1,title,a97cae4c6d4dd4a3c8e34be0746343b3da6b4118e2be66a3013a49fa93908804,Reconfigurable inverter apparatus for battery-powered vehicle drive
+1,US-5321349-A,19940614,19921208,1,title,21d66d45da05687b23c3dbecaa062d6c115d985d4700e0e85d500847d18b7639,Rechargeable/portable multi-voltage dc power supply
+1,US-5343137-A,19940830,19920128,1,control,9b99ca16b3df324fe519d57686250c46036db0dda9604a4ff4b2695d1901175d,Apparatus to prevent complete battery discharge
+1,US-5418444-A,19950523,19930622,1,control,917547d75dcf7af7bb4e7020cc4e8339e612a8fead87db4514e831bb1cda1abb,Automatic battery charge and discharge control system
+1,US-5426579-A,19950620,19930728,1,control,2c43f182acee311b111c0679ef88a6a0e066c1d67b5bcd681311538c27046d7b,Method and apparatus for stabilizing AC power supply systems connected to power factor correcting loads
+1,US-5461264-A,19951024,19911029,1,title,a8ff2ff20e9895cbbb31f9987e242bb8844856b3eb325e4c5cfefd1b4ec8bf6c,Multi-voltage control circuit of battery or multiple independent DC power
+1,US-5484452-A,19960116,19930331,1,count,fc770e5502b90db57151c24d3c33d339b995d82ecfe6b38c17037147d85f6e28,Current leakage prevention mechanism for use in a defibrillator circuit
+1,US-5528122-A,19960618,19941129,1,control|balance,710f50e569f8638c7c1c5d3eb56a01a4219a0bbd8235503d2571c35ea31d6f5b,Battery voltage equalizer circuit
+1,US-5539388-A,19960723,19930211,1,control,33c68899c51808f62f03b58e32e3ba1a8f10ed4d5db274bdfecfbeee27cc86ff,Telemetry and control system
+1,US-5563493-A,19961008,19930113,1,control,41ee75dd9932cec5ec1f5a9afb79b338a69ebc25421e6deec35cbe7755426b5a,Power source system of portable information processing system using battery
+1,US-5602481-A,19970211,19940311,1,control|balance,f43eb82e7d815867bf091a5b45900d94d88e1e9033bd0e729c5b22d78fa18b73,Series connection circuit for secondary battery
+1,US-5623193-A,19970422,19910926,1,control,5b4141f8135a4cb6474bc8729482b8e24a9fc41bedf18ae665c881f1ffa7d1fa,Apparatus for controlling battery discharge
+1,US-5666040-A,19970909,19960827,1,control,19b7b183476b9f7766f96b295ab58b538feeebd16fde67f27cc7ba6a932348da,Networked battery monitor and control system and charging method
+1,US-5675234-A,19971007,19960710,1,count,970e0b1c22c0dd244204b94e196cbd526acd3becca4f9fff9a4a79429aa662ee,Multicell battery monitoring system
+1,US-5747967-A,19980505,19960222,1,control,e36f10322855c39897db8e518fef961d8d3d09640b19a1a394adbfac130d44b9,Apparatus and method for maximizing power delivered by a photovoltaic array
+1,US-5771165-A,19980623,19960605,1,control,8025123f3e6fba4c91ab4dfd31ae6f56f3c9a460d14c06f5e0f6af639a9e4773,Apparatus and method for charging a DC battery
+1,US-5777454-A,19980707,19960529,1,control,22f10912bf7a309d7a87edb0ee04cd7df05abccea33e5db8c961a16c42e8058c,Back-up battery management system for a DC power supply
+1,US-5880575-A,19990309,19960213,1,count,a20528ed962e2ecfdcd34504dc6d315896a83b5ace6b7f3d58c635a781c874d9,"Charge-discharge control circuit, over-charge prevention circuit, and over-discharge prevention circuit"
+2,US-5945806-A,19990831,19970829,1,title,c8fadf07830952363ebbb3a215ad8985f99c0916dd59c8dee2ac90cb72b4fbe1,Variable-voltage programmable battery module
+2,US-5954420-A,19990921,19980105,1,count,7cf88934a5486ffc569a4b31eb1abb110ae7f01c936b231fa8c5c9e79eab2382,Telescopic flashlight
+2,US-6023109-A,20000208,19921019,1,title,3a0d9a74ba6c161aefaa08b7ea5beb4d65b75f6ab1d21552266c5a133a3e7f2d,Multi-voltage control circuit of battery or multiple independent DC power
+2,US-6028263-A,20000222,19970514,1,control,058defe0fbf0aec2946a82e9d57314e262386cfb93ddc00ddb12e108838fa167,Thermoelectric power generating apparatus and method for driving same
+2,US-6046572-A,20000404,19971205,1,count,8373ffa176fa5e09b002b8c5d038ded0a43e3ee101f11d0a97fec9919e75984e,"Battery operated appliance, flashlight and switching systems"
+2,US-6064184-A,20000516,19980128,1,control,859b19c76744140044c3e5140c44073e066c2818c039f5dca069ec98bdec962e,Charging circuit for charging a rechargeable battery and for preventing consumption of rechargeable battery power by the charging circuit
+2,US-6127788-A,20001003,19970515,1,control,2cada171c9fe5aecf917d9531a8032b22940ab4e684db144e29855c9f3d37cf3,High voltage discharge lamp device
+2,US-6205036-B1,20010320,19990421,1,count,4cc0b833d63d25ebd7422d9b9b4757ba6b529972687cc6e8639480b5d736e23f,"Energy transfer unit, charge unit, and power supply unit"
+2,US-6275004-B1,20010814,20000911,1,title,48f56885c73e8fd7c2f72340310431b8fa27d7871d56cc1da6ae1d1a033b31b3,System for battery module balancing via variable voltage DC-DC converter in a hybrid-electric powertrain
+2,US-6331763-B1,20011218,19980415,1,control,07acb4a60917ba9d3cc40d917544409e3ae34fb626d966318cc93571a7824557,Devices and methods for protection of rechargeable elements
+2,US-6369546-B1,20020409,20010323,1,count,7d5e5ec24025448f5736228f2eb93f8be0598f71bef668ee82e4c617b8e44e90,Distributed converter and method for equalizing lithium-ion batteries
+2,US-6377025-B1,20020423,20000612,1,count,13b491f525fb9beb6dd501b565034a41360d465763002a3d8278e40e57de2fa6,Mobile phone battery pack with recording device for memorizing recharged number of times
+2,US-6377030-B1,20020423,19980731,1,control,7f0dbf90d471c922aa2b8925dd23d0a4b295ba5a09527b61294350f90f6b9a0d,Method of charging secondary battery by varying current or voltage at an inflection point in a storage region before full charge and device therefor
+2,US-6430692-B1,20020806,19980925,1,title,149948262bbdc916fda2705db7c71557e7aeb1cb7e44f08a6300d900180ef460,Series-parallel battery array conversion
+2,US-6437539-B2,20020820,20000301,1,count,1d0999de7024bc5dc8cbedf1cc7db018c98990e8d54d74efe831e8cc496d405a,Method and device for balancing charges of a plurality of series-connected battery cells
+2,US-6456511-B1,20020924,20000217,1,control,6f9764b6c6e478e99ec1748a9edf934ca6c8937764b1761ce0859eb39dc90a97,Start-up circuit for flyback converter having secondary pulse width modulation
+2,US-6476583-B2,20021105,20000721,1,control,4ef0cdbc4b5161261a5837cadf58b50869d1d6384ca8789453b56cbe53a4c869,Automatic battery charging system for a battery back-up DC power supply
+2,US-6497974-B2,20021224,20010523,1,count,bf2ec0f4a7f23888af509d976844e3dba4689588154e10d8a9842167719e8646,"Fuel cell power system, method of distributing power, and method of operating a fuel cell power system"
+2,US-6577103-B2,20030610,20000328,1,count,3e23ba4a7f977e524dac0bb5010e5540e43e30e923cabaf56c4e1fac8099fb48,"Emergency power system, and system for automatically detecting whether or not failure of single cell occurs in battery for use in the system"
+2,US-6664762-B2,20031216,20010821,1,control|balance,9a97161908aae769e7e31607c1b213891e6d5c4299c86ad0127f370845222bf5,High voltage battery charger
+2,US-6690559-B2,20040210,20000602,1,control,545e5106bd0d6ce15f1a872bcbece3b2787f06cfff8a9b8a69034f1fe313a7ac,Charge/discharge type power supply
+2,US-6751104-B2,20040615,20000202,1,count,3473fc77d0eff8633e3ac3a2396e88d06682b92edbb0b858124e6de0857ac0a0,Single-stage power factor correction method to reduce energy storage capacitor voltage and circuit for same
+2,US-6768047-B2,20040727,20020613,1,count,2fd26d62100ed5838bcc2e255079fce35eebf3d30b59364cf98c81fd2809fd38,Autonomous solid state lighting system
+2,US-6777909-B1,20040817,19991111,1,control,f912c8b5688e6371272dbe42fee5afdfeadc0bbe3708571997df8a5ad25e362d,Device for generating electric energy in a motor vehicle by means of a fuel cell and method for operating such a device
+2,US-6838923-B2,20050104,20030516,1,count,d02401190998dda16cd8c74d445f8daee683400ade9f2ef4419801da3397a9fb,Power supply and ultracapacitor based battery simulator
+2,US-6873133-B1,20050329,20020911,1,title,d22be15ad177c9479c0c77613510b0e016f407b8b7e9b64ac2d9743d2b2bfb88,Defibrillator with a reconfigurable battery module
+2,US-6956305-B2,20051018,20010330,1,control,919f70ba3cdbd8e80fc864df6ef8fa22b42a44074b44b261fc2b6841d30a1336,Voltage fluctuation compensating apparatus
+2,US-7038463-B2,20060502,20030801,1,title,95a2456c7bcca49ee71d829d9b49d5a182d5a4a4a9fa2215ce696acd5117eee8,Method and apparatus for battery reconfiguration for radio control application
+2,US-7075194-B2,20060711,20030731,1,title|count|control,05702ed90fb1129f6bc060166a7fd9d258f31faa4257f358426a3f992f3e1361,Electronically reconfigurable battery
+2,US-7075454-B2,20060711,20000302,1,title|control,da3ce8e562d07b20052d2df9bdd5997d86dbd3cdebe6f4447bb0ad6fb7c1a9a5,Power generation using batteries with reconfigurable discharge
+2,US-7075768-B2,20060711,20001114,1,control,d160e58df585d385b07fafd8c78d4b6eff6e4b8e3fbcb625e0858088e97ef360,Faucet controller
+2,US-7135836-B2,20061114,20030328,1,title,65314ad8cd1b156f0e22555e7479d7d17fc689797c645c4ff0c8b57ebf432655,Modular and reconfigurable rapid battery charger
+2,US-7193872-B2,20070320,20050128,1,control,b3cf61427007b83aa24f852b921dd7b689f2f6000e53edab214e1b3a5d09a6ab,Solar array inverter with maximum power tracking
+2,US-7324361-B2,20080129,20050128,1,control,877cd9beba34f0f2048503483cc8f5a41a3e9e0078560ab5951e4f4fc61871fe,Solar array inverter with maximum power tracking
+2,US-7336002-B2,20080226,20030217,1,control,55c27e32419fa8311a8c20d4f7a2ee1d0747ff4293f84d8dc4d420886482bb17,Vehicle power supply system
+2,US-7365516-B2,20080429,20040205,1,title,e8e3f9bc99ea2be696c049d781578e87ae581612225a88070bc5ad1a6ef33408,Multi-voltage power supply system and method for operating same
+2,US-7456521-B2,20081125,20030731,1,title|count|control,cebe6dbbf30e096a4019120d3c421a87572c674708d280b8892aa28141e7d06f,Electronically reconfigurable battery
+2,US-7516726-B2,20090414,20050415,1,count,f1d3d9200e9b8ee94827b3eec62318f83b0b2c915a48a5a20d610d4adc9d9144,"Battery device, internal combustion engine system including battery device, and motor vehicle equipped with internal combustion engine system"
+3,US-7573238-B2,20090811,20050809,1,control,78b6f4e67c87309777f0a14385bd613f81072857c3921ab3d493bd4ebb94544b,Voltage detection device and electric vehicle including voltage detection device
+3,US-7598706-B2,20091006,20070126,1,control|balance,13e9166053047055b4f5da00a0302b57824048a2f2e5753a3e33430caa8350a2,Cell balancing battery pack and method of balancing the cells of a battery
+3,US-7626354-B2,20091201,20041224,1,title,39f9a7331605f9b49517407593912fce9c7cd48170bebc0223bde6bb92b33f5c,Hybrid vehicle equipped with a variable voltage battery
+3,US-7663258-B2,20100216,20031009,1,control,0c16e6899ceed1612837ab18677c34a0ff10fb56c526228912a215cccf57cd10,Miniature hydro-power genteration system power management
+3,US-7893561-B2,20110222,20030731,1,title|count|control,2d965145ffdffd27bb257cb03bc2b7b90a50229d065c91586ccee5b9be5be566,Modular electronically reconfigurable battery system
+3,US-7898223-B2,20110301,20051019,1,control,af46d85f330c607ee9082c6d84d10ac34e783f015060a242a49a05649448cfbe,Electric power storage system using capacitors and control method thereof including serial-parallel switching means for each circuit block of batteries based on descending order of block voltages
+3,US-7925906-B2,20110412,20040629,1,title,9732d81487e3cb3b4a7bf8cf8986de33ec7d5309b306ab003fdbf5f5b75bcf02,Multi-voltage multi-battery power management unit
+3,US-7962212-B2,20110614,20070802,1,three,57d50aa9859d91962d615e9b282a321189ec78615ad1bfeb911e7e0af82a2d91,Multiple battery configurations in an implantable medical device
+3,US-8004233-B2,20110823,20090317,1,control|three,6fa316fe198cdf6cb45fd77f65b7a639017fd9fa09d0bab158e6c420406b15ac,Solar powered DC load system
+3,US-8026637-B2,20110927,20010124,1,control,5de61773bdf55906db86c82b42f47cde11653fcf1101ae0bc25aae177eec571b,Power supply having an auxiliary power cell
+3,US-8054004-B2,20111108,20080307,1,control,49e7e380aa25d9188ef90d1d7dd052334ee72f0f86cb4f462130a4bb1650bc6b,Bipolar (dis)charging LED drive method and circuit thereof
+3,US-8058845-B2,20111115,20070706,1,balance,32884fe729a84b0202f62de40e5c3dab1ecd01926f16d9b995ade6d98a02a94b,Battery state monitoring circuit and battery apparatus
+3,US-8076794-B2,20111213,20051125,1,title|balance,00fe38fc40f6240def12275c306d2e3cd0a01039b78787d4ab72c200a2b04a48,Multi-voltage vehicle electrical supply system for a motor vehicle and method for operating the same
+3,US-8080331-B2,20111220,20070516,1,title,db90088c32bcee2f1bbacfcee0e084d2321117c4f7c103376fb945db1e237454,Battery pack including eight cylindrical cells in series-parallel configuration
+3,US-8084887-B2,20111227,20030731,1,title|count|control,6296b0f64d05a1db63e6e1c3fb8407ca598f3fab4ff5aadf0680f728583e36e3,Modular electronically reconfigurable battery system
+3,US-8093859-B2,20120110,20080128,1,count,f75b29d49dfb40fcdba29ab3bdb012f536d0b85535f136149c0716419b408b5b,Charging system for charging battery pack
+3,US-8138719-B2,20120320,20090204,1,balance,596b2eb88e92fda1b995037bc476a07ba7e80516c823025d48dbfbdf7ff12489,Battery state monitoring circuit and battery device
+3,US-8143849-B2,20120327,20060724,1,control,fb67203aa02f44d8cd4bcd7bcdd0bbc4b5be0cb8eefab336f09d298431d1c278,Method and system for recharging a battery power supply unit for a bicycle electronic device
+3,US-8159091-B2,20120417,20090401,1,three,ad3078075e20eb633be8789c5836ca8326d1568eb21a02294bd4893834a25f6a,Switch circuit of DC/DC converter configured to conduct various modes for charging/discharging
+3,US-8177033-B2,20120515,20090112,1,balance,6004de017fa3ff0a840edb3478f94af12f1be624e78bdf8831360036d07cce6d,Transportation system with capacitive energy storage and non-volatile memory for storing the operational state of the transportation system upon detection of the operational anomaly in power
+3,US-8183833-B2,20120522,20060216,1,control|balance,4be38fe055e3d8b8e5ce04faa2fda8f4a3df24a3265826da77443b7e4a6edc30,Voltage balancer device for battery pack
+3,US-8198750-B2,20120612,20080630,1,count,91728a72875ed5e6c9eab917d5f27179c0156e8bc6360b6d19159516d38b3824,"Battery unit arrangement for high voltage applications, connector and disconnector arrangement and method"
+3,US-8212571-B2,20120703,20070928,1,balance,b0790036ea74d5d762d9666620534a99a7f43a6b15e1320d86ec796e40f87562,Vehicle power supply device
+3,US-8242746-B2,20120814,20071015,1,count,53769a065548d310be1dfded17c42bf1aaad67aa11d2f4daab911a0cd6ad007f,Method and device for measuring cell voltages in a plurality of series-connected accumulator cells
+3,US-8307222-B2,20121106,20090925,1,balance,3564d80c2a92b51d02c30dfb6257846fa615e9324a743c5ff483fae34befe4e6,Flexible cell battery systems and methods for powering information handling systems
+3,US-8319476-B2,20121127,20070706,1,balance,0c535ca462f436cb342d9f1e025658df4d3adfe9c46ae674db09d4505f0dda01,Battery state monitoring circuit and battery device
+3,US-8321160-B2,20121127,20060622,1,title,b76d82902392bf3c424d9ffa240ff9bd03d70b6bc3d38349baaa4d81c0cb29d8,Remotely reconfigurable system for mapping subsurface geological anomalies
+3,US-8330419-B2,20121211,20090410,1,title|count,eaf046b7cb7734e8191f3cea70b8e4bad9fbf29b7855a9c564d628675f4fa4e8,Dynamically reconfigurable framework for a large-scale battery system
+3,US-8330420-B2,20121211,20090410,1,title,fbed25a0d4ac52332884bf631a20e15a7406d57b0f5370b95339b5984532fdb5,Dynamically reconfigurable framework for a large-scale battery system
+3,US-8354825-B2,20130115,20071016,1,count,3a25876abe9c49866c2c65ff35839ed94f844d1d01b0e495a858663531d15fdf,Two-stage charge equalization method and apparatus for series-connected battery string
+3,US-8400012-B2,20130319,20030731,1,title,c9bcc37f63d4217fafc18442239bc74ac0558cb733d5bda1f968d352b10f9eb0,Modular electronically reconfigurable battery system
+3,US-8405349-B2,20130326,20090625,1,balance,a1ecfba660f9ec89747aae8e5ee28daf33f2fca394a35354ec8de6da04477b97,Enhanced battery storage and recovery energy systems
+3,US-8410754-B2,20130402,20100224,1,count,eef5b0cfd20113c9bdd52918fa5858aa1c696b05120d3223484b214b2fc91412,Management unit and method for managing electric energy stored in a battery comprising a number of series-connected cells
+3,US-8417400-B2,20130409,20070209,1,title,db079be7028634d8b14c14e305e14333981216e88a21821bc3f2e1c2a2d3bb4d,Control system for hybrid vehicles with reconfigurable multi-function power converter
+3,US-8427106-B2,20130423,20090410,1,title|count,0ec6903faa09330ca18f37e666a5dda165bd3f77bdb6d09eb9e03d00279ddb75,Dynamically reconfigurable framework for a large-scale battery system
+3,US-8432715-B2,20130430,20091007,1,control,69d5b3c0d7c8a754568b5a508aa7e2e8559a9dfb3849cce85c1122f814f0d342,Power conversion control apparatus for power conversion circuit including high-side and low-side switching elements and power storage device
+3,US-8498134-B2,20130730,20080515,1,control,003246d74a674634d20bd4fda7f2a3415180c69e8afe6d01f64d6511cd89131f,Voltage converter circuit and method for a clock supply of energy to an energy storage
+3,US-8508191-B2,20130813,20090729,1,title,e34f18b5e640b8a189ba5ef5a8a5afa977012eebf48e2123b26ad750af25ad92,System for scheduling battery charge and discharge in a reconfigurable battery
+3,US-8575778-B2,20131105,20100112,1,title,ae7706b2e66a67a4db425d3970dfaa363cc1bfe10880b57890d2be169d87f8ba,Variable voltage converter (VVC) with integrated battery charger
+3,US-8581557-B2,20131112,20100317,1,control|balance,0a782cd00922e549acfd811d8abe869191e103bcec12f478070512791c773450,Direct-current power source apparatus
+3,US-8633670-B2,20140121,20091215,1,title,264aed2d62685d5506df224c6f7bb17bf4f7642412e78a1eedc283cb9c9d7c5d,Reconfigurable energy storage system
+3,US-8699202-B2,20140415,20091221,1,control,77a7a560418c57772df30edd87b88956fa1b80bb99c98f9861f103a7175cba23,Heat generation inhibiting circuit for exciting coil in relay
+3,US-8716894-B2,20140506,20110513,1,title|count,e660ca3e5a72c65a4e83f6ad9f1afe4e2d43ca899872a8b680e20389da3afb2c,"Series-parallel reconfigurable cell voltage equalization circuit designed using MOSFET as switches thereof, and driver circuit thereof"
+3,US-8723480-B2,20140513,20090130,1,count,527d7779ea127d3a07c51138188019f1c7e7435ecf7e2a6fcc362472d0679069,Charge equalization apparatus for series-connected battery string using regulated voltage source
+3,US-8723527-B2,20140513,20090227,1,three,9356aa2d0dc7f1be225b0219a1fced87480a34ff9ecacd169fec296869ca1a05,Battery monitoring system
+3,US-8742722-B2,20140603,20100827,1,control,c0df335ef6240958fac5c4af81714bac19ebed39affaf2b3460d3f2f0535ec05,Dynamic power management system and method
+3,US-8749288-B2,20140610,20100617,1,control,eb1ff64ca14ec98eecd555591b12a25ce41e4902993aeab9cf599ba257815ead,Proportional remote control
+3,US-8760122-B2,20140624,20110405,1,count,8479b1bcb76a6d1d639c82ab1d3fc55f478b78ce7401715bb81bd2d4b0451384,Modular multilevel converter with cell-connected battery storages
+3,US-8760168-B2,20140624,20080327,1,control,c6461f9b7240f46fbd05f2fed6ce26bf45d949ae4c05c972276e2084d0160052,Assembled battery total voltage detection circuit
+3,US-8796992-B2,20140805,20110419,1,count|balance,0a681d944d3a696cfb7c1dfa4bfaf7ce0caae2945ccee9bc35d7e835323d2b75,"Basic unit of lithium-ion battery, battery pack comprising the same, and charge/discharge equalizing method thereof"
+3,US-8816613-B2,20140826,20090702,1,title|control,2a150795917dc57943a8a1f644e55ce596f27d3f5919517fa9b37caa76188519,Reconfigurable battery
+3,US-8836285-B2,20140916,20100823,1,count,c4b1b822b7bcc451425a22c6099d199b0c3be29133c26100607ddc9d80a00f19,Power management system
+3,US-8860371-B2,20141014,20110401,1,control,ab0113996fc963496d251c3f58f77ecfde532721f0c2f621da7ec86af0a0a6ad,Series battery charger with the function of separate detection
+3,US-8879225-B2,20141104,20111222,1,count,8cd88bd72a55857a07cbbea0e1b631b6cc3528baa019e74337b42f2189025510,Protective circuit for a rechargeable battery pack
+3,US-8896263-B2,20141125,20110427,1,control,aff1e377ce85db3a40114c6a919b56dbe48145e9764bccdb92e02f6a14c4671e,Critical mode control discontinuous mode boost-buck charger
+3,US-8900731-B2,20141202,20070824,1,control,c73653d4c87a09a7d00753817db746b50200363f6b9f6505fefa9923660032fe,Charger system for communication devices using a charger circuit to communicate a charge status to a portable host device
+3,US-8929099-B2,20150106,20100929,1,control,cb47fa535954383b40313b41d44729ab1ec2999111572c4ba34b9e2eec8cfc35,Bi-directional DC/DC converter and battery testing apparatus with converter
+3,US-8957610-B2,20150217,20090702,1,title,4f9312186ea57d988dee05ec369529192899fc21de2aca4e33dbe5efeb6d65ba,Multi-port reconfigurable battery
+3,US-8994331-B2,20150331,20120531,1,control,0d47bef3778b4c8aca9c7945d903d15cb7c456c322a5d7c701c35f2a8cfb06a9,Method and apparatus for adapting a battery voltage
+3,US-9018912-B2,20150428,20110517,1,count,ce7017c641ff58aaa1c5a82ba7bbd53852a9fe3921c81b1b4d94b2d6b2689d3d,System and method for managing parallel-connected battery cells
+3,US-9041322-B2,20150526,20100326,1,count,48e7337445a8a29d78801b57a3c7b79a948ab1c73ba6552a39918cdb3fbf0eda,Electric power tool
+3,US-9068922-B2,20150630,20130315,1,title,607eba3a46d9977a99d3ebbfdaed49912c3fa4465903c27928ca78008e80d4a5,Estimating coolant conductivity in a multi-voltage fuel cell system
+3,US-9086046-B2,20150721,20111011,1,control,5a7b8a32ed8a50c8ff30cc6f6e9abf8cf9b10f2f8c0e0a71fac01c1422e5a4e9,Ignition apparatus for an internal combustion engine
+3,US-9112360-B2,20150818,20091030,1,three,79b76c0d02aab9087e807402ca2763223aea00b85f62a6af494139a2c53641bb,Power supply device
+3,US-9113276-B2,20150818,20120327,1,title,a9c03aad94b1930c00ff683782b087e0d6e487dbd844f8ed5a11186e34bab041,Automatic reconfiguration of a hearing assistance device based on battery characteristics
+4,US-9130391-B2,20150908,20110309,1,count,dfe19c7d14c34fac2d5584d312401e54055fd5f064bda9d23fcdcb26fddef779,Charge balancing system for batteries
+4,US-9176179-B2,20151103,20110422,1,control,75ba6690e531a72b865d085a376a49d95d7049397fd136e757377434a997cc96,"Method and device for diagnosing a reservoir capacitor of a vehicle passenger protection system, and vehicle safety system incorporating such device"
+4,US-9203246-B2,20151201,20130516,1,count,80eddd6497bfc737196c8ac3ab4a34df88110e5956d977e1bafe1a9f3b56c357,Balancing control circuit for battery cell module using LC series resonant circuit
+4,US-9205834-B1,20151208,20140627,1,title,a76f9905edba75137ecde2ee6a42ee7bd6f5ec5311c2bc87743b1d3bdaae33ca,Reconfigurable system with minimum mobility mode
+4,US-9267998-B2,20160223,20111222,1,count,e5866f3a1c8632e05d670e6f599a13ad4e66c3f70cde3fb392dc77ca57f8a802,Protective circuit for a rechargeable battery pack
+4,US-9276422-B2,20160301,20110126,1,count,0c9f16fee463351f64f04ec30e4baf3a686fa1582144eea852981071aef08aed,Battery pack and electric power consuming apparatus
+4,US-9312706-B2,20160412,20120106,1,title,44a545d456512cf6a6989254fd5fe52406736a24306a8c3559ef864da4d96df7,Reconfigurable energy storage and power supply device
+4,US-9312717-B2,20160412,20110214,1,count,1c7c25fb622ce11e07304ed4d83c899ce5cfe15897506639d0868a6fa574e82d,Electric energy storage device and installation-operation method thereof
+4,US-9362766-B2,20160607,20120106,1,title,f0dd71800862a0c2a51b2f419c39f5909b4d449a188adac26b530f686a03ef46,Reconfigurable energy storage and power supply device
+4,US-9368978-B2,20160614,20130422,1,balance,2e04222abd0b8b68ac06931478ae80c8006f1add84d6b543dfaa96e2ccb0bcb7,Time-controlled charge balancing in battery systems
+4,US-9385542-B2,20160705,20140626,1,control,386029ee78a760754ee94e3d4dc5c0bf4629adb4e3e905a7b1a124040de32f93,Serial multi-battery charger with independent simultaneous charge and discharge
+4,US-9385545-B2,20160705,20130425,1,three,6aff5759227dce8617fd34a932990fda2b39fac39140c1c1be7a338a1f781801,"Electric storage device protection apparatus, electric storage apparatus, starter battery, and method of protecting electric storage device"
+4,US-9425617-B2,20160823,20030731,1,title,deaae43a61ee666f08d291320e5255f85ff0fccf92e8c2e2c074b82489339750,Modular electronically reconfigurable battery system
+4,US-9435563-B2,20160906,20140410,1,count,de09c31b899dc97e860fc72f138c592757e3c01041d602b659fec9d26b3c317c,Rechargeable backup electric heating system for power outages
+4,US-9450274-B2,20160920,20130315,1,title|count|control|balance,da72d502044faf390c70cec9c49c29f88c90c520c993b3e743af4c6ca6112a3a,Method and apparatus for creating a dynamically reconfigurable energy storage device
+4,US-9455580-B2,20160927,20130801,1,count,32ff19a34525b767ab52e150a7ca59eb73a26653a83d5c0889f2c2d1734e0fa2,Battery management system and method
+4,US-9484754-B2,20161101,20140717,1,balance,81fd980d7882c6e1376db443dd5e6a87f043abfa25a3a15b9a2a4c0cc2083f2f,Balancing series-connected electrical energy units
+4,US-9488696-B2,20161108,20130329,1,control,52e8703e10637222077cf00b40bbe5d611cff2642a1c89a433042206840444db,Voltage detection apparatus
+4,US-9502989-B2,20161122,20110609,1,count,ffd9e37e77c142e9a256e03b0ee3176f116b9f143695ec9992677345bcb8dd9e,"Energy storage device, system with energy storage device and method for generating a supply voltage of an energy storage device"
+4,US-9525290-B2,20161220,20131025,1,control|balance,a7adb9aafed0fa196556d797ef672613661621f7bcf889006ca2202f6312388b,Bypassable battery modules
+4,US-9539963-B2,20170110,20120323,1,count,922a7c484b6dd085f81888c9d5960c21531dd1adb762d3134c510d0fb4b54e12,Battery system and method of operating the battery system
+4,US-9563438-B2,20170207,20141216,1,title,ceb814f83896b84304848ff3bfa4a5c463cd6cf1011d4eab847038d822d00e18,Mobile computing device reconfiguration in response to environmental factors including consumption of battery power at different rates
+4,US-9564763-B2,20170207,20090828,1,balance,062290cd34e0f6aab3b8b66ce25c0a0b858bbcac425f93714fbd712278c8a43a,High-efficiency battery equalization for charging and discharging
+4,US-9569225-B2,20170214,20141216,1,title,7a547c72bb6a94e63a1c029aa91ea5034c26708e84ee5395750a180fc5dbbbf2,Mobile computing device reconfiguration in response to environmental factors including consumption of battery power at different rates
+4,US-9583745-B2,20170228,20140518,1,three,369fe2372f0fb6163307b8bb2d61b34042213c13f001042dae50521f59221bed,Convertible battery pack
+4,US-9592745-B2,20170314,20130430,1,count,4fd30214dfd5d41e42781396b5251bad1c9656219ab2e8daef3db9d6cf52458d,Large electric vehicle power structure and alternating-hibernation battery management and control method thereof
+4,US-9594387-B2,20170314,20110919,1,control,b13afa39e0fa2d4e992c03752e5c240c2b6bfb19ae088ce7a555c79f65ec9a93,Voltage regulator stabilization for operation with a wide range of output capacitances
+4,US-9595740-B2,20170314,20120615,1,count,46be959d6df509a44602e28e45c2d0ecc264ed35ee26ac14d237fba64a82df91,Secondary-battery system and secondary-battery-failure-detection system
+4,US-9595841-B2,20170314,20140124,1,three,748e257d1bbfa25a64b05813d74c289e8ae93da10dbbacd52969455ec3783f3f,"DC-DC converter, secondary battery charge and discharge system, and method of controlling DC-DC converter"
+4,US-9667087-B2,20170530,20120814,1,count,12660fbc09744149cd17afa7b4c0466f7592590944f9998ddd621b0b8583ae8f,Switchable energy storage device and method for operating a switchable energy storage device
+4,US-9673431-B2,20170606,20110713,1,balance,a5f7c8e179936f21635302488022f7f29bc5e86ff9cc14569f2c0aad6cfccac4,Battery having a brick architecture including cells arranged in series or in parallel
+4,US-9680322-B2,20170613,20150527,1,control,2637573a5826b5347f96826c77045ba114c730e1dbfdd9d9fcdf4976100bd1a9,Compulsory charging and protective circuit for secondary battery after being over discharged
+4,US-9694707-B2,20170704,20121221,1,control|balance,a2806da3ada2321bddf2eb5973c9c1a7fe32cabe10ad18a09aa0b1cde8925295,Electric vehicle battery systems with exchangeable parallel electric vehicle battery modules
+4,US-9722435-B2,20170801,20120329,1,balance,494229ce511013e66a5251c39d65ab12631edfec40671e8e54ff1958743b24b2,Battery charge balancing device and battery charge balancing system
+4,US-9735612-B2,20170815,20101025,1,title,8fbf4bd5e933302f5c21875093be69fafa58f9d777a40e0749bdb844439272aa,Remotely powered reconfigurable receiver for extreme sensing platforms
+4,US-9755433-B2,20170905,20131120,1,control,e2d1e3a7cfb14ab63d8ae30dad98f538e02d10684302468f3843e503aa4d4643,Hybrid alternating current (AC)/direct current (DC) distribution for multiple-floor buildings
+4,US-9755451-B2,20170905,20110105,1,count,8beb1bc090bbd74188341d0916d373fd144a7ec5fec484a48bf0d69143507c89,Battery with autonomous cell balancing
+4,US-9762145-B2,20170912,20120117,1,control,00da5894ceb18b98b05bc032875be363ed419dedd64e268323ae9609bb09f976,Enhanced stacked switched capacitor energy buffer circuit
+4,US-9793724-B2,20171017,20100111,1,count,16f80745916f58158ad718aa6162517bd14b96f5e72385971296ee4cb439e70d,System and method for monitoring and balancing voltage of individual battery cells within a battery pack
+4,US-9819285-B2,20171114,20110812,1,control|balance,ff24ef3ed98aee25b4ce04352df71e8eb9d767f13e553441812068ed8417248d,Power conversion system
+4,US-9837833-B2,20171205,20140831,1,balance,a578b6458840dfff12210e67a9a00da60e2fd4bc18b0d844b330060beac64fbe,"Discharge balancing device, discharge balancing method, and power supply system"
+4,US-9837834-B2,20171205,20130403,1,control,4c6f647ceb26eb7e2ca4f7fdaa8f9aca208821f1809676956f3b965ab2aa691b,Battery apparatus
+4,US-9853472-B2,20171226,20110920,1,count,c8bff96cf191abdaf89733522da032eb88ae046aac663862ddc6a67fa7ff1618,"Secondary battery charging device, method of charging in secondary battery charging device, photovoltaic generator, method of power generation in photovoltaic generator, photovoltaic-charged secondary battery system, electronic device, and electrical vehicle"
+4,US-9880226-B2,20180130,20151013,1,title,dc47b465fbc5a6b700cbf518f8be58fede73067fc7232dccab685c374d6ffec7,Estimating coolant conductivity in a multi-voltage fuel cell system without disconnecting contactors
+4,US-9880313-B2,20180130,20130322,1,title,c2508f6a4b7bba50beb5604d565ce0f0d81f54c8b64197d70f048a7d6ead3ede,Reconfigurable well logging system
+4,US-9891685-B1,20180213,20130417,1,title|count|control,912a57e4eda8fba3e5c238a7bf3f49972c6d5bba576fe5ba9f48974d982e3384,Reconfigurable backup battery unit
+4,US-9893527-B2,20180213,20141218,1,control,d5727713a007e02dbcf85b35c1b5904d68e5686bdd53bcf481b884f5ad136bfd,Power storage system and power storage method
+4,US-9910471-B1,20180306,20130417,1,title|count|control,d86c76e601684d48be752bbac7424895a909d9f3f1dcd3e2e374ea81c0c475bf,Reconfigurable array of backup battery units
+4,US-9948228-B2,20180417,20150929,1,count,6a056e00e1e9ea226810fca72b70f46ec405ecfe9374113026b81d335b529143,"Motor driving method, battery pack and semiconductor device"
+4,US-9973022-B2,20180515,20140820,1,control,bac0ae6cdbc0f2cdf998063a604137bcada9395a40c2eb19fc151875c1893c40,Non-contact type power receiving apparatus
+4,US-9979227-B2,20180522,20131223,1,control,0a61a99e0fb44b4777077b47d2186e5f6fea6c5addcde1b8ce5948796859e0d6,Line interactive UPS
+4,US-9997954-B2,20180612,20131227,1,control,27bf21521b31e191caad8a6b6b5975a4a7432b772a246e07ddc475bcfa16ab65,Power storage system and power storage method
+4,US-10006967-B2,20180626,20151016,1,title,5e2d445ca27325116c5cbf2d909272a19ce34d63cebd6cba12e647011b896aeb,Battery management system for predicting life of a reconfigurable battery pack
+4,US-10008862-B2,20180626,20130328,1,count,255be8809cc2de1a357ed2919d1327bb4a544475e744d3d01adae17a647c215d,"Power storage device, power storage system, and control method of power storage device"
+4,US-10020650-B2,20180710,20140224,1,control,a32f919e87537acdf1c645a1a1fb113ae81a1eb12f12cc51d36b23cef028ce02,"Battery energy storage system with arc flash protection, energy conversion system and protection method"
+4,US-10036779-B2,20180731,20151130,1,control,82049a58d7494a9b8328376f690acd961872bd5afdb71effc44fb21212d7c028,Systems and related methods for determining self-discharge currents and internal shorts in energy storage cells
+4,US-10044211-B2,20180807,20150203,1,count,9de4f75f57a743d9d95e0c1c4e46cac0c4b15ceebc7921b90003bba626505c13,Battery pack and method of controlling the same
+4,US-10059217-B2,20180828,20140812,1,balance,0b9bb8a896eca5d82fe8622456581a9dfe0311efdffc3187be58a7258f1e2275,System and method for controlling battery switching serial/parallel connection of battery modules due to accelerator operation
+4,US-10065523-B2,20180904,20140620,1,control,d707bf4ca43cddef46112f5b726dccf3939c528a8988c45f1eda6aed9668a3a8,Engine start and battery support module
+4,US-10069313-B2,20180904,20160710,1,title,36583dd39ab2f137689762a55c8248466b2a337b82504f4c5a8601161928b255,Modulated pulse charging and discharging of a reconfigurable battery pack
+4,US-10074997-B2,20180911,20130315,1,title|count|control|balance,fbed4030ef2f9d59fba22d581c52466be0cd7f9df269fc3b3d843b7582bbcb9b,Method and apparatus for creating a dynamically reconfigurable energy storage device
+4,US-10122317-B2,20181106,20140801,1,control,6d8d76bd16611556d4edee05a0a79320ca8a66cf4728e1db708a661baff98a8a,Electric compressor for vehicle
+4,US-10155588-B2,20181218,20100526,1,title,af023e60f1f8d08148f5f09c540a862be676a7c08b89743f69bb18635bf45a3b,Reconfigurable battery-operated vehicle system
+4,US-10193192-B2,20190129,20121011,1,count,f767f6e40f7c296c0958e44c87bc35633e055e70b769c1e3f71baae543b2c0c3,Structure for modulating the voltage of a battery and the active equilibration thereof
+4,US-10214108-B2,20190226,20111117,1,count,159c7f07a769b9cb247b8a1bebf9cf1a58609aefed20a3e45bda2b922de99950,DC voltage source including electrochemical cells having an adaptive voltage level
+4,US-10236538-B2,20190319,20130531,1,count,724f91bdba8c0644b37cc6a07c89a16e5a7041a2212a1022e096ed1c489c2033,Intelligent battery management system and method for optimizing battery set to the best performance
+4,US-10236819-B2,20190319,20140518,1,title,2cf69dfbf193f4c275cc24aaee4977bcb9622f00c570c23168f003857f0e9110,Multi-voltage battery pack
+4,US-10253744-B2,20190409,20131125,1,control,cc81616b63ad365672b04538c8b85bec60c0e318bdc27c30abe5b7e1f185ee62,Flyback switching mode power supply with voltage control and a method thereof
+4,US-10291039-B2,20190514,20150327,1,control,2181637fbddea862e0f4c83c47c2a88cb9bc835afb6995b47b7261f677e5e2e6,Method and apparatus for controlling supply of power to electronic device
+4,US-10291110-B2,20190514,20160419,1,control|balance,f0b3080622cfa3742578b6e47ef00d82a7826d4535463880b48951a188fdcd93,Driving circuit for switching element and power conversion system
+4,US-10293702-B2,20190521,20130617,1,title,d35ef5e58b258ba643cc3057a11b297aa1ce5cf067b6bd3852b7096131d7a345,Reconfigurable hybrid energy storage system for electrified vehicles
+4,US-10305298-B2,20190528,20140317,1,title|count|control|balance,4f0ea134dae8871b75460831939b714f0ecd4c89a19aaf9e2e252a5ef37e3120,Method and apparatus for creating a dynamically reconfigurable energy storage device
+4,US-10439257-B2,20191008,20110727,1,count,4985f5d75051a4efdc3fe83413e809f24d3d53934a3c8ff092e48e0dc6511148,"Energy storage device, system having an energy storage device, and method for operating an energy storage device"
+4,US-10461545-B2,20191029,20140630,1,control,a1e5d706d00dbb60ad87403afbc7cf7d06772e6755f140b15d869818fe9cea43,Battery system
+4,US-10491013-B2,20191126,20160613,1,balance,4af6ee89c09182bc1568940f5ce6bc0b9f74108be031e7e23204853169db769f,Battery system having battery manager
+4,US-10498145-B2,20191203,20131121,1,balance,abcc20d7f971453c32c0552ace24ad2fb5b3d9d4fbb565d2d50c559e7987f7fd,"Balancing of a battery having two branches, with bridging of differential numbers of storage elements"
+4,US-10530248-B2,20200107,20170824,1,title,7a0e12ccef62d62bc44026933894324d9c07b8d4fa65fc4391feed714dfddcc9,Reconfigurable switched capacitor DC-DC converter for head-wearable hearing devices
+4,US-10576840-B2,20200303,20160726,1,count,07e5410e64d6b1c14a8eb635fd2e9ea7ebc2eefac7b5447cc99545c8996e5d10,Battery system
+4,US-10587126-B2,20200310,20130926,1,control,ed79bdb4daa846d93edf46467fd0e10bad7401d6a86332562cdad640fe43e8f2,"Power storage device, power storage control device, and power storage control method"
+4,US-10637262-B2,20200428,20160805,1,control,c91ba8755136847e0a4a6ab181b52e10e3326900387fc26d41a25afa0b7af10a,"Energy storage apparatus, vehicle, internal short-circuit detection controlling method for energy storage apparatus, and charge controlling method for energy storage apparatus"
+4,US-10661679-B2,20200526,20181026,1,three,29740cfedfee5a2fe0ab4ad8c2f09eba7f773b34194dac4f00bf1b1447de4ae0,Multiple chemistry battery systems for electric vehicles
+4,US-10668825-B2,20200602,20140620,1,control,eeef8e568e4bc20387748bbc8f52c26a514887d9480e1d82012bba149e5c6750,Engine start and battery support module
+4,US-10673091-B2,20200602,20141015,1,control,95608aa78419561a1a626b296d90aad4eae1e5c1981c68a330fcb8bb91b2aeda,Fuel cell and battery
+4,US-10675991-B2,20200609,20180524,1,title,30f988bf90bda2da5c942f98393aa01cfb5c5bb74ac9cc4f769517923fb2432c,Methods for reconfigurable battery charger control
+5,US-10700676-B2,20200630,20161017,1,control,09facff31d4825fd4fe2452d7707e74130dfe30f578f9963fc8a92301baf6e04,Circuit arrangement for precharging an intermediate circuit capacitance of a high-voltage on-board network
+5,US-10710469-B2,20200714,20150702,1,control|three,20ad0c257cde2147c6bee0cd153a9b67007e1d3e464633a7ef7b94f002dbd9f9,Automotive dual voltage battery charging system
+5,US-10819124-B2,20201027,20160914,1,count,bd48fca69cbcec89840bfd4f1ebc8dbc607faa58297273faddf2a22dd0a89ee9,Fast charging method and related device for series battery pack
+5,US-10833523-B2,20201110,20140610,1,count,8e9f215918db78e9d3067339da0bb1969c7ed2bfe6e265c4c63332bb1b1c20bf,Electricity storage element charging method and electricity storage device
+5,US-10840714-B2,20201117,20180319,1,control,fcd26b9f219203c333511e8e21b787816e5848575ff0f5eb7e17c9846b136ee4,Energy storage element
+5,US-10897145-B2,20210119,20151229,1,title,5225d07b6884bc47eb9bc8e05397177a774064ec770919c01c065f28b0717009,Device and method for the reconfiguration of a rechargeable energy storage device into separate battery connection strings
+5,US-10978871-B2,20210413,20171113,1,title,92192515af595533b0afd27ea3e013d78151061aff2b62c038ae360ace36113f,Reconfigurable front end converter for full power energy storage applications
+5,US-10992147-B2,20210427,20190925,1,title,818889a95629b319095abe4a6726e6c486e868eb2e341a13da11c54684acce5c,Diagnostic method for electric propulsion system with reconfigurable battery system
+5,US-11001162-B2,20210511,20180524,1,control,e43b1a97c7b73ce526829c778b5ef5b4e50f8f87d5598cf998fb5ed90b08b487,Vehicle power supply device and method for controlling vehicle power supply device
+5,US-11005276-B2,20210511,20180123,1,title|control,66b5bba642f8464c3e44ea6b6b74169213b9066e4660123175086e8e0a137442,Stacked variable voltage battery module arrangement
+5,US-11050268-B2,20210629,20181207,1,balance,68c83cb8095b02e5a63e16847d5bd27c56e565014d53fc8d188671ef11288e2d,Power supply system
+5,US-11081746-B2,20210803,20180702,1,title,38f13cba2d61fb40cd86fbbeff3290bdd0d492c46b554d11b89dcc2eb2c8aaa5,Modular battery pack system with multi-voltage bus
+5,US-11095213-B2,20210817,20170824,1,title,6e310c1c57132a9b5f417ee702b0d25812418a3ae9fbcfc70cc4e04cddde71b1,Reconfigurable switched capacitor DC-DC converter for head-wearable hearing devices
+5,US-11101674-B2,20210824,20160805,1,count,a6263dd72218d37f1f55dd9b64cbe647b22116b70ead7490aee48576adae8bf3,Battery charging architectures
+5,US-11108230-B2,20210831,20151120,1,title,bded37c1822ebe077a48a94fd74eaf282165cff1d91849e98c9e718030b5751f,Power manager with reconfigurable power converting circuits
+5,US-11124086-B2,20210921,20170208,1,control,a35bec7b9329ef66818570d8be570a0cd91294c91442361c3c29e117457057f1,Dynamic control of configurations of electrical circuits
+5,US-11128153-B1,20210921,20200323,1,count,de66ca1f852abee41e7318c0d72a12afed0beb808bfd50b8c4507ffbd63b72bb,Charging and discharging apparatus and method of battery by using charging switch and bypass switch
+5,US-11155366-B2,20211026,20170721,1,title,07861fd3f2b313b07979eba7901b5fe385f7390592e0613477ce7f95b931d837,"Interlocking, reconfigurable, reconstitutable, reformable cell-based system with nested ring structures"
+5,US-11177520-B2,20211116,20180702,1,title,d0135118dc5a488f284cf4e9ef777e3e1b25b5d8f41339c06a3d25bec30ddb40,Modular battery pack system with multi-voltage bus
+5,US-11192230-B2,20211207,20140306,1,title,aeb116c1a1a04a624dfb97c5a5ec6b7d53161b055555f40ac1c5314dd9bc44b3,Multi-voltage battery pack for power tools
+5,US-11193986-B2,20211207,20170620,1,balance,ca83efe4ac10f12130adc84f78ea8d5a8e5212b3565764a7ca639d65c1e00531,Failure diagnostic device
+5,US-11201375-B2,20211214,20191211,1,title,37e1e28e5aabb8193d2a3c28eefaca12d6fb06f825cb440251812ee294105c24,Reconfigurable battery electric vehicle
+5,US-11220170-B2,20220111,20100526,1,title,2387b467f0e464d07f3210118441567e759f9b277c88ccf364eec1e73d40a880,Reconfigurable battery-operated vehicle system
+5,US-11223075-B2,20220111,20170224,1,control,0e5cf36b87cedca33ba3a7e299f21fa033595703e52b65b4fbc451fa12d322b4,Two-voltage battery
+5,US-11243457-B2,20220208,20190722,1,title,9dbbad7bc3a326345242b5fa817392e1b6b8c7cc7f1caa7ed75b3ff604bae600,Multi-voltage output camera kit handle
+5,US-11245270-B2,20220208,20170321,1,three,26f1f16f158e35996419b3169774f8e894b24cbaf3f60db95b6857b386a4cee6,Two-voltage battery
+5,US-11285841-B2,20220329,20171213,1,title,1ee31c4de7aab9a6904523f7019df3352ebda86a0c4d57858f5b387f8025f715,Multi-voltage battery device and onboard electrical system for a motor vehicle
+5,US-11296517-B2,20220405,20180725,1,balance,e96db149c8dc2c462f1b51c21ace9cfde6838abb098e3228be118b8f7f42ee7d,Battery and external component
+5,US-11296540-B2,20220405,20190222,1,control,b9f112a110ba6da368dacb103bbf687321147a269620c694420aa70f0862470c,Programmable battery pack
+5,US-11303146-B2,20220412,20190920,1,control,88beb36354ddbce40a6b722a7c6c7bfb0ecc1ed3ae33679c666e61240f8dd76d,Charging device
+5,US-11307256-B2,20220419,20180402,1,control,7b7b7b28a5f4be988ce0439e5f4f05cf26bdc895b6ce97e3726f6d9e7d3f61ce,Diagnostic apparatus and diagnostic method
+5,US-11327901-B2,20220510,20190301,1,count|control,8a00f7303c9a1936163e9456cd38f72507f6ddc838eae4600948f66224718dc6,Modular dynamically allocated capacity storage systems implemented as respective batteries each having multiple source terminals
+5,US-11342763-B2,20220524,20180420,1,control,0fb1717fb800bd8c1bc3fcf56cf45514b2a434e0934756a0b645e5f2334290d4,Battery system and method for operating a battery system
+5,US-11345249-B2,20220531,20191213,1,title,e1726c0bc1d1888d846abed7530d6a72d35070784a5f5fc321f64012c59f11eb,Power conversion apparatus for multi-voltage charging
+5,US-11355939-B2,20220607,20180629,1,control,c92934b1d2068422df19b98e7dac1a00a0be53fc23e0a7b99aaa4db262b3f62b,Device and process for discharging an intermediate circuit capacitor and process for producing a device for discharging an intermediate circuit capacitor
+5,US-11362525-B2,20220614,20171229,1,control,deb97cbb52c7694e71088420ae6425c3a1e1b1a177c73f0d4e8cd6672159338f,Full direct-current boost/buck power transmission system and method
+5,US-11367907-B2,20220621,20170616,1,balance,91eea5a20e66ff60802263b87088c319c3235563d432a24c847d225126436ac6,Battery pack and electric apparatus using battery pack
+5,US-11394204-B2,20220719,20180626,1,title,c3ad77fd3a6d2c87f2fcf8c100ed11424b9f741ec640687ca8b494685fc4bd6f,Enhanced multi voltage dip ride through for renewable energy power plant with battery storage system
+5,US-11417927-B2,20220816,20181113,1,count,28560516046811d3351bf13e4018dccb394acd6c87155deac338aa53bcfae080,Auxiliary energy system architecture
+5,US-11424620-B2,20220823,20191029,1,title,bdfee5c7af198bef9b4ff3535ccc97174f25611c371fe395fc746c06ea15ffd1,Three-phase expandable AC system based on battery reconfiguration and control method thereof
+5,US-11431063-B2,20220830,20180420,1,title,48153e9e632782979ad657abe9d7f85e7bee0e047ca6660a72336565043d0472,Battery module having structure facilitating series-parallel connections and battery pack comprising same
+5,US-11454999-B2,20220927,20120829,1,title,5bd5b92cc42bf3362564b925c53280ac55d5c36c07ddf74461f824e40dd3ca86,Method and apparatus for automatically reconfiguring multi-phased networked energy storage devices at a site
+5,US-11485239-B2,20221101,20190603,1,title,8fdc5e745808957b27304a48b7e5b9d72ba76093abb88dff5229249535b3767e,Power prediction for reconfigurable series-connected battery with mixed battery chemistry
+5,US-11508997-B2,20221122,20191101,1,balance,a81e720ab662732a8044b43eb8436c2dc3bc2676b1f91e2ec56ccb4a9fc12849,Battery control device and abnormality sensing method
+5,US-11522370-B2,20221206,20181121,1,balance,89b625ae321d0291a359666b309478732f510db9ec6e53501deec0acb80419da,"Equalization circuit, a charging device and an energy storage device"
+5,US-11560068-B2,20230124,20190418,1,count,83bd7073da28e498b6fc3b0260208c3b73fd347ae8d5267896aab21d1d3a387e,Circuit arrangement for a vehicle electrical system of an electrically driven motor vehicle and method for operating a circuit arrangement of this type
+5,US-11597284-B2,20230307,20190329,1,balance,8a6f1b030975c26829e36b7acaa654c61b507fbe46c17e78c7849f04bb2dfb2f,"Module-based energy systems capable of cascaded and interconnected configurations, and methods related thereto"
+5,US-11637434-B2,20230425,20200529,1,count,7abbef7f988988aef7ce004c1e8d8a1b8cea919c98114ee03f3ad954d85b3977,Protection of parallel battery cells in a battery
+5,US-11648654-B2,20230516,20140306,1,title,cce5757dfa4e23839be1f5c71ec7de5bd9ec2d20bed1c94967fe414cfe7ca9ef,Multi-voltage battery pack for power tools
+5,US-11654287-B2,20230523,20190830,1,control,ba090e10815bed8f1b404df03da4edc06bd4771a29b3ed0b21d77aa1b4792d58,"Pulse delivery device including slew rate detector, and associated systems and methods"
+5,US-11660975-B2,20230530,20180319,1,balance,e010d15f2351bf3efc03c49df6b8b93e3ca66f95306d9d4b83425995da00ffa6,AC charging of an intelligent battery
+5,US-11677260-B2,20230613,20181022,1,control|balance,0fae3cbc1da008133971ba8d788329ba40fc2c6b31b0c178c2190dc8a46c4d84,Managing power in a portable device comprising multiple batteries
+5,US-11682914-B2,20230620,20161125,1,three,d99f5456ce4f0fc49fd6600a85d439d35fa9f79bceb3a8b60798a44ce1e0922a,Battery system
+5,US-11685267-B2,20230627,20191114,1,count,15985edd332ef88858fbd860401764c54c89760551454fdb9696ef93322bd0be,Battery with a battery cell and method of operation thereof
+5,US-11695293-B2,20230704,20171222,1,count,0fcd63af5ea63458fce33388c3423513a7b8d4d90981661f0ae3bcff4b2f9e26,Power system
+5,US-11705707-B2,20230718,20171230,1,title,30a1fd7377f2b7796dad4cee6bccd2570c9be1709332e9c61fb5eb51de694a35,Automated installation and reconfiguration of fiber optic and copper cables in large scale data centers
+5,US-11710860-B2,20230725,20170724,1,balance,22b45f0f1017abce0d56e02a6986e93ba88719a95cb99a1d68021c8985338eff,Battery pack and electrical apparatus using battery pack
+5,US-11710876-B2,20230725,20191114,1,count,48b5a4888beb74827fd1211468627201189a17bcf07a74f680d208c280c9b8a3,Battery having a battery cell and method for its operation
+5,US-11742756-B2,20230829,20210709,1,control,9efa89dfc65bbf37f2f1bee6566b9bcf78993a8b154d05966d6d09d74d7a552d,Hybrid bi-directional DC-DC power converter and methods of operation thereof
+5,US-11749829-B2,20230905,20190408,1,title,c0ade2a3b489fca9dd7318e8f4c162e7f11274fbe29ba9b2d6c002b3f4b85c22,Series-parallel switching device and battery pack including series-parallel switching device
+5,US-11752850-B2,20230912,20190111,1,count,09153591ae0286d8a0b80c256b279cbe4c00e4fb10f9eceb2b176d39e46c2e9f,Quick-change universal power battery for new energy vehicles
+5,US-11757297-B2,20230912,20180608,1,control,682ba64b6bc42f7b2f1001da0887c5121b54ccf1809103bc18fc933ea47567a6,Battery management architectures for flow batteries
+5,US-11767007-B2,20230926,20210715,1,three,5f5683e081a21231bb472245b7a295eea2d5c40f176dda4e5560b22cd59f1544,Apparatus and method for energy management for dual energy storage
+5,US-11799392-B2,20231024,20161227,1,control|balance,a3f6dcdd0bd1623df59b6ca31432035584f996893f261c7df7df22011176c215,Low-volt decoupling from a modular energy store converter system
+5,US-11801770-B2,20231031,20190913,1,title,5de1fde0653c916f7c31adff4abb18f9c70bb943d78db1f70630629151ce5446,Charging architecture for reconfigurable battery pack using solid-state and contactor switches
+5,US-11831187-B2,20231128,20191012,1,count,7ab28490e56cf3e1d79ec556f82978c26b66fa08ebdc679f6ac3c98082376dbe,Series battery pack capacity on-line monitoring and charging/discharging dual-state equalization circuit and method
+5,US-11843267-B2,20231212,20200619,1,control,d7650bb3925a33b363e477f20ba709214faeea7652f0133b9853e0dc07edf3ee,Battery control unit and battery system
+5,US-11855556-B2,20231226,20190902,1,count,2247590f031069a8362255d59fb3164adc1e54b9c386269c123c55ac4c4418b4,Method and apparatus that provides power generated from external energy signal
+5,US-11862999-B2,20240102,20210517,1,title,1821c9fc866b3cceb5ca0cd83db72f6f1c800daa0fcb77947b3db517a2096d02,Online reconfigurable battery system with current surge protection modules and activation method thereof
+5,US-11889649-B2,20240130,20180615,1,count,ad6bc357ea7def200ac1e2e3ee0559ca862b0d8839c4913ae0e13fc7b50c16cd,Energy storage device
+5,US-11901534-B2,20240213,20181113,1,count,4bd60c1688e61b54e88daf7db90594e99ad19e8ea369f8890198bd94f89770c8,Auxiliary energy system architecture
+5,US-11916428-B2,20240227,20211213,1,count,73fc55586587a9c1a6684cd6bfd280313ffbd9b0f778e1594f290cb244510ad7,Battery voltage control and regulation
+5,US-11932136-B2,20240319,20180712,1,title,e0aab4c836f0e12cc6958162571f6144c3b0ebff4e162fb173f8cc3a55b391ac,Multi-voltage battery device and electrical system for a motor vehicle
+5,US-11933860-B2,20240319,20191206,1,control|balance,41064fe6a2dbea7ded71a8af8f46f7d37c80cd3d8da684631df0d925712656bd,System for forming and testing batteries in parallel and in series
+5,US-11938805-B2,20240326,20220425,1,title,2e8c49be8c9b29b1367b296aaeb1a33d3cbe8b584e23ecefda6277e5fe1e12b6,Reconfiguration of diesel-powered haul truck with hybrid hydrogen fuel cell and battery power supply
+5,US-11938974-B2,20240326,20220321,1,title,119fd77cc6bfceefe0164226196d5c26a22c727424c9325adf0c0eb6f732ce4d,Series-parallel monorail hoist based on oil-electric hybrid power and controlling method thereof
+5,US-11958352-B1,20240416,20230928,1,title,1f2f74b564bd978e320b3aeeba1ba2ad64aa9fffce94a4944ab866faa38d6c8a,Reconfiguration of combustion engine powered haul truck with hybrid hydrogen fuel cell and battery power supply
+5,US-11973195-B2,20240430,20120325,1,title,3e37ad07fa2b06399455a46542de1b6ab6ab807784bc3c0d757553a5525e49de,Reconfigurable multi-core battery packs
+5,US-11973365-B2,20240430,20220127,1,control,e345730a7c227d072ab3bddd3726cc0c37b6b4d41822e8b4308d1d4395c25f68,Ultra-efficient battery integrated inverter/charger
+5,US-12040638-B2,20240716,20181003,1,balance,a144c888c7753138281f84e4be1504865f6cbccfcda293db0c1e6b314e86a7e3,Energy storage system and method to improve battery performance by battery connection method
+5,US-12051921-B2,20240730,20190524,1,control|balance,b811b847aba8d422cb97801b71426dadbfb3a7fdbfa383219523d75312e56ea3,Energy transfer circuit and power storage system
+5,US-12084890-B2,20240910,20191211,1,control,566486f9a083f06d36d14df3edbb9a5d7e6f637434556dff58e1a5a55d4ee325,"Device for supplying emergency power to digital door lock, and method for driving same"
+5,US-12087922-B2,20240910,20180111,1,control|balance,56988e9568390d8fbd6fc29c0750438457d5fca59da86177621dcf2cf43db487,"Energy storage device, motor vehicle or monitoring system comprising such an energy storage device, and use of such an energy storage device"
+5,US-12088246-B2,20240910,20190916,1,count,adca0b4af6270d060817ee8cdd995d894ec3bcb0b1f051b156b74a01d86d8bbb,"Apparatus, method and article for maximizing solar charge current through the use of split wire(s) in a solar array with solar panels connected in the combination of series and parallel"
+5,US-12107447-B2,20241001,20210817,1,title,2790bf52ccf57fc834ef52305c417a5ffae901de04886b8b14dffed4f7ac6685,"Apparatus and methods for arc detection, fault isolation, and battery system reconfiguration"
+5,US-12109911-B2,20241008,20210616,1,title,615dc66c11135e7f97cafbfcf07ce810fd3261f74d884ad53372052e8d90181b,VTOL aircraft including a reconfigurable battery thermal regulation system
+5,US-12119642-B2,20241015,20151120,1,title,f9b9da2ef3f620d8c308166983818cd28b076384fb4d6efb819365033666b843,Power manager with reconfigurable power converting circuits
+5,US-12125994-B2,20241022,20170724,1,balance,e99706132622ed542fb744f83c8a763ce8b24432d3b70b1cda81234dad9de18c,Electrical apparatus using battery pack
+5,US-12151353-B2,20241126,20140306,1,title|count,21b9027279cfc8e47a1b0bfc9a653346be11f83e1df428b837a615bd9e44b9cf,Multi-voltage battery pack for power tools
+5,US-12199457-B2,20250114,20190718,1,three,03562ce9caba7552938c3205adff9613e41efa4646523b6a5349c9e83e56916c,Battery management circuit and energy storage device
+5,US-12202056-B2,20250121,20180423,1,count,c61dcc3064f5d0a08105d3924a11f7540bf18d6c4e54fcc7e0573e33684c1613,Drill for drilling railway sleepers
+5,US-12202378-B2,20250121,20210726,1,title,a2741c198730d6999341fb18b3d436c0bb02be947b03c55e45e599841b7980a1,Traction battery assembly having battery array that is reconfigurable to have different numbers of battery cells in parallel with each other
+5,US-12206275-B2,20250121,20201214,1,control,463cba1a51b1005347837c7372ffa30ee56698840f82b545bd197080ab56b5ed,Redundant power source system with overvoltage response
+6,US-12212047-B2,20250128,20210802,1,title,6bd5f0bad07c527c679ba07b2126e2bc982d3d9256c3df07c52fe1c385e76bc0,Automatically reconfigurable antenna circuit for enabling operation within multiple frequency bands
+6,US-12230997-B2,20250218,20200522,1,control,4467b1d994586bbfa5a80a84859ddb9f0b7c0029afd4cb6a42bddb0750b399eb,Redundant power system
+6,US-12233748-B2,20250225,20230616,1,title,8933651e7b1a93f526aff1635f6f503816427a20e4460663557f6ea1f1e62322,Multi-voltage vehicle operation
+6,US-12237710-B2,20250225,20200717,1,count,d7c0028f6ab42021c1a8e1897eeaedf286a08c454446c80276bf3b437fc18d81,Method of charging an energy storage element
+6,US-12269154-B2,20250408,20201127,1,control,407f99c54eabe2d7470cceec07d4ae20a26ce8937204f593de4c21e07cfff2d0,"Battery-operated handheld power tool, battery unit for a handheld power tool, system with the handheld power tool and a battery unit, charging device for a battery unit and system with a battery unit and a charging device"
+6,US-12294062-B2,20250506,20210323,1,balance,ddbb3887897fe8edb024fdb984026646429fed203ee7207d8637ab4211093d44,Battery system and method for equalization of battery pack
+6,US-12308473-B2,20250520,20191114,1,control,08901807bafda0314da01732b430e923406a9587d6f68f624f5b14eafdec7162,Switching configuration for a battery module
+6,US-12308760-B2,20250520,20201130,1,control|balance,d5ada27e66adc468566297c5bf6287aedf857b6b1b1fa00b94cd75b32845da15,"Modular multilevel converter and control method thereof, and uninterruptible power supply"
+6,US-12334573-B2,20250617,20211229,1,title,6a4dd4f305be45d80eb4c7b29488895c3f52a1ffb609012c8e1d8d215ceb20df,Reconfigurable architecture for stationary energy storage system
+6,US-12337720-B2,20250624,20191212,1,control,a3f7c90b697c739c0255a3f78e87b4be0a1eba2eff3057bfc86acc382ed5bb9c,Controlling a battery module comprising a plurality of switched battery cell units
+6,US-12348067-B2,20250701,20211224,1,title,e14efe6a814320d786df1d6c8f8d53fc1189ab84b74259acda0c65dbf5c449b4,Reconfigurable battery pack
+6,US-12364401-B2,20250722,20200311,1,title,d025ad792938c23c38eefe87ed1e1bf8316b2c3359d4e8b3a78fb39a593e8144,Arrhythmia monitoring device reconfigurable as patch device or holster device
+6,US-12374904-B2,20250729,20221013,1,control,bc5fe4954d948c25d7cb9437d455d0207a61940765e2b54756a9f74d6704080a,Control system for alternately discharging battery packs of a power system
+6,US-12381524-B2,20250805,20211014,1,title,606e24be9c1c5b7cc44e230911a4e11ee954ea482bcfbf957ceb18b0ff1b3374,Multi-voltage generation circuit
+6,US-12391109-B2,20250819,20230928,1,title,0d585531b75c6a0fb52165d25e4284264144589d80f7a5e089dcdfad303b5b18,Reconfiguration of combustion engine powered haul truck with hybrid hydrogen fuel cell and battery power supply
+6,US-12401206-B2,20250826,20220421,1,three|balance,9973e95bbae026e7fb80b46c0f3ebea31288c20fd6a996265e4115724f86821a,Battery balancing system
+6,US-12417692-B2,20250916,20181009,1,count,4edbf267eca63f8bfe63026e7c4e247bb29af7fcb99f98ea0d573bb6e7801ca7,Method of fabrication of low-power electronic tape for tracking items
+6,US-12424857-B2,20250923,20200813,1,control,bb7f081fe4abcd881047391e0ca583cb0189a42e3ff137d0aa911fe4cf599f5c,Charging and discharging control of energy devices in a power system
+6,US-12444955-B2,20251014,20200203,1,control,fac0437341baa687dc0b483ca83a91352d1e84f00a3405e17714d58be4f46857,Individual discharge system and method for battery racks
+6,US-12447839-B2,20251021,20200304,1,control,0fb91317ce6083152368c80b92588d2c2f4629171f6cd1842bd506ccd211cfdb,"High-voltage charging circuit in a vehicle, and on-board vehicle electrical system"
+6,US-12451705-B2,20251021,20210225,1,control|balance,325dc2924ab3479e51a2bc1f84e791937954cda40b4694e6300e704f3244f62d,Method of battery balancing and battery system providing the same
+6,US-12451706-B2,20251021,20220803,1,title,291c1e32bc59d54a35f2796cfe1bd9212fb0acb392959a9bf6e8287352964311,Multi-voltage vehicle operation
+6,US-12476467-B1,20251118,20240501,1,balance,778d880ca180449ecc9262fbce2dad6d90801b8646ba263a26638070bb35d993,Interconnection between household microgrid and utility grid
+6,US-12489291-B2,20251202,20210806,1,count,f427a5233dfe0bc42f1c4645519c89fa6fb4bae821ec81e29ee1744255534b8d,Jumper cable device and jump start system
+6,US-12502942-B1,20251223,20210629,1,title,be16131fc31b22e0b661d736a6cb4f4fec2bc98ea66da920dc89c932609a79fc,Vehicle with reconfigurable energy storage
+6,US-12506408-B2,20251223,20210409,1,count,a16e36f6f44566903f4a4fe1e221bfa1da44018234b368e81d3dda45d8622601,Converting an input DC voltage into an output dc voltage having a predetermined value using batteries
+6,US-12542439-B2,20260203,20220913,1,title,8a9b490f743be523770dc6ccd8cd82552e78602bdd671ea37eac81018c0da8b3,Switched reconfigurable multi-converter multi-source energy storage system configuration for electrified vehicles and power flow control scheme thereof
+6,US-12549098-B2,20260210,20230106,1,control,ff9c3bdcfd1b1f95382482cb7f70a6215aaeced2d2d0117b2f0f67e04a4b53d3,Switched capacitor power converter circuitry operable in first and second modes
+6,US-12556009-B2,20260217,20210119,1,title,3026060b53caed9e2fd8a5b3a6f3a51f30dcc27ef219adfab87256615970b15b,Reconfigurable battery system for efficient charging and discharging
+6,US-12556023-B2,20260217,20180702,1,title,c8a89b61b359e30eb286ff891b631c70b8f48dd2afc1beeeaf4e4704080b0218,Modular battery pack system with multi-voltage bus
+6,US-12573860-B2,20260310,20200909,1,control,c90cd08aa949a42b3db7f49da44fea240e29b17bce538b7f55e4c5f13bd90a04,Battery charging/discharging control system and electronic device
+6,US-12609542-B2,20260421,20200609,1,title,fa881db7f6614b480e04c140347a0aef1975e275f88e7227b3b37842f8d8e192,Series-parallel battery system
+6,US-12609614-B2,20260421,20220920,1,control,66475a1f4f64fb8e00f57db9013e98b9f3f0c430dfd3c4a1c9d25d272f0a2139,"DC-DC converter, vehicle including converter, and controlling method thereof"
+6,US-12620818-B2,20260505,20200609,1,title|control|balance,1cf1a2a525943203707d7c254fe6fd721a63284876b0f2fbda3a4a0dffd7eb18,Charging and discharging method for series-parallel batteries and series-parallel battery system
+6,US-12627217-B2,20260512,20200821,1,title,f9232fabc35c0904ba27b3934e1bc319ea1ca6c9ff2dbf8467a12a6ce50716ce,Modular reconfigurable electrical AC/DC converter
+6,US-12630052-B2,20260519,20200110,1,title,458d6f0e06c883eca52c6f0af833f190969e6175b69b7e853550de69edf97d24,Quick charging multi-voltage battery management system
+6,US-12633556-B2,20260519,20191128,1,control|balance,b1fa149a254286173f7f47807bf9498f533d9b937e743f3ce9025bfc00fe8a79,Power supply system
+6,US-12633762-B2,20260519,20210830,1,title,a77c5f98f2ac8e8cd9e03c23c14afc8c81a176fa9520e2d43243a75770129d17,Power distribution within reconfigurable battery system
+6,US-12640410-B2,20260526,20220114,1,count|balance,301522f1ebf13c0d039dd8bc4b7b6866ce07ba7918bd508e40ae4dffaac962c9,Battery and energy system including such a battery
+6,US-12652007-B2,20260609,20211014,1,title,ca0ef935559af53ed9682f4e5c6027632cd2993af25ce1bd1fc69d2d9d672781,Multi-voltage generation circuit
+6,US-12658719-B2,20260616,20190903,1,control,37287a2b0e71f80ff65b8a1f4034e92c7ec3e97cfdaacf470feb8d7c085d8e61,Charging system for electric vehicles
+6,US-12665265-B2,20260623,20220520,1,title,664608d049bb542d933681b9945384a9947af3407dfe9bf0b08e8d43cfccf1f2,Apparatus for magnetic flux generation on busbars of a reconfigurable battery
+6,US-12671107-B2,20260630,20200804,1,title,d0efbee7822cb4ff8fceecbb148147886513acdeecd966f6f36fcca8a659c7a6,"Multi-voltage battery pack, power tool system and charging system"
+6,US-12712480-B1,20260818,20251221,1,balance,1462a3c34ab169c17ffd1141d9e053dc2b42d8bfde6fd0a25c204a56e995c1bb,Solar hydrogen fuel cell system
+6,US-2001012794-A1,20010809,19970210,1,control,923950d0ea87ebf1626d626c5dacf8e4a51005fb033f9bba15dfea31c64a08dc,Apparatus for saving power consumption of a portable electronic device
+6,US-2001019256-A1,20010906,20000301,1,count,ada49d28cb1ef171b23c1c8ed617e30c17a6687ab68d08d28d201cf25ca67495,Method and device for balancing charges of a plurality of series-connected battery cells
+6,US-2001048286-A1,20011206,20000328,1,count,ef592df0600a23540692fe7d553ee99a44eeed8b17158acae935cb43ad82d1ec,"Emergency power system, and system for automatically detecting whether or not failure of single cell occurs in battery for use in the same"
+6,US-2002014880-A1,20020207,20000721,1,control,bac594c2c0365393121f71b241ff3035c60dca8786e00254e7da3723b8494270,Automatic battery charging system (ABC)
+6,US-2002018329-A1,20020214,20000602,1,control,0229eea8bee9a22716afe4721d5b2d4c97343eb4bed1b2c181d5f97070170ac8,Charge/discharge type power supply
+6,US-2002047636-A1,20020425,19970516,1,control,86925b42b464ce0d7e40af37f2303769fa2833e93f17d8bdece818ea075e5a1b,High voltage discharge lamp device
+6,US-2002079865-A1,20020627,19980415,1,control,c17b5ecf7ae143702ea39ebdd9a98fd51dfbb44b9253636bb5aa34f7d12a7219,Devices and methods for protection of rechargeable elements
+6,US-2002117975-A1,20020829,20010117,1,control,9d3cb0fd50adbfaecbc1b903e57daa84477b094fee16d1bcedcdc676ccf3ef62,Light emitting variable resistance linear limit voltage circuit system
+6,US-2002120302-A1,20020829,19990430,1,control,e3d17b6d11450a4814dd8364ce6ac90c4c5ac9b9a21664c50753ee243eadbc1a,Implantable cardiac stimulating device with optimized demand
+6,US-2002171294-A1,20021121,20010330,1,control,05ee143cbabeafb7f0ff7dc6a1670eed8d0785e4e5eb2c766d81b249b103bde0,Voltage fluctuation compensating apparatus
+6,US-2002177018-A1,20021128,20010523,1,count,708e01902fb03e9fa3ca4792ce004044337121e84d3f4bcc7ce715957e464f31,"Fuel cell power system, method of distributing power, and method of operating a fuel cell power system"
+6,US-2003038612-A1,20030227,20010821,1,control|balance,6a61727e0147b8f67c121154918e6ef7072cb9a82cf8e972be6836093b5719f6,High voltage battery charger
+6,US-2003048697-A1,20030313,20000302,1,title|control,ddcfa8d0e897fe12a6464e163c059aa33be785fc50ff71c732cfa5cc27da67af,Power generation using batteries with reconfigurable discharge
+6,US-2003054780-A1,20030320,20000905,1,count,396f61d8be8ed1720914a5dd56418a95bf9329a8ccdc477dd87dc2378e21ec45,"High frequency power amplifying circuit, and mobile communication apparatus using it"
+6,US-2003057919-A1,20030327,20010927,1,count,06b4e331d3e8ac9b7b4ed5945e6565f39ade5af99c83ff935c1907c86f027a16,Storage/discharging device charging circuit of multi-differential source
+6,US-2003099075-A1,20030529,20011129,1,control,f762f0d2efc4c6fee3857715cc2110346e2e74e41dcec02af8e53853fcb5b6ae,Charge/discharge protection circuit
+6,US-2003132732-A1,20030717,19980415,1,control,9214786e1266aedd809c0c226f4db1c9524de2cd4807bd4d47f3f098382a450f,Devices and methods for protection of rechargeable elements
+6,US-2003152815-A1,20030814,19980310,1,control,e3f23eeeea05a95ec6a1ae7f521e001bf349d0dc0d4d3dc3fc3c9e20cd3e2fbf,Microscopic batteries for MEMS systems
+6,US-2003169160-A1,20030911,20000712,1,balance,b241be52b6829b4eadaba25890a61952b2d8403fc655d67eab13efe35373c6c8,"Rear-view mirror with multiple interchangeable signals for vehicles with two, three, four or more wheels"
+6,US-2004018421-A1,20040129,19980310,1,control,8afb5bdacc1c860b230e86772bb4e95434fa1881f0b6bdbf5a8c0e4889c0b7a6,Microscopic batteries for MEMS systems
+6,US-2004041110-A1,20040304,20001114,1,control,1a2a5413ba45ebf355c5d820fbc9e1b24334dd8275ab9f82267be1ba82b6703a,Faucet controller
+6,US-2004053124-A1,20040318,19980310,1,control,3de50cc607b47b3cfafdbb25418ae17b9a51752ba5eecb6b6fa67a10812120e7,Microscopic batteries for MEMS systems
+6,US-2004189251-A1,20040930,20030328,1,title,1cb62a70e0dc6a29776be91ff3b762bf3dc05ae00c1da0ab11aa0776e86abef4,Modular and reconfigurable rapid battery charger
+6,US-2004201365-A1,20041014,20010405,1,control,b50aec821204937362d3910354a87f422a4b1acc27a89fd6808733081d84ff31,Energy storage device for loads having variable power rates
+6,US-2004228055-A1,20041118,20030516,1,count,edf7b7fceac853f1273dcfbf31af3627ef2699dd54b3b50810f954f08bdb7ca4,Power supplies and ultracapacitor based battery simulator
+6,US-2005023054-A1,20050203,20030731,1,title|count|control,7e65ed3219c34d719e27d35506a812f8894ef51aebc6d1d558a61f0b43753331,Electronically reconfigurable battery
+6,US-2005042505-A1,20050224,20030801,1,title,8b23a760bc9a8a8869a45fc57b5ebad517c433a1f0f91f640381064ddcc82650,Method and apparatus for battery reconfiguration for radio control application
+6,US-2005052154-A1,20050310,20020911,1,title,de5b3a0848cc1f7e6c3888635b3de6b88e4da2d0fd3a68fd02d7fbc9c67108a5,Reconfigurable defibrillator battery module and method
+6,US-2005074665-A1,20050407,20011116,1,title,ebf9bc57c2d525aea942ed94a66d3a60c1603dd08541da29d99d27d4e2092456,System for storing and/or transforming energy from sources at variable voltage and frequency
+7,US-2005151509-A1,20050714,20040114,1,balance,6e3c2ef018b100624f146362dcc9aa43c9cefbf395b8e0bf59d29f0861cc6596,Electrical system control for a vehicle
+7,US-2005164047-A1,20050728,20031219,1,title,1bd83a163aa4a601ed28e5d8b3d3b5954a54315ba359f4a0cefec874c82adaee,Voltage dosimeter-system and method for supplying variable voltage to an electric circuit
+7,US-2005182553-A1,20050818,20040217,1,title,555ceaa1bb9cc9f5adb0497231e9234729bf80417e4849238bdbfaba34c7f5ff,Dynamically reconfigurable internal combustion engine
+7,US-2005212495-A1,20050929,20040205,1,title,90ae4622200cafe4837da16e92e52c67e74f0c7e1065a34db626c5beeb92a412,Multi-voltage level power supply system
+7,US-2005254272-A1,20051117,20040224,1,control,99bd033f2c7a15c356004c755b0e8884fd68052e3f9e127230f982b55640a11d,Energy storage and hold-up method and apparatus for high density power conversion
+7,US-2005289375-A1,20051229,20040629,1,title,5c1ac691cc63d1c8dec0a734d4dc923502468a446d7eb0cefa127d5a9851150f,Multi-voltage multi-battery power management unit
+7,US-2006012344-A1,20060119,20040715,1,control,04e8d0b50e0e947742c432073083e4f54975802970c7bf466e423a24479e6b9a,Control system for an electric machine
+7,US-2006097577-A1,20060511,20030217,1,control,34841d872fdccff23ce0b8f0fcab8e0017a33ee913f636c7942b41963c3e81f5,Vehicle power supply system
+7,US-2006152085-A1,20060713,20041020,1,count,9623645a314e48914df1587d5534fd42243e97c3bd1d3255072c67a713b3caaa,Power system method and apparatus
+7,US-2006164034-A1,20060727,20041224,1,title,2e5fddfa3fe7de626e9a79c84069a7e28b2a9146db64fee39a1a15c52b5dd1d9,Hybrid vehicle equipped with a variable voltage battery
+7,US-2006171182-A1,20060803,20050128,1,control,6d36a8798e9f436ba21761a102187bc8a5dd92b73cad9a6db61d55e0519aea08,Solar array inverter with maximum power tracking
+7,US-2006249318-A1,20061109,20030731,1,title|count|control,1ce4e51848d52eaa47c11b61f07bd525a1c7a63b41aed1c1bd1ed029947c194a,Electronically reconfigurable battery
+7,US-2007062744-A1,20070322,20030731,1,title|count|control,d52631aef0603465f2f3315cac22f9e549f432d79e1000f21412764796b20419,Modular electronically reconfigurable battery system
+7,US-2007159866-A1,20070712,20050128,1,control,2e6b5aad4ebcb6089e08ea008aac0f3ee819d3c0e0336b48e397f408b4878188,Solar array inverter with maximum power tracking
+7,US-2007188138-A1,20070816,20060216,1,control|balance,c917548a469205e0fa212903b7085ef386aebe86436f494cac7b8ab5379a01fa,Voltage balancer device for battery pack
+7,US-2008072859-A1,20080327,20050415,1,count,7d0e90d0243ded224671cd0387e84b2dce0063fa145a414e81bc86684eb5142e,"Battery Device, Internal Combustion Engine System Including Battery Device, and Motor Vehicle Equipped with Internal Combustion Engine System"
+7,US-2008116851-A1,20080522,20050420,1,control|balance,53dd52320691ae398ac4d320b9240e24c3bb35c013280a57c4dd78781a57a9e8,"Secondary Battery Protection Circuit, Battery Pack and Thermosensitive Protection Switch Device"
+7,US-2008136421-A1,20080612,20060622,1,title,4e0ccb3dae4585741b8437236e7e49240d0dbf7cc39fca95337188bd17e0eff0,Remotely reconfigurable system for mapping subsurface geological anomalies
+7,US-2008180061-A1,20080731,20070126,1,control|balance,8c119fe4cc05de08869e39e9f820196e76ebe39e04865719943471e9de874cab,Cell balancing battery pack and method of balancing the cells of a battery
+7,US-2008215200-A1,20080904,20070209,1,title,3c1a8ccd41fd02f124ce0bdb9680cae84c2a1c81b46b1e56c052a1e8237ed652,Control system for hybrid vehicles with reconfigurable multi-function power converter
+7,US-2008284246-A1,20081120,20051125,1,title|balance,db1fd4e0d11181e9e829d8499d7bd4dc302349ca776e952e6de3acea64e71788,Multi-Voltage Vehicle Electrical Supply System for a Motor Vehicle and Method for Operating the Same
+7,US-2009009133-A1,20090108,20070706,1,balance,0d12eb98a2f598a9069bf0e1e88e754a620e22c09a890ef04972f9928ba6b47b,Battery state monitoring circuit and battery apparatus
+7,US-2009036943-A1,20090205,20070802,1,three,dd2fe6973079980f5b50e0d5d8bd16bbce84c1f1f9e89d4315dfa2b80f3980b3,Multiple battery configurations in an implantable medical device
+7,US-2009085553-A1,20090402,20070928,1,title,06462311cb8d99a94e23aa194c48964309664141fa311c971bae9d032e79895d,Reconfigurable battery pack
+7,US-2009091332-A1,20090409,20070928,1,control|balance,71d04ee73d6fdd17cdd94c948b53f3582242003ad512f872445736784165095c,Vehicle power supply device
+7,US-2009128158-A1,20090521,20050809,1,control,b16bb80169a5714c8cdf21b7e1e7525886487c5c1434996d27f291e51968a621,Voltage detection device and electric vehicle including voltage detection device
+7,US-2009137211-A1,20090528,20071128,1,title,58ad7d8ec664bb5211d5aac2ca7c795c2a8a7307c8d66e11b63f796b243d294d,Method and apparatus for reconfigurable frequency generation
+7,US-2009189562-A1,20090730,20080128,1,count,e4611ed2b5d12c1eed09cfdc430dffa21cfd7989381ef79953a8d23f6fcf6008,Charging System for Charging Battery Pack
+7,US-2009219660-A1,20090903,20080229,1,title,2ceb726bfc0ae27dacaead4c7223e15959ba26218cd69e8cd0a6f42775b5e66b,Digital interface used in multi-series-parallel battery modules
+7,US-2009224688-A1,20090910,20080307,1,control,4a6d08cd15809e377f9d41c0375571dfd397a2e4a8ca9c21483c3654744abec8,Unipolar (dis)charging led drive method and circuit thereof
+7,US-2009224689-A1,20090910,20080307,1,control,40bcdbf6cc8e02b2df8f82c41f77f696f261afbf2a444e7b7c484de3a1382398,Bipolar (dis)charging led drive method and circuit thereof
+7,US-2009266397-A1,20091029,20080423,1,count,9d9dab6f338a319d35d55ba7e698abc5b3478880f9ff43efb0439f5340ba6035,Solar battery charging system and optional solar hydrogen production system for vehicle propulsion
+7,US-2009286149-A1,20091119,20080513,1,title,45b7fabb8e373ecd6de12803218b6a14a51680639114272cbb946ffa69b2498b,Adaptive reconfigurable battery
+7,US-2010090657-A1,20100415,20070424,1,count,20d6928a728814eec167dabaf2e29a39a9a397b054eb0ba19566a9be8c650493,Circuit arrangement for the parallel operation of battery chargers
+8,US-2010159293-A1,20100624,20080624,1,control,17b09cea4f13003449ff08f32fb6097cb57753ef73d2ae6c6fd90e4f55ace2ed,"Device for producing electrical energy and a charging current signal, and a device for producing electrical energy charged by the charging current signal"
+8,US-2010194343-A1,20100805,20090204,1,balance,fc1c5d0d3ba4b23b47a36f5a06a61a1b268ee02781006e74845a0e7eb3aae043,Battery state monitoring circuit and battery device
+8,US-2010194396-A1,20100805,20060622,1,title,fa4d13911988e52dcd74a318f16b6a7c25817d7fbc32edb3d1334ed55fb1cde4,Remotely reconfigurable system for mapping subsurface geological anomalies
+8,US-2010207579-A1,20100819,20071016,1,count,3e007dcb1ddd065147d396be7d73a169d5b4218786f4d1cc8af11eac50ecbd7e,Two-Stage Charge Equalization Method and Apparatus for Series-Connected Battery String
+8,US-2010213897-A1,20100826,20090223,1,control,4c21e0e22731d4b8db6c230be6118df115304231ddc9f772736e2eaca27844fd,Battery-Cell Converter Management Systems
+8,US-2010219837-A1,20100902,20071015,1,count,269ecb7a3bce3b600f8e52ce2e71746446296188371fda5194ef69d30e3074e0,Method and Device for Measuring Cell Voltages in a Plurality of Series-Connected Accumulator Cells
+8,US-2010231162-A1,20100916,20090316,1,count,4a67e296b801be1b609f245312ea8773bc4ce9aa17c9b6bdfe130fd12f891878,Solar powered battery charging methods and devices for lithium-ion battery systems
+8,US-2010244781-A1,20100930,20090114,1,balance,17373239fef641e189c6221c381f7ad1fd3f210ca70f2f47d1e826d412f87d24,Cell management system
+8,US-2010244847-A1,20100930,20090227,1,three,296c6423fae65fad463e6600bbe2a8255e289a62ef7179f75b4ecccafdabd139,Battery Monitoring System
+8,US-2010251692-A1,20101007,20061027,1,balance,c1c323f022bc96f41e6a0c6fceb3d0950eadfe6ab6a784632c0f1584fa956568,"Methods of combining a series of more efficient aircraft engines into a unit, or modular units"
+8,US-2010253154-A1,20101007,20090401,1,three,f6020b388d06ca6201a5145601142dadd3ad517cfff3baaca13f49776b16fda0,Switch circuit of dc/dc converter configured to conduct various modes for charging/discharging
+8,US-2010253285-A1,20101007,20090403,1,control,c68dbafefc9c0912736a171ed59ea53eb5912ce90eafcf1196c37c9f68997fb6,Battery pack and charging method
+8,US-2010261043-A1,20101014,20090410,1,title|count,5b711e5df0f6176447ab9b4d41b9f2ba0481aac06f5dad20f1ac9ec063c85357,Dynamically Reconfigurable Framework For A Large-Scale Battery System
+8,US-2010261048-A1,20101014,20090410,1,title,0109ebd4b16b11f2990a0da0a7dad650d1e6ca580cd787adb84f37405e32c665,Dynamically reconfigurable framework for a large-scale battery system
+8,US-2010283427-A1,20101111,20070918,1,count,0a825816945a054be7b8dd462ec0014b296db7e1322a61d44bb9d1bd7d495003,Power supply system
+8,US-2010305792-A1,20101202,20090529,1,title,121df81d09ccf367ba01f883b1f7fb7feb0b0830df1443fb0f00633272eb7d6a,Dynamically Reconfigurable High Power Energy Storage for Hybrid Vehicles
+8,US-2010327807-A1,20101230,20090625,1,balance,ff4eedb81b2efece8363e84f96107b857b0154ea6e41bba0c1410c0927203649,Enhanced Battery Storage and Recovery Energy Systems
+8,US-2010328972-A1,20101230,20080515,1,control,9d3d318baf046e5289a8002bce95fc364336d9606a1ae26130d017a7d28af221,Voltage converter circuit and method for a clock supply of energy to an energy storage
+8,US-2011001352-A1,20110106,20090701,1,control|balance,55a7a2340998445422008bc9e5648a64b82a3cd1f7d23bd03578b3d8beddb8ec,Power source apparatus for vehicle
+8,US-2011001456-A1,20110106,20090706,1,balance,73c8e103aa64d1d61a0560a541421bc83fd07a9328dafce55e3678ad1d8c436e,Apparatus and method for managing a plurality of secondary batteries
+8,US-2011037432-A1,20110217,20070706,1,balance,38766058bf9a4d65da8f3dbcad88cb598c8144576c48facee0e6058fcf48093f,Battery state monitoring circuit and battery device
+8,US-2011057617-A1,20110310,20090828,1,control|balance,417ed42df07b97ce80441b35a852c4cd57cbcb2af78ff950a52c2062d70ff0f1,High-efficiency battery equalization for charging and discharging
+8,US-2011080149-A1,20110407,20091007,1,control,a0df8cdc876374c852d774ab0a8854ab0732788df73011301cb768c544a70c01,Power conversion control apparatus
+8,US-2011140526-A1,20110616,20030731,1,title|count|control,8f9eb8c98eb242ccf1837097cf04eddde7ec32e6d3f25272808e4eb074c822f4,Modular electronically reconfigurable battery system
+8,US-2011140529-A1,20110616,20080630,1,count,7762d8683dffc0e49c63aa66e442df1e9c633c726efe96c78e51d1d36636537a,"Battery Unit Arrangement For High Voltage Applications, Connector And Disconnector Arrangement And Method"
+8,US-2011140665-A1,20110616,20091216,1,control|balance,1ef033b56b4414d5008258c8049fa5bdb16848328c158b0ddea89ba01f0c2c16,Power supply device capable of forcedly discharging battery cell
+8,US-2011156479-A1,20110630,20090317,1,control|three,2b4a881687206c839577534cfd51b89c828ad355c3b380a343488e41f5cedadd,Solar powered DC load system
+8,US-2011170318-A1,20110714,20100112,1,title,aea3f3805144947def6bae885ca72789c9ed7e1c33e269a795233f6a9b9a5a11,Variable Voltage Converter (VVC) with Integrated Battery Charger
+8,US-2011187316-A1,20110804,20040629,1,title,d7103d8ab79e3f275a68fc1333c8ddffe71747331ec9211727f9852e62327593,Multi-voltage multi-battery power management unit
+8,US-2011227540-A1,20110922,20100317,1,control|balance,f931b66b830711c3b62ee47fb5e9479da504c831658ecee773078c9e10ef490d,Direct-Current Power Source Apparatus
+8,US-2011265506-A1,20111103,20100501,1,count,d6362a50ebbcbf20e0afcd88b7cf1bfa4ba8658815bab6671123185d1eef6bd0,High Ratio Mobile Electric HVAC System
+8,US-2011285352-A1,20111124,20090130,1,count,2a07d5188ba6536495514567690b619b51173a84950438613ef526bb8757e4e7,Charge Equalization Apparatus for Series-Connected Battery String Using Regulated Voltage Source
+8,US-2011309771-A1,20111222,20100617,1,control,230f16d8d08b45cffdf37cb789eb40cc4c1dbf7f10c0783acc860305010ea9d6,Proportional remote control
+8,US-2011309797-A1,20111222,20100224,1,count,9f2dc869866db6dff3e8baddd8f0170052f91d8e1c4ba1d7b4ac609efc46c3b2,Management Unit And Method For Managing Electric Energy Stored In A Battery Comprising A Number Of Series-Connected Cells
+8,US-2012025614-A1,20120202,20100728,1,title,a64f12ebc787da93fdf817dd85453d00d9b33b448b030197a1ba5c79383e8db9,Uninterruptible Power Supply Apparatus and Methods Using Reconfigurable Energy Storage Networks
+8,US-2012037438-A1,20120216,20100816,1,count,e507116bda265edceb5470cbc68454de4b3800251363f0b0dad1cc1f12578124,Hybrid Electric Vehicle Battery Protection System Through Capacitor Bank Energy Buffer
+8,US-2012049801-A1,20120301,20100827,1,control,b46579a68afd092ea59f160856829b4fe2bf91d2a24347adfec543663909f1cb,Dynamic power management system and method
+8,US-2012098645-A1,20120426,20101025,1,title,91d3f778166cc0f00210738cf74f75b7d1af9049e8c742df3eb9d311d64ee5a9,Remotely powered reconfigurable receiver for extreme sensing platforms
+8,US-2012119573-A1,20120517,20101117,1,control,a94fee427ed30b7efb535c7c7dbfc540deae61512ac0ceb631e181d5d6b8a84e,"Ultra High Efficiency Transmission, with Grid Tied Energy Storage Capability, for a Wind Turbine or a Fuel Cell or Battery Powered Electric Vehicle"
+8,US-2012133310-A1,20120531,20090702,1,title|control,d29d246fd3ace7edbd781ee4243ae0744490bcd0cd1527116e468ca9cf757847,Reconfigurable battery
+8,US-2012150247-A1,20120614,20101208,1,control|balance,88ef3086d084a3d605cce0d4bcf04039c2825f076aa0d1d55e0c70c669df1cf4,Battery pack topology
+8,US-2012161524-A1,20120628,20030731,1,title,dcedb2d657525cc9131707db6fc1347872bea46d30ff0f67c1bfc0a1616aabff,Modular electronically reconfigurable battery system
+8,US-2012162846-A1,20120628,20091221,1,control,91638adf654317e75a3676432b1584aeee10e1fd2b42e47ff3bb83717b8613a4,Heat generation inhibiting circuit for exciting coil in relay
+8,US-2012212183-A1,20120823,20100823,1,count,a59453daf146d4276b769268196797d2a23ea5a7316a5ac140b843370a6c3fd7,Power management system
+8,US-2012256568-A1,20121011,20090702,1,title|control,56626a0373deed751849c6dd50120527808e4a65b1d99ff0a52c80fb2d6ec7d1,Multi-port reconfigurable battery
+8,US-2012268057-A1,20121025,20110419,1,count|balance,2137ed11dacb32fa4a17a310b4b342a0ce5b0004f55a3c9e211ac63724093957,"Basic unit of lithium-ion battery, battery pack comprising the same, and charge/discharge equalizing method thereof"
+8,US-2012286578-A1,20121115,20110513,1,title|count,3f9e23e7ff01262b6f98c28a9509a6dc559402248d3a76cb1862d7958947b99f,"Series-parallel reconfigurable cell voltage equalization circuit designed using mosfet as switches thereof, and driver circuit thereof"
+8,US-2012293130-A1,20121122,20110517,1,count,43dd8481166c72cdcbd03b38febf1161e24e2533b590031abdad59dca616c6e1,System and method for managing parallel-connected battery cells
+8,US-2012319493-A1,20121220,20090410,1,title|count,a3f0dce6b9e7151cb09cd7e214806f1dfd745a9ae48eb803d1fd4daab174dc2c,Dynamically reconfigurable framework for a large-scale battery system
+8,US-2012326771-A1,20121227,20071211,1,three|balance,9f1efef11bf67b0d2949ec49067c97fd8e8d96e1d30fc2ebb6d03e7848d967a4,Charge pump circuit and methods of operation thereof
+8,US-2013002175-A1,20130103,20100326,1,count,6b12397e032d984767307ee021511a20296fc9e83d2336439bc6752830a17ecc,Electric power tool
+8,US-2013038273-A1,20130214,20110427,1,control,505052761e1891326c51c593c7a77e92fd3d5ba4502dec45163dc3beba0586a1,Critical mode control discontinuous mode boost-buck charger
+8,US-2013069608-A1,20130321,20110919,1,control,882dbdb569dc73082fe216a94c62e330ec7c0e655c5db1e06102616c873daadc,Voltage regulator stabilization for operation with a wide range of output capacitances
+8,US-2013076310-A1,20130328,20100505,1,count,eb77199c3623117b36601732009cd6778e46edaafdacffb7eb47f211d8b30875,Balancing system for power battery and corresponding load balancing method
+8,US-2013093380-A1,20130418,20111017,1,control,fb0c9677718f7588e0d2140f147875921799278ca8157f7f1be2bbbc6160a720,Solar charge controller with time-variable charging states and time-equal shunting states
+8,US-2013106354-A1,20130502,20111102,1,count,d27bb178cfa0c7d50e54925bd219a69bab8f0bac731e5f1777b62ee9ed10c8bd,Apparatus and method for battery equalization
+8,US-2013119970-A1,20130516,20090615,1,control,bd9f6086d56fc67e7cfcb79285105cdfff4ac5bebb9c0f1a4be78c37eed3769e,Converter
+8,US-2013141047-A1,20130606,20111202,1,control|balance,790ac796582609bdae5a307411924df76e4b413b694485f902acd25b5573844f,Battery management system and method thereof
+8,US-2013162052-A1,20130627,20111222,1,count,53798b4b27ef26bea7bcf77a261259354694dc98ac79f9c61fbf966be7ab13e7,Protective circuit for a rechargeable battery pack
+8,US-2013163135-A1,20130627,20111222,1,count,ea90e1b68fdb57b81a1f56b2f7af413537dc27e3f80abee6de391d9a790f82f9,Protective circuit for a rechargeable battery pack
+8,US-2013169228-A1,20130704,20111230,1,control,102cae638f7cc88b554f63b32e35bebdc6413dac2d04b62cf8a3674847ea52a5,Mcu integration battery charger/discharger
+8,US-2013181661-A1,20130718,20120106,1,title,fe1c16ffb7bbb88afcee28af21d7232bfa1808240cee5df2f220b20090eff408,Reconfigurable energy storage and power supply device
+8,US-2013192570-A1,20130801,20111011,1,control,ccb01d256809474ab3c0c4e853b1cd4abc0ad46208893048c2c0e5a74bec75df,Ignition apparatus for an internal combustion engine
+8,US-2013259278-A1,20131003,20120327,1,title,a577951fceee02eac0d050ee15fb818bf440a36b30a0f3360591b4adcbe13c1a,Automatic reconfiguration of a hearing assistance device based on battery characteristics
+8,US-2013269566-A1,20131017,20120411,1,count,0fcbf5610886bac6f1f3faa0465ec6e6d867fd3216be2260ba41dbd2e9964440,Flow battery power converter
+8,US-2013320926-A1,20131205,20120531,1,control,d6c2c81ab9480b505addfcad633bf2c685a7f3f73e1114e2e52689ec8c511e51,Method and apparatus for adapting a battery voltage
+8,US-2014028266-A1,20140130,20110405,1,count,7888318897dc040b6e312e55a7e2d2e698ea0c9a58a433f4ddd6cdbaddca3616,Modular multilevel converter with cell-connected battery storages
+8,US-2014035531-A1,20140206,20110309,1,count,5b74c81a3008f6c5309d4fbfcae0687fd1dfbec517e382178b8782ec6f2e7e03,Charge balancing system for batteries
+8,US-2014043034-A1,20140213,20110422,1,control,71561fa29d217390071a36bba0e6ff8964628e1cde8f2264517645589fcf7696,"Method and device for diagnosing a reservoir capacitor of a vehicle passenger protection system, and vechicle safety system incorporating such device"
+8,US-2014061376-A1,20140306,20100526,1,title,542408f08b95502455236074abcd424f5af0d756150c40c4cdf2e376ccb1b57f,Reconfigurable battery-operated vehicle system
+8,US-2014067151-A1,20140306,20120829,1,title,1cf17766878ffe712c67f68c92fe561aec28f7cf3f1f1653cd87cc8519ed6857,Method and apparatus for automatically reconfiguring multi-phased networked energy storage devices at a site
+8,US-2014070607-A1,20140313,20030731,1,title,9ada8a2004beff0a2c7aa495ff868464e9d41b6f02a49a7d7e59183d38702b02,Modular electronically reconfigurable battery system
+8,US-2014070608-A1,20140313,20120907,1,title,6edaf904bf3350c1a6fc994ac51146c4fa791d0b8794984452bc4e117580dfee,Motor vehicle with a multi-voltage onboard electrical system and associated method
+8,US-2014070770-A1,20140313,20110214,1,count,982ea01fb4abe298282062e22f959925b524a813d7df797d49501d4173f4253a,Electric energy storage device and installation-operation method thereof
+8,US-2014104906-A1,20140417,20110526,1,count,d5ca37e93512d14b47bdb3a7c9dc2499657a58aa9726d8f5841766057f214805,"Energy storage device, and system having an energy storage device"
+8,US-2014167515-A1,20140619,20110609,1,count,3718c204fbd0e0735c6b7710f74c0d57f755bd0d38eb07d31eb1bcf9442c9eab,"Energy storage device, system with energy storage device and method for generating a supply voltage of an enegry storage device"
+8,US-2014197684-A1,20140717,20110920,1,count,9cb681a0b0ab8613900583997d43c7165966ae911440c81bb24354fb2d4cd595,"Secondary battery charging device, method of charging in secondary battery charging device, photovoltaic generator, method of power generation in photovoltaic generator, photovoltaic-charged secondary battery system, electronic device, and electrical vehicle"
+8,US-2014266223-A1,20140918,20130315,1,title,4adb79ee136554f48bff4463d701c12028132dc6844e07ed5431dc16929d6b21,Estimating coolant conductivity in a multi-voltage fuel cell system
+8,US-2014300194-A1,20141009,20111117,1,count,98f078bd3e0bc75b6c5e82e26631a517c65dd06bc8d14f7ffeac7d0df878bdda,Dc voltage source including electrochemical cells having an adaptive voltage level
+8,US-2014312828-A1,20141023,20130315,1,title|count|control|balance,b466fb27130cce8ec9be16d4e32ef3dee30ada1ac68104d6cfabd9cb9904b006,Method and apparatus for creating a dynamically reconfigurable energy storage device
+8,US-2014312846-A1,20141023,20130422,1,balance,70e8b335de6561f860cc73f4d1a0c316cde19cd95caba1ef14ee27b937f4269d,Time-Controlled Charge Balancing in Battery Systems
+8,US-2014320070-A1,20141030,20130425,1,three,0f9c584ef958b01097a559a6fa8ad9c2171e2648319243aa88ca2aa75511bfbb,"Electric storage device protection apparatus, electric storage apparatus, starter battery, and method of protecting electric storage device"
+8,US-2014339918-A1,20141120,20120117,1,control,cb04df7eda56bfc466fed108b6d5418e89e7fd6dea5cf9850ee6779b1357fbaf,Enhanced Stacked Switched Capacitor Energy Buffer Circuit
+8,US-2014340022-A1,20141120,20130516,1,count,78efa1e6782f65c29bd91e47576fdd3c957161d7aaf44fdd017c214cc8726b6d,Balancing control circuit for battery cell module using lc series resonant circuit
+8,US-2014355322-A1,20141204,20120117,1,control,9c0f9c002b816042966a3df28349f51f8f521990effbb80f8b5b101f199a7190,Stacked Switched Capacitor Energy Buffer Circuit
+8,US-2014368041-A1,20141218,20130617,1,title,f53e6b785f58e33213a82bf478667e65874d9e32d84770bd5d4d0e9ce847c776,Reconfigurable hybrid energy storage system for electrified vehicles
+9,US-2015002099-A1,20150101,20130628,1,count,80b4f48bbaa3ac3dbc130f9e546af97c0afd8750bb1d7b861ac28838c21eb3b0,Battery management converter system
+9,US-2015048794-A1,20150219,20120329,1,balance,fbafcc07b802f5400004693fabea763a1c8db65e0b249917dfd1acf5bd4a1d24,Battery charge balancing device and battery charge balancing system
+9,US-2015093614-A1,20150402,20120615,1,count,ebf17db27c74087cda13877e268b834bddadfb1fe4399989f4c454a65f671fe0,Secondary-battery system and secondary-battery-failure-detection system
+9,US-2015115736-A1,20150430,20131025,1,control|balance,0e652e60675db7d18974728bc3eaf0384640873ddb535280667b864423858944,Bypassable battery modules
+9,US-2015137595-A1,20150521,20131120,1,control,4fc3cd8899cabbb6484ee8423dd9d54002680c673c52ab65623b4447d7466d3c,Hybrid alternating current (ac)/direct current (dc) distribution for multiple-floor buildings
+9,US-2015180091-A1,20150625,20120612,1,count,f28b2670f745431efe7eebc423f2049b9c9ab044d40def08b2c3657e62fddd40,Accumulator battery protected against external short-circuits
+9,US-2015194707-A1,20150709,20140106,1,count,429dc40f80e285a376dfc6dca65c1013a7c68730dcb318687b709a5fe17d3c4d,"Battery pack, energy storage system including the battery pack, and method of operating the battery pack"
+9,US-2015207347-A1,20150723,20110525,1,count,aff74dacb22c8bcde06b641ee00c54c86f59f3eeac86b8b284693beaca65ba3d,Storage battery device
+9,US-2015214847-A1,20150730,20140124,1,three,5b3284c61a5a73f8f33bca7379d10397ecadc406b1eef7f304808715444c55fd,"Dc-dc converter, secondary battery charge and discharge system, and method of controlling dc-dc converter"
+9,US-2015222132-A1,20150806,20120911,1,count,03d4280fd8e18b1ad4a1931c7b3730e428c333b295a68beae9c3701d94d28d63,"Storage battery management device, and storage battery management method"
+9,US-2015222140-A1,20150806,20120814,1,count,98ab2d5d8b50fde02fd57f32ba6a9db9a4fd627eeb7695a299e71b5882608203,Switchable energy storage device and method for operating a switchable energy storage device
+9,US-2015244165-A1,20150827,20140224,1,control,4be43dcfbc8ba72b3f22f6621eb01f1c2188b9d702d55ad6544ab6cda6dc0321,"Battery energy storage system with arc flash protection, energy conversion system and protection method"
+9,US-2015263390-A1,20150917,20121011,1,count,138fd95e68d551b87f7e2cf850f86a71d68a8d156536040b87172af91b597bb0,Structure for modulating the voltage of a battery and the active equilibration thereof
+9,US-2015292769-A1,20151015,20140410,1,count,4715400b40282c64c9f38dfd9c627552f366a82a7c884f1bfb1bbca75290eac2,Rechargeable Backup Electric Heating System for Power Outages
+9,US-2015375738-A1,20151231,20140627,1,title,c92c2de971b8e1b37ce9cae7bfc88af7a954463da06b73f89d2683d5c57dce90,Reconfigurable system with minimum mobility mode
+9,US-2015380959-A1,20151231,20140626,1,control,97fa301fc4bb8e61ae43e1129d99c575c8d8e3454a4d5e2484a639bad3002eed,Serial Multi-Battery Charger with Independent Simultaneous Charge and Discharge
+9,US-2016028260-A1,20160128,20120106,1,title,45a40bd7ad8b07b068a5e4bbaa0bf3d8504dbff28e35ba38133aa3e1d873b8cf,Reconfigurable energy storage and power supply device
+9,US-2016043579-A1,20160211,20090828,1,balance,6ea9e079ff70ded9bfe7e29aaee1bb685e485c5fb112210fa526317e045925ed,High-efficiency battery equalization for charging and discharging
+9,US-2016049814-A1,20160218,20130403,1,control,5cdc68a36eb33c23f35b4c006fdb4a14e106b0673020126aae4d69cb536e4cba,Battery system
+9,US-2016056636-A1,20160225,20140820,1,control,7ca60a0926dab878aa5992d0bcfc1b8766df5cd64fcc81feb3812f442fb7ba38,Non-contact type power receiving apparatus
+9,US-2016064968-A1,20160303,20140831,1,balance,43d9dc29662350b616b61ddcc669bd0854295f70848462c26813eec5cc32c698,"Discharge Balancing Device, Discharge Balancing Method, and Power Supply System"
+9,US-2016073205-A1,20160310,20120327,1,title,fc57fac4c39f775d331635063531957133224654ba29b213a0571a3226ba5c04,Automatic reconfiguration of a hearing assistance device based on battery characteristics
+9,US-2016082859-A1,20160324,20130430,1,count,689d671fdca04e280890c8e116df837644cd30b0b1e49e1732de0a9794f72219,Large electric vehicle power structure and alternating-hibernation battery management and control method thereof
+9,US-2016095226-A1,20160331,20140930,1,control,07a67317f10f56e853a2382a18f5cb3ac63f12a1c778d6f7a050a465718ffe82,Printed Timer Label
+9,US-2016111914-A1,20160421,20141015,1,title,faf3804a9658fd5d25fd6e4fb8c3f8649506bf29f83f5a670a324ea1ab232ce9,Multi-voltage extended operation dc power supply system
+9,US-2016137093-A1,20160519,20121221,1,control|balance,f25339cea2d3eeadb255c4fb40668c9db9cf6a518d4bac38b32c8d5f79e70aaa,Electric Vehicle Battery Systems with Exchangeable Parallel Electric Vehicle Battery Modules
+9,US-2016164328-A1,20160609,20141203,1,control,23f3e41d11fd60d09d8e46d950550ff31a8709ac44b8948a1013d73338217264,Battery pack
+9,US-2016204401-A1,20160714,20150114,1,title,13952c622a94926276ced2c2863f4e17de6262055e8027d93d020d48d1f620eb,Reconfigurable vehicular battery enclosure components
+9,US-2016204627-A1,20160714,20140717,1,balance,eeb24afa6fd7340d8a1921df52d29bb1c4a13c1b966469062562509c88aa0fc3,Balancing Series-Connected Electrical Energy Units
+9,US-2016221676-A1,20160804,20100526,1,title,90dbb10ac5ddb2590ce9d89e01336d2600c090ed6c90b2aed2ddc5f947016c8e,Reconfigurable battery-operated vehicle system
+9,US-2016226263-A1,20160804,20150203,1,count,179c74fb950ee6c1c8a2dd226949497052650cccad019f7c5d6c2264e49e6bd8,Battery pack and method of controlling the same
+9,US-2016241026-A1,20160818,20150215,1,title,073e741803b5807644c1f957e6f35db4d16ccd3bb0607af1a330aa26e15ef25c,Reconfigurable power supply cell for efficient boost and buck-boost applications
+9,US-2016243960-A1,20160825,20140620,1,control,8308b9a8da2105eca743844c56d0bae6baeb321544cd2d4fca78963cba30d40a,Engine start and battery support module
+9,US-2016285283-A1,20160929,20131121,1,balance,d153e11c0d7eb0b38690bd82119dd5aebf53a7ed81d932535718198028420253,"Balancing of a battery having two branches, with bridging of differential numbers of storage elements"
+9,US-2016285287-A1,20160929,20150327,1,control,a7aabe57352224a9e9ca3cb79bbfff429b3ff5aab9b28242df0201f5a29beb8c,Method and apparatus for controlling supply of power to electronic device
+9,US-2016298590-A1,20161013,20131125,1,control,2356c115462f7e68d3fecd86d5fdf6835ad434f66e47e83764de1e7f5b66293b,A flyback switching mode power supply with voltage control and a method thereof
+9,US-2016322859-A1,20161103,20131227,1,control,90c91ec5bc2bd9f9b46f84ea6493c6f180d988f259ca8a7932251d177e1cd051,Power storage system and power storage method
+9,US-2016336559-A1,20161117,20140518,1,three,c1fb8bb6d1813a22e99b89487f3bfe9a11d10f2a0a69a52ce1fae26b180355a4,Convertible Battery Pack
+9,US-2016352126-A1,20161201,20150527,1,control,36410256d3d5c9f5053896da3282305601482b065f28147bfa90eada80411b35,Compulsory charging and protective circuit for secondary battery after being over discharged
+9,US-2017005511-A1,20170105,20131223,1,control,8e26690842e026e80f04a5e890e21e4c10277b390f6a485c7d7182e44d7b4d12,Line interactive ups and controlling method thereof
+9,US-2017025867-A1,20170126,20140717,1,balance,c003cfe01f0dbdb4151b019dffc461eb5762ee9d1128a2139930e82a78046fa2,Balancing Series-Connected Electrical Energy Units
+9,US-2017054306-A1,20170223,20130315,1,title|count|control|balance,9639e848d5416ad406a02868c21c413af025c8560f19ebda94c5298da4048777,Method and apparatus for creating a dynamically reconfigurable energy storage device
+9,US-2017093320-A1,20170330,20150929,1,count,ea18e6113ccf15c450d5ef3d83b6035edf45e6909b5992d4897de3fb8f7c6b5d,"Motor driving method, battery pack and semiconductor device"
+9,US-2017095667-A1,20170406,20140314,1,balance,e77eef8403ed1cf334db6f631cff1fa6577fc4ab296539545fac13108c214950,Method and apparatus for neuromodulation treatments of pain and other conditions
+9,US-2017102432-A1,20170413,20151013,1,title,b0779586f07d353f5cba7c94dcb5731400432cd9b14774b28e65de98c7809afe,Estimating coolant conductivity in a multi-voltage fuel cell system without disconnecting contactors
+9,US-2017108553-A1,20170420,20151016,1,title,0cd2fe3f317a613c5b3d8cb7bb512becb5fde4edb324e5d5167eb3e5df3c3912,Battery management system for predicting life of a reconfigurable battery pack
+9,US-2017141589-A1,20170518,20140630,1,control,23e81b046b2eac66ed59af2c14344ac368d0fc8a3ddd2c38d1edd2dfe4389fc8,Battery System
+9,US-2017153290-A1,20170601,20151130,1,control,fbc6ada66e45cdcca181de6ad1a8f2971bea4e7294eeb8319bc2748dd650ab72,Systems and related methods for determining self-discharge currents and internal shorts in energy storage cells
+9,US-2017170653-A1,20170615,20140513,1,control,465d8b525ae40e933aafc9540adfc9d2b9245bc09b972d4c91c1c86e41b2735b,"Explosion-proof circuit, charging circuit and charging/discharging protection circuit of battery"
+9,US-2017201102-A1,20170713,20140610,1,count,b643584f4ace192ee70a8ba70eea3890be54a50ef1c33b983072dd787065c613,Electricity storage element charging method and electricity storage device
+9,US-2017222291-A1,20170803,20141015,1,count|control,ccf488b51365db9b8c746ecd8e657d43f3eb306cbe8d1a5cd09436f7cc85c03f,Fuel cell assembly
+9,US-2017229729-A1,20170810,20141015,1,count|control,489d6b2f0badd2bb0c173a5cb8333850737d8738351ed5cc87541ff9ff8ef331,Fuel cell and battery
+9,US-2017279275-A1,20170928,20141218,1,control,d60e7c9c30ce56771907610b19219712f5910af92442a07762c04726df4d8f6c,Power storage system and power storage method
+9,US-2017301963-A1,20171019,20140822,1,title,7a9f084ededc4bc3df3dacae24947e8325831090f7a88abda86e9c6a5a732661,Method and apparatus for performing string-level dynamic reconfiguration in an energy system
+9,US-2017302152-A1,20171019,20160419,1,control|balance,7c2d283783596e186ddbda50a283bbf5f2b3e9d9a5118b1c0999fd70bf7e5d5e,Driving circuit for switching element and power conversion system
+9,US-2017358936-A1,20171214,20160613,1,balance,96f0962610a8c876dd2e87be5b9c7af65ed4bf10f181be9dcd4c69771b7a80cb,Battery system
+9,US-2018029588-A1,20180201,20160726,1,count,616c67593dc0909aab1e942f935c18c3acc126a06e7f67493b831a31e1bb30bb,Battery system
+9,US-2018041060-A1,20180208,20160805,1,count,83cef419fda513c2ec32989277443cba2f20c473a259ee8f295993c02be18895,Battery charging architectures
+9,US-2018054070-A1,20180222,20160816,1,title,a079ccfd61ed300ba09edbb3e53c3a7ed03906d7858853ac02250d6221df26aa,"Hardware/software reconfigurable, intelligent and versatile electrical energy provisioning system for on-grid and off-grid applications"
+9,US-2018138555-A1,20180517,20161117,1,count,62e855faf0981059eeb7f0a664bec9c9716a4969230814885b5c1edd615f7398,Self-switching dual voltage battery
+9,US-2018205238-A1,20180719,20150722,1,balance,8dc9e07b8a46c9794827543a7dd75101fef666eebc99900e74761e2995df5560,Voltage equalization circuit system
+9,US-2018205342-A1,20180719,20150929,1,count,a99dd202d86da9ad7ab837021313f6e8403ddbdb061b1f9e4afec7f2d7ffa800,"Motor driving method, battery pack and semiconductor device"
+9,US-2018212440-A1,20180726,20150723,1,title|control,9f67bd82f073a6b2e58e7ed309ecae20d6efbbb9057809eb975328985e16061d,"Reconfigurable capacitive energy storage device, power supply system and electric vehicle incorporating said device"
+9,US-2018219390-A1,20180802,20160710,1,title,452d0f4086a0a7c6326de84f3fc9b73b445795b23d600a8e99ca29b21465d5d2,Modulated pulse charging and discharging of a reconfigurable battery pack
+9,US-2018254658-A1,20180906,20150702,1,control|three,c6f5cc6e4d1880a6dc4defcf62d19de6e6dc0d7d56c095d3e8be5d877570f606,Automotive dual voltage battery charging system
+9,US-2018278196-A1,20180927,20140518,1,title,1746c1e962bf7a52a87b652245d076c1887ce30ddea0dcc380997208f76ee183,Multi-voltage battery pack
+9,US-2018305013-A1,20181025,20100526,1,title,fc8cfb970be0fa09c1e5334c5f6d29ed6fda01ccfe3c53afe736c732aad14ac4,Reconfigurable battery-operated vehicle system
+9,US-2018358823-A1,20181213,20151204,1,count,66dde3327097c8d58bd11dc73509077251cc81fbb273ccecc21274ceda6797e4,Flexbattery
+9,US-2018366955-A1,20181220,20170614,1,control,db429704f2f56d1c34ef0bd37a16fe32593f4b5574dd2c215250a42fbc8fd1cd,Systems and methods for configurable battery charging
+9,US-2019013681-A1,20190110,20151229,1,title,eecd0090eb43e50f967405c1689381faba3c777719fd14ef94ab0cfff34d3c9d,Device and method for the reconfiguration of a rechargeable energy storage device into separate battery connection strings
+9,US-2019023419-A1,20190124,20170721,1,title,aec78f221046fce13826c0e243de819dc90f22d1e03013bd59f2aa706ddb0142,"Interlocking, reconfigurable, reconstitutable, reformable cell-based system with nested ring structures"
+10,US-2019068053-A1,20190228,20170824,1,title,5ad97c9159cbfeaeeefcc2fd961287e8277a16511a638160fe6ee39b5d07924b,Reconfigurable switched capacitor dc-dc converter for head-wearable hearing devices
+10,US-2019089023-A1,20190321,20170915,1,control|balance,e650fe58fa2afb89bd208557a1eef0f4cabc2cdbf164a7f420a901d062bedfb9,Energy storage system
+10,US-2019103750-A1,20190404,20140317,1,title|count|control|balance,2cef11e0c95b28acfc2d0fcb5e07c527bfb94e44c475a16941113b7d9bdf2f6f,Method and apparatus for creating a dynamically reconfigurable energy storage device
+10,US-2019148939-A1,20190516,20171113,1,title,263c479ba1b9408d000ce1e15f40ab66a33fa1be6d7d3f6284fedb6816261c32,Reconfigurable front end converter for full power energy storage applications
+10,US-2019176650-A1,20190613,20140620,1,control,18ec03982cbf8ae81b989ec2ad778a3c61d8bc4d28c203145c08f0ea07898575,Engine start and battery support module
+10,US-2019214833-A1,20190711,20160914,1,count,ecf42f541f1845c76aa6bb993e7b7b5b4d2e5df28f6a3a55b289806f31e17ecf,Fast Charging Method and Related Device for Series Battery Pack
+10,US-2019229540-A1,20190725,20180123,1,title|control,1bfa0bbf4d4dcaebce83439068e58234fcb3cad507c45a62936781df5ee90edb,Stacked variable voltage battery module arrangement
+10,US-2019233100-A1,20190801,20100526,1,title,ec9c3a438eeea769d94c111ef69121fcf52ca0f213009e7d5921f10b1094375a,Reconfigurable battery-operated vehicle system
+10,US-2019288536-A1,20190919,20180319,1,control,4b1c30befeb3c598a098e0709ea02bc9252aea37af5372b2881e4381d6000eca,Energy storage element
+10,US-2019359067-A1,20191128,20180524,1,title,1a8fbce1062df3704e6a901e5e121a65e52eee9edbfb7f9466580e1186124baa,Methods for reconfigurable battery charger control
+10,US-2019359078-A1,20191128,20180524,1,control,0b01fed5d44be5d69a6e1060aa9d5ac2687f5a0bef3974c46e50ea4c8fdb7d9d,Vehicle power supply device and method for controlling vehicle power supply device
+10,US-2019379091-A1,20191212,20170224,1,control,6465dda1ce7881a49a62173b51531ab7519736dfca468535d784f93403306b19,Two-voltage battery
+10,US-2020006716-A1,20200102,20180702,1,title,c7515ee21fa5b2e6d21c6bb1a2df07bbc56de07faf517d5f7c05540ef6486a31,Modular battery pack system with multi-voltage bus
+10,US-2020006965-A1,20200102,20180629,1,control,bccb8dae235a1fea87cdb3a621cfbe327e3f98baa9d794d0d1b3a3aebce4f3e6,Device and process for discharging an intermediate circuit capacitor and process for producing a device for discharging an intermediate circuit capacitor
+10,US-2020014310-A1,20200109,20161227,1,control|balance,aea0b0d5091a5666a728f410856d08a2bb62d176ec9481b069da3b3a6116bdd7,Low-volt decoupling from a modular energy store converter system
+10,US-2020021120-A1,20200116,20170321,1,three,2a52b6505b3ad22edd5b4991106fe68164ac3fc7d9bc091f005d81bc95e16d0e,Two-voltage battery
+10,US-2020036294-A1,20200130,20180725,1,control,1f14fda1bb826d731818d463252dc0d8c3c70eae999b49b9d0e25e4ef6e586b1,Clamped Quasi-Resonant Step-Up Inverter
+10,US-2020037382-A1,20200130,20160930,1,title,c412b9433ef871d3a5525ab654866476a804d01e9a927f853f5f86752c42b37a,Method and device for establishing/reconfiguring data bearer
+10,US-2020052685-A1,20200213,20161017,1,control,acc13b609ef94f847ce8b6c483399914d91a31ad522a93f581636a51b5939c11,Circuit arrangement for precharging an intermediate circuit capacitance of a high-voltage on-board network
+10,US-2020067319-A1,20200227,20170606,1,control,e88a5dd889844a17e0e940347e6ef847cfaf62980ae00a8a7f1b1616d3b3076d,Solar energy based mobile electric vehicle fast charger system
+10,US-2020125151-A1,20200423,20151120,1,title,159d056f635db04a1105b05cdc28d4c4aad01923fb3c9fb5e6bb20c7f1ed826b,Power manager with reconfigurable power converting circuits
+10,US-2020127243-A1,20200423,20180702,1,title,017c9670a369694a7393a3965bdc7eeeaf01b9ee970c238c43181fc541a8b143,Modular battery pack system with multi-voltage bus
+10,US-2020127339-A1,20200423,20170724,1,balance,1c9d6a270569fecd9a66219e0bb1ab98eb095aa5f418bf126289516953252dc6,Battery pack and electrical apparatus using battery pack
+10,US-2020127467-A1,20200423,20181022,1,balance,4ada1ee0c9273f55b148083c175b3f125c7850737e1752a016792981fd90ffe2,Managing power in a portable device comprising multiple batteries
+10,US-2020127470-A1,20200423,20170208,1,control,8b23a99b6326c8f3136ad5fad236792d41860137589ac40eaffe0a08ea45c18a,Dynamic Control of Configurations of Electrical Circuits
+10,US-2020130511-A1,20200430,20181026,1,three,3c696fa167f28b55676d91a9145534a5ee2bb7e444df3e97aa5292426ec32aed,Multiple chemistry battery systems for electric vehicles
+10,US-2020152940-A1,20200514,20181113,1,count,d2be47ffa4b6d575736c0cca133c70a4697aae544327915ff8baf6ff7dea57ad,Auxiliary energy system architecture
+10,US-2020161877-A1,20200521,20181121,1,control|balance,6713ebcdbb492f27e6821ec6131c8aa76972da3871a8989b5f4c89bdaa6b9637,"Equalization circuit, a charging device and an energy storage device"
+10,US-2020174076-A1,20200604,20170620,1,balance,b76e159e5a4ca8e1f579168812b85c9946e5e96d7d1a9e6cb91ce31b53d0604e,Failure diagnostic device
+10,US-2020185936-A1,20200611,20181207,1,balance,b10e5dafed031cdaad00f2acd674a844ae3987705a75318dd54f9d66c839a904,Power supply system
+10,US-2020206519-A1,20200702,20181231,1,control,315c90b0fcc86332efab8a2ec7e3d337cbbdc7d41c707c5ee693b3750a5fefd3,Method and device for delivering multi-phase defibrillation therapy
+10,US-2020212505-A1,20200702,20170616,1,balance,fb5f584008028a0beedc872e4e6983d3d8354e763cde9259585621dd146674bd,Battery pack and electric apparatus using battery pack
+10,US-2020220456-A1,20200709,20170824,1,title,fb0b9348beacbf0e6c5ade215eeca3965650e9763091439d383195c22255c86c,Reconfigurable switched capacitor dc-dc converter for head-wearable hearing devices
+10,US-2020247340-A1,20200806,20190205,1,control,ec745762d271fa9806a13759b2fe8a0735a88f4dbe545877e5531da762a9604e,Vehicle power supply system
+10,US-2020274386-A1,20200827,20190222,1,control,6459f9946cf60b3de62ed3265c35e2415561002d0b33e4b82e281d53a0c3b2ea,Programmable Battery Pack
+10,US-2020278936-A1,20200903,20190301,1,count|control,40bf150f1e89628e802a061dc390bd2e04a364c4769b71c8558e00c8fe86745b,Modular dynamically allocated capacity storage systems implemented as respective batteries each having multiple source terminals
+10,US-2020295337-A1,20200917,20180420,1,title,ce35018398d76613e3c781d2dd16c6dd5a29c9413f95e9b5d3a86192be5abf6f,Battery Module Having Structure Facilitating Series-Parallel Connections and Battery Pack Comprising Same
+10,US-2020321649-A1,20201008,20190408,1,title,6a31f97c49c6a0e5f5e06b094735f7b92a154cefbaa76621b7d1b5ccd34f691e,Series-parallel switching device and battery pack including series-parallel switching device
+10,US-2020339009-A1,20201029,20171213,1,title,89718da5c87d7229548a3c2a3681d94c7c22f78bf7f0d84a01a36a078b4722d7,Multi-voltage battery device and onboard electrical system for a motor vehicle
+10,US-2020358277-A1,20201112,20171230,1,title,dcdcd90e54f86abb74cbf2d4d6a8703084c8b1ac661af439a51ea85ccbcbb113,Automated installation and reconfiguration of fiber optic and copper cables in large scale data centers
+10,US-2020376968-A1,20201203,20190603,1,title,9c80d89f8d320278e9106a5dcd854a5d0481ce1e54fa7abb01888289509ab432,Power prediction for reconfigurable series-connected battery with mixed battery chemistry
+10,US-2020381927-A1,20201203,20171229,1,control,a46835565253f111eb0262a6bf5d422e2ae3da738adf005bf140ed7c2df58bde,Full direct-current boost/buck power transmission system and method
+10,US-2020381996-A1,20201203,20190530,1,control,7271b572e90959af472ffa33405cacb307aea8600b3764920439290e0d5f7fa8,Power management circuit with dual charge pump structure
+10,US-2021001700-A1,20210107,20100526,1,title,77201554fdd152fcc93a809909023195043d2b6607c9bbae9d14d8d6869a1c2e,Reconfigurable battery-operated vehicle system
+10,US-2021006076-A1,20210107,20190614,1,title|balance,3c43ef451beddac6c8dc2b06d877c4c36e5f763ba888d10d1b20be9f7d731d77,Reconfigurable Energy Storage Module and Optimum Power Transfer Algorithm for Distributed and Modular Energy Storage Systems
+10,US-2021025941-A1,20210128,20180402,1,control,a8a2f94b8ded672b82a48f8ec1616591922f20507dd60c3268248123c4cde903,Diagnostic Apparatus and Diagnostic Method
+10,US-2021026228-A1,20210128,20190722,1,title,4ac6dd522fa61557b9fc7bb71768934d92630e2cc156b4245e2fa2207b711b6d,Multi-voltage output camera kit handle
+10,US-2021046494-A1,20210218,20180202,1,title,048f16b81007f4b1f30f047eea2f9aad67caf8caa99fd193ab7efd063ebd3b89,Electric power sprayer with multi-voltage battery system and method therefor
+10,US-2021060333-A1,20210304,20190830,1,control,3ab5b857bc6f2789281b440d85d569ad2b58585711ab193ffdaf056e8f0e95bc,"Pulse delivery device including slew rate detector, and associated systems and methods"
+10,US-2021067063-A1,20210304,20190902,1,count,f75724818bb969668d782ed48f2725217f1346c61743f1a9ca7b4a91247a8c13,Method and apparatus that provides power generated from external energy signal
+10,US-2021078442-A1,20210318,20190913,1,title,d41b52e4dccbcc14090b6abcfcb58814cc62c337acecac54632c3c825feaba37,Charging architecture for reconfigurable battery pack using solid-state and contactor switches
+10,US-2021091575-A1,20210325,20190925,1,title,9befc8048fbaa22b06f940c7be9e415b4d571eb8ca14a950535fe61209fd1e50,Diagnostic method for electric propulsion system with reconfigurable battery system
+10,US-2021091585-A1,20210325,20190920,1,control,c61efca516070920c8c51a77baf8f318a17939681a5253355d2386d384bc5d72,Charging device
+10,US-2021098831-A1,20210401,20180111,1,control|balance,db7dbbc3ec38252535168f7be782a094cf0bd5d1616da20dcc1bf61739151b7e,"Energy storage device, motor vehicle or monitoring system comprising such an energy storage device, and use of such an energy storage device"
+10,US-2021126233-A1,20210429,20191028,1,count,c2dad256635390c6644f36bb818ee83f80b5cd91a75622b92a272aa8f6a25043,High-voltage battery of a motor vehicle
+10,US-2021126468-A1,20210429,20191029,1,title,440a1b2a90eddad847c682a9effcbb3465b52d81645c12091e7c5431b7430e93,Three-phase expandable ac system based on battery reconfiguration and control method thereof
+10,US-2021135298-A1,20210506,20191101,1,balance,55fd2b91e7f83b1f0d6a8e6d827efd6705d3eee0be28f4c19461799e3dd1fb5c,Battery control device and abnormality sensing method
+10,US-2021136946-A1,20210506,20180615,1,count,6aedb39df1172b68f2097d2ee7fad0e647f728f528a9b92cbb020e0fba708cf4,Energy storage device
+10,US-2021146791-A1,20210520,20191114,1,count,e93fb90ad1f3bc43332e8153e2fc914ee40bc25ee735dc0c508156be3385c48d,Battery with a battery cell and method of operation thereof
+10,US-2021151728-A1,20210520,20191114,1,count,9bae336bdd77f47ef212a82dc2e7f4aa311bc285f86edfba1ec117ddf05b7c67,Battery having a battery cell and method for its operation
+10,US-2021151998-A1,20210520,20180420,1,control,6bdc52f22563421ae316fcb52663be39d007983ada6d0797f3b92d225426e93c,Battery system and method for operating a battery system
+10,US-2021170501-A1,20210610,20180423,1,count,0f7e6c74b2fea0bcec207c5fddc36724d61274d5b0106c19e98b976e69c4cefb,A drill for drilling railway sleepers
+10,US-2021178920-A1,20210617,20191213,1,title,12cd8621ed3aeb92e47f6ed968e0069713d938aca8c4960361217bc7f3fb0dbc,Power Conversion Apparatus for Multi-Voltage Charging
+10,US-2021184191-A1,20210617,20191211,1,title,e21a7c7727e0282e8bfc6bb3925d499abc5fbf4ee8d09109a517d3365a6cd54a,Reconfigurable battery electric vehicle
+10,US-2021218251-A1,20210715,20181003,1,balance,2c60e62a34cf247bab2b46088b2124439897faab549f57be85cb8d3d8b03ee28,Energy storage system and method to improve battery performance by battery connection method
+10,US-2021268935-A1,20210902,20180712,1,title,9e7e0f0d6bc38b007db27200ff00ed872fae11f1841ae29d892ef7cab45572d3,Multi-voltage battery device and electrical system for a motor vehicle
+10,US-2021281070-A1,20210909,20180626,1,title,ae4c065180413f41db7d895fed44d4946d9af0a85dfc149e2c09d0b0ee328ac8,Enhanced multi voltage dip ride through for renewable energy power plant with battery storage system
+10,US-2021288506-A1,20210916,20180618,1,balance,40de5334f52cda2827660c09a5464c19feeb84755c6403963350cdc58ab7a1c7,Power system of electric vehicle
+10,US-2021296912-A1,20210923,20200323,1,count,413dc241c97d044de8b5b126c9591290de8fe8e76a9271082f34568361d96feb,Charging and discharging apparatus and method of battery by using charging switch and bypass switch
+10,US-2021320512-A1,20211014,20120325,1,title,33aeddd89a4e3f3988cecc6f8fb1c0d240783395ab5d69ea34b474e1ac060592,Reconfigurable multi-core battery packs
+10,US-2021344204-A1,20211104,20180907,1,count,cd3c6b3d4e7d9ffdadc959ef690bef08cf3a8e2eb5f767d72f3ef51f8c0d483e,Power storage device and charging method
+10,US-2021351466-A1,20211111,20190111,1,count,deaba21b02a2b6b66e59048e6908da4c3332f19013db31a2ef13aeae94796403,Quick-change universal power battery for new energy vehicles
+10,US-2021376625-A1,20211202,20200529,1,count,af046161aa0c7392d2fe83bd8fcb1ea457e5f6c7146c43a5265bf6191a01bd7b,Protection of Parallel Battery Cells in a Battery
+10,US-2021399557-A1,20211223,20200619,1,control,9e630aa061e9a4cc59e308a99d7e8db6cfbea66ceb36cd623496a38605881385,Battery control unit and battery system
+10,US-2022037910-A1,20220203,20171222,1,count,1a3f0e058e8ff508a6430f8c1922205c0c95e99f6bfa937812d8acc4c274e68f,Power System
+10,US-2022055199-A1,20220224,20140306,1,title,e171b9dc07a8364e0bb1fd076d1c0a36f2fc5103b427fbde3df2cad80c45e38b,Multi-voltage battery pack for power tools
+10,US-2022060031-A1,20220224,20191012,1,count,6cc0cb414c0e195f4836871418237d0be3551cd391896c9f28c5b5020417589e,Series battery pack capacity on-line monitoring and charging/discharging dual-state equalization circuit and method
+10,US-2022131390-A1,20220428,20190718,1,three,c93a84eb79bd9fab165073c89eab5b97bcb0d7e701a9ac5aa9e65fea60b493e8,Battery management circuit and energy storage device
+10,US-2022166089-A1,20220526,20180702,1,title,97e6ce74ba23ac858b293ba37452e86078a104b7a7202e994c0c70a24784d4e2,Modular battery pack system with multi-voltage bus
+10,US-2022185127-A1,20220616,20190903,1,control,e02c4857bab1955ea64365a04e39e1714e1b8d88861b7858ccd1aa9de2d95ec2,Charging system for electric vehicles
+10,US-2022200325-A1,20220623,20190916,1,count,e1b37d1c7bc693b5e081665669067c31445e6da2f483fe9929d8fd7b2b1d90c7,"An apparatus, method and article for maximizing solar charge current through the use of split wire(s) in a solar array with solar panels connected in the combination of series and parallel"
+10,US-2022203867-A1,20220630,20190418,1,count,470c0ed46ffc3743f57c844d58c9028bb2746e07440725cd9eb3e1df868c92da,Circuit arrangement for a vehicle electrical system of an electrically driven motor vehicle and method for operating a circuit arrangement of this type
+10,US-2022216703-A1,20220707,20190524,1,control|balance,b3ad29e9eb6300cd4097b7d3c09a44127bca774ae966511be2295ffcd7f716fb,Energy transfer circuit and power storage system
+10,US-2022231516-A1,20220721,20210119,1,title,ac9eea5c220d1b01909f0dcbef8e4412b166b89304f9928bb6fb5336d01ac4d7,Reconfigurable battery system for efficient charging and discharging
+10,US-2022235578-A1,20220728,20191211,1,control,d5e3bc52c3f41cd1afdff23207ce8705bc26bfac93f5b011b691b40f2421d112,"Device for supplying emergency power to digital door lock, and method for driving same"
+10,US-2022252677-A1,20220811,20210211,1,control,e8b2a7e634cc92aafbcbbfed8112959abd3b7d68c92b6b3d8c0736d3a01bcc46,Battery management system
+10,US-2022255329-A1,20220811,20210205,1,count,d4e83c2af2d1841467f9b4b3660c44c90a066095f5f2eecbcf00da45a04226d2,Power supply system
+10,US-2022258270-A1,20220818,20210217,1,title,f702d924d5e3a25c14adaff27b065d36097e60a9ed7923c613a9ae536a5f7a03,Reconfigurable networked energy storage module for utility power savings in a welding or cutting machine
+10,US-2022278534-A1,20220901,20210225,1,control|balance,bec3dccebe6843e19ace6f99051c2ea946ac015c50b5eb146a6b0b50d5f2caff,Method of battery balancing and battery system providing the same
+10,US-2022285936-A1,20220908,20151120,1,title,4c8ab458395e376a1a07d5b5fe4b35e7574985c60bf29ffdc6cb0f23cd897127,Power manager with reconfigurable power converting circuits
+10,US-2022294237-A1,20220915,20190813,1,control,fa069d15707f9d8e746f6209afb11b004e91f92d090455e683e86d6578f25f96,"Power storage apparatus, control apparatus, and power storage system"
+10,US-2022311058-A1,20220929,20210323,1,balance,e8d5340139f0886ea2e6a27e66cd428291450d1b0853dd0616e153d478b3432f,Battery system and method for equalization of battery pack
+10,US-2022314837-A1,20221006,20190528,1,count,25f592bebb89a6a4a44ea1f08a39c94e127193c1363fd310aa03eb1f85b51cf7,"Temperature controlled battery pack bath tub (BPBT), and a Method of protecting a large battery pack from thermal stresses"
+11,US-2022329083-A1,20221013,20210407,1,count,583d563f3c432fc5a4ddb7343fef087ec9b78c17e15d5405f2173562e03cfffa,Battery array having a power and data mesh architecture
+11,US-2022329157-A1,20221013,20210409,1,count,a8c4280c766773e573d1ee2822cb668f913389a787e58a7b94476219858ac670,Device for converting dc-dc based on batteries
+11,US-2022344732-A1,20221027,20171018,1,count,b3405ded6239dda08d34e07ad6700ae7d5357ad03195ca861c1ff32f5d91f31e,Internal battery heating
+11,US-2022344949-A1,20221027,20210423,1,count|control,a509e8d61a03e1a2787c4614476f1883c878e6eac5adb8dde29da1598edbb3c5,Transposable battery system
+11,US-2022352586-A1,20221103,20181113,1,count,4dad62a28f31e134607479f2664ae873fe07db93c6511ab32dc41ff728ee6ab5,Auxiliary energy system architecture
+11,US-2022368137-A1,20221117,20210517,1,title,89c17db41fe3096ff891b034e33c8286c537f2fa2ed53df800a1a60f82da6ff7,Online reconfigurable battery system with current surge protection modules and activation method thereof
+11,US-2022376519-A1,20221124,20200203,1,control,b664942d3b42df2e6443a0e550ccb6e38225cc97e786f6ee8cc4e8aba9a24670,Individual discharge system and method for battery racks
+11,US-2022393487-A1,20221208,20210607,1,balance,9daa10c228147edae5ea145ec46dd1795c44752d2d4e2571b4ec7f76146a4cef,Circuit Having Balanced Charging and Cell Connection Conversion Functions
+11,US-2023001823-A1,20230105,20191212,1,control,d6de3896c502e54fef7551e4978165f462525921d75b32ffdbc0885499d4182c,Controlling a battery module comprising a plurality of switched battery cell units
+11,US-2023006450-A1,20230105,20210630,1,balance,f2ce76dfe5b6eb206baaf148e7e171a2e879b3322731709d96aa0dde046c761f,Power System Configurations for Wireless Charging
+11,US-2023009026-A1,20230112,20200110,1,title,72d5b8de7e356105347dc573757e0f51218636bcc056f4497f105c2609774fd6,Quick charging multi-voltage battery management system
+11,US-2023013025-A1,20230119,20210709,1,control,898095c19932504ff5adb4288b15da49e38678471b1a2b262287eb69ef4bf805,Hybrid bi-directional dc-dc power converter and methods of operation thereof
+11,US-2023017971-A1,20230119,20200304,1,control,d1a7cec41f176f734f7bf474368888f1a55f60a7a1ff981e8608104fd40bba1a,"High-voltage charging circuit in a vehicle, and on-board vehicle electrical system"
+11,US-2023018561-A1,20230119,20210715,1,three,33a4daaa1b90ced395f37a6f6850820127107821c8b263cc5241748d1049d026,Apparatus and method for energy management for dual energy storage
+11,US-2023024486-A1,20230126,20210726,1,title,6090fe4a12405d3a31dc87d8d6e6276880988d09c75bef08a5068eef343e687c,Traction battery assembly having battery array that is reconfigurable to have different numbers of battery cells in parallel with each other
+11,US-2023037029-A1,20230202,20210802,1,title,fa100bb72b3007824115191330172fa20ef5ef1a4a7415fb1f8924e627d74dac,Automatically reconfigurable antenna circuit for enabling operation within multiple frequency bands
+11,US-2023059046-A1,20230223,20210817,1,title,310355391b84eb63974b2a2080c27e84ab2e001cfb11e87d5a8e27f93f52a520,"Apparatus and Methods for Arc Detection, Fault Isolation, and Battery System Reconfiguration"
+11,US-2023064473-A1,20230302,20210830,1,title,cd13098382c45ce695fc63031154e55a3a5a39781cd8f359657a878bff962a0f,Power distribution within reconfigurable battery system
+11,US-2023071975-A1,20230309,20200528,1,balance,48edef3ef7c2136c5c11a2f27175eae2c638d8a1c0181a2c4af6e9d1cf4d48b6,Modular Energy Storage System
+11,US-2023085141-A1,20230316,20210914,1,count|balance,46a742fcf80ebd68d9703bd0f8a41214fc9ba88e3aae863b6cb46d05ba0509d0,"Cell balance circuit, cell balance device, charge/discharge control circuit, charge/discharge control device, and battery device"
+11,US-2023104265-A1,20230406,20200522,1,control,575e4a96ea86fffbbf7b9253123e83e0099a1e23c3a5ff1f303918eb37a34b52,Power system
+11,US-2023118768-A1,20230420,20211014,1,title,08c3f5f482bc99089d0d70b1992e6018f2110187d65075bfb5581792a2dd3c5a,Multi-voltage generation circuit
+11,US-2023124941-A1,20230420,20211014,1,title,4b9f0fe4f93a466d0d80818c5a3154397e41ad11af69b49e713bb1e2dce7bfae,Multi-voltage generation circuit
+11,US-2023134388-A1,20230504,20211103,1,count,2b146e9007e1a1a1fbec8bb5416ca61e0dfa59a96a1f0f21036939ff29ad3e5d,Energy storage system
+11,US-2023137521-A1,20230504,20200311,1,title,e76e75bd97046aea42a3ade5ce5dba116027d38bf29538df651b8e07b0d602c4,Arrhythmia Monitoring Device Reconfigurable as Patch Device or Holster Device
+11,US-2023148115-A1,20230511,20211105,1,title,8f080224bdc4d505d0e849d2b1d940c6785053fe5ca6b31fcb2c449bca580e3f,Dynamically reconfigurable battery management architecture
+11,US-2023155398-A1,20230518,20200813,1,control,8ddc7c0a5bd2d74435e3a8e5a8df11b1133d87273fa2de33d99bac5798cdcb82,Charging and discharging control of energy devices in a power system
+11,US-2023163604-A1,20230525,20200609,1,title,555554922a009465dc53aad0fdfad0396f6aab1b7d98b518d56fe1544d526477,Series-parallel battery system
+11,US-2023170729-A1,20230601,20180608,1,control,03cd0aec919cf508a5bf9ed15aa9d085f0ba89bcc62a4631a471360ff1b8fc19,Battery management architectures for flow batteries
+11,US-2023179004-A1,20230608,20200909,1,control,ab1101a16f5ab369c005ffdff166d1dd9ccecda6817571ef5d8152e1b20eeedc,Battery charging/discharging control system and electronic device
+11,US-2023187757-A1,20230615,20200727,1,count,69a73dfd1c606bc88199d4eca7ed6316a53779cf09664b09fbcc5eb3b2d8e093,Modular series-connected battery pack (BlMoSe)
+11,US-2023187958-A1,20230615,20211213,1,count,4fda0f3203ac6c993f215ea8fe8d54ca89d71c758aac6188d8b08c8c93d96451,Battery voltage control and regulation
+11,US-2023191579-A1,20230622,20140306,1,title|count,b8c5e36ace1ea90225ad7bb86690ed3f8a2e3244ad241ad2fa8cf6ffb356017a,Multi-voltage battery pack for power tools
+11,US-2023198271-A1,20230622,20200609,1,title|control|balance,0ff06a3b20c4c3cec5061e87af8e112a59e7c18e9b44aba1120bc0969d2957d0,Charging and discharging method for series-parallel batteries and series-parallel battery system
+11,US-2023207937-A1,20230629,20211229,1,title,98a16a442c2714db3b20b35db6cb05ae9ce1e312debc5cbf82c7a63aa6871bfc,Reconfigurable architecture for stationary energy storage system
+11,US-2023208166-A1,20230629,20211224,1,title,5b1c34e26d04e9b710aa36f4d1b7019ef990f20e7662633c9374930e464d199f,Reconfigurable battery pack
+11,US-2023231210-A1,20230720,20220114,1,count|balance,b86917e0708f56fc73aa4a005f4e92858a109b29188417afd6b4754bd4963ee8,Battery and energy system including such a battery
+11,US-2023261248-A1,20230817,20200804,1,title,fba06b0cfc326513138377887ffe2fdbb3953c4cf8e4788418b08f1371f7169c,"Multi-voltage Battery Pack, Power Tool System and Charging System"
+11,US-2023261270-A1,20230817,20200924,1,count,3391621ddac6c3ae0106da72633250d5baa20a3e313410713c28b938271aee34,Battery charging and discharging jig with multiple power connections and battery charging and discharging system comprising the same
+11,US-2023261331-A1,20230817,20200702,1,count,56d71b49e452fe142bbc346312d93f31bcfe0d4ff1ba14ae1638b20c2d0f44a3,A battery module and a vehicle
+11,US-2023261481-A1,20230817,20220215,1,count,842bf5f7a667c2e421285f79514fbfb8bf96d62e2792b70fb329afa9e6096284,Cell balancing
+11,US-2023261509-A1,20230817,20200717,1,count,be1bfb61ef071f3ff8ede4e3dd1fd36b2d49fee8f1f025af46a7dc6e6dbb93db,A method of charging an energy storage element
+11,US-2023294555-A1,20230921,20220317,1,count,925c1e54e43a249e7481b5c1b3b080c4d2349c05ce690dc72766c284e6224156,Electrified vehicle and method of managing power source for the same
+11,US-2023303130-A1,20230928,20220321,1,title,3f34123f9a53e57d7b385065e3c2b6d4a3f082b37f8b12801f1ccd3050749407,Series-parallel monorail hoist based on oil-electric hybrid power and controlling method thereof
+11,US-2023318345-A1,20231005,20201214,1,control,c874256d36aea05a3c562435521e2e1ea97173afddfce10b2c9b89434834872f,Power source system
+11,US-2023327460-A1,20231012,20220409,1,balance,87dac208f1960752208eab078ec1c470186f959855fed9ac09d06c472d36c90e,Active battery balancer using spare cell
+11,US-2023327575-A1,20231012,20201130,1,control|balance,2e70067e2edafd0b81c4ead81dcfc3e9faa51b922bdf4352f8e3b901ced48c7a,"Modular Multilevel Converter and Control Method Thereof, and Uninterruptible Power Supply"
+11,US-2023333513-A1,20231019,20201023,1,title,27cbd43d3df5070b3454304bafd0740ed47dde39db6a2071a60a9d51b08a8f5b,Reconfigurable device for monitoring health metrics
+11,US-2023336015-A1,20231019,20220415,1,count|control,a4e4ef066f0e7e9418ade22945930543ffd8a94fb1b54dec2e16b69ce5f598a3,Circuit-switchable electrochemical network
+11,US-2023336072-A1,20231019,20200821,1,title,b310a7a6f21be63a24c2908434419a32c820f24fabf79a0cb0319fbd3f01e0d4,Modular reconfigurable electrical ac/dc converter
+11,US-2023339308-A1,20231026,20220425,1,title,2eb38b78a889a37d2353c24ef4333a7c744021866c1f7d693fcc4611b68b3b96,Reconfiguration of diesel-powered haul truck with hybrid hydrogen fuel cell and battery power supply
+11,US-2023343202-A1,20231026,20181009,1,count,af354d6e1f256872170044e803fcb37945744688f944381e3209221f960e1f81,Method of fabrication of low-power electronic tape for tracking items
+11,US-2023344247-A1,20231026,20220421,1,three|balance,9050118d5608fb57be2e2b39556ef1d36bed4f91f24ca062397b9e9e6b051351,Battery Balancing System
+11,US-2023361582-A1,20231109,20220509,1,balance,55307037f899a80d766b2d70ed970e4f9aacfac0cddccb2ae4400d12339a3d71,Control circuit apparatus of battery system and battery management system
+11,US-2023378619-A1,20231123,20220520,1,title,5a43a1231db3951b4c1bfd62fb81d57426e5d674b4e4bcdc3727bbdc188bcb92,Apparatus for magnetic flux generation on busbars of a reconfigurable battery
+11,US-2023405784-A1,20231221,20201127,1,control,b9535e69bc1e5c7e385854ad1160a9a2d82e2affa94ce7fc3b7c951e4f2e56eb,"Battery-operated handheld power tool, battery unit for a handheld power tool, system with the handheld power tool and a battery unit, charging device for a battery unit and system with a battery unit and a charging device"
+11,US-2024063642-A1,20240222,20220816,1,count|control,4e361bfc4b2e0d208166acc2ab5025e4056b88a002d9df3b467e9e9898dd1504,Dynamic parallel to series controller
+11,US-2024088665-A1,20240314,20220913,1,title,1b4984d4c7dfea6caf27e15f21d62510f5a868c4b354214cb811c9e90aad67d7,Switched Reconfigurable Multi-Converter Multi-Source Energy Storage System Configuration for Electrified Vehicles and Power Flow Control Scheme Thereof
+11,US-2024092192-A1,20240321,20220916,1,title,16dbed84eeb2f8fa93831bcbd867a80d62cba37ffbb317070e64b4c45e4e2ded,Reconfigurable modular battery system for an electric vehicle
+11,US-2024097566-A1,20240321,20220920,1,control,999f059ad7b6bb94abe1da9d70e6bf9b4f3fc45bb768ad5943ec2b5a82887350,"Dc-dc converter, vehicle including converter, and controlling method thereof"
+11,US-2024133969-A1,20240425,20220630,1,title,4f6e0d20972428776de10482e7d3580e1f15199aca7f37b185ad575468045031,Method and system for reconfiguring an electrical energy storage system comprising multiple electrical energy storage packs
+11,US-2024154186-A1,20240509,20221020,1,count,228711f4551bf47dd91519ee55097d61692f3d1d4567f65b7fbd696a4c0d03f8,Low-voltage lithium battery circuitry and protection method for low-voltage lithium battery
+11,US-2024154411-A1,20240509,20210806,1,count,5eacb17cbdb5187fa8efa1ffe665143728f11e630b2ce1b3603e34a2dd473567,Jumper cable device and jump start system
+11,US-2024158107-A1,20240516,20210311,1,control|three,6bc830f3d96be2bad140c19a340060d2f967360e651d06ee38d7b44fb25e37ed,"Multiport converters, multiple-input multiple-output converters, and power-down modes for satellite electric power systems"
+11,US-2024170978-A1,20240523,20221123,1,count|control|three|balance,080d5027b641b456bd02a9ca797cc83fdf9b67542bf0051ae21f24772f63e997,Smart Battery Switch for Automatic Charging and Equalization During Off-Mode
+11,US-2024186594-A1,20240606,20221206,1,title,b607672d813e35431a71105fc78dcc17d92d4c2ed3d297865999f4bcf471e299,Apparatuses and methods for electrochemical impedance spectroscopy in a reconfigurable battery
+11,US-2024198824-A1,20240620,20210426,1,control,08b75aa7db9d36e7f825b502856053be0a5beb6505d775a87b24b7c4ce5797ec,Charging circuit for an energy storage device of a vehicle
+11,US-2024213786-A1,20240627,20220509,1,control,6ad1a0891b84f28763f69299b40f0ee9c30230e4fef053a2c8cbe1e3c58192cd,"Control method, apparatus, device, storage medium, and program product for energy storage system"
+11,US-2024222983-A1,20240704,20221229,1,title,164f3a7e5da05fdeb754fa5487460f7d550678972386eab65bd45a7539113121,Lithium battery supporting series-parallel
+11,US-2024235228-A1,20240711,20230110,1,title,1cd5256f1e260f87af3fbbef297e3adeefc16f790124752ea467c0794a594b46,Battery wake-up circuit in series-parallel battery system
+11,US-2024235388-A1,20240711,20230106,1,control,9facfb1ba78b1e2bf60c4b9c86844eeee3ead9644b9110f2fd8add3fe2d9a934,Switched capacitor power converter circuitry
+11,US-2024275199-A1,20240815,20230212,1,control,e4068fa7e6933e1ac062ebcbe14eb52609b2d2655eb8d67122a0b11632dca3ac,Battery Cluster Topology And Control Method Of Battery Cluster For Lithium-ion Battery Energy Storage System
+11,US-2024332613-A1,20241003,20210720,1,title,f25f2319774ab4984ec0c1979c06d1940fdd744460222f4ae67b131fe577699b,Reconfigurable soft lithium-ion battery
+11,US-2024375526-A1,20241114,20210914,1,count,b27203fdacfbbe90a36afa6dfbcd38f56e1d6edd92094655c26162a15353433e,"Interconnection device and fuel cell device for efficient interconnection of fuel cells, as well as motor vehicle"
+11,US-2024387931-A1,20241121,20240306,1,title,1b1216f532e8367963cb852bf9f8b3bf154c09cb2798b0313c30adb374e3217d,Variable voltage battery pack
+11,US-2024405578-A1,20241205,20210929,1,control,e993a699366966ac6bed4038f963f9b8eb61a9fdccfb8c99f88c12bd28821992,"Power supply device, control device, and control method"
+11,US-2024413647-A1,20241212,20211011,1,title,490e244a6913346b077b331fd3a227d6392923364116532bd050f4af910a8b0d,A modular and reconfigurable battery energy storage system (rbess)
+11,US-2024413662-A1,20241212,20180702,1,title,6f066f3fd9907afe0471def7ddc304c5a4327554f9403cb083d4e45f42cbc900,Modular battery pack system with multi-voltage bus
+11,US-2024416766-A1,20241219,20230613,1,title,d30b3f7f3035f015d0927e3003d45a6dbfe6b18d095a2dbe19625d02a84c469e,Series-parallel mixed chemistry battery systems
+11,US-2024416796-A1,20241219,20230616,1,title,e64f0c000bd2bd08521320860c90d641c7ba817354d2e135118c30ab8bcee869,Multi-voltage vehicle operation
+11,US-2024429538-A1,20241226,20220309,1,count,955fcb599c7951392e3333a6818761d0a0b3f3cf7fa883fa973fbc7aa1a04ae4,"Battery pack, power tool system, synchronous rectification control circuit and switch power supply"
+11,US-2025006958-A1,20250102,20230630,1,count,9465499513d0ef84ea3bd5e0b33afeaae33b5b2e477f61d6f3660fdf906f02c7,Intelligent Buffered Fuel Cell With Low Impedance
+11,US-2025007303-A1,20250102,20230627,1,title|balance,60570f8d8eb265b61455fa5cfb56a59b7f6740d23e54bc6442d8a56a89a65d4b,Reconfigurable battery pack
+11,US-2025018831-A1,20250116,20230713,1,count,71db2c9cb7603053e1f0fa2ab32818da0815d87424f00e45a18b537fc2741cd5,Battery systems for a bicycle
+11,US-2025042239-A1,20250206,20220425,1,title,59b6c9b008db09c30ac8db2c2a908c9d32de8c7149face8818d6b7612ab7962c,Reconfiguration of diesel-powered haul truck with hybrid hydrogen fuel cell and battery power supply
+11,US-2025079866-A1,20250306,20230828,1,control,5afbd66ec6054d26b2d3499c7d81150dece900f694915cc379920228b2bfc31c,"Energy storage device, method for energy storage device to determine whether converter device connected thereto has neutral line, and power supply system"
+11,US-2025096580-A1,20250320,20221013,1,control,7c2b9fc1b3007650c12a67dac17708f11df1e14574c865a3c2161ebfe2cf5af6,System
+11,US-2025105652-A1,20250327,20191111,1,count,0a5b67394311f52482ebe4592a60f7e7b44cc53c573c5c68addfc68a3b195477,"Battery assemblies, battery arrangement and use for controlling current"
+11,US-2025108681-A1,20250403,20230928,1,title,6b5c64fa8e6f30db5c3f91477c5b4d38046ef7170ebcdf38e1d4c834f5b29fd9,Reconfiguration of combustion engine powered haul truck with hybrid hydrogen fuel cell and battery power supply
+11,US-2025132491-A1,20250424,20210802,1,title,ab3e5e1e312ea3347f123a2432c81523f536aeaabeac46ed214db608689dfb43,Automatically reconfigurable antenna circuit for enabling operation within multiple frequency bands
+11,US-2025132661-A1,20250424,20231020,1,three|balance,8f23f8e3ed539cbab1ee7bf884fe3a63be6b376ffe5b14839a6a7b2e184ecb86,Hybrid series/parallel piezoelectric-resonator based dc-dc converter
+11,US-2025140943-A1,20250501,20211105,1,three,f6516f19a2577fc3527721e2b6b69a7c7721ecd1ab227d9df57633a0e9914cc8,A circuit module for controlling a plurality of energy cell units
+11,US-2025149980-A1,20250508,20220803,1,title,b7c93b3a52623821f14abcb7766122e1596c485ee89f16cb3936218ba0581041,Power Supply Including a Reconfigurable Power Converter
+11,US-2025183457-A1,20250605,20220225,1,count,d6be5da2b36240f85d9c71c453c5009f51accf9f687efe8ab663eb5812bad7e0,Fault tolerant battery module comprising parallel branches and voltage sensing assembly
+11,US-2025183683-A1,20250605,20220225,1,count,7e92087e43116ee61e4d7210a52da1702bfe7c4ed49c3c0333dcba9fc26139a7,Battery module comprising parallel branches and voltage sensing assembly
+11,US-2025253675-A1,20250807,20240206,1,title,b960543c87470b5a12ef4541188dc9e8155dcc3cd5da47908eb2ac5752f507b0,Multi-voltage battery manager
+11,US-2025256618-A1,20250814,20221104,1,three,9fa04d59710e60636943e12fcabe62b5cc9d0e1390aefa957add39d0a808bc22,Power supply system and program product
+11,US-2025300339-A1,20250925,20240325,1,title,14e9191896e309e8a62fed0b2671d9abb05ea8ae6e9ac7306df42f5c3a8cdda8,Self-powered reconfigurable intelligent surfaces utilizing radio frequency energy harvesting
+11,US-2025309839-A1,20251002,20240402,1,count,84283379ddb2ebfc38866e2dee7ce90560b890bda17343849de963192c82f13e,Pulsed power amplifier system and method
+11,US-2025313116-A1,20251009,20220426,1,count,e97377a1a7254c4af3dbab19bc4dbd76e2c029d240ef1f18f357e480f0f5a41e,System and method for dynamic charging of battery driven vehicles and a switch arrangement in such a system
+11,US-2025339915-A1,20251106,20240404,1,count,b68da5eac1d877a4b68a8f16a313e268eb90e07fc75c951cf80582aeb1b7c46c,Energy storage assembly for resistance welding
+11,US-2025346107-A1,20251113,20230928,1,title,97d815eca1c13e61eccd00a23557b4b33876ad1b473c4381aafeb851d686b49f,Reconfiguration of combustion engine powered haul truck with hybrid hydrogen fuel cell and battery power supply
+11,US-2025357774-A1,20251120,20240520,1,control,ba7871db8f04c194ae413476c37020143893931efad3624f6195cfe805b044e9,"Charging control method, energy storage device and readable storage medium"
+11,US-2025385324-A1,20251218,20240618,1,title,8baf3e262946502d2ade761cef5eb9e03719ebcdc215c06bd2d8f6d802e92f41,Reconfigurable battery energy storage system (bess) ac wiring
+11,US-2025386768-A1,20251225,20240624,1,title,d6fb877de6a9c0712f8a0ae862a016ea809d7cd72a7c3b581745b0ca99027711,Series-parallel hybrid power cotton picker and control method
+11,US-2026014847-A1,20260115,20210629,1,title,3028816769bad687f64995bf0dd906fdd8acaa1341c07f91b2fb6f8a96c69b5d,Vehicle wiith reconfigurable energy storage
+11,US-2026018910-A1,20260115,20210225,1,control|balance,0da8aad39036d61501d1f62e53a88e1eb03aaa7f4a2e9b8ec8c290746de08083,Method of battery balancing and battery system providing the same
+11,US-2026043864-A1,20260212,20230707,1,control,50408daab0954684a996ca4a8acfe7f3040d9c41cc89661bcc2646699ed31044,Method and system for a battery monitoring circuit
+11,US-2026045791-A1,20260212,20220721,1,control,e59914e45b6899f43a8735c7cc66a74a4e8eb452a1de69a1b53e174ebde98ea5,Electrical line selector system having multiple sources
+11,US-2026069150-A1,20260312,20200311,1,title,3f9fea89c5482eafbc0d7a502aaa560b4754f611c446931923d052d1a14f7176,Arrhythmia Monitoring Device Reconfigurable as Patch Device or Holster Device
+11,US-2026074532-A1,20260312,20240909,1,count|control|balance,3b8de241627e0357bda7fe524279b648a13d5a28efe247bd871d7251e6d31807,Programmable battery pack
+11,US-2026100602-A1,20260409,20240703,1,title,ecf003fe029beb4e391e7f28e4fc4d1d988102637d281b8c3ef4e7d1028134ad,Bus voltage modulation method for series dynamic reconfiguration battery system
+11,US-2026106297-A1,20260416,20230619,1,balance,88ce5564af8b2119fbbf43d3c4681b0e50cecc261b51c1219a128a2c64363d8a,Battery cluster
+11,US-2026110751-A1,20260423,20240710,1,title,a3cdecd4aa89263a06f18943d6740e28d0199a48b2760fcce51ee1f144eaeab0,Internal resistance consistency evaluation method and system for dynamically reconfigurable battery module
+12,US-2026121169-A1,20260430,20250927,1,balance,76bb4fa412e84d64e1978639cbccf2e2ed954ebeefdbac445057dda0a89903e9,cooling and life-extending device suitable for electric transportation equipment and its auxiliary facilities
+12,US-2026121423-A1,20260430,20241028,1,count,fec9c48a788c644e04219a685283b035e16190fa04b419d9d046205ca25fe2b6,Computer-implemented method for discharging energy storage cells
+12,US-2026175717-A1,20260625,20241220,1,title,f18e6c81ec8df7b0f30b804230423c24adc4527d126e58b4f09ae6fd8c87030d,Multifunctional Mechanically Reconfigurable Charging Ports for Electric Vehicles and Operating Thereof
+12,US-2026180354-A1,20260625,20180702,1,title,998a4574ae9c0c8e92d58fc62dee955ba76b8b94df17003892b1fa19d7858dbe,Modular battery pack system with multi-voltage bus
+12,US-2026189026-A1,20260702,20230630,1,control,cdc5b5549601d336f2ba38e4c0cba1a11e76d4e24dffd7eb1fa1330e757adfdd,Power supply system and control program
+12,US-2026221788-A1,20260730,20230928,1,control|balance,fb2b906eac1428cae27c39afa12930d25747656353e580211dcbd2bc0829fda8,Electronic device and battery balance control method
+12,US-2026221875-A1,20260730,20230207,1,control,313f498ab342655461ad36f0ae505e8033584f7e8713a24180dc1df3319baef2,Power converter integrated circuit
+12,US-2026235687-A1,20260813,20250210,1,balance,c0cd8bc553c52d36ddf759d0655b36cc225c50f26e23c072e39b60dcb3664253,Energy storage circuit
+12,US-2026244063-A1,20260820,20220711,1,title,3f0a81c08adbddb138da2c66ccb493028b8e93971ed0e9f2b84387110309d3fc,Light manipulation and sensing based on geometric reconfiguration of nanoscale optical systems
+12,US-D797045-S,20170912,20150105,1,title,f2da74f0972e476244c79ab5448f187fe715e6cc45c2d36eef07281817edcedc,Reconfigurable energy storage and power supply device
+12,US-RE50619-E,20251007,20130107,1,control|balance,174aed85e2884146f3825ef0d74dd29ca92481ab5cbc6fd2ebc3674dfc52e9a5,Emergency power source
+12,WO-0165054-A1,20010907,20000302,0,title,2274209a74814e32ba92a94f20eae6ecd218893c76cc5e5c0cbdac679d55e7db,Power generation using batteries with reconfigurable discharge
+12,WO-8202775-A1,19820819,19810205,0,title,cae53c7e8df4cdae7213cb31996640da26e0a262af0d9ee364097255bb6457f2,"Opposition series-parallel measuring circuit,use of that circuit and electrode for measuring the voltage on electrochemical cells"
+12,WO-2004079849-A1,20040916,20030304,0,title,5be3ea32367b4af86ff024328c34918eab058949b1f7ffdcf5b1712f7d07329f,Multi voltage tap redox flow battery composed of stacked cell modules of adjustable cell area
+12,WO-2004079849-A8,20050331,20030304,0,title,51c4f206d4b276bf4db839f86e8473b9ac1d131d64a6f07020f7c33150477e47,Multi voltage tap redox flow battery composed of stacked cell modules of adjustable cell area
+12,WO-2005092746-A1,20051006,20040326,0,title,1c39a07be85a0a1556f1f943052e6082dc0310e32fbb985dd06243aa84edd308,"Compact, reconfigurable load moving device, pneumatically or battery powered"
+12,WO-2010118310-A2,20101014,20090410,0,title,7bf823a28c7f8cba74055dcbaef6ea26f1a13c3d08e087d344b275aff2d9a024,Dynamically reconfigurable framework for a large-scale battery system
+12,WO-2010118310-A3,20110120,20090410,0,title,9d43e7308d11b539634755cd69ba6d16eb018297a61f40099810ad4795d35c1e,Dynamically reconfigurable framework for a large-scale battery system
+12,WO-2010138744-A2,20101202,20090529,0,title,e9e195a68cbd56238e3779295864d0f639a4e2aced12adb43701b7ab5ce3ef54,Dynamically reconfigurable high power energy storage for hybrid vehicles
+12,WO-2010138744-A3,20110922,20090529,0,title,bcc3f2eca4582f957c16c960de42d48167325dea9bd4d2422658d67ce735a16a,Dynamically reconfigurable high power energy storage for hybrid vehicles
+12,WO-2011003251-A1,20110113,20090706,0,title,8099d50f7e5a03806c554f471cb421c5d9eef427cfb6c6391c4ea91e42d2de1f,Series-parallel battery system with buffer resistor
+12,WO-2011127251-A2,20111013,20100409,0,title,cb3e8d9c8f750ebbb32b95798f7fe04ccede9c2352a4628d342374a98c56f32e,Dynamically reconfigurable framework for a large-scale battery system
+12,WO-2011127251-A3,20120119,20100409,0,title,06bcfe24fd660077fac8c2bd6f9a23d4896266448d72087c210acf24fced5ce4,Dynamically reconfigurable framework for a large-scale battery system
+12,WO-2011149544-A1,20111201,20100526,0,title,d3636a0db27f979ed7f234d9a3cd4c13f738791b2f00195963f9b9708d6551cb,Reconfigurable battery-operated vehicle system
+12,WO-2012014049-A1,20120202,20100728,0,title,5b480c3f85ea119c2455d3fe3c56fcfe3b9adc0e2defeb199e9c981a403a0844,Uninterruptible power supply apparatus and methods using reconfigurable energy storage networks
+12,WO-2013119367-A1,20130815,20120208,0,title,4f9f3f6aa88216f4e8e7938e5b9115679f43a0fcad1c5bc296cd13ce4b04bf8e,Reconfigurable battery
+12,WO-2013188009-A1,20131219,20120613,0,title,9b43f551d889c907413b84053f722dd81f0c3f63cbd344f8aec0d9357a1dcd13,Multi-port reconfigurable battery
+12,WO-2014145756-A1,20140918,20130315,0,title,f6a11cb90706f9e2ff09cf0f64e8081a0695c26b86c543a3e14dbaada14524a5,Method and apparatus for creating a dynamically reconfigurable energy storage device
+12,WO-2015092441-A3,20151015,20131219,0,title,715e96c576100ff3bce455effa48d4d41ea5fdbeef8b4b5be9fcc678dd8faf86,Reconfigurable array of electricity generating cells for charging a battery
+12,WO-2017013179-A1,20170126,20150723,0,title,766c2a6f4e843ea9bbc1454d97f2309491287f06f21c13ef9c917778e487dff8,"Reconfigurable capacitive energy storage device, power supply system and electric vehicle incorporating said device"
+12,WO-2017114802-A1,20170706,20151229,0,title,d1cc03263ad70451edfc2e794999b05d3e75a0e7223cb3c35de3e6b0cbed7da8,Device and method for the reconfiguration of a rechargeable energy storage device into separate battery connection strings
+12,WO-2018019133-A1,20180201,20160728,0,title,f15b7712514ed19c2fdc9b11d17718b09155afda2726c4d46448a2b58339f2ea,Household energy storage system for multi-voltage output
+12,WO-2019115335-A1,20190620,20171213,0,title,24ebddad8b540b6a1971d47692a3d2e22f5929ec7b33acce0197cf03237c62ac,Multi-voltage battery device and onboard electrical system for a motor vehicle
+12,WO-2019148448-A1,20190808,20180202,0,title,0d6f80aa7e7271821d242ff91a054b7b4ecadb9fd5c61ead37eb1f4b9d14f3a7,Electric power sprayer with multi-voltage battery system and method therefor
+12,WO-2019203433-A1,20191024,20180420,0,title,c41bb9ccf9ab338f79d8f9a155f0d1a08d00569ed2edc5e2204b1134079b5ebb,Battery module having structure facilitating series-parallel connections and battery pack comprising same
+12,WO-2020001716-A1,20200102,20180626,0,title,8ee78495bdaeb3d3aeeb18e3cd6c833e75ec1382a5260acede34ddcd28df47c4,Enhanced multi voltage dip ride through for renewable energy power plant with battery storage system
+12,WO-2020007617-A1,20200109,20180704,0,title,b3df39d465720f644f1318d7ed0fb9937a244201838b6fb8d15e88600e9bdb5b,Multi-voltage battery device and multi-voltage electrical system for a motor vehicle
+12,WO-2020009885-A1,20200109,20180702,0,title,f8b5d4ff61ae41e883afc9b4a4dd9d7f064e25c41129ea93f508e81395998267,Modular battery pack system with multi-voltage bus
+12,WO-2020011806-A1,20200116,20180712,0,title,7b758dbb6810d4ced53fe04b358323e2144bbab234fe26b84962fdd24da915d0,Multi-voltage battery device and electrical system for a motor vehicle
+12,WO-2020133576-A1,20200702,20181229,0,title,431b2534ce81ec810ce443b5602248ed5b5c5a3a57e5cd20b5d2704c5eda2612,Multi-voltage output general-purpose battery pack
+12,WO-2021142286-A1,20210715,20200110,0,title,190ee8987456229319386a18cc068420e0da4b283aa3afaf69751c7955aff52d,Quick charging multi-voltage battery management system
+12,WO-2021165648-A1,20210826,20200221,0,title,ee9f6a1757f1066cab274c05a61afa0a918d9e1f9e8cc8e541bfbc0db6c13898,Reconfigurable battery pack
+12,WO-2021165649-A1,20210826,20200221,0,title,8f2e8b8623159adeea2d23ebf719dec22cf544382d8028312a3a6e87f5474247,Reconfigurable battery pack
+12,WO-2021165650-A1,20210826,20200221,0,title,0764fee2efa33ecfe50cfe69c18e55c6af75743ea139bdd7a8e3ba582e65946a,Reconfigurable battery pack
+12,WO-2021165651-A1,20210826,20200221,0,title,fb13bc8c47f932c782232d9943a5552be7d8299849c0f5f23995e5e16b46b247,Reconfigurable battery pack
+12,WO-2021249150-A1,20211216,20200609,0,title,cf5db84deebd8c6116fd1d99debf34e8b90557128805f51872587e2ab3c32db9,"Charging and discharging method for series-parallel battery, and series-parallel battery system"
+12,WO-2022028399-A1,20220210,20200804,0,title,03f4736f9992a667e55b372596bcaa16f26ba79bd04141503e6f30edb47e5e12,"Multi-voltage battery pack, electric tool system, and charging system"
+12,WO-2022063692-A1,20220331,20200923,0,title,699fe378b8c9b4b3916804e34a7e43bec784a51d25c68718732649f35f51365c,"Battery status parameter estimation of battery cells, modules or packs in a reconfigurable battery system or modular energy storage direct converter system"
+12,WO-2023003722-A1,20230126,20210720,0,title,b87e915f48d61f64ba84795b5634c534e5305b1694408cb15537662c89669572,Reconfigurable soft lithium-ion battery
+12,WO-2023064777-A1,20230420,20211011,0,title,916e91551dd8368f0da80c47d7522b9f00388caa4c79953d61b925861490c8dc,"A modular, reconfigurable battery energy storage system (rbess)"
+12,WO-2023129676-A1,20230706,20211229,0,title,57305be88f21f44ecb6596a5b4e0e7a61908d08e0b1597c0068a19f79410a99e,Reconfigurable architecture for stationary energy storage system
+12,WO-2023159704-A1,20230831,20220222,0,title,db4a901d207346c9a0dadd3a5d70f69512df2036d9225d8be2df5803dda2f6d6,"Battery series-parallel connection switching main circuit without power output interruption, and system and method"
+12,WO-2023184700-A1,20231005,20220328,0,title,214b174de522fc51f66418fb5f6c46f12b9d427901b9b73e4a031e3e710590d7,Battery system charging and discharging control method based on dynamic reconfigurable battery network
+12,WO-2023212528-A1,20231102,20220425,0,title,1a099dfa0f64b5d4ce46774f18d2884394125da39b251042af779cf091c2f1f6,Reconfiguration of diesel-powered haul truck with hybrid hydrogen fuel cell and battery power supply
+12,WO-2024120795-A1,20240613,20221206,0,title,bfff64c6e69089da8db261a4497e7c1b1498c70466569ea42ea4387d81df2b86,Apparatuses and methods for electrochemical impedance spectroscopy in a reconfigurable battery
+12,WO-2024139022-A1,20240704,20221229,0,title,ebf9a920984aa29f9e61442160fa380fceadfafc02d1f257796e3496a559f66b,Reconfigurable battery pack and battery fault diagnosis method
+12,WO-2024217285-A1,20241024,20230419,0,title,4fc9ece9ba9efebcd48b7d7fa7fad1fe95e477eb7230216ba19444516ed892ff,Power battery self-heating system and method based on electric drive inverter reconfiguration
+12,WO-2025019892-A1,20250130,20230725,0,title,b134336194274b5a54225b091d0d4b6a9af1bf4c3116137b9cd44278fc21d925,Reconfigurable battery management system
+12,WO-2025054664-A1,20250320,20230913,0,title,358e15ee4ff65b7815b9affb195b4592852200a91252c8cb689622102dff68f5,A reconfigurable battery system with fault management
+12,WO-2025072855-A1,20250403,20230928,0,title,f7a433fccd0fbded885f7c4c0fec6c3cd82579dad64c70558d1c7fca54f6efe9,Reconfiguration of combustion engine powered haul truck with hybrid hydrogen fuel cell and/or battery power supply
+12,WO-2025147216-A1,20250710,20240102,0,title,6105f66671df94880f111bb36e19c535f8753abe1654c50f6addffc9de2e592b,State of charge (soc) optimization of reconfigurable battery network
+12,WO-2025170779-A1,20250814,20240206,0,title,4fa67da48551e412a577483619b6c6c49e53388bfff4478f155d33f7b72d9e33,Multi-voltage battery manager
+12,WO-2025240559-A1,20251120,20240517,0,title,5df4a1d8bbc888b6ecc585ad71cfd9c3dae1dd253afdaef78eb91400ad3ef618,"Fungible multi-voltage energy storage device platforms, and methods thereof"
+12,WO-2026007519-A1,20260108,20240703,0,title,75cbc74e9f8801f23b2d30625db340d0ce2e4c155de2736e7da5a13aa350fd68,Bus voltage modulation method for dynamically reconfigurable series-connected battery system
+12,WO-2026011899-A1,20260115,20240710,0,title,da679e6d5a24dadc146c507f1ec6084421adee79da6da5dfb159052a901125fb,"Internal resistance consistency evaluation method for dynamic reconfigurable battery module, and system"
+12,WO-2026028101-A1,20260205,20240729,0,title,d064584d16a443d4889da69e4eb9452f78bca45a05b8a6ecdaa255e7a3dffee9,Self-reconfigurable system of energy storage elements
+12,WO-2026120626-A1,20260611,20241203,0,title,37b6309ea48998f77479e19f3243d1e0fc24406da30c887e5b76a97c993096c5,Reconfigurable battery pack and a method thereof
+12,WO-2026128979-A1,20260625,20241220,0,title,52fa8ef1cad1134c5a92b47c50c515cf5a5e6cfdbb981b631b512ab5e1a4147d,Reconfigurable battery system with improved emc control
