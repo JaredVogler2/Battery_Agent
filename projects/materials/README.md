@@ -85,3 +85,7 @@ Here $\bar V$ is discharge energy divided by discharge Ah. With $f_1/f_0=0.90$ a
 ## Scope
 
 The inputs are rounded literature values treated as fixed arithmetic scenarios. No uncertainty distribution is available here. Neither a new chemistry nor a manufacturing result has been demonstrated. A full-text source check and independent replication are required before selecting a material or making a performance claim.
+
+## M13–14 · Polarization
+
+[Matched branch gaps and inventory bounds](../../manuscripts/sodium-polarization/) test constant and state-dependent corrections. The manuscript gives the source checksum, full replay commands and conditions for interpreting the reversal voltage.

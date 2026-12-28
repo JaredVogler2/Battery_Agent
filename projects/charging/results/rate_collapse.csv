@@ -1,0 +1,17 @@
+power,location,scope,error_floor,error_cap,trial_B_factor,active_states
+1,label,A,0.000000,0.000001,,6
+1,label,B,0.000000,0.000001,,6
+1,label,both,29.399963,29.399964,,3
+1,label,shifted,1.507304,1.507305,0.6821,7
+1,bands,A,0.000000,,,
+1,bands,B,0.000000,,,
+1,bands,both,19.764280,,,
+1,bands,shifted,0.000000,0.000000,0.685,12
+2,label,A,5.990019,5.990020,,5
+2,label,B,0.000000,0.000001,,6
+2,label,both,29.288813,29.288814,,3
+2,label,shifted,5.990019,5.990020,0.6013,7
+2,bands,A,0.130578,,,
+2,bands,B,0.000000,,,
+2,bands,both,17.864481,,,
+2,bands,shifted,0.130578,0.131450,0.65,8

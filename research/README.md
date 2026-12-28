@@ -10,6 +10,9 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 
 | Track | Best next step | Why |
 |---|---|---|
+| C60–C62 · Mass and effective rate | [Retest fixed contrasts on new lots](../manuscripts/rate-scaling/) | Mass correction fails across rates even though a separate horizontal shift permits an exact sample fit |
+| C63–C64 · Individual particles | [Measure active contact and refit spectra](../manuscripts/particle-kinetics/) | Even a free effective length cannot absorb all fitted variation |
+| M13–M14 · Polarization | [Synchronize current reversal and measure relaxation](../manuscripts/sodium-polarization/) | State-dependent voltage loss changes the inventory decision |
 | C56–C59 · NMC811 high-rate gap | [Reconcile the source export](../manuscripts/facet-kinetics/) and [measure size fractions](../manuscripts/size-response/) | At equal rate, two turns attain the nominal minimum variation |
 | M11–M12 · Mobile sodium | [Test charge accounting](../manuscripts/sodium-inventory/) | Profile shape and initial stock jointly constrain how much excess charge could be lost irreversibly |
 | C54–C55 · Uncertain sizes | [Check time scale and surface kinetics](../manuscripts/channel-design/) | The five-reading example survives unknown monotone histories |

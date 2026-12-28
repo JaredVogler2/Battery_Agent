@@ -79,3 +79,7 @@ The second set scored **86/120 (71.7%)** across eight identical-profile groups. 
 Use qualified facilities and manufacturer-approved limits. Randomize channels within at least three new lots and blind analysts to final outcomes. Compare groups 2 and 3 only where both are authorized. Record input and discharge Wh, peak temperature, test time, scrap and life. Halt on any safety limit. Retain both candidates unless an independent lot-level comparison supports a practically useful gain (proposed 5% in lifetime delivered Wh without worse temperature or efficiency).
 
 Run the screen in parallel with full cycling, with no production rejects. Measure channel repeatability and compare against initial capacity alone. Require at least 65% matched accuracy in each lot and a pooled lower confidence bound above chance using resampling of independent cells within lots. Stop development if the screen fails these gates or extra cycling and false rejects outweigh savings. These are proposed engineering targets. No factory savings have been measured.
+
+## Comparing size and speed
+
+[C60–62](../../manuscripts/rate-scaling/) test a common response across six discharge rates and distinguish weighing errors from rate shifts. [C63–64](../../manuscripts/particle-kinetics/) check a family of geometry and transport laws using individual Prussian blue particles. See [reproduction](REPRODUCE.md) for the independent data sources.

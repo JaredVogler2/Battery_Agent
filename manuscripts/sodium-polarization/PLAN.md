@@ -1,0 +1,17 @@
+# M13–14 · Qin polarization tests
+
+**28 December 2026 · Exploratory analysis plan before the new calculations.** M09–12 inspected these data and the previous conditional shortfall. Reuse the M12 alignment, mass allowances, voltage levels and direct endpoint ledger with efficiencies for the first six cycles. The chemical null still counts the prior cumulative excess net charge as irreversible sodium loss. Use all 97 matched pairs. Report early, middle, late and overall results. The charge and discharge branches of each profile share provenance.
+
+1. Test the prediction of passive, approximately constant ohmic losses at current reversal. Compare terminal charge and first discharge voltages. Conditional on equal current magnitude, passive losses of both signs and no significant state change during the switch, the drop per direction cannot exceed half the gap. Compare with the charge–discharge separation inside each profile, reversing the charge axis at full charge. Check the first 1, 5 and 10 mAh/g back from reversal. Give illustrative DC resistance equivalents using Table 14 and 0.2 C. Keep symmetric and half-cell impedance evidence separate.
+2. Allow independent constant drops in the two arms within these bounds. Test all possible differential drops against the M12 crossing-range condition. Use ±0.05 mV and ±5 mV voltage allowances, plus ±20 mV stress where interpretable. Give lower bounds with continuous offset coverage. Report any cases that remain unresolved. Passing a necessary test does not establish a kinetic mechanism.
+3. As a less constrained comparison allow each discharge state to have any equilibrium voltage between its observed discharge and reverse charge branches. Check the inventory condition with that ordering if the axes can be aligned. State where reverse alignment or common voltage support fails.
+
+Preserve source rights and report only aggregate calculations. No presumption of cell replication or simultaneous measurement of electrode potentials.
+
+## Exploratory refinement after the first score
+
+The passive model left some cycles unresolved at the original 15 voltage levels. Recheck the passive inequalities at every millivolt over the same 2.2–3.6 V interval. Use only levels guaranteed to be reached by both arms. Ask how much the verdict depends on the choice of levels and on relaxing registration by the capacity mismatch. Keep the original grid as primary. Check whether reversal voltage was sampled under load by inspecting the first recorded charge and discharge values and report limits on this inference.
+
+The first discharge voltage is repeated at the first positive capacity in every profile. The export does not independently establish load at reversal. Test a larger differential voltage-shift interval of ±0.25 V as a mathematical sensitivity, dispensing entirely with the jump upper bound. Use the same 15 levels where both curves cover them. This is a deliberately broad interval, without a claim of physically plausible resistance.
+
+After the wide-offset result, extend the bound on nonconstant losses by allowing total per-arm voltage errors of 25, 30, 35, 40, 45, 50, 60, 80, 100 and 120 mV. With 5 mV reserved for measurement, the rest bounds departure from each arm's midrange correction. Interpret only as a necessary magnitude under the same stock and voltage-law assumptions. Report the full grid and avoid claiming a sharp boundary.

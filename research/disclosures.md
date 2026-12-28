@@ -64,5 +64,8 @@ GitHub reported public visibility for JaredVogler2/Battery_Agent on the review d
 | C54–C55 | [Uncertain channels](../manuscripts/channel-design/) | Proofs, synthetic certificates and aggregate model bounds |
 | C56–C59 | [NMC811 rate comparison](../manuscripts/facet-kinetics/) and [response variation](../manuscripts/size-response/) | Independent analysis and aggregate numerical bounds only |
 | M11–M12 | [Mobile sodium](../manuscripts/sodium-inventory/) | Charge balances and conditional profile comparisons, excluding original traces |
+| C60–C62 | [Rate scaling](../manuscripts/rate-scaling/) | Mathematical bounds, model constructions and aggregate comparisons |
+| C63–C64 | [Particle kinetics](../manuscripts/particle-kinetics/) | Reanalysis of published fitted values under CC BY 4.0 with attribution |
+| M13–M14 | [Polarization](../manuscripts/sodium-polarization/) | Aggregate voltage and charge-accounting checks only |
 
 Public disclosure can affect filing options, which vary by jurisdiction. See [EPO guidance on absolute novelty](https://www.epo.org/en/legal/guidelines-epc/2025/g_vi_1.html) and [USPTO guidance on exceptions](https://www.uspto.gov/web/offices/pac/mpep/s2153.html). Do not assume a grace period applies. A scientific result, an inventive contribution and a patent claim require separate assessments.

@@ -404,3 +404,17 @@ python3 tests/test_size_response.py
 ~~~
 
 See [the five-reading bound](../../manuscripts/channel-design/) and [the capacity variation study](../../manuscripts/size-response/) for the different roles of the size data. Add --write to an analysis command to rebuild its aggregate outputs.
+
+## C60–64 · Cross-rate fits and individual particles
+
+Use the [Li workbook](../../manuscripts/rate-scaling/) as WORKBOOK. Download the [Roehrich and Sepunaru supplement](../../manuscripts/particle-kinetics/) as PB_TABLE_S1. Source checks require openpyxl and PyMuPDF respectively. The optimization checks use NumPy and SciPy.
+
+~~~sh
+python3 scripts/rate_collapse.py "$WORKBOOK"
+python3 scripts/scaling_bounds.py "$WORKBOOK"
+LI_FACET_WORKBOOK="$WORKBOOK" python3 tests/test_rate_scaling.py
+python3 scripts/particle_kinetics.py --supplement "$PB_TABLE_S1"
+PB_TABLE_S1="$PB_TABLE_S1" python3 tests/test_particle_kinetics.py
+~~~
+
+Omit the two environment variables for offline unit tests. Use --write on an analysis command to rebuild its aggregate files.

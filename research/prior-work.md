@@ -106,3 +106,11 @@ For any proposed invention, keep detailed searches private pending review. Log d
 [Li et al.](https://doi.org/10.1038/s41467-025-65068-5) report powder-level rate comparisons and single-particle results. C54–55 use the size measurements for a [discrimination problem](../manuscripts/channel-design/). C56–59 use separate capacity measurements for [rate](../manuscripts/facet-kinetics/) and [variation](../manuscripts/size-response/) bounds. The methods papers link the relevant indexed abstracts on size, diffusion impedance, electrode geometry and robust experimental design. The new tests do not independently estimate the reported kinetic constants. A search for related inverse problems under order constraints and size-fractionated rate data is still warranted.
 
 [Qin et al.](https://doi.org/10.1038/s41467-025-66492-3) report changes to electrode structure and performance with presodiation. M11–12 compare [inventory and profile shape](../manuscripts/sodium-inventory/) on the published pair. The relevant follow-up is independent sodium accounting across matched cells. No specific side reaction has been identified.
+
+## 28 December · Effective rate and voltage losses
+
+[C60–62](../manuscripts/rate-scaling/) ask which joint monotone laws are compatible with Li et al.'s measurements. The manuscript links the initial literature screen on discharge scaling and multi-particle models. Compare the mathematical test with earlier distributional bounds and inverse problems before claiming priority.
+
+[Roehrich and Sepunaru](https://doi.org/10.1021/acsmeasuresciau.4c00017) already established variability in single-particle fits. [C63–64](../manuscripts/particle-kinetics/) quantify the tolerance a family of single-length explanations requires. [Niu et al.](https://doi.org/10.1038/s41467-022-30058-4) offer an independent optical measurement of charging depth. Its observable differs from the fitted diffusion element.
+
+[M13–14](../manuscripts/sodium-polarization/) vary the treatment of polarization in the Qin et al. comparison. The key missing control is a record of equilibrium potentials against a reference electrode across the discharge.

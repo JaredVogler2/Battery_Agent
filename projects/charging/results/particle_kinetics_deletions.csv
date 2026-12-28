@@ -1,0 +1,6 @@
+target,baseline,subsets,active_area_wins,min_log_improvement,max_log_improvement
+conductance,constant,120,113,-0.039691852,0.274735221
+conductance,footprint,120,106,-0.083560479,0.207057964
+conductance,active,120,120,0.124707372,0.363479506
+time,constant,120,116,-0.075722840,0.263999403
+time,footprint,120,118,-0.024356395,0.367103982

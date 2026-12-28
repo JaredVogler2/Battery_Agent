@@ -6,6 +6,9 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [Why the scale matters](manuscripts/rate-scaling/) A weighing error cannot explain the two powders across six discharge rates under the tested laws. A separate speed adjustment can match all twelve averages. That fit is fragile.
+- [Sixteen individual particles](manuscripts/particle-kinetics/) test how much of the measured variation one effective length can explain.
+- [Sodium voltage losses](manuscripts/sodium-polarization/) show why a changing loss can alter the conclusion about how much sodium remains.
 - [Can size explain the high-rate capacity gap?](manuscripts/size-response/) A peak or valley is insufficient for the two NMC811 sample means at equal rate. We find the least variation a more complex response needs. The [underlying rate study](manuscripts/facet-kinetics/) checks labels and mass sensitivity.
 - [Sodium inventory and voltage](manuscripts/sodium-inventory/) tests whether enough mobile sodium can remain after accounting for previous losses.
 - [Five readings with uncertain sizes](manuscripts/channel-design/) gives a common schedule for two powder models and unknown blends.
@@ -139,6 +142,7 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-28 · [Particle size and rate](manuscripts/facet-kinetics/) — Ten NMC811 histories show a 62.60 mAh/g mean gap at 10 C. [An exact variation bound](manuscripts/size-response/) quantifies the size dependence needed to explain it and the limits of that interpretation.
 - 2026-12-28 · [Charge and sodium accounting](manuscripts/sodium-inventory/) — The first extra charge exceeds the nominal additive allowance by 24.70 mAh/g NVP. All 97 matched profiles challenge a joint explanation based on irreversible losses and redistribution alone.
 - 2026-12-28 · [Unknown histories and blends](manuscripts/channel-design/) — Five readings beat every four-time schedule at 0.656% error in a normalized diffusion model, including uncertain diameters and rounded shares.
+- 2026-12-28 · [Six-rate test](manuscripts/rate-scaling/) — Added exact witnesses, joint size bounds and cell sensitivity. [Individual particles](manuscripts/particle-kinetics/) need about 3.155-fold tolerance under a family of size laws. [Sodium polarization](manuscripts/sodium-polarization/) reduces the inventory exclusions from 97 to 43 under the broadest selected loss and registration assumptions.
 
 ## Research decisions
 
