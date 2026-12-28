@@ -1,0 +1,10 @@
+{
+  "order": 12,
+  "max_a": "7/10",
+  "max_b": "3/50",
+  "weighted_degree": 16,
+  "derivative_tail": 5.672277160445038e-11,
+  "numerator_hull": 2.585471322328512e-07,
+  "discarded": 7.078976336066055e-17,
+  "profile_ppm": 1.0441885292145638
+}

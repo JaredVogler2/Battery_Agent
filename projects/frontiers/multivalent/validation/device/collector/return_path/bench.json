@@ -1,0 +1,63 @@
+{
+  "signal": {
+    "inner_mV": 1.5236506621202344,
+    "outer_mV": 3.1026830181974296,
+    "ratio": 0.4910751930454797,
+    "cdf_at_half": 0.49084884137862017,
+    "cdf_proxy_error_ppm": 226.35166685952558,
+    "outer_lower_mV": 2.2588916336000002,
+    "per_signal_allowance_nV": 7.524597298476688,
+    "gain32_full_span_12ppm_nV": 1875.0,
+    "residual_10uV_linear_AB_nV": -5000.0,
+    "residual_10uV_linear_ABBA_nV": 0.0,
+    "residual_10uV_curvature_ABBA_nV": 2500.0,
+    "inner_tap_1um_ratio_ppm": 49.69747989890455,
+    "equivalent_peak_error_ppm": -268.3728502357319,
+    "bus": [
+      {
+        "width_mm": 30.0,
+        "current_uA": 10799.999999999998,
+        "spread_nV": 121499.99999999997,
+        "two_nA_ppm": 0.1851851851851852
+      },
+      {
+        "width_mm": 1.0,
+        "current_uA": 359.99999999999994,
+        "spread_nV": 134.99999999999997,
+        "two_nA_ppm": 5.555555555555556
+      },
+      {
+        "width_mm": 0.1,
+        "current_uA": 36.0,
+        "spread_nV": 1.35,
+        "two_nA_ppm": 55.55555555555556
+      }
+    ]
+  },
+  "hidden": {
+    "epsilon_ppm": 100.0,
+    "potential_swing_nV": 2.059133269592535,
+    "max_equilibrium_shift_bound_uV": 1.2498154354652202,
+    "hidden_cycle_hours": 1028.333333333332,
+    "final_edge_base_mAh_cm2": 0.9414634621788263,
+    "final_edge_changed_mAh_cm2": 1.0340134621788262,
+    "last_edge_failure_above_ppm": 63.248555182251614,
+    "max_base_edge_mAh_cm2": 0.9462415758443946
+  },
+  "outlet": {
+    "offset_uV": 10.0,
+    "mean_edge_floor": 1.0380041666666666,
+    "passive_stock_floor_mAh_cm2": 1.294490449439811,
+    "fails_above_uV": 1.826219233246825
+  },
+  "absolute": {
+    "epsilon_ppm": 100.0,
+    "potential_swing_nV": 2.059133269592535,
+    "max_equilibrium_shift_bound_uV": 1.2498154354652202,
+    "hidden_cycle_hours": 1028.7499999999986,
+    "final_edge_base_mAh_cm2": 0.9457528910819906,
+    "final_edge_changed_mAh_cm2": 1.0383403910819904,
+    "last_edge_failure_above_ppm": 58.5901000869551,
+    "max_base_edge_mAh_cm2": 0.9463061717866673
+  }
+}

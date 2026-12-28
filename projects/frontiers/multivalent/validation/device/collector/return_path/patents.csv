@@ -1,0 +1,255 @@
+shard,source_id,publication,gates,sha256,title
+0,US-2776331-A,19570101,titles,c07f6499560a2bd5f8cb959e5011933a790aa0e176a97e56938140e3d8fd0fd8,Electrode bearing current distribution network and method of producing same
+0,US-4091187-A,19780523,sense,d0b03eb6f1e958e3d277d113f7a93d2be1b8e3752adb691a48ebeddd46cf85ad,Battery cartridge
+0,US-4126735-A,19781121,sense,0c32c70908989a6e48f2b3395d30df09c8bf0dfc53d45c227d2bc70442172a10,Porous electrode primary battery having state of charge sensing electrode
+1,US-4414077-A,19831108,pulse,60d1554088877bdea37558d3667e76921dc216f8ef802eb0a00e06e11a4ba9a2,Method for production of colored aluminum article
+1,US-4514265-A,19850430,pulse,ed1a13a676a0bb238bceb26a0f077e0aea5c7853063b792d1704a6ef65f636cc,Bonding pads for semiconductor devices
+1,US-4552638-A,19851112,titles,daba1866625af2dfab9e8c585c0b8d3c25c844cc8b758ac921c0abbb72cb2d41,Electrode assembly having improved current distribution for use in an electrolytic reduction cell
+1,US-4608627-A,19860826,titles,014cdc6d3788b27dd8b1712738014c0be971187f118ee7a9510e3f67370e293b,Non-dissipative current distribution circuit for magnetohydrodynamic generator electrodes
+1,US-4645582-A,19870224,titles,ea19ed710a43e29495b731059c551dcd862e00ed5e430745efe9e738b1070684,Current distribution assembly for electrode used in an electrolytic reduction cell
+1,US-4666567-A,19870519,pulse,3309f21c6e554f743ea4b88fa1271ca1e60e09cd25f810fcf0a4b3f0f94cd9ef,Automated alternating polarity pulse electrolytic processing of electrically conductive substances
+1,US-4824543-A,19890425,titles,29aa073f8149bc3fe576970eb901a2253e39a173d9e61116be02811892bbc428,Electrode design for increased current distribution
+1,US-5007993-A,19910416,pulse,1927eb00271546c85351eab2df484be94c540b4a577bb2dc5748aaca83713387,Electrolytic processing apparatus and method with time multiplexed power supply
+1,US-5049246-A,19910917,pulse,1f8020b3375ecdfd11bc5feaeca1713396fb5d30894d83ce86451822b36e2a79,Electrolytic processing apparatus and method with time multiplexed power supply
+2,US-6099711-A,20000808,pulse,498bd0b088e4b116675cf09b341ccdeba068439fe49055ccb7829f4b982e671e,Process for the electrolytic deposition of metal layers
+2,US-6228241-B1,20010508,pulse,e0951ffadff9d6f6e78f5e23dc6a5caa223597c5005b69f08ff25a01e26854d3,Electrically conductive anodized aluminum coatings
+2,US-6534116-B2,20030318,pulse,082c4abbd37b0dc72e29c7b633502b7797af52398d56700f5f1bb5e1bd45b363,Plating method and apparatus that creates a differential between additive disposed on a top surface and a cavity surface of a workpiece using an external influence
+2,US-6723219-B2,20040420,pulse,b473c4e8c0b22d0f301d6e6bcf7e63f45af72a45b6f248dbe7f0df1c82dd4aba,"Method of direct electroplating on a low conductivity material, and electroplated metal deposited therewith"
+2,US-6746591-B2,20040608,pulse,b0e51e5e3debf2bef89774ea8278c2536de17ee995d7fec606eeb1def37be815,ECP gap fill by modulating the voltate on the seed layer to increase copper concentration inside feature
+2,US-6811675-B2,20041102,pulse,195de6b9b525342e87d2cc059ac1c2b504fab63c210efbabee08ae7a26056a3d,Apparatus and method for electrolytically depositing copper on a semiconductor workpiece
+2,US-6858121-B2,20050222,pulse,642473da020cd727ceeefeec452f03ea0ad9abe534fd3c345f668692d51daa5f,Method and apparatus for filling low aspect ratio cavities with conductive material at high rate
+2,US-6939455-B1,20050906,pulse,3f062ddb385f5827d4c0f1c5448b6912af8105b28c462689f23b2164530d0209,Method and device for the electrolytic treatment of electrically conducting surfaces separated plates and film material pieces in addition to uses of said method
+2,US-6974532-B2,20051213,pulse,92f3c6e6dee4eb2f5ae84a556ebf56e7b35a71b5a64822efeda008cfd56d69b5,Method for producing adherent coatings of calcium phosphate phases on titanium and titanium alloy substrates by electrochemical deposition
+2,US-6979391-B1,20051227,pulse,384e5bfd681ed5323d1efce671cd88d86b4058c11c8887129765d842e80cbaab,Method and device for the electrolytic treatment of electrically conducting structures which are insulated from each other and positioned on the surface of electrically insulating film materials and use of the method
+2,US-7404886-B2,20080729,pulse,3573728bf56e29b309e12413762c8b92cb1e9548491eeae34fa8828450d689d6,Plating by creating a differential between additives disposed on a surface portion and a cavity portion of a workpiece
+3,US-7682498-B1,20100323,pulse,fa22de7c752770407ca51abbec041e265dd003bf625db8a9d0202cfedef03d86,Rotationally asymmetric variable electrode correction
+3,US-8035986-B2,20111011,sense,ffb7ec4dbab14e9157e08fea9bea56c68a1990426ee5ce94c3f2bf33c8d49798,Battery cell interconnect and voltage sensing assembly and method for coupling battery cell assemblies thereto
+3,US-8048280-B2,20111101,pulse,5a040996753fec73b4c6afcc59fa2ff38c3a7613402c85360560534cdf54639c,Process for electroplating metals into microscopic recessed features
+3,US-8062496-B2,20111122,pulse,8198d6e7356badbea3ec071a38fa2d5d6af0ef897ef8587a981bf8ac1a9b3676,Electroplating method and apparatus
+3,US-8147660-B1,20120403,titles,2584e554180e260d524009704fbc9bf3098eddaf95ddd14f65ef7d797a859e89,Semiconductive counter electrode for electrolytic current distribution control
+3,US-8163410-B2,20120424,sense,3cdb47c5d9dc6ca25dd35f75d7fac3ce640e09ed724c615b442d145a0c3d9fca,Lithium rechargeable cell with reference electrode for state of health monitoring
+3,US-8168326-B2,20120501,sense,6dcf2ce512e170ffdbfb68d5c9ee7095fe5599656e7a3806d6f5684ed6cd3aa1,"Battery structures, self-organizing structures and related methods"
+3,US-8346495-B2,20130101,pulse,ef88e51510ea1b122159e74469c657d6b7d7284eaeedd2eda8073cbfd63e3f7f,"Systems, methods and computer-readable media to model kinetic performance of rechargeable electrochemical devices"
+3,US-8349486-B2,20130108,sense,766e3fbaac6bb43a68b9ce60b007ff03147b43690b9196fb38e53995282469a1,"Lithium secondary battery unit set with bus bar, and lithium secondary battery set with bus bar"
+3,US-8508190-B2,20130813,sense,814cd7bf6b004072d8b886fd7a6ad1e30a4b9a7276e934aec2e9ade5d5893f9f,Assembled battery system and assembled battery protection device
+3,US-8521497-B2,20130827,pulse,2fa272423164f8f0beee1151e1a65b17c790646924b2237173997ac797acdc94,"Systems, methods and computer-readable media for modeling cell performance fade of rechargeable electrochemical devices"
+3,US-8603315-B2,20131210,pulse,257dcf128feefcb7c3b05f061f65679201c0ae6726456fae83ab82e2543d661b,Tin and tin alloy electroplating method with controlled internal stress and grain size of the resulting deposit
+3,US-8784634-B2,20140722,pulse,ec35ef64c36f19e1c9aefa495b58f3b562dbe4ba562bbdedae03c76cf5735d27,Electrolytic method for filling holes and cavities with metals
+3,US-8828583-B2,20140909,sense,2701681a1e93a99c51bc95371e7d27c4410a6d531f6896f1d45b4b22a73d9a2e,Battery module
+3,US-8846240-B2,20140930,sense,274d8eec9fe07a89bd9fbfd9a91a63f751a95bcd89bdd649a9c90f174a163a42,Battery cell interconnect and voltage sensing assembly and method of manufacturing the assembly
+3,US-9005420-B2,20150414,pulse,70faf638d6a67da2a3a6feb324c3c15c0af1a797d40fe1e1c58cabcb88b4186e,Variable property electrodepositing of metallic structures
+3,US-9005786-B2,20150414,sense,a4b4329f359b9ef1c2d81c5d249988b0fd6dccd044abcacaf98a8c843206e463,Integrated cell voltage sense line fusing
+4,US-9255338-B2,20160209,titles,0d7facb4095258ba98e9abf5382d5a418b32ba55e4906c40aadd698a91ce08ab,Permanent system for continuous detection of current distribution in interconnected electrolytic cells
+4,US-9259590-B2,20160216,route,94dcfe88cd5e67d04d2bf4748b18f52843309d83254ff895a6c184b50dde5b15,Tube-structured battery to be inserted into living body
+4,US-9385035-B2,20160705,pulse,abddc8cf67edea7ab6dd3378bfaefa6a78ed1ef07ed9ba7918c0b03092c5d3e3,Current ramping and current pulsing entry of substrates for electroplating
+4,US-9422632-B2,20160823,titles,ae76cd60119661918d7746a7140e42ce49a4597a91fdbe8bfafe5a353e60987f,Device for monitoring current distribution in interconnected electrolytic cells
+4,US-9445510-B2,20160913,pulse,ee0e14588af27eb90402ab6212044e95ecaae2d178cce1ea8eadd9ef2575fcad,"Galvanic process for filling through-holes with metals, in particular of printed circuit boards with copper"
+4,US-9526183-B2,20161220,pulse,1873dbf5c37a5fcb65610ae57a6dd23bd7b96e9bdf1d65c1b8e86786eeb16862,"Galvanic process for filling through-holes with metals, in particular of printed circuit boards with copper"
+4,US-9553343-B2,20170124,sense,ebd880d70e004d3600af51a32e9abb6327ba9e1e7b2257661f43ca11d45e755b,Printed circuit board interconnect for cells in a battery system
+4,US-9735414-B2,20170815,titles,68c49f6a248f5025a42d762ae0cd6aa65fd5ca8d35219dfcf277f03a4ff4cd55,Current distribution system for a battery assembly utilizing non-overlapping bus bars
+4,US-9768474-B2,20170919,sense,45f284f8e389305d884c9a0cebb98c68fc7f7b55dc510a800115598ee0a53fa9,Detachable voltage sensing module and battery device having same
+4,US-9929399-B2,20180327,route,c101e74187bd6be1f5ad19cf440910a053db98ca8e5de8da7718477234d330d2,"Negative electrode active material, method for producing a negative electrode active material, and lithium ion secondary battery"
+4,US-9957628-B2,20180501,titles,09968c751483772e32ac6fd8062ddd000a2197ab92baec72147faaec344b7927,System for evaluation of current distribution in electrodes of electrochemical plants
+4,US-10033469-B2,20180724,sense,18ad7ea0a47313a3fe9f11b7dcfd03f0270fa5a85b3b2c4a7ad164844d270ff5,Injectable acoustic transmission devices and process for making and using same
+4,US-10118035-B2,20181106,route,0a16d16903dccecad166ea2f69db68fd06f654bb106942565685f54264be9f8b,Systems and methods for enabling appetite modulation and/or improving dietary compliance using an electro-dermal patch
+4,US-10236493-B2,20190319,sense,3d3c0f81f7f1eaac6a7a35ffb0d093b27200ff9275a39ce9ea41738331965997,Multi-electrode electrochemical cell and method of making the same
+4,US-10312496-B2,20190604,titles,acd33ff167e019873688d7149fac786f8d8f8662681a54a596c7d5dadac64ff1,Rechargeable battery having a current distribution member
+4,US-10319978-B2,20190611,titles,4e1766bd2c91226ef6b88a77da54b5d2d86dbda74fc4fe89a81c92d8083ef226,Multi-tabbed electrodes having high aspect ratios and batteries incorporating the same
+4,US-10389000-B2,20190820,titles,b355727c88f7dee6fd09d76000830c1c3c2a5efe04e04c8c8f99205b4a174b9e,Current distribution for battery pack management
+4,US-10396405-B2,20190827,sense,cc30946b16f723e89a5c1794c40d5c1d10363de8c543a3d421f6518e39adaac4,Bus bar for a battery connector system
+4,US-10446823-B2,20191015,titles,7d81fbfed26a09749ab232c71208d3ccb014603bfe094c94160add216294efd3,Multi-tabbed electrodes having current-optimizing electron obstacles and batteries incorporating the same
+4,US-10608293-B2,20200331,sense,1c880350d73a1c7db2ac481a8728789a48862597ef02592d8fca7c89ba627864,Dual sided reusable battery indicator
+5,US-10767274-B2,20200908,pulse,01c55ffaf49cb7a1e073d5470b04e14fa4282e10ce8dafe33e6ebd9313dff674,Compositionally modulated zinc-iron multilayered coatings
+5,US-10818979-B2,20201027,sense,54012d1c53721320891ccf8b64a3fd13accb2b94f91a1debe2ac090d7e72e741,Single sided reusable battery indicator
+5,US-10865493-B2,20201215,pulse,a373f31d36a82a8ce595b998481bdb1455a652aa96c0aefe041d72e435959cf6,Synthesis of lithium manganese dioxide micro/nanostructures
+5,US-10886576-B2,20210105,sense,ef1c293248ee58599b5b5ed0a56e7c96d6679268ce9241037f0183317b10840b,Electric vehicle battery cell with sense tabs
+5,US-11063304-B2,20210713,titles,f682d1e0723695e7443864f584f6cdb1abfd0a15623d07e78dc2ff911f65dc43,Secondary battery having symmetric multi-tabs
+5,US-11335583-B2,20220517,pulse,f3bc16948fbd47533ed68565057010782f32f653c57a13c14b59805d9f6b99ec,Mass transfer method and device for micro light emitting diode chips
+5,US-11342620-B2,20220524,sense,793c5a366936052411709ebf341a1a277b361fed24a59e727b8b9a513ab2c7d7,Battery module scalable in three dimensions
+5,US-11359274-B2,20220614,pulse,bace9ad00f6e6619d3e51dfed2d4da7c8b9fc74562247bd0c63a613bac57838c,Electrically and magnetically enhanced ionized physical vapor deposition unbalanced sputtering source
+5,US-11380966-B2,20220705,titles,a3ba745691cfdb41333cf4a5a8465e3426fb48602c57426dd343311a7d363370,Secondary battery having a structure for suppressing multi-tab short circuits
+5,US-11387500-B2,20220712,titles,931f8ce22264657fa5b8d85f291c01b8451861978d3ebd7087aee5671481ecb4,Multi-tab battery cycle life extension through alternating electrode charging
+5,US-11462774-B2,20221004,pulse,7eaa172a7bbf3bf7542cff1f6896ccea7e23e7e1658b1b078fb3c80535910ee6,State of charge dependent plating estimation and prevention
+5,US-11469452-B2,20221011,route,8445378ce81b3b5eeae0c8432c00be31ffaf978b9c700e09548b90adebb66dfa,Capacity regenerable excess electrolyte Zn ion battery
+5,US-11552336-B2,20230110,sense,77035aba81a750830596cbd9b874aedf95187a2c0b89bccbc014c5ad156b9dd3,Battery pack
+5,US-11635473-B2,20230425,sense,387f1974fcd560df15b16e63b01c51571bdf544e4bde85645855e5ed28094e1e,"Secondary battery for testing internal short, method and apparatus for testing internal short of secondary battery using the same"
+5,US-11641047-B2,20230502,titles,f7581421cced81e472af141fb8a265d1f93f8fbc289617413cb5dc174a9bb29d,Method for manufacturing cylindrical battery having multiple tabs and cylindrical battery manufactured using the same
+5,US-11656283-B2,20230523,sense,bb3af14b39ed5d719b9e7b147848901571b8972c87b87759b16429f5041ced48,Method for determining dispersibility of electrode material layer
+5,US-11677120-B2,20230613,sense,65de5948ffcd410bd714c7f56b0da2e9fc50fba3a6312d68e4a31127d8cf81c8,Battery configurations having through-pack fasteners
+5,US-11699815-B1,20230711,sense,d1e2c2945323dcfe49efeb9075f4b813c15a254297f1cf82ad9715b0321efced,Stacked battery components and configurations
+5,US-11831042-B2,20231128,titles,e402d8a7f99cf90ec5bcea52cc0f61c28b4e2c883f62c29811df9e5a95c5dca2,Multi-tab battery cells for improved performance
+5,US-11848426-B2,20231219,pulse,17affec7fb113ca55f1be2d3bf2ef50bf31f9e74b91e9b261f059436e30f6ff3,State of charge dependent plating estimation and prevention
+5,US-11984564-B1,20240514,sense,7ac626a268b2626c6c4d56f1dd0caa9bf76d53374faf4f4aab3c2cbe514947e3,Systems and methods for minimizing and preventing dendrite formation in electrochemical cells
+5,US-11996546-B2,20240528,route,fec4da07cfd64148c32c60d714218803d681ed68471c7c50947c948fcc956d62,Secondary zinc-manganese dioxide batteries for high power applications
+5,US-12002982-B1,20240604,sense,68dc8238887e7a7e634f6fcd07dc1bb8423eee7b6aa114263c5c00695e9664ce,Battery pack assembly
+5,US-12027688-B2,20240702,route,d630d194017847c3e3739d800f01c1f548fbc18396e95cc25ed0008b51e57ccc,Method of manufacturing negative electrode for lithium secondary batteries
+5,US-12077849-B2,20240903,pulse,f117661061dcb276461e3f07e7cfdaebf69dac3a0d22ad999b23b15229c45de9,Electrically and magnetically enhanced ionized physical vapor deposition unbalanced sputtering source
+5,US-12088103-B2,20240910,titles,80c792c9e2234cfa01af02fd514d23af2fcd6da9abeae855889af2f11d1085eb,Direct current distribution based charging/discharging system for battery formation
+5,US-12095058-B2,20240917,route,0a5d585c9f7a6d38633b1899068c9a36e48e1f4b131955432177e9ae2acb312c,Method for preparing copper-based negative electrode material by using waste battery
+5,US-12119458-B2,20241015,sense,9424bcfb2c5475b97d45e3efa747930cc2954b0137e45dbce117e8bdfef4be68,Systems and methods for minimizing and preventing dendrite formation in electrochemical cells
+5,US-12146235-B2,20241119,pulse,c5f4f9620e32e02ac84c624672f974be9acd3a42ee86e254f707740a2796d074,Plating and deplating currents for material co-planarity in semiconductor plating processes
+5,US-12170376-B1,20241217,sense,7527dfeea8d100211ea81be6db21c9be245113a806a054040514b01e07192786,Battery configurations for cell balancing
+6,US-12212022-B2,20250128,titles,f695ff2b0164bea0e4591a4f6c1b26eebad6bedd473bc0eed25c0b179a5e2fab,Multi-tab cylindrical battery roll core and lithium ion battery
+6,US-12217949-B2,20250204,pulse,7b3a3cce5c3ea310824f6265efa9018b2455270acf9304539ed35976e4dc19fc,Magnetically enhanced high density plasma-chemical vapor deposition plasma source for depositing diamond and diamond-like films
+6,US-12224417-B1,20250211,route,e8f237a2831877246968128e04c7f57a5648253b0bb245c4bcfa2d990f5db78c,Intercellular support structure of a battery system
+6,US-12237477-B2,20250225,pulse,143a8c1bcc92af7e6ce10b73cbe69a7947b86ae7fa734f20b0ac94faec27db6a,State of charge dependent plating estimation and prevention
+6,US-12241174-B2,20250304,pulse,10f8d5cf1be4620dd7666a1377cd6ab03c87b79aeb08fcec0efe9925e5b34dbc,Method and device for induced localized electrodeposition on back side of thin-walled workpiece through laser irradiation
+6,US-12278344-B2,20250415,sense,8473b58658cf90b940a5d55e9d11a0748b3d5c3ad4a8b15fcea432b2e4fa43fb,Systems and methods for minimizing and preventing dendrite formation in electrochemical cells
+6,US-12359331-B2,20250715,pulse,5e30db0f70410f99a89f1bbb4f4bcf13c7d441eb5c0da82ab221c31346f12190,Method for electrodepositing a functional or decorative chromium layer from a trivalent chromium electrolyte
+6,US-12444784-B2,20251014,pulse,40ab93d8b6afd5d498891f01f9f58f2b2b122b33dba82d80779ff2142a8a3d88,Method and system for determining parameters of battery pulsed heating
+6,US-12444807-B2,20251014,route,59605e297e19cc66d75cfe79f6c094e3e5c415456470e44df26d8f6c055bb5c5,"Modified polyphenylene sulfide (PPS) and PPS modification method, PPS solid separator, prefabricated zinc salt separator and manufacturing method thereof, to-be-filled zinc-manganese secondary battery, and manufacturing and application methods thereof"
+6,US-12466389-B1,20251111,pulse,010758f64f0f24526ce4a77f1a00bb8e43301c2e255d8d13f97d699f5c2e5ff7,System and method for controlling fuel cell hybrid electric vehicle with sensor fault tolerance
+6,US-12525815-B2,20260113,sense,e3b932f927bba73ea6cc17173b7d6df96b9ce87b257b47a450d3fdba1bdef4c2,Distributed battery management system for electric vehicle
+6,US-12548809-B2,20260210,route,7939a9d6dd3460800db5e45acce29607093aad1ba0f8d67de9516abd44047b5d,Long cycle life lithium metal and anode-free cells
+6,US-12567611-B2,20260303,sense route,c5a054b665c250d08d06a253b36f51efcfe95be0d2d13e882fea0761ecd0bcbd,Interwoven voltage sense harness of a battery
+6,US-12646770-B2,20260602,titles,8d149681d7c63b6f04e8a7f1a76c1883a8dc24c723b096315955238fe3262608,Cylindrical secondary battery having an electrode with a multi-tab configuration
+6,US-12646776-B2,20260602,sense,2f6ed9603989c6493a177e9ad40c45d91c8ec30eb5803790e784db3ebd4f71bb,Cell assembly to which longitudinal extension structure of pouch battery cell is applied and battery pack including the same
+6,US-12686937-B2,20260721,pulse,d37b71c77a37aa9af05d1c0342480f4d597343b4aca1b6b9dd52a096e4f084de,Electrodeposition of molybdenum disulfide dry film lubricant coatings
+6,US-2001019935-A1,20010906,sense,27251d7b868b3dfaf040a40fa7acc548a5c655221155ca74db5fa26fbac01604,"Battery powered, riding, floor burnishing machine"
+6,US-2001053647-A1,20011220,pulse,d55030f72843ca62df6b071c7790588afe174199484986204078e9b5df67f976,Porous structures having a pre-metallization conductive polymer coating and method of manufacture
+6,US-2002020628-A1,20020221,pulse,ebdb842c55dcf4cb413a8f081d3519418568d8a3ef3c680c48cb609ca66ed628,Plating method and apparatus that creates a differential between additive disposed on a top surface and a cavity surface of a workpiece using an indirect external influence
+6,US-2002099320-A1,20020725,titles,e463ecf10164fe754f239e1190d90afbc40847c5c6b9d1725b1c0389fa1bd974,Iontophoretic electrode with improved current distribution
+6,US-2002130046-A1,20020919,pulse,07a37b79c3b8036e16dac9a13f1b029f0ee443c6aba4ef0042f0624dc6aed4bd,Method of forming copper interconnects
+6,US-2002169516-A1,20021114,pulse,9b23a5efb0195cb0af11b707e443e25af1d8f6343d7d0f749db3a86db5cc6ad7,Method of controlling an electrochemical machining process
+6,US-2003038036-A1,20030227,pulse,47875cbb6f9c99975ade0ca6707c288c8ad1cd42624e543d4076e5f61882dac0,"Method of direct electroplating on a low conductivity material, and electroplated metal deposited therewith"
+6,US-2003099884-A1,20030529,sense,28c377cb6fb533daa16127b8192dcc176121a893d46753cb60111660488ef9d1,"Battery structures, self-organizing structures and related methods"
+6,US-2003146089-A1,20030807,pulse,bb876aead5cde50728d22b3a2f12bf2b3277ac505a669179d293bc58259855c5,Plating method and apparatus that creates a differential between additive disposed on a top surface and a cavity surface of a workpiece using an external influence
+6,US-2003169160-A1,20030911,sense,b241be52b6829b4eadaba25890a61952b2d8403fc655d67eab13efe35373c6c8,"Rear-view mirror with multiple interchangeable signals for vehicles with two, three, four or more wheels"
+6,US-2003183527-A1,20031002,pulse,c0396ce1377823cc8ddb30ec25808a4954b855de3a3fbacc0bb82a0a0eb0a49f,"Method of direct electroplating on a low conductivity material, and electroplanted metal deposited therewith"
+6,US-2003183528-A1,20031002,pulse,1a70afdfa3a4b1b44655d9f4edaaf68448ecb8aa41102b5cd94ffabf37af8278,"Method of direct electroplating on a low conductivity material, and electroplated metal deposited therewith"
+6,US-2003201185-A1,20031030,pulse,fe6dfdbc69ee74e35ad2337d40cd7415f88e8701fda6a608e1afeae761f11e0d,In-situ pre-clean for electroplating process
+6,US-2003234181-A1,20031225,pulse,24a99d7ac52a8fc905e176947572ca3b2206e4a2e2bb9bbc121ff3e46034826e,Process for in-situ electroforming a structural layer of metallic material to an outside wall of a metal tube
+6,US-2004045831-A1,20040311,pulse,92b5f70f7b4d91d6dc9acbdd30bb7a781ee1bab195a036a2366ce5606cbb56ca,Ecp gap fill by modulating the voltage on the seed layer to increase cut concentration inside feature
+6,US-2005000819-A1,20050106,pulse,19f8f6c9bd8c07efe22ae9a065cafe59e059ece1c5297c5ef97da06e296912b6,Method for producing adherent coatings of calcium phosphate phases on titanium and titanium alloy substrates by electrochemical deposition
+7,US-2005139478-A1,20050630,pulse,8021c289d7c7feb36ab0da5c2a59c80537bd5fca7acf050fa9fca6b5e2325603,Apparatus and method for electrolytically depositing copper on a semiconductor workpiece
+7,US-2005157475-A1,20050721,pulse,3ab62aa7c0299c322ee89c44fb29da3332cade71e9deb48e35f18b61f99ac8b0,Method of making printed circuit board with electroplated conductive through holes and board resulting therefrom
+7,US-2005202173-A1,20050915,pulse,1ec1cfe8dc1757ecca183eed3dceff25dfdb8d173eb59cfb0b98839aa17e9157,Diamond synthesis
+7,US-2006144711-A1,20060706,pulse,b17bd7bf90396ec9c885cff3d851e47bef2e2ab2e7c3030226095d9195f51ea1,Electrochemical machining device and electrochemical machining method
+7,US-2006151328-A1,20060713,pulse,d28e7919be45592d2887a61ebddf8ece0029f34107bad6e8cf9920209fb8bdd8,Method of electroplating a workpiece having high-aspect ratio holes
+7,US-2006207885-A1,20060921,pulse,3c253d4915b4fe41a9023abf9576d17b44ccdc3f78144e43b81bbd675a650cd8,Plating method that creates a differential between additive disposed on a top surface and a cavity surface of a workpiece using an external influence
+7,US-2007279051-A1,20071206,titles,9c5a53b44a02a151263d107182acc163e55c20842e4c8c3cbfdcd4fa59959bd4,Fuel Cell Current Distribution Measuring Equipment and Fuel Cell Current Distribution Measuring Method
+7,US-2008070102-A1,20080320,sense,810d734bb1ca431b8268c4c47b49549bbc0e7f53b522008036b6bb4e81165cb8,Assembled Battery and Manufacturing Method Thereof
+7,US-2008236441-A1,20081002,pulse,5bd6ed0caf93482134eae31282b2cd2a3e336a28e41eca7424a53847ad226a69,Aqueous eletrodeposition of magnetic cobalt-samarium alloys
+7,US-2009047574-A1,20090219,sense,400f844fa10ddb0d592e3ff587066cbdca384577bec17ddc6618914c5b87e7b7,Battery module
+7,US-2009076343-A1,20090319,sense,eb085c46e7e7281261ec8bd263587e87a72ff23c4b68a42dd54ffcab8be92dfa,Energy Management for Adherent Patient Monitor
+7,US-2009104510-A1,20090423,sense,d84f9c6e7a0eeb153bf7aa5a96e856a7facf75db11aa6279ca19aa0d04aaa3ae,Lithium rechargeable cell with reference electrode for state of health monitoring
+7,US-2009159451-A1,20090625,pulse,d422f8b94b32daa6704b6ae7c9c57c67ec67c1e7029ad7a4ef98486d6aa20d57,Variable property electrodepositing of metallic structures
+7,US-2009214954-A1,20090827,sense route,b2be611d391c4c7f53fbffbb665fc3490cf29a5627623772bb229bfaa7062f4d,"Negative electrode material for nonaqueous secondary cells, negative electrode for nonaqueous secondary cells, and nonaqueous secondary cell"
+7,US-2009236230-A1,20090924,pulse,07130459c2f6206d9b7c9eb41aa1bfbdd83fb4f4cb34cb33a8fb6ef8852cf3c4,"Galvanic process for filling through-holes with metals, in particular of printed circuit boards with copper"
+7,US-2009301889-A1,20091210,pulse,3b0dec52e131e198da44e27c198097aec05f029d2d2eb2798198008386f66e73,Electrolytic Method For Filling Holes and Cavities With Metals
+7,US-2009323293-A1,20091231,sense,f5671cb7808bc44858bfc4f5550ad6b7776ca676b5de222652adf428588dfbc1,Battery Cell Interconnect and Voltage Sensing Assembly and Method for Coupling Battery Cell Assemblies Thereto
+7,US-2010003603-A1,20100107,sense,e03364a19c9ee87494f4d22062a7172fccd9c30b422473e0e233b1ffff6d56ef,"Battery structures, self-organizing structures and related methods"
+7,US-2010058578-A1,20100311,sense,dd3b770f9002878329d7dbc47237342d9133cdf6188ed9068468b2f1840db233,Method of making and using composition and energy storage device
+8,US-2010206737-A1,20100819,pulse,44179b51d0a2ca768c5a7663c05f1d324560cb6ad5bbb3475e873ed09a3be8d6,"Process for electrodeposition of copper chip to chip, chip to wafer and wafer to wafer interconnects in through-silicon vias (tsv)"
+8,US-2010237829-A1,20100923,sense,46d4519cbcc7215084e7ed0a9ab9f4fd4361d0e66915b5614e6180d02689b8ae,Assembled battery system and assembled battery protection device
+8,US-2010276291-A1,20101104,pulse,189049d415c9fa0a10d2fe9b4739cff285e87baf8984603d47716c6d933a4edf,Device and method for the electrochemical deposition of chemical compounds and alloys with controlled composition and/or stoichiometry
+8,US-2010282613-A1,20101111,pulse,d029ff8b2453fef4a1f86de5618edacdafc1ee7c8cd8ac4d3f31362fb47ef706,Methods for tailoring the surface topography of a nanocrystalline or amorphous metal or alloy and articles formed by such methods
+8,US-2011037439-A1,20110217,sense route,ad864a3df78fefe58187f910766ea592e53a4bd8f63966d7baed2a9719bae9e5,Increasing energy density in rechargeable lithium battery cells
+8,US-2011256356-A1,20111020,pulse,c486a1d92b2f9e25dd83885b9d754a8f80bf927f3abd36f563e7d5ae7084dabe,Metallic Structures with Variable Properties
+8,US-2011264381-A1,20111027,pulse,6d7d1b822183978cbb9e7919d8ba04de8883163d3ec1d63bfa8409f8a1368949,"Systems, methods and computer readable media to model kinetic performance of rechargeable electrochemical devices"
+8,US-2011301931-A1,20111208,pulse,0e4f2f09d5923ac489968af8b2518e0c143865d4d6ba4832a8d5747f24be8c99,"Systems, methods and computer readable media for modeling cell performance fade of rechargeable electrochemical devices"
+8,US-2012003520-A1,20120105,sense,1c02e31a02f2f7a095a564c2238ef521f07a2fc6d9ca49d3ce3552364993c29f,"Lithium Secondary Battery Unit Set with Bus Bar, and Lithium Secondary Battery Set with Bus Bar"
+8,US-2012024696-A1,20120202,pulse,deda6535cce139004c863536c9ba7f45d57199b4a1d16a5fae5e302a74aa96cc,Electroplating Apparatus
+8,US-2012049102-A1,20120301,pulse,c6466a077e3b55f82f543117ace9ead35b240e0af47248a5f36b7379dc1e8033,Aqueous eletrodeposition of magnetic samarium-cobalt alloys
+8,US-2012115017-A1,20120510,sense,e6158e7a31c0c78b7d3abdee6b396f01a43cea1f1a200080181f43cf3668d5c4,Battery module
+8,US-2012181179-A1,20120719,pulse,1e91dde68867630455570d9abf7e5b44de5307446f9c4852fb928e74345ebf74,Method of electrochemical machining
+8,US-2013026969-A1,20130131,route,30bfbfec3fb305a7e25e097294e4f13308e9d8cb94d464553b7082a5ecfb748c,Tube-structured battery to be inserted into living body
+8,US-2013071738-A1,20130321,route pulse,f6e8eef4bdb92036ec0bf2bf59d393f1ed123a5216d59f72785d61f28da0af4c,Soft package lithium battery tab material and its method of plating and application
+8,US-2013101869-A1,20130425,sense,907f9802a33dc540d67a33bee85605f09a935c0f6763c39d9815165bdf4e76cb,Integrated cell voltage sense line fusing
+8,US-2013168262-A1,20130704,pulse,e5fd8e34f0932ea260ea3ad6ff099db9d8a5ffc06945f462cb02f9b12f9bd058,Method and system for electrochemical removal of nitrate and ammonia
+8,US-2013183559-A1,20130718,route,976ce9e7975fd9fc2e329d27b2a809d153ce71a8600ef9345d821e6b9e5f5ba3,Lead-acid battery design having versatile form factor
+8,US-2013216878-A1,20130822,sense,f8dd4bdb9d542615f3f948aad8667d282894eaceac1cae54b2d018775cbb0851,Battery cell interconnect and voltage sensing assembly and method of manufacturing the assembly
+8,US-2014023888-A1,20140123,sense,ae59bf067a1da1bd946a81108db130ea68095e791fb3b77e1842aa0d0d84aead,Lithium rechargable cell with reference electrode for state of health monitoring
+8,US-2014087238-A1,20140327,titles,a5ef47f06d1db1ed04bfa3c9c382381d4f77eee488b498c5711314e4909dfc3e,Battery plate with multiple tabs and mixed pore diameters
+8,US-2014209455-A1,20140731,titles,7fab86fe2365462fd0a43174c62b3d884cef4287265137ee4ef1774090036ad2,Permanent system for continuous detection of current distribution in interconnected electrolytic cells
+8,US-2014224661-A1,20140814,pulse,212e270b90fedde3a56e307f6df659c6d827240b772495a1870d1307720995ba,Current ramping and current pulsing entry of substrates for electroplating
+8,US-2014318973-A1,20141030,route,0442b00b76141e7a928a8d04af1bde4f93b9dc6c53aaead6f1151af788a4e2a5,Electrolytic copper foil and production method of electrolytic copper foil
+8,US-2014350635-A1,20141127,route pulse,a044f23353d6200dde7ece403b0e13ff95daad3d78eefcd4fc1c6225a438c434,Deep brain stimulator and method of use
+9,US-2015037634-A1,20150205,sense,ebd1d6cf3101ba06a372b3c320ca17ac48b315d9fab3bac50140dca3efb3966d,Printed circuit board interconnect for cells in a battery system
+9,US-2015063072-A1,20150305,sense,6ba8da1046af8012f893ce3cfa9b60bfc6173a36db1601de2f3594060891cea4,Injectable acoustic transmission devices and process for making and using same
+9,US-2015303439-A1,20151022,titles,1c71a88c93a9ef7c6c3745de61e75ab16f712db22f7c6c736194ab109e6f5237,Rechargeable battery having a current distribution member
+9,US-2016002800-A1,20160107,titles,8b1a2ea88abeaec0f7c1cb43f890b560919fb0bd5df5b6f415349b6345cbe99b,Device for monitoring current distribution in interconnected electrolytic cells
+9,US-2016069965-A1,20160310,sense,23d48c9c64cf4e1273b17ff069e923c80740a1f84948080d43956c84245812e2,Systems and methods for testing battery tab electrical connection quality
+9,US-2016115608-A1,20160428,titles,f925dfd34c1bd3755116767a5192a8ce6e5c181a292c560859a5d1e3aac34030,System for evaluation of current distribution in electrodes of electrochemical plants
+9,US-2016133908-A1,20160512,sense,9e52a0d1a4f06d76ed88e5705230754c29b6490a669400d378b488b1a26fa051,Bus bar for a battery connector system
+9,US-2016240893-A1,20160818,sense,a2e585db8a757b90aafaa594fdf5e64a9e5bbc8031f8b4b4355f8dafb7b5cfbe,Detachable voltage sensing module and battery device having same
+9,US-2016270241-A1,20160915,pulse,b43e04f738c512f0ec78a729d7a53f1f667938c4fe4d3f4cbb9acc361dfc3827,"Galvanic process for filling through-holes with metals, in particular of printed circuit boards with copper"
+9,US-2017021172-A1,20170126,route,872e2695eb6158017e584e945eb325a257025ba79f3ceb7372543d4546188842,Systems and Methods for Enabling Appetite Modulation and/or Improving Dietary Compliance Using an Electro-Dermal Patch
+9,US-2017047572-A1,20170216,titles,ca377536d40df1bd8077b51b94003214dd47ce5030db8d112f0d186474a65006,Current Distribution System for a Battery Assembly Utilizing Non-Overlapping Bus Bars
+9,US-2017214102-A1,20170727,titles,fa77012b98eaaf05a69ff48953d2f7f8a1d1c7e8b63c3a065ce0a464214b81d8,Current distribution for battery pack management
+9,US-2017314153-A1,20171102,pulse,22a4bcb112b9e7536cbbda57786e704c9a32caeed59903d2ee1b7b95c15d73cc,Trivalent chromium plating formulations and processes
+9,US-2018120386-A1,20180503,sense,3048fc4e3547bdff14a130501d4ff8effd5d07bb4579c19613c5d97107eddb55,Reusable battery indicator with electrical lock and key
+9,US-2018123175-A1,20180503,sense,e728d5482a141c626322bdc31800e98cf3f96e2675daea15b207ccf7ac34aa9c,Dual sided reusable battery indicator
+9,US-2018342722-A1,20181129,titles,12e0c3c00ee2bffee4512dbc91c0f28006932ef5567c9eced59a5da30a5ce54d,Multi-tabbed electrodes having high aspect ratios and batteries incorporating the same
+9,US-2018355497-A1,20181213,pulse,e0c1e27f862678ac02f5e486a791df78a505972b2068cfbd7fac8c873aeb8ed0,Compositionally modulated zinc-iron multilayered coatings
+9,US-2019009097-A1,20190110,sense,ad256dbdcca462003b577315734f63bfcf79d6bc296bfd8f70221a8b6ac1edb5,Devices and methods for positioning external devices in relation to implanted devices
+9,US-2019020013-A1,20190117,titles,15657ad4f58b94ea58b78ea4652674dff7795fe1d52c29325524afb994fef49b,Multi-tabbed electrodes having current-optimizing electron obstacles and batteries incorporating the same
+10,US-2019113579-A1,20190418,sense,088cdd703d39e18001db0f6a572f0e4d314d3aedc1e85e48544a5b8406dc614e,Reusable battery indicator with electrical lock and key
+10,US-2019136400-A1,20190509,pulse,c2979d89b892155cbc390579427fc88fbd320598221c5a2f9234c511b7deb23c,Synthesis of lithium manganese dioxide micro/nanostructures
+10,US-2019157728-A1,20190523,sense,275a2f1bcc23ea8f65d7c929e517eb7099f41492c0c05ef43655ffea6420eade,Methods and vaccine compositions for the treatment of b-cell malignancies
+10,US-2019229378-A1,20190725,pulse,4006a14e74188f51bfadc9224c13ffe346125237b7da3770394fdcfbc85a6f22,State of charge dependent plating estimation and prevention
+10,US-2019264344-A1,20190829,pulse,3d164f5f876c4420afc5628a93aedb1baf8384db4a5ae370ced11fc037bdc18d,Compositionally modulated zinc-manganese multilayered coatings
+10,US-2019319314-A1,20191017,sense,1dca949a2617598b933e0d67ce873780396aca3f4923513025a98cabf46b65bb,Electric vehicle battery cell with sense tabs
+10,US-2019363401-A1,20191128,titles,2cd981cefa7c01a263b703df23574a88430b80cb85d43c717132f8ab67520cda,Secondary battery having symmetric multi-tabs
+10,US-2019393474-A1,20191226,titles,9fb20de4efbf103ab449ef967f6689e9538c5a2be45d2fb250e4fcf4a94bfaab,Secondary battery having a structure for suppressing multi-tab short circuits
+10,US-2020341074-A1,20201029,sense,0bc2133359256a583d0a0ab9b226f64c0afe5888e9881db6c51e1c390d3b883e,"Secondary battery for testing internal short, method and apparatus for testing internal short of secondary battery using the same"
+10,US-2020388828-A1,20201210,route,faac23e6e2b7939aa4d9c34d773275f35de2da35200cfcafa2c4a7f6d224c6cc,Secondary zinc-manganese dioxide batteries for high power applications
+10,US-2020395593-A1,20201217,route,261ec78f6617bf0adce400d4355ab8234ec926bd73c987843e1b7eacbf5d574b,Anode pre-lithiation for high energy li-ion battery
+10,US-2021028502-A1,20210128,sense,196d3a5c2e0f21e57e5da51249ffd99ed43380e48d86dfdafd38303fa9a7fd8d,Battery pack
+10,US-2021098278-A1,20210401,pulse,a592d0a74d1b3fb9db67109879001a126d0524b86b7914666dcd5028b52dce6f,Mass transfer method and device for micro light emitting diode chips
+10,US-2021143488-A1,20210513,route,6899d31db31b519f2db3edcef010c9d33fea2ba5a339242cc3f273434bd3f589,Capacity regenerable excess electrolyte zn ion battery
+10,US-2021151810-A1,20210520,titles,023cb1d821cca621b2bb883e65e366dc296e04a3f11e530ffbba05f7cd7e7664,Multi-tab battery cycle life extension through alternating electrode charging
+10,US-2021156922-A1,20210527,sense,c622a6d16f7c7ca91d74c2036b703da6c53312041a2745e27dbd44e2a89b6eb7,Method for determining dispersibility of electrode material layer
+10,US-2021159574-A1,20210527,titles,27665e650e66afd0aff4b931d571e2900da8a1b4e13cde3e6a1f38a79f3b75a8,Method for manufacturing cylindrical battery having multiple tabs and cylindrical battery manufactured using the same
+10,US-2021226193-A1,20210722,pulse,4012ec1246f5b611f68f25e3b8072ac3ecdf707c5c2f0702b5c00849d4d81369,Method of Electrodeposition of Electroactive Species at Solid-Solid Interfaces
+10,US-2021257602-A1,20210819,route,66d179019feba5a3b0e80ee13f9609a2d15bb729026c9e0eded0da824f61825b,Method of manufacturing negative electrode for lithium secondary batteries
+10,US-2021399387-A1,20211223,sense,e6469730831a9806db49f907b2ee5e62f7109ba54b104a50c99c1d9f1081cfad,Battery assembly and electrochemical device
+10,US-2021408643-A1,20211230,sense,ce9a0b5dd760a2ca5e03f1d5c0b5742ba2f33e5dba625fb8eb4ac6475e41c2f0,Battery assembly and electrochemical device
+10,US-2022013874-A1,20220113,sense,790e4b93070d5262596622e21a0ce077e06079d381642310e46c1905779766dc,Battery assembly and electrochemical device
+10,US-2022042168-A1,20220210,pulse,5715f9f5e51fee055ef66819fa32e96dd01217c8393d8d5845b6f6e29f85a8bf,Magnetically Enhanced High Density Plasma-Chemical Vapor Deposition Plasma Source For Depositing Diamond and Diamond-Like Films
+10,US-2022077444-A1,20220310,sense,d1c3b3edd2990e9dd81b81c53a5bf6a3064aa35812d216873eceebb4b86c01a8,Battery configurations having through-pack fasteners
+10,US-2022102817-A1,20220331,titles,04846b31ca021ffd82c326f9b300b0ad637fb5aa165b4d7abca1609d2da36ede,Multi-tab cylindrical battery roll core and lithium ion battery
+10,US-2022154364-A1,20220519,pulse,00dfc25bb67ec57689b857514797e782a877b074d2741b01ccda348206c8a921,System and method for controlling electrodeposition coating
+10,US-2022224139-A1,20220714,sense,c5578ef56073c875f224f6348882303a8a19109346fe65e39133074ee177f711,Distributed battery management system for electric vehicle
+10,US-2022259719-A1,20220818,pulse,2b2f9581dc7e416633a962990fd30be5a2a57571231b7d35f9e20540e4bb020e,Electrically and magnetically enhanced ionized physical vapor deposition unbalanced sputtering source
+10,US-2022271358-A1,20220825,pulse,055a74692f2c0825fb02f1a40153dab2dc91314a1ac4b0761f27313c4104fcf1,Method and system for determining parameters of battery pulsed heating
+11,US-2022336842-A1,20221020,sense,424e9dd9200923ff5d3881919e52a1fa71445128567dd4e67323c160de3f2bbb,Lithium-Ion Battery Module
+11,US-2022384917-A1,20221201,titles,3345b3cc8a2e9ab10bb4226a463d46830356bc1813a1f5f0fe600e4df0f7f099,Multi-tab battery cells for improved performance
+11,US-2022393146-A1,20221208,route,6c5fc1be284cd4d8b2521b4353a705ea6065b38f165b3878f8fe7c1565acf6af,Processes for the alkaliation or re-alkaliation of an electrode active material
+11,US-2023040026-A1,20230209,pulse,8551784ad63120b755ba9adf92f8239fac3d4e0479e5aa0bdd7b357d2160577a,State of charge dependent plating estimation and prevention
+11,US-2023055592-A1,20230223,titles,56d2a5795bbd23324baef8bbdfd770f20d8d6f23740e355d08e6c71a292de83f,Direct current distribution based charging/discharging system for battery formation
+11,US-2023075205-A1,20230309,route pulse,23c498edc6b0a7f6c5559dbd81a2aadcda98dad8d46ef2c186eb05ec38deef72,"Devices, systems and methods for cortical stimulation"
+11,US-2023106403-A1,20230406,route,368933d6f29b2fd19a4db8ac58e27b184204db003bf4b719dd0b0a52ed182e1d,Long cycle life lithium metal and anode-free cells
+11,US-2023243057-A1,20230803,pulse,0897d166980a7de158c51a18b03d1c6a27b1819ade651df18625ee46f715bbfe,Method for electrodepositing a functional or decorative chromium layer from a trivalent chromium electrolyte
+11,US-2023251318-A1,20230810,sense,2726626dbf85a7f485b81aa80295eab33a36a1bfd9c37491b7a9d4c5b621bff6,System and method of determining dynamic state of charge in an energy storage device
+11,US-2023279576-A1,20230907,pulse,9194fae6d798ce5f70cacd3e63033ea0a55b0ad6a99e43daba66ac000ded50c9,Plating and deplating currents for material co-planarity in semiconductor plating processes
+11,US-2023318021-A1,20231005,titles,033af74e65b8d8cdfd85d2fbcc4496034ffc44dc1a8057aaca4dd832bd0be856,Method for Preparing Multi-Tab Battery
+11,US-2023327099-A1,20231012,route,6a4602a5da2cd8af264d3ad1988c042618076834a9130021deacdb8f35445895,"Cathode for lithium secondary battery, lithium secondary battery including the same and method of fabricating lithium secondary battery"
+11,US-2023343980-A1,20231026,pulse,ab6dd20b8c959ddb67d18bb8db80465da8e43bc0b78d1c242837644f8ad3920b,Methods and systems for operating redox flow battery
+11,US-2023411705-A1,20231221,sense,1c187220b3973ab26601c3940053767eb4e89e21d0be12f0ef6d02df4c2f11f4,Lithium iron phosphate battery module
+11,US-2024047759-A1,20240208,titles,5008cf35eef7692cab558018c48675b9e7555204432faebf451f6c3a3b93028b,Diverse electrode cell for adjustable current distribution
+11,US-2024047772-A1,20240208,sense,e271b3f204eb08a247bf09d0d864452c5f5ae222d33182abf2d4c601e6eb34fc,"Electrochemical cells and electrochemical cell stacks with series connections, and methods of producing, operating, and monitoring the same"
+11,US-2024120558-A1,20240411,pulse,0179ac51777c964419316af170bee6a6f3ef77c26fce45a711989d9cdbcfeb46,State of charge dependent plating estimation and prevention
+11,US-2024222732-A1,20240704,route,f8a7a6232268f89a491907f703cd0405681d03b4781b4ec08b51f7ccc99afadd,Method for preparing copper-based negative electrode material by using waste battery
+11,US-2024229283-A1,20240711,pulse,30b83f4c09c0c4488d1f976e671dc832b116c01d9ddcc7ae9f4b0160438aa89a,Method and device for induced localized electrodeposition on back side of thin-walled workpiece through laser irradiation
+11,US-2024291050-A1,20240829,sense,c2ab5bb4dbf94fb6a67f0d07ad4dcac16038246df4d85c350f3d799129de7758,Systems and methods for minimizing and preventing dendrite formation in electrochemical cells
+11,US-2024307932-A1,20240919,sense,f7b1b903d2775d2f56242717a0a88a55de3544735238c813c380be8c3441c975,Apparatus for disassembling a pouch type battery
+11,US-2024363828-A1,20241031,sense,7a158282fb440644bb19d30f5e73afc5bb4fe119555ae536c6d2a2ac573053c4,Process arrangement and method for fabricating an electrode for a battery cell
+11,US-2024372214-A1,20241107,sense,ea1f49e797ccb11a499f07fae3aadee8cdde1ae0daa8fddf4b3ec4bee6a90681,"Electrochemical cells with multiple separators, and methods of producing the same"
+11,US-2024387794-A1,20241121,pulse,975ee555aaccabce74fd8337a494e992aa5d3323fd846fb912c483f22c7c31d1,Pulse plating of lithium material in electrochemical devices
+11,US-2024429466-A1,20241226,sense,0188e06c658bc4f5a6dfbffdb12c5c62f541c77ffc3b507fb10c8324c499372b,Systems and methods for minimizing and preventing dendrite formation in electrochemical cells
+11,US-2024429482-A1,20241226,pulse,0e9caafc2b4784d4ac51812e8f185571891b0c47c9561a6b4d128be3fc945dd6,"Battery heating method, heating apparatus and heating system"
+11,US-2025027223-A1,20250123,pulse,4f541b297302c502f7bd33917216b7434ea2fafce9f90071e55fe820c566bbfe,Electrodeposition of molybdenum disulfide dry film lubricant coatings
+11,US-2025042278-A1,20250206,sense,d730aa5de30e952087462f687eea633d100c6c7c1228848cfd78148006d6d60b,Jump Starting Apparatus
+11,US-2025125504-A1,20250417,titles,70f3e136821132e7edca173c2413ab7542d54ab3b298ce030ecef2075d18ef98,Multi-tab battery and electronic device
+11,US-2025174824-A1,20250529,route,75707df3ba595f7539f873995ee9b995fd1bd92b26bba5f4310f2be26928d3cd,"Modified polyphenylene sulfide (pps) and pps modification method, pps solid separator, prefabricated zinc salt separator and manufacturing method thereof, to-be-filled zinc-manganese secondary battery, and manufacturing and application methods thereof"
+11,US-2025187272-A1,20250612,pulse,966f1fb8f958d79268cc6cdf127b006fdfdb252ef081c064fa780ae3cae989f3,Using Target Maps to Provide Grayscale Control in Electrochemical-Additive Manufacturing Systems
+11,US-2025192202-A1,20250612,sense,d137a604700aec31f4904a4fe77bafb9649fb26288b623eece50037986154e2a,"Electrochemical Reactor, Electrochemical Reactor Systems, Processes for Electrochemical Reactions, and Methods Using Same"
+11,US-2025192246-A1,20250612,pulse,c0d266478604b3970913a6401631ef7f004eb38efe39e144d5dedfa7a4a3b4e3,State of charge dependent plating estimation and prevention
+11,US-2025260078-A1,20250814,sense route,5f0276e5b3627ff4bcd593dcf1ee48ca1aaa62037da65eb7ec5f79dc8e1bc260,Interwoven voltage sense harness of a battery
+11,US-2025293415-A1,20250918,sense,d22efba996366d36e2a4fe7c0b5896ad3e749117603ce712b9e3f5c1fa5c4535,Battery cell and battery module
+11,US-2025293528-A1,20250918,pulse,ca9d3830af98b835cec43a47841507d7d0bc5451b75c8f6632ed2258568ec18c,System and method for simultaneous charging of a plurality of batteries
+11,US-2026096425-A1,20260402,pulse,061f23d3297592617c3530ee94e9848c520e7cdff3c98afc7c63817601672978,Method for fabricating maskless dendritic silicon nanostructure array and silicon wafer prepared thereby
+11,US-2026097675-A1,20260409,pulse,5c6ae4d195b18041c7282e2f20edd21e565e64280200d3867c095f33569fdf5d,Apparatus and method for controlling a vehicle
+12,US-2026183612-A1,20260702,sense,efef93a5bf6683f496ef90ff3678652accc9293531a2fbdd9ac6aacc4673cda4,"Metal grating and cantilevered emitter holder and sensor improvements for pitching tunnel apparatus, system, method, and computer program product"
+12,US-2026221420-A1,20260730,pulse,ff7ac8f594084ea40a073165ce9d146fbe2c3f995617bac15198839003fb294e,Zinc electrode

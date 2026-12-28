@@ -1,0 +1,22 @@
+{
+  "bounds_ppm": {
+    "smallest_signal": 308,
+    "largest_signal": 4376,
+    "linearization": 7,
+    "instrument": 65,
+    "combined": 71,
+    "max_quartic": 291,
+    "max_sixth": 18,
+    "tap_ratio": 1,
+    "max_dm": 673,
+    "strip_peak_excess": 50803,
+    "deposit_peak_excess": 54555
+  },
+  "acceptance": {
+    "max_edge_ledger_with_error": 0.040429,
+    "prefix_before_profile_error": 1.0920792429109323,
+    "remaining_corrections": 0.0123299,
+    "uniform_stock_mAh_cm2": 0.993968228619839,
+    "headroom_mAh_cm2": 0.006031771380160958
+  }
+}

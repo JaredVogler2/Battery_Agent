@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 545" role="img" aria-labelledby="title desc">
+<title id="title">Model inventory and silent spatial error</title>
+<desc id="desc">At three percent kinetic contrast a differential law needs less uniform inventory than tied edges. A small spatial bias can defeat the law while leaving every tap unchanged.</desc>
+<rect width="1000" height="545" fill="#f7fafb"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="30" y="40" font-size="24" fill="#122c43" font-weight="700" text-anchor="start">Where magnesium returns can matter as much as how much</text>
+<text x="30" y="68" font-size="16" fill="#476073" font-weight="400" text-anchor="start">One electrode • 500 fixed draws of 0.9 mAh/cm² • model only</text>
+<line x1="30" y1="86" x2="970" y2="86" stroke="#c5d4df" stroke-width="1"/>
+<line x1="508" y1="103" x2="508" y2="490" stroke="#c5d4df" stroke-width="1"/>
+<text x="30" y="121" font-size="20" fill="#122c43" font-weight="700" text-anchor="start">A   Uniform stock needed</text>
+<text x="30" y="150" font-size="15" fill="#476073" font-weight="400" text-anchor="start">Unknown deposition scale, ideal sensing</text>
+<line x1="190.0" y1="205" x2="190.0" y2="411" stroke="#bdcdd8" stroke-width="1"/>
+<text x="190.0" y="431" font-size="13" fill="#122c43" font-weight="400" text-anchor="middle">0.9</text>
+<line x1="238.0" y1="205" x2="238.0" y2="411" stroke="#bdcdd8" stroke-width="1"/>
+<text x="238.0" y="431" font-size="13" fill="#122c43" font-weight="400" text-anchor="middle">1.0</text>
+<line x1="286.0" y1="205" x2="286.0" y2="411" stroke="#bdcdd8" stroke-width="1"/>
+<text x="286.0" y="431" font-size="13" fill="#122c43" font-weight="400" text-anchor="middle">1.1</text>
+<line x1="334.0" y1="205" x2="334.0" y2="411" stroke="#bdcdd8" stroke-width="1"/>
+<text x="334.0" y="431" font-size="13" fill="#122c43" font-weight="400" text-anchor="middle">1.2</text>
+<line x1="382.0" y1="205" x2="382.0" y2="411" stroke="#bdcdd8" stroke-width="1"/>
+<text x="382.0" y="431" font-size="13" fill="#122c43" font-weight="400" text-anchor="middle">1.3</text>
+<line x1="430.0" y1="205" x2="430.0" y2="411" stroke="#bdcdd8" stroke-width="1"/>
+<text x="430.0" y="431" font-size="13" fill="#122c43" font-weight="400" text-anchor="middle">1.4</text>
+<line x1="478.0" y1="205" x2="478.0" y2="411" stroke="#bdcdd8" stroke-width="1"/>
+<text x="478.0" y="431" font-size="13" fill="#122c43" font-weight="400" text-anchor="middle">1.5</text>
+<line x1="238.0" y1="205" x2="238.0" y2="411" stroke="#122c43" stroke-width="2"/>
+<circle cx="60" cy="180" r="5" fill="#b14c23"/>
+<text x="72" y="185" font-size="15" fill="#b14c23" font-weight="700" text-anchor="start">−3%</text>
+<circle cx="160" cy="180" r="5" fill="#007666"/>
+<text x="172" y="185" font-size="15" fill="#007666" font-weight="700" text-anchor="start">+3%</text>
+<text x="257" y="185" font-size="14" fill="#122c43" font-weight="400" text-anchor="start">1.0 available</text>
+<text x="30" y="234" font-size="15" fill="#122c43" font-weight="400" text-anchor="start">Tied edges</text>
+<line x1="190.0" y1="221" x2="457.95" y2="221" stroke="#b14c23" stroke-width="3"/>
+<circle cx="457.95" cy="221" r="5" fill="#b14c23"/>
+<line x1="190.0" y1="235" x2="302.21" y2="235" stroke="#007666" stroke-width="3"/>
+<circle cx="302.21" cy="235" r="5" fill="#007666"/>
+<text x="30" y="286" font-size="15" fill="#122c43" font-weight="400" text-anchor="start">Ratio alone</text>
+<line x1="190.0" y1="273" x2="212.11" y2="273" stroke="#b14c23" stroke-width="3"/>
+<circle cx="212.11" cy="273" r="5" fill="#b14c23"/>
+<line x1="190.0" y1="287" x2="288.65" y2="287" stroke="#007666" stroke-width="3"/>
+<circle cx="288.65" cy="287" r="5" fill="#007666"/>
+<text x="30" y="338" font-size="15" fill="#122c43" font-weight="400" text-anchor="start">Two signals</text>
+<line x1="190.0" y1="325" x2="212.71" y2="325" stroke="#b14c23" stroke-width="3"/>
+<circle cx="212.71" cy="325" r="5" fill="#b14c23"/>
+<line x1="190.0" y1="339" x2="211.68" y2="339" stroke="#007666" stroke-width="3"/>
+<circle cx="211.68" cy="339" r="5" fill="#007666"/>
+<text x="30" y="390" font-size="15" fill="#122c43" font-weight="400" text-anchor="start">3 internal lines</text>
+<line x1="190.0" y1="377" x2="220.25" y2="377" stroke="#b14c23" stroke-width="3"/>
+<circle cx="220.25" cy="377" r="5" fill="#b14c23"/>
+<line x1="190.0" y1="391" x2="202.87" y2="391" stroke="#007666" stroke-width="3"/>
+<circle cx="202.87" cy="391" r="5" fill="#007666"/>
+<text x="332" y="457" font-size="14" fill="#476073" font-weight="400" text-anchor="middle">mAh/cm²</text>
+<text x="535" y="121" font-size="20" fill="#122c43" font-weight="700" text-anchor="start">B   Identical voltage readings</text>
+<text x="535" y="150" font-size="15" fill="#476073" font-weight="400" text-anchor="start">Hidden signed current, parts per million</text>
+<rect x="566" y="193" width="24" height="144" fill="#ffdfcf"/>
+<rect x="590" y="193" width="24" height="144" fill="#ccece4"/>
+<rect x="614" y="193" width="24" height="144" fill="#ccece4"/>
+<rect x="638" y="193" width="24" height="144" fill="#ffdfcf"/>
+<rect x="662" y="193" width="24" height="144" fill="#ffdfcf"/>
+<rect x="686" y="193" width="24" height="144" fill="#ccece4"/>
+<rect x="710" y="193" width="24" height="144" fill="#ccece4"/>
+<rect x="734" y="193" width="24" height="144" fill="#ffdfcf"/>
+<rect x="758" y="193" width="24" height="144" fill="#ffdfcf"/>
+<rect x="782" y="193" width="24" height="144" fill="#ccece4"/>
+<rect x="806" y="193" width="24" height="144" fill="#ccece4"/>
+<rect x="830" y="193" width="24" height="144" fill="#ffdfcf"/>
+<rect x="854" y="193" width="24" height="144" fill="#ffdfcf"/>
+<rect x="878" y="193" width="24" height="144" fill="#ccece4"/>
+<rect x="902" y="193" width="24" height="144" fill="#ccece4"/>
+<rect x="926" y="193" width="24" height="144" fill="#ffdfcf"/>
+<line x1="566" y1="265" x2="950" y2="265" stroke="#476073" stroke-width="1"/>
+<line x1="566" y1="180" x2="566" y2="334" stroke="#476073" stroke-width="1"/>
+<circle cx="566" cy="180" r="5" fill="#122c43"/>
+<line x1="662" y1="180" x2="662" y2="334" stroke="#476073" stroke-width="1"/>
+<circle cx="662" cy="180" r="5" fill="#122c43"/>
+<line x1="854" y1="180" x2="854" y2="334" stroke="#476073" stroke-width="1"/>
+<circle cx="854" cy="180" r="5" fill="#122c43"/>
+<line x1="950" y1="180" x2="950" y2="334" stroke="#476073" stroke-width="1"/>
+<circle cx="950" cy="180" r="5" fill="#122c43"/>
+<text x="758" y="184" font-size="13" fill="#122c43" font-weight="700" text-anchor="middle">Four taps</text>
+<polyline points="566.00,203.000 567.20,203.191 568.40,203.763 569.60,204.713 570.80,206.034 572.00,207.719 573.20,209.758 574.40,212.136 575.60,214.841 576.80,217.855 578.00,221.159 579.20,224.734 580.40,228.557 581.60,232.605 582.80,236.853 584.00,241.274 585.20,245.841 586.40,250.526 587.60,255.301 588.80,260.136 590.00,265.000 591.20,269.864 592.40,274.699 593.60,279.474 594.80,284.159 596.00,288.726 597.20,293.147 598.40,297.395 599.60,301.443 600.80,305.266 602.00,308.841 603.20,312.145 604.40,315.159 605.60,317.864 606.80,320.242 608.00,322.281 609.20,323.966 610.40,325.287 611.60,326.237 612.80,326.809 614.00,327.000 615.20,326.809 616.40,326.237 617.60,325.287 618.80,323.966 620.00,322.281 621.20,320.242 622.40,317.864 623.60,315.159 624.80,312.145 626.00,308.841 627.20,305.266 628.40,301.443 629.60,297.395 630.80,293.147 632.00,288.726 633.20,284.159 634.40,279.474 635.60,274.699 636.80,269.864 638.00,265.000 639.20,260.136 640.40,255.301 641.60,250.526 642.80,245.841 644.00,241.274 645.20,236.853 646.40,232.605 647.60,228.557 648.80,224.734 650.00,221.159 651.20,217.855 652.40,214.841 653.60,212.136 654.80,209.758 656.00,207.719 657.20,206.034 658.40,204.713 659.60,203.763 660.80,203.191 662.00,203.000 663.20,203.191 664.40,203.763 665.60,204.713 666.80,206.034 668.00,207.719 669.20,209.758 670.40,212.136 671.60,214.841 672.80,217.855 674.00,221.159 675.20,224.734 676.40,228.557 677.60,232.605 678.80,236.853 680.00,241.274 681.20,245.841 682.40,250.526 683.60,255.301 684.80,260.136 686.00,265.000 687.20,269.864 688.40,274.699 689.60,279.474 690.80,284.159 692.00,288.726 693.20,293.147 694.40,297.395 695.60,301.443 696.80,305.266 698.00,308.841 699.20,312.145 700.40,315.159 701.60,317.864 702.80,320.242 704.00,322.281 705.20,323.966 706.40,325.287 707.60,326.237 708.80,326.809 710.00,327.000 711.20,326.809 712.40,326.237 713.60,325.287 714.80,323.966 716.00,322.281 717.20,320.242 718.40,317.864 719.60,315.159 720.80,312.145 722.00,308.841 723.20,305.266 724.40,301.443 725.60,297.395 726.80,293.147 728.00,288.726 729.20,284.159 730.40,279.474 731.60,274.699 732.80,269.864 734.00,265.000 735.20,260.136 736.40,255.301 737.60,250.526 738.80,245.841 740.00,241.274 741.20,236.853 742.40,232.605 743.60,228.557 744.80,224.734 746.00,221.159 747.20,217.855 748.40,214.841 749.60,212.136 750.80,209.758 752.00,207.719 753.20,206.034 754.40,204.713 755.60,203.763 756.80,203.191 758.00,203.000 759.20,203.191 760.40,203.763 761.60,204.713 762.80,206.034 764.00,207.719 765.20,209.758 766.40,212.136 767.60,214.841 768.80,217.855 770.00,221.159 771.20,224.734 772.40,228.557 773.60,232.605 774.80,236.853 776.00,241.274 777.20,245.841 778.40,250.526 779.60,255.301 780.80,260.136 782.00,265.000 783.20,269.864 784.40,274.699 785.60,279.474 786.80,284.159 788.00,288.726 789.20,293.147 790.40,297.395 791.60,301.443 792.80,305.266 794.00,308.841 795.20,312.145 796.40,315.159 797.60,317.864 798.80,320.242 800.00,322.281 801.20,323.966 802.40,325.287 803.60,326.237 804.80,326.809 806.00,327.000 807.20,326.809 808.40,326.237 809.60,325.287 810.80,323.966 812.00,322.281 813.20,320.242 814.40,317.864 815.60,315.159 816.80,312.145 818.00,308.841 819.20,305.266 820.40,301.443 821.60,297.395 822.80,293.147 824.00,288.726 825.20,284.159 826.40,279.474 827.60,274.699 828.80,269.864 830.00,265.000 831.20,260.136 832.40,255.301 833.60,250.526 834.80,245.841 836.00,241.274 837.20,236.853 838.40,232.605 839.60,228.557 840.80,224.734 842.00,221.159 843.20,217.855 844.40,214.841 845.60,212.136 846.80,209.758 848.00,207.719 849.20,206.034 850.40,204.713 851.60,203.763 852.80,203.191 854.00,203.000 855.20,203.191 856.40,203.763 857.60,204.713 858.80,206.034 860.00,207.719 861.20,209.758 862.40,212.136 863.60,214.841 864.80,217.855 866.00,221.159 867.20,224.734 868.40,228.557 869.60,232.605 870.80,236.853 872.00,241.274 873.20,245.841 874.40,250.526 875.60,255.301 876.80,260.136 878.00,265.000 879.20,269.864 880.40,274.699 881.60,279.474 882.80,284.159 884.00,288.726 885.20,293.147 886.40,297.395 887.60,301.443 888.80,305.266 890.00,308.841 891.20,312.145 892.40,315.159 893.60,317.864 894.80,320.242 896.00,322.281 897.20,323.966 898.40,325.287 899.60,326.237 900.80,326.809 902.00,327.000 903.20,326.809 904.40,326.237 905.60,325.287 906.80,323.966 908.00,322.281 909.20,320.242 910.40,317.864 911.60,315.159 912.80,312.145 914.00,308.841 915.20,305.266 916.40,301.443 917.60,297.395 918.80,293.147 920.00,288.726 921.20,284.159 922.40,279.474 923.60,274.699 924.80,269.864 926.00,265.000 927.20,260.136 928.40,255.301 929.60,250.526 930.80,245.841 932.00,241.274 933.20,236.853 934.40,232.605 935.60,228.557 936.80,224.734 938.00,221.159 939.20,217.855 940.40,214.841 941.60,212.136 942.80,209.758 944.00,207.719 945.20,206.034 946.40,204.713 947.60,203.763 948.80,203.191 950.00,203.000" fill="none" stroke="#122c43" stroke-width="2.4"/>
+<text x="563" y="209" font-size="12" fill="#122c43" font-weight="400" text-anchor="end">100</text>
+<text x="563" y="271" font-size="12" fill="#122c43" font-weight="400" text-anchor="end">0</text>
+<text x="563" y="333" font-size="12" fill="#122c43" font-weight="400" text-anchor="end">-100</text>
+<text x="566" y="357" font-size="13" fill="#122c43" font-weight="400" text-anchor="middle">0</text>
+<text x="662" y="357" font-size="13" fill="#122c43" font-weight="400" text-anchor="middle">10</text>
+<text x="758" y="357" font-size="13" fill="#122c43" font-weight="400" text-anchor="middle">20</text>
+<text x="854" y="357" font-size="13" fill="#122c43" font-weight="400" text-anchor="middle">30</text>
+<text x="950" y="357" font-size="13" fill="#122c43" font-weight="400" text-anchor="middle">40</text>
+<text x="758" y="378" font-size="13" fill="#476073" font-weight="400" text-anchor="middle">Position (mm)</text>
+<text x="535" y="427" font-size="15" fill="#007666" font-weight="700" text-anchor="start">Uniform model bound</text>
+<text x="955" y="427" font-size="15" fill="#007666" font-weight="700" text-anchor="end">0.0104 mAh/cm²</text>
+<text x="535" y="454" font-size="15" fill="#b14c23" font-weight="700" text-anchor="start">With hidden current</text>
+<text x="955" y="454" font-size="15" fill="#b14c23" font-weight="700" text-anchor="end">0.0492 mAh/cm²</text>
+<text x="535" y="404" font-size="14" fill="#476073" font-weight="400" text-anchor="start">Draw 200 • orange minus green deficit</text>
+<line x1="30" y1="492" x2="970" y2="492" stroke="#c5d4df" stroke-width="1"/>
+<text x="30" y="522" font-size="15" fill="#476073" font-weight="400" text-anchor="start">A uses two fixed kinetic contrasts. B tests a separate, spatially biased cell at zero kinetic contrast.</text>
+</g>
+</svg>

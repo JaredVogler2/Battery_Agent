@@ -1,0 +1,12 @@
+{
+  "draw": 200,
+  "max_assumed_stock_used_mAh_cm2": 0.9815711778887506,
+  "nominal_deficit_contrast_mAh_cm2": 0.0020873857781423776,
+  "certified_abs_null_mAh_cm2": 0.01044370068132567,
+  "hidden_deficit_contrast_mAh_cm2": 0.04916541794472498,
+  "midpoint_threshold_mAh_cm2": 0.029804559313025326,
+  "max_total_assay_error_mAh_cm2": 0.019360858631699656,
+  "max_total_assay_error_ug_Mg_cm2": 8.77872507320368,
+  "hidden_extra_ug_Mg_cm2": 21.346424207715337,
+  "hidden_extra_ug_Mg_6cm2": 128.078545246292
+}

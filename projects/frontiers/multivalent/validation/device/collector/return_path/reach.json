@@ -1,0 +1,18 @@
+[
+  {
+    "rate_percent": 80,
+    "min_signed_edge_ppm": 957,
+    "max_signed_edge_ppm": 3400,
+    "max_quartic_ppm": 161,
+    "max_sixth_ppm": 10,
+    "max_extra_edge_ppm": 48317
+  },
+  {
+    "rate_percent": 120,
+    "min_signed_edge_ppm": 1455,
+    "max_signed_edge_ppm": 3724,
+    "max_quartic_ppm": 178,
+    "max_sixth_ppm": 11,
+    "max_extra_edge_ppm": 52998
+  }
+]

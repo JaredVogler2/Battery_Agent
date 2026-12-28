@@ -1,0 +1,9 @@
+{
+  "distance_bins": 100,
+  "rate_bins": 100,
+  "d_minus_bin": 99,
+  "d_plus_bin": 91,
+  "rate_bin": 99,
+  "weighted_gap_ppm": 869.895322116,
+  "required_mAh_cm2": 1.0302233297207652
+}

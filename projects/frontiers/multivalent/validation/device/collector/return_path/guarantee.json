@@ -1,0 +1,25 @@
+{
+  "acceptance": {
+    "steady_plus_feedback": 1.0734597856496628,
+    "single_error_ppm": 24.25615,
+    "repeated_error_ppm": 61.8123,
+    "required_draws": 1.104308723349663,
+    "required_mAh_cm2": 0.9938778510146966,
+    "margin_mAh_cm2": 0.006122148985303367,
+    "remaining_per_pair_ppm": 13.632039602100571
+  },
+  "passive": [
+    {
+      "span": 1,
+      "bin": 99,
+      "weighted_gap_ppm": 1470.692208937,
+      "required_mAh_cm2": 1.120162623677869
+    },
+    {
+      "span": 2,
+      "bin": 99,
+      "weighted_gap_ppm": 1139.866300803,
+      "required_mAh_cm2": 1.070637985230209
+    }
+  ]
+}

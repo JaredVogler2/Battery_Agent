@@ -1,0 +1,7 @@
+# F18 return-path study
+
+Exploratory study after the [collector results](../README.md). Zhao’s nominal 500-cycle, 90%-depth symmetric record and the earlier local-stock bounds are known. This plan precedes scoring of the new schemes.
+
+1. Test whether current splitting, balanced Kelvin leads or switching the two edge paths can fix accumulated inventory error. Compare against symmetric passive outlets, ideal contacts and exact charge matching before adding controls. Establish what a boundary observation cannot detect.
+2. Investigate a cell-internal voltage difference as a direct observable of an integrated spatial charge moment. Test symmetry and kinetic assumptions, including hidden local modes and common versus differential errors. A control must improve the tolerance to persistent mismatch against a matched passive comparator. Hold throughput and elapsed time fixed where possible. Consider reversible routing, additional contacts or current-shape actuation if boundary control is insufficient.
+3. Use the measured polarization and thin-metal scales of the prior study. Look for independent experimental and patent precedents and realistic metrology. Quantify systematic limits, response to asymmetry, local depletion and added electrical costs. Keep the strongest counterexamples and consequences for a physical comparison. All calculations are offline. No active-cell instructions, performance or patentability claim.
