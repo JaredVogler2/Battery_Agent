@@ -1,5 +1,9 @@
 # Publication assessment · 28 December 2026
 
+**[Updated review of all studies](novelty/)** · [Fourth round](../projects/frontiers/round-four.md)
+
+Two additional candidates warrant independent methods review alongside the diffusion paper below. The [recovery schedule](../projects/frontiers/adaptive/validation/cohort/) gives matching specimen counts, with strong [mismatch sensitivity](novelty/scheduling.md). The [particle study](../manuscripts/contact-band/) gives quantitative tests for large resistance changes. For a materials collaboration, the [mass-balance comparison](../projects/frontiers/oxygen/validation/redox/wash.md) narrows the possible explanations for an existing cathode treatment. The [new mathematical literature review](novelty/charging.md) and [sodium tester audit](novelty/ageing_station/) qualify several earlier claims.
+
 ## 1. Lead methods paper
 
 **Proposed title** — How calibration and experiment duration limit the detection of distributed diffusion times

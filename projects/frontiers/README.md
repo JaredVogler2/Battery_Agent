@@ -8,6 +8,8 @@
 
 **[Five proposed experiments and new validation results](round-three.md)** · [U.S. patent review](../../research/patents/) · F11–F15 extend all five directions. F15 tests how the duration of a capacity measurement changes the F10 conclusion.
 
+**[What changed after testing the five ideas?](round-four.md)** · [All repository studies](../../research/novelty/) · F16–F20 cover blinded and retrospective challenges, new mathematical limits and the material experiment most worth trying.
+
 ## What we learned
 
 | Question and evidence | Result in plain language | What remains unknown |

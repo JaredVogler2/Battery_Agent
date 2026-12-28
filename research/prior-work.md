@@ -1,5 +1,7 @@
 # Starting literature map · 2026-12-27
 
+**28 December update.** [Repository review](novelty/) · [Mathematical precedents](novelty/charging.md) · [Materials](novelty/materials.md) · [Ageing](novelty/ageing.md) · [Timing](../projects/frontiers/adaptive/validation/cohort/references.md) · [Publications and patent claims](patents/international/)
+
 This is a source map based on the datasets and publications identified so far. No exhaustive full-text review, patent-family search, claim analysis or freedom-to-operate assessment has been performed.
 
 | Track | Established work | Our analysis | What must be checked |

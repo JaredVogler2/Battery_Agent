@@ -1,6 +1,8 @@
 # Reproduce a research milestone
 
-Three rounds of [five battery studies](../projects/frontiers/round-three.md) and [patent integrity checks](../research/patents/) run within --all or separately with `python3 -B projects/frontiers/verify.py`. Source replays and the bulk patent search are optional and documented in each study.
+[Repository review and independent checks](../research/novelty/) · [Finite impedance proofs](../manuscripts/contact-band/) · [Sodium archive replay](../research/novelty/ageing_station/REPLAY.md)
+
+Four rounds of [five battery studies](../projects/frontiers/round-four.md) and [patent integrity checks](../research/patents/) run within --all or separately with `python3 -B projects/frontiers/verify.py`. Source replays and the bulk patent search are optional and documented in each study.
 
 The [rest forecast checks](../projects/charging/REPRODUCE.md#c95100--voltage-forecasts-during-rest) include rational bounds for two, three and four readings with --all. For the optional raw replay set A123_ROOT, MONIKES_ROOT and REHM_GEIS.
 

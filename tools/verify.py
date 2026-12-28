@@ -65,6 +65,7 @@ print(f"Checked {len(claims)} claim records, relative Markdown paths and {len(fi
 
 if args.all:
     subprocess.run([sys.executable,'-B',str(root/'projects/frontiers/verify.py')],check=True,cwd=root)
+    subprocess.run([sys.executable,'-B',str(root/'research/novelty/check.py')],check=True,cwd=root)
     # Only explicit offline entry points. Helpers and raw fetchers are excluded.
     suites = {
         'ageing': 'history',

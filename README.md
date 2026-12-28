@@ -8,6 +8,10 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- **[What has been discovered across the repository?](research/novelty/)** Three leading results, material and ageing findings, failed tests and a review of both public branches.
+- **[Five investigations after independent tests](projects/frontiers/round-four.md)** How timing could cut 50 recovery specimens to five, why a tungsten-salt explanation falls short and where the hidden-load detector fails. [Patent comparisons](research/patents/international/)
+- **[Can an electrical test resolve an optical ambiguity?](manuscripts/contact-band/)** We derive two-frequency tests for a suggested twentyfold change in particle resistance and give examples of what those tests could miss.
+
 - **[Five proposed battery experiments](projects/frontiers/round-three.md)** · [Illustrated report](research/artifacts/4948611d/Five-battery-experiments.pdf) · [Download studies and tests](research/artifacts/4948611d/Battery-experiments.zip) · [U.S. patent review](research/patents/) · New source analyses, a material candidate for testing, a two-current recovery method and a check on where the magnesium goes. The earlier 81-minute result depends on how capacity is measured.
 
 - [Five follow-up investigations](projects/frontiers/round-two.md) · [Illustrated report](research/artifacts/3bee18b6/Testing-five-battery-ideas.pdf) · The strongest new method finds a time when two families of recovery curves disagree. The other studies test false signs of healing, hidden losses, ion predictions and oxygen accounting.

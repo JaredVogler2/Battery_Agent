@@ -6,12 +6,18 @@ The program seeks advances that improve batteries in practice. A useful outcome 
 
 [Publication assessment and draft abstract](publication-review.md) · 28 December 2026
 
+**[Full repository review](novelty/)** · [F16–F20 and validation results](../projects/frontiers/round-four.md) · [International patent comparisons](patents/international/)
+
 ## Current portfolio
 
 The [claim register](claims.csv) is the decision record. IDs link to source data, evidence, counterevidence and the next experiment. Candidates are provisional. The [third round](../projects/frontiers/round-three.md) includes a [limited U.S. patent screen](patents/). No patentability opinion, formal submission or new physical experiment has been completed.
 
 | Track | Best next step | Why |
 |---|---|---|
+| F16–F20 · Five validation studies | [Test methods and material decisions](../projects/frontiers/round-four.md) | Verify specimen mismatch, isolate the tungsten wash effect and measure false alarms |
+| A66–69 · Ageing audit | [Verify the tester clocks](novelty/ageing_station/) and [meter assumptions](novelty/ageing.md) | Three unusual transitions link two earlier anomalies and a new record |
+| C103–105, C107 · Electrical test | [Bound fast relaxation](../manuscripts/contact-band/) | A finite measurement can challenge a large inferred change in particle resistance |
+| C106, M15, S12 · Measurement conventions | [Test powder weighting, electrode mass and energy errors](novelty/materials.md) | The conclusions depend on what is allowed to vary |
 | A33–A33b · Forecast drift | [Completed tests](artifacts/A33/) and [paired challenge](artifacts/A33b/) | Large underestimates increased despite smaller mean errors |
 | F06–F10 · Follow-up experiments | [Review the second round](../projects/frontiers/round-two.md) | Recheck recovery timing and distinguish lost access from changes in utilization |
 | F01–F05 · Future batteries | [Five studies and the experiments that could rule them out](../projects/frontiers/) | Prioritize the recovery proof and a blind multivalent transport benchmark |
