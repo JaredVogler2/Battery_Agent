@@ -54,7 +54,7 @@ Reserve the first hour for independent tests. At 50 minutes the specific delayed
 
 ## Data and reproduction
 
-Yanhua Lan and colleagues, [Thermal Warning and Shut-down of Lithium Metal Batteries Based on Thermoresponsive Electrolytes](https://pmc.ncbi.nlm.nih.gov/articles/PMC11337062/), Advanced Science (2024), Fig. 5e, text and supplemental Fig. S11. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for adapted points, comparisons and plots. We extracted marker centers, converted axes, transcribed four capacities and computed bounds. No endorsement implied.
+Yueyang Lan and colleagues, [Thermal Warning and Shut-down of Lithium Metal Batteries Based on Thermoresponsive Electrolytes](https://pmc.ncbi.nlm.nih.gov/articles/PMC11337062/), Advanced Science (2024), Fig. 5e, text and supplemental Fig. S11. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for adapted points, comparisons and plots. We extracted marker centers, converted axes, transcribed four capacities and computed bounds. No endorsement implied.
 
 [Markers](markers.csv) are zero-indexed pixels from the original TIFF in the supplement. Select red markers with a seven-pixel square erosion to remove line segments, then read the center of each bounding box. Map rows 551.5 and 119.5 to 0 and 100%. Map columns 203.5 and 695 to 0 and 25 h, requiring each point within 0.05 h of its assigned time. This checks figure geometry only. See [recovery.py](recovery.py) for thresholds and hashes.
 

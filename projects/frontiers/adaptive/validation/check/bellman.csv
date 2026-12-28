@@ -1,0 +1,8 @@
+check,cases,compatible,incompatible
+F20_hidden,8,,
+F20_stamped,8,,
+random_hidden,24,,
+random_stamped,18,,
+history_stamped,18,,
+one_step_comparison,48,,
+timestamp_pairs,288,217,71

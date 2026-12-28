@@ -57,7 +57,7 @@ A measurement interval wholly below the P floor excludes P. One wholly above the
 
 [Yu et al.](https://scispace.com/papers/smart-electrolytes-for-lithium-batteries-with-reversible-3636s0wekw) and [Liu et al.](https://scispace.com/papers/a-non-volatile-thermo-reversible-and-self-protective-gel-1bs023yf) provide precedents for reversible thermal protection. [Hauber et al.](https://scispace.com/papers/estimating-chain-length-for-time-delays-in-dynamical-systems-3ivhmlkxlq) study inference of delay-chain length. The [earlier mathematical context](../proof.md) covers generalized Erlang mixtures. The candidate contribution here is a certified choice of observation time under family-wide refitting, with an explicit first-hour counterexample. Prior publication of related optimal discrimination results has not been ruled out.
 
-Yanhua Lan and colleagues, [*Thermal Warning and Shut-down of Lithium Metal Batteries Based on Thermoresponsive Electrolytes*](https://pmc.ncbi.nlm.nih.gov/articles/PMC11337062/), Advanced Science (2024), supplemental Fig. S11. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for adapted data and plots. Changes include digitization, kinetic models and uncertainty analysis. No endorsement implied.
+Yueyang Lan and colleagues, [*Thermal Warning and Shut-down of Lithium Metal Batteries Based on Thermoresponsive Electrolytes*](https://pmc.ncbi.nlm.nih.gov/articles/PMC11337062/), Advanced Science (2024), supplemental Fig. S11. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for adapted data and plots. Changes include digitization, kinetic models and uncertainty analysis. No endorsement implied.
 
 ## Reproduction
 

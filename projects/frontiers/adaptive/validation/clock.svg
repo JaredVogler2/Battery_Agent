@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="515" viewBox="0 0 1080 515">
+<title>One more specimen or an independent end clock?</title>
+<desc>In a model with unknown delivery rate, the best worst-case width stops falling at 4.12 points without an end measurement and 2.84 points with one.</desc>
+<rect width="1080" height="515" fill="#fdfcf8"/>
+<text font-family="DejaVu Sans, sans-serif" font-size="28" x="38" y="44" text-anchor="start" font-weight="700" fill="#132e43">When a better clock beats another sample</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="17" x="39" y="76" text-anchor="start" font-weight="400" fill="#536b79">Modeled inventory at 81 minutes. Lower values mean less uncertainty.</text>
+<path d="M39.000 96.000 L1041.000 96.000" stroke="#d8e2e3" stroke-width="1"/>
+<path d="M539.000 118.000 L539.000 432.000" stroke="#d8e2e3" stroke-width="1"/>
+<text font-family="DejaVu Sans, sans-serif" font-size="19" x="39" y="130" text-anchor="start" font-weight="700" fill="#132e43">Best worst-case width</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="19" x="572" y="130" text-anchor="start" font-weight="700" fill="#132e43">Limit with many samples</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="39" y="155" text-anchor="start" font-weight="400" fill="#536b79">Percentage points of reference charge</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="572" y="155" text-anchor="start" font-weight="400" fill="#536b79">Percentage points of reference charge</text>
+<path d="M82.000 396.000 L488.000 396.000" stroke="#d8e2e3" stroke-width="1"/>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="67" y="401.0" text-anchor="end" font-weight="400" fill="#536b79">0</text>
+<path d="M82.000 353.000 L488.000 353.000" stroke="#d8e2e3" stroke-width="1"/>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="67" y="358.0" text-anchor="end" font-weight="400" fill="#536b79">5</text>
+<path d="M82.000 310.000 L488.000 310.000" stroke="#d8e2e3" stroke-width="1"/>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="67" y="315.0" text-anchor="end" font-weight="400" fill="#536b79">10</text>
+<path d="M82.000 267.000 L488.000 267.000" stroke="#d8e2e3" stroke-width="1"/>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="67" y="272.0" text-anchor="end" font-weight="400" fill="#536b79">15</text>
+<path d="M82.000 224.000 L488.000 224.000" stroke="#d8e2e3" stroke-width="1"/>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="67" y="229.0" text-anchor="end" font-weight="400" fill="#536b79">20</text>
+<path d="M82.000 181.000 L488.000 181.000" stroke="#d8e2e3" stroke-width="1"/>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="67" y="186.0" text-anchor="end" font-weight="400" fill="#536b79">25</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="82" y="420" text-anchor="middle" font-weight="400" fill="#536b79">1</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="163" y="420" text-anchor="middle" font-weight="400" fill="#536b79">2</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="244" y="420" text-anchor="middle" font-weight="400" fill="#536b79">3</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="325" y="420" text-anchor="middle" font-weight="400" fill="#536b79">4</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="406" y="420" text-anchor="middle" font-weight="400" fill="#536b79">5</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="487" y="420" text-anchor="middle" font-weight="400" fill="#536b79">6</text>
+<path d="M82.000 194.111 L163.000 336.702" stroke="#246493" stroke-width="3"/>
+<path d="M163.000 336.702 L244.000 360.595" stroke="#aa491a" stroke-width="3"/>
+<path d="M244.000 360.595 L325.000 360.595" stroke="#aa491a" stroke-width="3"/>
+<path d="M325.000 360.595 L406.000 360.595" stroke="#aa491a" stroke-width="3"/>
+<path d="M406.000 360.595 L487.000 360.595" stroke="#aa491a" stroke-width="3"/>
+<circle cx="82.000" cy="194.111" r="5" fill="#246493" stroke="#fdfcf8" stroke-width="1.2"/>
+<circle cx="163.000" cy="336.702" r="5" fill="#246493" stroke="#fdfcf8" stroke-width="1.2"/>
+<circle cx="244.000" cy="360.595" r="5" fill="#aa491a" stroke="#fdfcf8" stroke-width="1.2"/>
+<circle cx="325.000" cy="360.595" r="5" fill="#aa491a" stroke="#fdfcf8" stroke-width="1.2"/>
+<circle cx="406.000" cy="360.595" r="5" fill="#aa491a" stroke="#fdfcf8" stroke-width="1.2"/>
+<circle cx="487.000" cy="360.595" r="5" fill="#aa491a" stroke="#fdfcf8" stroke-width="1.2"/>
+<path d="M82.000 194.111 L163.000 336.702" stroke="#246493" stroke-width="3"/>
+<path d="M163.000 336.702 L244.000 367.277" stroke="#00796c" stroke-width="3"/>
+<path d="M244.000 367.277 L325.000 371.610" stroke="#00796c" stroke-width="3"/>
+<path d="M325.000 371.610 L406.000 371.610" stroke="#00796c" stroke-width="3"/>
+<path d="M406.000 371.610 L487.000 371.610" stroke="#00796c" stroke-width="3"/>
+<circle cx="82.000" cy="194.111" r="5" fill="#246493" stroke="#fdfcf8" stroke-width="1.2"/>
+<circle cx="163.000" cy="336.702" r="5" fill="#246493" stroke="#fdfcf8" stroke-width="1.2"/>
+<circle cx="244.000" cy="367.277" r="5" fill="#00796c" stroke="#fdfcf8" stroke-width="1.2"/>
+<circle cx="325.000" cy="371.610" r="5" fill="#00796c" stroke="#fdfcf8" stroke-width="1.2"/>
+<circle cx="406.000" cy="371.610" r="5" fill="#00796c" stroke="#fdfcf8" stroke-width="1.2"/>
+<circle cx="487.000" cy="371.610" r="5" fill="#00796c" stroke="#fdfcf8" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, sans-serif" font-size="15" x="103" y="199" text-anchor="start" font-weight="700" fill="#246493">23.48 with either method</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="177" y="321" text-anchor="start" font-weight="700" fill="#246493">6.90</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="15" x="308" y="344" text-anchor="start" font-weight="700" fill="#aa491a">4.12  Charge only</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="15" x="304" y="391" text-anchor="start" font-weight="700" fill="#00796c">2.84  With end time</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="15" x="285" y="447" text-anchor="middle" font-weight="700" fill="#132e43">Fresh specimens</text>
+<path d="M612.000 395.000 L1018.800 395.000" stroke="#d8e2e3" stroke-width="1"/>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="598" y="400.0" text-anchor="end" font-weight="400" fill="#536b79">2.5</text>
+<path d="M612.000 342.500 L1018.800 342.500" stroke="#d8e2e3" stroke-width="1"/>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="598" y="347.5" text-anchor="end" font-weight="400" fill="#536b79">3.0</text>
+<path d="M612.000 290.000 L1018.800 290.000" stroke="#d8e2e3" stroke-width="1"/>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="598" y="295.0" text-anchor="end" font-weight="400" fill="#536b79">3.5</text>
+<path d="M612.000 237.500 L1018.800 237.500" stroke="#d8e2e3" stroke-width="1"/>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="598" y="242.5" text-anchor="end" font-weight="400" fill="#536b79">4.0</text>
+<path d="M612.000 185.000 L1018.800 185.000" stroke="#d8e2e3" stroke-width="1"/>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="598" y="190.0" text-anchor="end" font-weight="400" fill="#536b79">4.5</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="612.0" y="420" text-anchor="middle" font-weight="400" fill="#536b79">0</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="713.7" y="420" text-anchor="middle" font-weight="400" fill="#536b79">30</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="815.4" y="420" text-anchor="middle" font-weight="400" fill="#536b79">60</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="917.1" y="420" text-anchor="middle" font-weight="400" fill="#536b79">90</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="1018.8" y="420" text-anchor="middle" font-weight="400" fill="#536b79">120</text>
+<path d="M831.298 359.718 L831.298 395.000" stroke="#00796c" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M951.542 225.227 L951.542 395.000" stroke="#aa491a" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M612.000 359.718 L831.298 359.718" stroke="#00796c" stroke-width="4"/>
+<path d="M831.298 359.718 L951.542 225.227" stroke="#246493" stroke-width="4"/>
+<path d="M951.542 225.227 L1018.800 225.227" stroke="#aa491a" stroke-width="4"/>
+<circle cx="831.298" cy="359.718" r="5" fill="#00796c" stroke="#fdfcf8" stroke-width="1.2"/>
+<circle cx="951.542" cy="225.227" r="5" fill="#aa491a" stroke="#fdfcf8" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, sans-serif" font-size="15" x="624" y="249" text-anchor="start" font-weight="700" fill="#aa491a">No remaining clock benefit</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="14" x="624" y="271" text-anchor="start" font-weight="400" fill="#536b79">at ±100.16 s or worse</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="15" x="624" y="324" text-anchor="start" font-weight="700" fill="#00796c">Full benefit through</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="15" x="624" y="346" text-anchor="start" font-weight="700" fill="#00796c">±64.69 seconds</text>
+<text font-family="DejaVu Sans, sans-serif" font-size="15" x="818" y="447" text-anchor="middle" font-weight="700" fill="#132e43">End-time error limit (seconds)</text>
+<path d="M39.000 466.000 L1041.000 466.000" stroke="#d8e2e3" stroke-width="1"/>
+<text font-family="DejaVu Sans, sans-serif" font-size="15" x="39" y="493" text-anchor="start" font-weight="400" fill="#536b79">Assumptions   147–153 points/h demand   ·   Recovery ≤65 points/h   ·   ±1 minute start   ·   ±0.25 point meter</text>
+</svg>
