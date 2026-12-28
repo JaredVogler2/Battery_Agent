@@ -1,0 +1,11 @@
+# A timing question suggested by the 20-cycle stress test
+
+28 December 2026. Exploratory. We read the 20 recorded cycles before this analysis, including the single-threshold failures. An initial floating-point comparison of linearly interpolated histories found that cycles 8 and 11 could share an observation until 91 minutes before the earlier cutoff at ±5 mV pointwise error, despite about 419 s of difference. This is a reason to study all history-based forecasts under explicit restrictions. It is not an independent result to replicate by simply computing it again.
+
+## Decision and controls
+
+A controller receives an elapsed-time voltage record beginning at a charge transition. It has to announce one forecast no later than a fixed warning time before the recorded cutoff, whichever trajectory it observes. No cycle number, prior cycles, source sample timestamps, current, temperature or other information. Measurement effects are independent bounded additive readings plus an optional unknown constant voltage offset. Compute **the best worst-case absolute timing error** on a finite dictionary. Prove a lower bound by indistinguishable prefixes and a constructive converse.
+
+Use the original 20 discharges as a complete set for this finite comparison. Compute exact fractions without interpolation rounding for three sensors. First a continuous piecewise-linear model interpolating the samples. Second a 30-second common clock with the corresponding interpolation. Third regular 30-second sampling by sample index after checking jitter against the recorded time. Do not observe the number of rows left. Compare a constant offset of up to 3 mV plus 2 mV pointwise, 5 mV all pointwise, and finer errors including 1 and 2 mV. Check horizons from 10 to 91 minutes. Determine the greatest warning for a minute of allowable forecast error. Treat equality carefully and distinguish an unattained limit from a feasible choice.
+
+The cell, rate, instrument and shape assumptions here do not match the future recovery assay. This can show when additional state information or tighter measurement is necessary on these records. It cannot establish a validated prediction accuracy for any future battery. Explore a separate archived series as a transfer challenge if it contains suitable records.
