@@ -4,6 +4,8 @@
 
 **The two March records warrant a joint investigation. A second pair in September points to the same type of recording concern. The evidence cannot establish that either pair failed simultaneously.** We verified SHA3-512 against the pinned [Bahrke et al. TUM archive](https://doi.org/10.14459/2026mp1840745) inventory for **818 cycling check-up text exports**, 33 serials and 32,085,640 rows. We examined all steps, including those outside the earlier energy analyses. The March coincidences and a preliminary review of header durations motivated this scan. This is a retrospective check on the same archive.
 
+**[What changes when the published table is checked against both cycles?](IMPACT.md)** All 250 rows match unique discharges. Trace-specific anomalies, an omitted efficiency value and 18 entries with the same value for both passes have different consequences.
+
 ## Primary question and negative controls
 
 Only **three** of 32,084,822 adjacent pairs repeated the DataSet number. The same three were the **only** backward Ah-Step moves exceeding 1 mAh among 20,953,772 within-step charge and discharge transitions. All three changed from state 1 to 4 and met the [primary event definition](PLAN.md). There were **four** 1→4 transitions in total. All four files carried tester prefix 1282 and a header duration exceeding the last elapsed reading by 52–99 minutes, rounded. State meanings remain unverified.

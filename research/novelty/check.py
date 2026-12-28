@@ -6,7 +6,9 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 CHECKS = ('charging_check.py', 'materials.py', 'ageing_audit.py', 'ageing_clock.py',
-          'scheduling.py', 'ageing_station/test_station.py', 'ageing_station/station.py')
+          'scheduling.py', 'ageing_station/test_station.py', 'ageing_station/station.py',
+          'ageing_station/test_impact.py', 'ageing_station/impact.py',
+          'ageing_station/impact_figure.py', 'contact_check.py')
 
 
 def replay(history=False):
