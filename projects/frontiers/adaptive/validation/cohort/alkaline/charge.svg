@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 415" font-family="DejaVu Sans, sans-serif" role="img">
+<title>Reading ranges on published alkaline battery discharges</title>
+<rect width="1050" height="415" fill="#fafcfc"/>
+<text x="28" y="40" font-size="24" fill="#113042" text-anchor="start" font-weight="700">More charge after fewer hours</text>
+<text x="648" y="40" font-size="22" fill="#113042" text-anchor="start" font-weight="700">Where the energy gain occurs</text>
+<text x="28" y="72" font-size="16" fill="#506479" text-anchor="start" font-weight="400">Delivered charge, mAh</text>
+<text x="648" y="72" font-size="16" fill="#506479" text-anchor="start" font-weight="400">Steady 8 mW vs 40 mW at 20% duty</text>
+<path d="M617.00 23.00 H617.00 V352.00" stroke="#dde6eb" stroke-width="1" fill="none"/>
+<path d="M227.00 115.00 H227.00 V345.00" stroke="#dde6eb" stroke-width="1" fill="none"/>
+<text x="227.0" y="105" font-size="14" fill="#506479" text-anchor="middle" font-weight="400">1100</text>
+<path d="M330.00 115.00 H330.00 V345.00" stroke="#dde6eb" stroke-width="1" fill="none"/>
+<text x="330.0" y="105" font-size="14" fill="#506479" text-anchor="middle" font-weight="400">1150</text>
+<path d="M433.00 115.00 H433.00 V345.00" stroke="#dde6eb" stroke-width="1" fill="none"/>
+<text x="433.0" y="105" font-size="14" fill="#506479" text-anchor="middle" font-weight="400">1200</text>
+<path d="M536.00 115.00 H536.00 V345.00" stroke="#dde6eb" stroke-width="1" fill="none"/>
+<text x="536.0" y="105" font-size="14" fill="#506479" text-anchor="middle" font-weight="400">1250</text>
+<text x="28" y="140" font-size="15" fill="#00756a" text-anchor="start" font-weight="700">13.3 mW steady</text>
+<text x="211" y="140" font-size="14" fill="#506479" text-anchor="end" font-weight="400">115 h</text>
+<path d="M428.15 135.00 H471.70 V135.00" stroke="#00756a" stroke-width="6" fill="none"/>
+<path d="M428.15 125.00 H428.15 V145.00" stroke="#00756a" stroke-width="2" fill="none"/>
+<path d="M471.70 125.00 H471.70 V145.00" stroke="#00756a" stroke-width="2" fill="none"/>
+<text x="28" y="188" font-size="15" fill="#a94621" text-anchor="start" font-weight="700">50 s pulse</text>
+<text x="211" y="188" font-size="14" fill="#506479" text-anchor="end" font-weight="400">185 h</text>
+<path d="M282.08 183.00 H392.06 V183.00" stroke="#a94621" stroke-width="6" fill="none"/>
+<path d="M282.08 173.00 H282.08 V193.00" stroke="#a94621" stroke-width="2" fill="none"/>
+<path d="M392.06 173.00 H392.06 V193.00" stroke="#a94621" stroke-width="2" fill="none"/>
+<text x="648" y="148" font-size="15" fill="#113042" text-anchor="start" font-weight="700">50 s pulse</text>
+<path d="M648.00 162.00 H997.00 V162.00" stroke="#dde6eb" stroke-width="13" fill="none"/>
+<path d="M648.00 162.00 H852.28 V162.00" stroke="#00756a" stroke-width="13" fill="none"/>
+<text x="995" y="148" font-size="15" fill="#00756a" text-anchor="end" font-weight="700">58.5% minimum</text>
+<text x="28" y="236" font-size="15" fill="#a94621" text-anchor="start" font-weight="700">5 s pulse</text>
+<text x="211" y="236" font-size="14" fill="#506479" text-anchor="end" font-weight="400">186 h</text>
+<path d="M305.40 231.00 H397.98 V231.00" stroke="#a94621" stroke-width="6" fill="none"/>
+<path d="M305.40 221.00 H305.40 V241.00" stroke="#a94621" stroke-width="2" fill="none"/>
+<path d="M397.98 221.00 H397.98 V241.00" stroke="#a94621" stroke-width="2" fill="none"/>
+<text x="648" y="208" font-size="15" fill="#113042" text-anchor="start" font-weight="700">5 s pulse</text>
+<path d="M648.00 222.00 H997.00 V222.00" stroke="#dde6eb" stroke-width="13" fill="none"/>
+<path d="M648.00 222.00 H858.74 V222.00" stroke="#00756a" stroke-width="13" fill="none"/>
+<text x="995" y="208" font-size="15" fill="#00756a" text-anchor="end" font-weight="700">60.3% minimum</text>
+<text x="28" y="284" font-size="15" fill="#a94621" text-anchor="start" font-weight="700">0.5 s pulse</text>
+<text x="211" y="284" font-size="14" fill="#506479" text-anchor="end" font-weight="400">186 h</text>
+<path d="M300.33 279.00 H391.43 V279.00" stroke="#a94621" stroke-width="6" fill="none"/>
+<path d="M300.33 269.00 H300.33 V289.00" stroke="#a94621" stroke-width="2" fill="none"/>
+<path d="M391.43 269.00 H391.43 V289.00" stroke="#a94621" stroke-width="2" fill="none"/>
+<text x="648" y="268" font-size="15" fill="#113042" text-anchor="start" font-weight="700">0.5 s pulse</text>
+<path d="M648.00 282.00 H997.00 V282.00" stroke="#dde6eb" stroke-width="13" fill="none"/>
+<path d="M648.00 282.00 H863.15 V282.00" stroke="#00756a" stroke-width="13" fill="none"/>
+<text x="995" y="268" font-size="15" fill="#00756a" text-anchor="end" font-weight="700">61.6% minimum</text>
+<text x="28" y="332" font-size="15" fill="#00756a" text-anchor="start" font-weight="700">8 mW steady</text>
+<text x="211" y="332" font-size="14" fill="#506479" text-anchor="end" font-weight="400">200 h</text>
+<path d="M545.12 327.00 H589.63 V327.00" stroke="#00756a" stroke-width="6" fill="none"/>
+<path d="M545.12 317.00 H545.12 V337.00" stroke="#00756a" stroke-width="2" fill="none"/>
+<path d="M589.63 317.00 H589.63 V337.00" stroke="#00756a" stroke-width="2" fill="none"/>
+<text x="648" y="322" font-size="15" fill="#506479" text-anchor="start" font-weight="400">Share delivered beyond the total charge</text>
+<text x="648" y="344" font-size="15" fill="#506479" text-anchor="start" font-weight="400">of the corresponding pulsed cell.</text>
+<path d="M30.00 365.00 H1010.00 V365.00" stroke="#dde6eb" stroke-width="1" fill="none"/>
+<text x="28" y="394" font-size="16" fill="#113042" text-anchor="start" font-weight="400">Narayanaswamy et al., Fig. 9    /    Axis stress of ±5 mV and ±1 mWh    /    Cell variation excluded</text>
+</svg>

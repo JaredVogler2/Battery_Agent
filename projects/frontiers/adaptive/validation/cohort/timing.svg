@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 670" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Five tests can span four independent recovery origins</title>
+<desc id="desc">With one common origin, 50 integer-second nominal starts are required at the stated uncertainty. Staggering by 95 minutes lets five tests reach the goal in a theoretical lithium–sulfur example.</desc>
+<rect width="1120" height="670" fill="#fbfcfc"/>
+<text x="34.00" y="38.00" font-size="27" fill="#102d42" font-weight="700" text-anchor="start">When the next test can use an earlier result</text>
+<text x="35.00" y="67.00" font-size="17" fill="#405d72" font-weight="400" text-anchor="start">Simulated Li–S example    /    100 mAh interval goal at age 330 min    /    current 680 ± 6.8 mA</text>
+<path d="M113.00 119.00 L113.00 349.00" stroke="#d8e3e8" stroke-width="1"/>
+<text x="113.00" y="107.00" font-size="14" fill="#405d72" font-weight="400" text-anchor="middle">0</text>
+<path d="M248.00 119.00 L248.00 349.00" stroke="#d8e3e8" stroke-width="1"/>
+<text x="248.00" y="107.00" font-size="14" fill="#405d72" font-weight="400" text-anchor="middle">100</text>
+<path d="M383.00 119.00 L383.00 349.00" stroke="#d8e3e8" stroke-width="1"/>
+<text x="383.00" y="107.00" font-size="14" fill="#405d72" font-weight="400" text-anchor="middle">200</text>
+<path d="M518.00 119.00 L518.00 349.00" stroke="#d8e3e8" stroke-width="1"/>
+<text x="518.00" y="107.00" font-size="14" fill="#405d72" font-weight="400" text-anchor="middle">300</text>
+<path d="M653.00 119.00 L653.00 349.00" stroke="#d8e3e8" stroke-width="1"/>
+<text x="653.00" y="107.00" font-size="14" fill="#405d72" font-weight="400" text-anchor="middle">400</text>
+<path d="M788.00 119.00 L788.00 349.00" stroke="#d8e3e8" stroke-width="1"/>
+<text x="788.00" y="107.00" font-size="14" fill="#405d72" font-weight="400" text-anchor="middle">500</text>
+<path d="M923.00 119.00 L923.00 349.00" stroke="#d8e3e8" stroke-width="1"/>
+<text x="923.00" y="107.00" font-size="14" fill="#405d72" font-weight="400" text-anchor="middle">600</text>
+<path d="M1058.00 119.00 L1058.00 349.00" stroke="#d8e3e8" stroke-width="1"/>
+<text x="1058.00" y="107.00" font-size="14" fill="#405d72" font-weight="400" text-anchor="middle">700</text>
+<text x="35.00" y="107.00" font-size="14" fill="#405d72" font-weight="400" text-anchor="start">min</text>
+<text x="35.00" y="148.00" font-size="15" fill="#405d72" font-weight="700" text-anchor="start">Cell 1</text>
+<path d="M113.00 143.00 L455.11 143.00" stroke="#acc5ce" stroke-width="8"/>
+<circle cx="113.00" cy="143" r="5" fill="#102d42"/>
+<path d="M455.11 143.00 L531.65 143.00" stroke="#007069" stroke-width="12"/>
+<circle cx="531.65" cy="143" r="5" fill="#007069"/>
+<path d="M572.46 127.00 L572.46 159.00" stroke="#a93e19" stroke-width="2"/>
+<text x="35.00" y="194.00" font-size="15" fill="#405d72" font-weight="700" text-anchor="start">Cell 2</text>
+<path d="M113.00 189.00 L478.60 189.00" stroke="#acc5ce" stroke-width="8"/>
+<circle cx="113.00" cy="189" r="5" fill="#102d42"/>
+<path d="M478.60 189.00 L599.23 189.00" stroke="#007069" stroke-width="12"/>
+<circle cx="599.23" cy="189" r="5" fill="#a93e19"/>
+<path d="M572.46 173.00 L572.46 205.00" stroke="#a93e19" stroke-width="2"/>
+<text x="613.23" y="194.00" font-size="15" fill="#a93e19" font-weight="700" text-anchor="start">Still running at decision</text>
+<text x="35.00" y="240.00" font-size="15" fill="#405d72" font-weight="700" text-anchor="start">Cell 3</text>
+<path d="M241.25 235.00 L594.23 235.00" stroke="#acc5ce" stroke-width="8"/>
+<circle cx="241.25" cy="235" r="5" fill="#102d42"/>
+<path d="M594.23 235.00 L666.63 235.00" stroke="#007069" stroke-width="12"/>
+<circle cx="666.63" cy="235" r="5" fill="#007069"/>
+<path d="M700.71 219.00 L700.71 251.00" stroke="#a93e19" stroke-width="2"/>
+<text x="35.00" y="286.00" font-size="15" fill="#405d72" font-weight="700" text-anchor="start">Cell 4</text>
+<path d="M369.50 281.00 L726.89 281.00" stroke="#acc5ce" stroke-width="8"/>
+<circle cx="369.50" cy="281" r="5" fill="#102d42"/>
+<path d="M726.89 281.00 L811.09 281.00" stroke="#007069" stroke-width="12"/>
+<circle cx="811.09" cy="281" r="5" fill="#007069"/>
+<path d="M828.96 265.00 L828.96 297.00" stroke="#a93e19" stroke-width="2"/>
+<text x="35.00" y="332.00" font-size="15" fill="#405d72" font-weight="700" text-anchor="start">Cell 5</text>
+<path d="M497.75 327.00 L856.83 327.00" stroke="#acc5ce" stroke-width="8"/>
+<circle cx="497.75" cy="327" r="5" fill="#102d42"/>
+<path d="M856.83 327.00 L982.34 327.00" stroke="#007069" stroke-width="12"/>
+<circle cx="982.34" cy="327" r="5" fill="#007069"/>
+<text x="993.34" y="332.00" font-size="14" fill="#007069" font-weight="700" text-anchor="start">Final</text>
+<circle cx="43.00" cy="382" r="5" fill="#102d42"/>
+<text x="58.00" y="387.00" font-size="15" fill="#102d42" font-weight="400" text-anchor="start">Recovery begins</text>
+<path d="M226.00 382.00 L251.00 382.00" stroke="#acc5ce" stroke-width="8"/>
+<text x="262.00" y="387.00" font-size="15" fill="#102d42" font-weight="400" text-anchor="start">Rest</text>
+<path d="M338.00 382.00 L363.00 382.00" stroke="#007069" stroke-width="11"/>
+<text x="374.00" y="387.00" font-size="15" fill="#102d42" font-weight="400" text-anchor="start">Probe to report</text>
+<path d="M542.00 371.00 L542.00 393.00" stroke="#a93e19" stroke-width="2"/>
+<text x="556.00" y="387.00" font-size="15" fill="#102d42" font-weight="400" text-anchor="start">Decision</text>
+<text x="1082.00" y="387.00" font-size="15" fill="#405d72" font-weight="400" text-anchor="end">Wall time from first origin</text>
+<path d="M35.00 413.00 L1085.00 413.00" stroke="#d8e3e8" stroke-width="1"/>
+<text x="35.00" y="450.00" font-size="22" fill="#102d42" font-weight="700" text-anchor="start">If all recovery clocks start together</text>
+<text x="35.00" y="480.00" font-size="16" fill="#405d72" font-weight="400" text-anchor="start">Minimum specimens by command spacing, with the start grid aligned to the shared origin</text>
+<text x="35.00" y="520.00" font-size="15" fill="#405d72" font-weight="700" text-anchor="start">1 s command</text>
+<text x="35.00" y="555.00" font-size="24" fill="#007069" font-weight="700" text-anchor="start">50 cells</text>
+<text x="35.00" y="580.00" font-size="15" fill="#405d72" font-weight="400" text-anchor="start">Floor 96.74 mAh</text>
+<text x="248.00" y="520.00" font-size="15" fill="#405d72" font-weight="700" text-anchor="start">10 s command</text>
+<text x="248.00" y="555.00" font-size="24" fill="#007069" font-weight="700" text-anchor="start">55 cells</text>
+<text x="248.00" y="580.00" font-size="15" fill="#405d72" font-weight="400" text-anchor="start">Floor 97.71 mAh</text>
+<text x="461.00" y="520.00" font-size="15" fill="#405d72" font-weight="700" text-anchor="start">20 s command</text>
+<text x="461.00" y="555.00" font-size="24" fill="#007069" font-weight="700" text-anchor="start">66 cells</text>
+<text x="461.00" y="580.00" font-size="15" fill="#405d72" font-weight="400" text-anchor="start">Floor 98.79 mAh</text>
+<text x="674.00" y="520.00" font-size="15" fill="#405d72" font-weight="700" text-anchor="start">30 s command</text>
+<text x="674.00" y="555.00" font-size="24" fill="#007069" font-weight="700" text-anchor="start">68 cells</text>
+<text x="674.00" y="580.00" font-size="15" fill="#405d72" font-weight="400" text-anchor="start">Floor 99.88 mAh</text>
+<text x="887.00" y="520.00" font-size="15" fill="#405d72" font-weight="700" text-anchor="start">60 s command</text>
+<text x="887.00" y="555.00" font-size="24" fill="#a93e19" font-weight="700" text-anchor="start">No solution</text>
+<text x="887.00" y="580.00" font-size="15" fill="#405d72" font-weight="400" text-anchor="start">Floor 103.14 mAh</text>
+<path d="M35.00 600.00 L1085.00 600.00" stroke="#d8e3e8" stroke-width="1"/>
+<text x="35.00" y="628.00" font-size="16" fill="#102d42" font-weight="400" text-anchor="start">Cell 2 contributes a bound at the deadline. The controller ignores its eventual charge reading.</text>
+<text x="35.00" y="652.00" font-size="15" fill="#405d72" font-weight="400" text-anchor="start">Figure-derived prior and assumed error budgets. No physical campaign was run.</text>
+</svg>

@@ -1,0 +1,9 @@
+# Same-age recovery and late feedback
+
+28 December 2026. This is a retrospective extension of the [serial](../variation/) and [batch](../review/) results. We know the earlier outcomes. The new question is whether a shared recovery origin prevents a decision from arriving in time. We derived a candidate two-assay formula before scoring the examples in this folder. An early derivation missing the option to start much earlier failed on paper. Retain both branches in testing.
+
+Assume monotone inventories with a cap and a strict upper bound on their recovery speed below the slowest demand, pointwise specimen variation and possibly different hidden constant currents on the two trials. Read **both charge and end age exactly** after a fixed reporting lag. A second experiment can begin before the first has stopped. It cannot be started retroactively. No waveforms, prior rate signal or start-time jitter. Distinguish a lower bound requiring only a target interval as prior information from a guarantee for earlier full histories.
+
+* Compare the best fixed pair, a pair with unconstrained future ages and the best causal decision. Test the two published scales from the earlier studies, a wide illustrative prior, different response delays and a deliberately slow-recovery case. Is every early measurement worth its cost? Does the choice ever reduce to no feedback?
+* Test the symbolic answer against independently derived feasibility, rational calculations, the existing unrestricted algorithm and explicit histories. Characterize when all useful starts must be chosen without a report, including budgets above two. Test whether a report with finite precision could change any recommendation.
+* Preserve source references, fail cases and all limitations. An optimum under an exact observation model is neither a cycling instruction nor evidence of new chemical performance.
