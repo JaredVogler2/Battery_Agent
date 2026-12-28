@@ -1,0 +1,9 @@
+stage,element,feed_per_unit,product_per_unit,max_units_from_element,new_g_if_all_Mn_retained,if_only_from_APT_pct
+coated,Li,1.204,1.196,1.00668896,0.0,0.0
+coated,Mn,0.54,0.54,1.0,0.0,0.0
+coated,Co,0.135,0.136,0.99264706,0.058933,1.14579345
+coated,Ni,0.132,0.142,0.92957746,0.58693,11.41127298
+washed,Li,1.204,1.175,1.02468085,0.0,0.0
+washed,Mn,0.54,0.54,1.0,0.0,0.0
+washed,Co,0.135,0.135,1.0,0.0,0.0
+washed,Ni,0.132,0.14,0.94285714,0.469544,9.12901838
