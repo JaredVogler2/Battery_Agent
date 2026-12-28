@@ -96,3 +96,13 @@ python3 projects/stationary/scripts/test_output_match.py
 ~~~
 
 Use --write on the first command to regenerate the output_match tables. The summary retains failures of the assumed shape constraints. No extrapolation beyond measured output is used.
+
+## Stored energy between repeats
+
+From this directory run the [inventory analysis](../../manuscripts/storage-inventory/) and independent tests. The last command requires the original 10 and 25 °C folders under the specified raw directory.
+
+~~~sh
+python3 scripts/inventory.py
+python3 scripts/test_inventory.py
+python3 scripts/inventory_extract.py /path/to/raw
+~~~

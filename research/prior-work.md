@@ -94,3 +94,9 @@ SciSpace indexed abstracts, targeted search only. The [paper](../manuscripts/upt
 - How does uncertainty of the time origin or finite instrument response affect the early transient in potentiostatic intermittent titration determination of lithium diffusion coefficients in battery electrode particles?
 
 For any proposed invention, keep detailed searches private pending review. Log database, search date, exact queries, classification codes, families, earliest priority, jurisdiction, claims, differences and contrary evidence. Check backward and forward citations, nonpatent literature and expired filings. Record who reviewed the search and what remains unresolved.
+
+## 28 December · Gradual inputs and stored energy
+
+- C50–C53. The [methods draft](../manuscripts/uptake-ramp/) compares finite boundary transients, single-particle measurements and intermittent titration. The additional indexed abstract search concerned finite rise times, potential ramps and raw transients. [Li et al.](https://doi.org/10.1038/s41467-025-65068-5) supplied size measurements. The ramp and rounding results concern a mathematical discrimination problem. Check broader approximation and optimal-design literature before asserting novelty.
+- M09–M10. [Qin et al.](https://doi.org/10.1038/s41467-025-66492-3) reported dry-processed presodiated cells and their performance. Our [secondary analysis](../manuscripts/sodium-profiles/) aligns profiles by numerical agreement and tests four sparse checkpoints. Attribution requires synchronized, matched replicates.
+- S10–S11. [Rehm et al.](https://doi.org/10.1016/j.jpowsour.2025.236290) compared constant power and constant current. Our [analysis](../manuscripts/storage-inventory/) bounds the effect of inventory and proxy voltage constraints. Independent measurements of energy at pair boundaries remain missing.

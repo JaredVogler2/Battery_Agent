@@ -41,3 +41,9 @@
 [Matching output](../manuscripts/output-match/) adds a within-cell reversal at an exploratory target. At 3.365 Wh per cell in the 25 °C CY sample, all four first pairs favor constant current. All four second pairs favor constant power. Report both alongside the three unusable shape comparisons. This merits a repeat-order investigation with independently measured changes in stored energy.
 
 These are research judgments. Peer review, scientific priority and patentability remain open. No journal submission or patent filing has been made.
+
+## 28 December follow-up · Readings after a gradual start
+
+**Methods candidate for independent review.** [C50–C53](../manuscripts/uptake-ramp/) extend the onset paper to a prescribed concentration ramp. The most useful contributions are a turning-point result for overlapping windows, a timing transition and a certificate against every four-time schedule even with jointly uncertain shares. The planned powder test gave a negative result at the primary allowance. At five times that allowance the mathematical effect survives rounding. The remaining margin can be about one millionth of the full step. Seek independent proof review, broader literature checks and a measured boundary response before claiming practical value.
+
+**Secondary studies.** [M09–M10](../manuscripts/sodium-profiles/) support a reproducible reanalysis of 200 profiles with an explicit failed prediction. [S10–S11](../manuscripts/storage-inventory/) give thresholds for a control comparison to be confounded. Both should accompany independent replication. Avoid attributing the published chemistry or a universal control advantage to these calculations.

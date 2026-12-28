@@ -1,0 +1,5 @@
+arm,source,individually_possible,individually_forced,joint_feasible,limiting_k,min_slack_mV
+control,profiles,7,0,True,20,0.32171122
+control,average,2,1,False,20,-0.33000000
+oxalate,profiles,3,0,True,20,0.39483185
+oxalate,average,1,1,False,20,-0.19000000

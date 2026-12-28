@@ -6,6 +6,9 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [Gradual diffusion tests](manuscripts/uptake-ramp/) show when a fifth observation helps even after allowing for rounding in measured powder volume shares.
+- [Checking 200 sodium-ion profiles](manuscripts/sodium-profiles/) reveals small failures in an energy estimate that still bounded the cumulative totals.
+- [Stored energy between repeats](manuscripts/storage-inventory/) quantifies how little unmeasured energy can change a control comparison.
 - [When a fifth reading matters](manuscripts/uptake-onset/) proves that uncertainty about when a test began can break the four-reading result in an ideal diffusion model. The gain is small in the certified example.
 - [Matching delivered energy](manuscripts/output-match/) shows how changing the selected repeat can reverse a control comparison in all four cells.
 - [Starting a diffusion test late](manuscripts/uptake-delay/) shows how a delay can hide the fastest particles even if the rest of an ideal experiment is observed continuously.
@@ -127,6 +130,9 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-28 · [Uncertain start time](manuscripts/uptake-onset/) — Derived how the first observation moves for small uncertainty. Certified a case where five readings separate the models at 0.554% error and every four-reading schedule fails.
 - 2026-12-28 · [Sodium additive weight](manuscripts/sodium-throughput/) — Inferred mass shares from two normalization conventions, checked three cycling series and quantified the missing-energy assumptions needed to retain a gain.
 - 2026-12-28 · [Storage at equal output](manuscripts/output-match/) — At 3.365 Wh per CY cell and 25 °C, the apparent efficiency advantage reverses across repeats in all four cells under the interpolation restrictions. Retained the three failed shape comparisons.
+- 2026-12-28 · [Gradual starts](manuscripts/uptake-ramp/) — Four readings recovered nearly all available information at the planned uncertainty in two powder models. At five times that uncertainty a fifth reading strictly improved the error guarantee, including rounded shares.
+- 2026-12-28 · [Sodium discharge profiles](manuscripts/sodium-profiles/) — A second dataset exposed voltage misses of up to 0.34 mV. Counting starting salt changed the 97-discharge energy gain from 56.40% to 45.78% on the two specified mass bases.
+- 2026-12-28 · [Inventory sensitivity](manuscripts/storage-inventory/) — A 2.618 mWh allowance per pair per cell can erase the guaranteed reversal at 3.365 Wh. The measured sequence also shows sensitivity to rest voltage and meter assumptions.
 
 ## Research decisions
 

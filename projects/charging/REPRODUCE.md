@@ -378,3 +378,14 @@ python3 projects/charging/tests/test_uptake_five.py
 ~~~
 
 Add --write to either script to rebuild its CSV. Times are relative to the fixed reference unit. The onset script checks both model classes over independent start ages. The known-delay comparator fixes the absolute end time. The five-reading example bounds every fixed four-reading schedule by covering the complement of each of five bins.
+
+## Gradual starts
+
+The [C50–C53 paper](../../manuscripts/uptake-ramp/) and [plan](RAMP_PLAN.md) document the models. From this directory set WORKBOOK to the absolute path of the [C38 input](../../manuscripts/channel-order/#reproduction). Only the final two commands need that file and openpyxl. Omit --check to rebuild the selected table.
+
+~~~sh
+python3 tests/test_uptake_ramp.py
+python3 scripts/uptake_ramp.py --check
+python3 scripts/uptake_ramp.py --workbook "$WORKBOOK" --check
+python3 scripts/ramp_rounding.py "$WORKBOOK" --check
+~~~

@@ -10,7 +10,10 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 
 | Track | Best next step | Why |
 |---|---|---|
-| C47–C49 · Start uncertainty | [Review the five-reading example](../manuscripts/uptake-onset/) and test finite rise time | A 0.195% relative tolerance increase suffices for a strict exception to four readings |
+| C50–C53 · Gradual starts | [Test uncertainty in the ramp and channel locations](../manuscripts/uptake-ramp/) | Both nominal powder examples show a fifth-reading advantage only at the larger tested age allowance to the specified resolution |
+| M09–M10 · Cumulative discharge | [Obtain synchronized curves and masses](../manuscripts/sodium-profiles/) | Four checkpoints miss a few voltages but capture both totals in a second study |
+| S10–S11 · Stored energy | [Measure starting and ending inventory](../manuscripts/storage-inventory/) | Small changes in stored energy can alter the control comparison |
+| C47–C49 · Start uncertainty | [Review the five-reading example](../manuscripts/uptake-onset/) and compare with [finite rise time](../manuscripts/uptake-ramp/) | A 0.195% relative tolerance increase suffices for a strict exception to four readings |
 | M07–M08 · Electrode mass | [Obtain weighed electrodes and per-cycle energies](../manuscripts/sodium-throughput/) for NVP | Four energy measurements constrain a conditional 97-cycle estimate |
 | S09 · Equal energy | [Counterbalance the control comparison](../manuscripts/output-match/) | First and second pairs give opposite results on the same four CY cells |
 | C46 · First observation delay | [Check the cost of starting late](../manuscripts/uptake-delay/) with independent baseline measurements | In one ideal example no later reading can rescue a delay above the critical value |

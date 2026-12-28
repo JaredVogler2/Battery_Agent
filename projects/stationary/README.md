@@ -1,5 +1,7 @@
 # Four-hour storage with sodium-ion or lithium iron phosphate
 
+**What carries over between tests?** [Stored energy and repeat order](../../manuscripts/storage-inventory/) gives break-even budgets and checks the measured sequence against the raw charge counters.
+
 **Matching delivered energy** · [Control mode and repeat order](../../manuscripts/output-match/) shows when the apparent winner changes between the first and second pairs.
 
 **Duration matching** · [Constant power versus constant current](../../manuscripts/storage-control/) tests how accurately discharge duration must be matched for an apparent efficiency advantage to survive.

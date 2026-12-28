@@ -3,6 +3,8 @@
 **27 December 2026 · M01 and M02 · Exploratory mass and charge balances**  
 [Calculation](scripts/inventory.cjs) · [Reproduce](../../tools/README.md#energy-comparisons) · [Research portfolio](../../research/README.md)
 
+**28 December · M09–M10.** [Two hundred measured profiles](../../manuscripts/sodium-profiles/) from Qin et al. allow a second check of sparse energy estimation and mass normalization. The study includes source replay instructions.
+
 **28 December follow-up on mass and throughput.** [M07–M08](../../manuscripts/sodium-throughput/) reconstruct the effect of counting the additive mass and test the impact of 93 missing energy values per arm.
 
 **28 December follow-ups.** [A 200-cycle accounting check](../../manuscripts/sodium-comparison/) uses Wu et al.'s source workbook. [Pouch-cell energy and acetate](../../manuscripts/sodium-comparison/core.md) revisits M02 using the supplementary measurements by Tao Zhang, Ji Kong and colleagues. Zhang and Kong contributed equally.

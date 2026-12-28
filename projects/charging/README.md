@@ -2,6 +2,8 @@
 
 [Research log](../../README.md) · [Evidence](SOURCES.md) · [Reproduce](REPRODUCE.md)
 
+[Gradual starts and rounded powder shares](../../manuscripts/uptake-ramp/) extend the observation-count test to linear concentration ramps. The fifth reading helps in both powder models only at the larger of two tested onset uncertainties to the resolution used.
+
 [When the start time is uncertain](../../manuscripts/uptake-onset/) identifies a limit of four observations. Under specified onset uncertainty, five readings separate two ideal model classes at an error where every fixed set of four fails.
 
 [When measurements begin late](../../manuscripts/uptake-delay/) shows how a delay can reverse which mixture is easier to distinguish. Above a critical delay even indefinite follow-up cannot separate the models at the stated precision.

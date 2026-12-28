@@ -1,0 +1,3 @@
+arm,e_minus_f,q_overlap,max_gap_mAh_g,next_max_gap_mAh_g,g_minus_f,V_overlap,max_gap_V,next_max_gap_V,ratio_low,ratio_high,table_active_ratio,max_gap_Wh_kg_NVP,discharge_rows,zero_steps
+control,5,100,0.00000000,1.54000000,3,98,0.00032165,0.00608510,0.64999890,0.65000111,0.65066171,0.01849500,1036234,459444
+oxalate,3,100,0.00000000,0.63000000,0,100,0.00020884,0.00192824,0.65999891,0.66000108,0.65539315,0.01873950,1550522,689941
