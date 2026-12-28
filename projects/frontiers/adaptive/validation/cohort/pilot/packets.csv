@@ -1,0 +1,7 @@
+tick_s,max_probes,n_probes,cases,pending,decisions_with_pending,all_pending,largest_width_mAh,largest_case
+1,50,50,66,1498,58,7,99.817488889,9_latest
+1,55,55,66,1637,59,7,99.881711111,9_latest
+1,100,100,66,2695,59,8,99.983711111,9_latest
+1,any,227,66,4668,60,7,99.894933333,9_latest
+10,55,55,66,1639,59,7,99.834488889,9_latest
+30,68,68,66,2033,59,7,96.132266667,9_latest

@@ -1,0 +1,3 @@
+plan,count,success_274,worst_shortfall_s,same_gaps_min,min1_min,min2_min,min3_min,min_total_min,uniform_274
+equal,16,6,517.076800,101,100,101,100,301,8
+previous,15,10,610.345600,103,102,103,101,306,10

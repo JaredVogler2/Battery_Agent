@@ -1,0 +1,3 @@
+id,start_s,drift_s,r_min_mA,r_max_mA,stop_s,stamp_s,q_mAh,error_mAh
+synthetic_A,15909,60,673.2,686.8,19800,30,735,10
+synthetic_B,15379,60,673.2,686.8,19800,30,835,10

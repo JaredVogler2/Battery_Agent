@@ -8,6 +8,8 @@ This is a mathematical result and an offline prototype. We reused six readings f
 
 ![Five separate experiments start recovering in four groups. The second test is still running when the controller decides. A separate chart lists specimen requirements for one common origin.](timing.svg)
 
+[Independent timing data, the earliest guaranteed report deadline and a model rejection test](pilot/). The five-cell budget excludes calibration and separate reference specimens.
+
 ## The comparison
 
 After a first cutoff, estimate the unspent accessible charge of a reference history **330 minutes later**. The [earlier data extraction](../variation/evidence.md) gives initial limits of 416.209 to 1,000.788 mAh. Use an assumed 0.5 Ah/h maximum recovery speed, 3.4 Ah capacity cap and up to ±32 mAh uniform departure of each fresh specimen from the common history. Start its new discharge at a commanded age within ±60 seconds. A hidden, steady current in 680 ± 6.8 mA runs until delivered charge first equals the specimen's accessible inventory. The inventory is assumed unaffected by that readout. There are no measurements during the test. The true start and rate remain hidden. A result gives charge within ±10 mAh and an independent end age within ±30 seconds, arriving up to a minute after cutoff.
