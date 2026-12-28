@@ -1,0 +1,7 @@
+# F18 collector question, 28 December 2026
+
+Before a new calculation, after [the earlier six-stripe comparison](../comparison/DESIGN.md). This is an internal research plan. The earlier Yang and Zhao results and Zhao text are already known.
+
+**First question.** Does the mass and electrical budget survive when a nearly stripped film has to conduct current laterally? Check independent measured conductivity or electrochemical data for a BP sheet and actual deposition or stripping signals, keeping material, geometry and state differences explicit. Estimate current focusing near a line collecting contact in a linear reaction model, bracket uncertain polarization from measured evidence and give conditions for local exhaustion or inactive regions. Test what fails if metal maintains a continuous path.
+
+**Design challenge.** Seek a geometry that preserves charge and mass better than the previous 6 × 100 µm Cu example, conventional optimized equal stripes, full backing and thin foil. Distinguish intrinsic improvement from reduced copper thickness or width. Consider the mass/retention frontier under local current limits or failed contacts. Include an equal-inventory comparator. Reject any benefit produced solely by inconsistent capacity, inaccessible metal or mass bases. Derive a falsifiable requirement if a new device cannot be supported. Test limiting cases independently, keep failures and record post hoc choices. No new physical experiments.

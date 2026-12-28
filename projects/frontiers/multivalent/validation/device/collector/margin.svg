@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="455" viewBox="0 0 1120 455">
+<title>F18 conditional design margins under a contact and a two-outlet stress</title>
+<desc>For the nominal materials model opposite edge collection wins on dry mass at balanced outlets. The tapered design wins at ten microvolts of adverse differential drive. The other panel shows how contact resistance erases the taper margin against one-edge controls.</desc>
+<rect width="100%" height="100%" fill="#faf9f6"/>
+<g font-family="DejaVu Sans, sans-serif" font-size="13" fill="#1d3041">
+<text x="27.00" y="34.00" font-size="24" fill="#1d3041" font-weight="bold" text-anchor="start">A small margin depends on the electrical boundary</text>
+<text x="27.00" y="58.00" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="start">Model bounds for 50 prescribed discharges  ·  Mg on BP  ·  99% return  ·  ±1% contrast  ·  5.8 mg CuS/cm²</text>
+<text x="30.00" y="99.00" font-size="17" fill="#1d3041" font-weight="bold" text-anchor="start">Opposite outlets versus one tapered collector</text>
+<text x="30.00" y="121.00" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="start">Dry negative mass (mg/cm²)</text>
+<path d="M86.00 347.40L530.00 347.40" stroke="#dae0e5" stroke-width="1"/>
+<text x="77.00" y="351.40" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="end">2.65</text>
+<path d="M86.00 294.40L530.00 294.40" stroke="#dae0e5" stroke-width="1"/>
+<text x="77.00" y="298.40" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="end">2.70</text>
+<path d="M86.00 241.40L530.00 241.40" stroke="#dae0e5" stroke-width="1"/>
+<text x="77.00" y="245.40" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="end">2.75</text>
+<path d="M86.00 188.40L530.00 188.40" stroke="#dae0e5" stroke-width="1"/>
+<text x="77.00" y="192.40" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="end">2.80</text>
+<path d="M86.00 135.40L530.00 135.40" stroke="#dae0e5" stroke-width="1"/>
+<text x="77.00" y="139.40" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="end">2.85</text>
+<text x="86.00" y="377.00" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="middle">0</text>
+<text x="160.00" y="377.00" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="middle">2</text>
+<text x="234.00" y="377.00" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="middle">4</text>
+<text x="308.00" y="377.00" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="middle">6</text>
+<text x="382.00" y="377.00" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="middle">8</text>
+<text x="456.00" y="377.00" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="middle">10</text>
+<text x="530.00" y="377.00" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="middle">12</text>
+<path d="M86.00 358.00L530.00 358.00" stroke="#1d3041" stroke-width="1"/>
+<text x="308.00" y="400.00" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="middle">Adverse difference between the outlets (µV)</text>
+<polygon points="86.00,222.72 123.00,222.72 160.00,222.72 197.00,222.72 234.00,222.72 271.00,222.72 308.00,222.72 345.00,222.72 382.00,222.72 419.00,222.72 456.00,222.72 493.00,222.72 530.00,222.72 530.00,206.92 493.00,206.92 456.00,206.92 419.00,206.92 382.00,206.92 345.00,206.92 308.00,206.92 271.00,206.92 234.00,206.92 197.00,206.92 160.00,206.92 123.00,206.92 86.00,206.92" fill="#aa3b23" fill-opacity="0.15" stroke="#aa3b23" stroke-width="1.6"/>
+<polygon points="86.00,333.04 123.00,318.86 160.00,304.68 197.00,290.50 234.00,276.32 271.00,262.14 308.00,247.96 345.00,233.78 382.00,219.61 419.00,205.43 456.00,191.25 493.00,177.07 530.00,162.89 530.00,139.11 493.00,153.43 456.00,167.75 419.00,182.07 382.00,196.39 345.00,210.71 308.00,225.03 271.00,239.35 234.00,253.67 197.00,267.99 160.00,282.31 123.00,296.63 86.00,310.95" fill="#047467" fill-opacity="0.15" stroke="#047467" stroke-width="1.6"/>
+<text x="98.00" y="199.00" font-size="13" fill="#aa3b23" font-weight="bold" text-anchor="start">One edge, tapered lines</text>
+<text x="240.00" y="309.24" font-size="13" fill="#047467" font-weight="bold" text-anchor="start">Two edges, straight lines</text>
+<text x="580.00" y="99.00" font-size="17" fill="#1d3041" font-weight="bold" text-anchor="start">Contact to the electrode can erase the gain</text>
+<text x="580.00" y="121.00" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="start">Voltage headroom over one-edge controls (mV)</text>
+<path d="M630.70 358.00L1069.61 358.00" stroke="#dae0e5" stroke-width="1"/>
+<text x="620.70" y="362.00" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="end">-0.4</text>
+<path d="M630.70 293.71L1069.61 293.71" stroke="#dae0e5" stroke-width="1"/>
+<text x="620.70" y="297.71" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="end">-0.2</text>
+<path d="M630.70 229.43L1069.61 229.43" stroke="#1d3041" stroke-width="1"/>
+<text x="620.70" y="233.43" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="end">0.0</text>
+<path d="M630.70 165.14L1069.61 165.14" stroke="#dae0e5" stroke-width="1"/>
+<text x="620.70" y="169.14" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="end">0.2</text>
+<text x="630.70" y="377.00" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="middle">0.05</text>
+<text x="718.80" y="377.00" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="middle">0.1</text>
+<text x="806.90" y="377.00" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="middle">0.2</text>
+<text x="923.37" y="377.00" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="middle">0.5</text>
+<text x="1011.47" y="377.00" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="middle">1.0</text>
+<path d="M630.70 358.00L1069.61 358.00" stroke="#1d3041" stroke-width="1"/>
+<text x="852.00" y="400.00" font-size="13" fill="#1d3041" font-weight="normal" text-anchor="middle">Contact resistance (µΩ m², logarithmic)</text>
+<path d="M630.70 168.18L634.51 168.48" stroke="#047467" stroke-width="2.5"/>
+<path d="M634.51 168.48L638.31 168.78" stroke="#047467" stroke-width="2.5"/>
+<path d="M638.31 168.78L642.12 169.10" stroke="#047467" stroke-width="2.5"/>
+<path d="M642.12 169.10L645.93 169.42" stroke="#047467" stroke-width="2.5"/>
+<path d="M645.93 169.42L649.74 169.75" stroke="#047467" stroke-width="2.5"/>
+<path d="M649.74 169.75L653.54 170.09" stroke="#047467" stroke-width="2.5"/>
+<path d="M653.54 170.09L657.35 170.44" stroke="#047467" stroke-width="2.5"/>
+<path d="M657.35 170.44L661.16 170.81" stroke="#047467" stroke-width="2.5"/>
+<path d="M661.16 170.81L664.97 171.18" stroke="#047467" stroke-width="2.5"/>
+<path d="M664.97 171.18L668.78 171.57" stroke="#047467" stroke-width="2.5"/>
+<path d="M668.78 171.57L672.58 171.96" stroke="#047467" stroke-width="2.5"/>
+<path d="M672.58 171.96L676.39 172.37" stroke="#047467" stroke-width="2.5"/>
+<path d="M676.39 172.37L680.20 172.80" stroke="#047467" stroke-width="2.5"/>
+<path d="M680.20 172.80L684.01 173.23" stroke="#047467" stroke-width="2.5"/>
+<path d="M684.01 173.23L687.81 173.68" stroke="#047467" stroke-width="2.5"/>
+<path d="M687.81 173.68L691.62 174.14" stroke="#047467" stroke-width="2.5"/>
+<path d="M691.62 174.14L695.43 174.62" stroke="#047467" stroke-width="2.5"/>
+<path d="M695.43 174.62L699.24 175.11" stroke="#047467" stroke-width="2.5"/>
+<path d="M699.24 175.11L703.04 175.61" stroke="#047467" stroke-width="2.5"/>
+<path d="M703.04 175.61L706.85 176.13" stroke="#047467" stroke-width="2.5"/>
+<path d="M706.85 176.13L710.66 176.67" stroke="#047467" stroke-width="2.5"/>
+<path d="M710.66 176.67L714.47 177.22" stroke="#047467" stroke-width="2.5"/>
+<path d="M714.47 177.22L718.28 177.79" stroke="#047467" stroke-width="2.5"/>
+<path d="M718.28 177.79L722.08 178.38" stroke="#047467" stroke-width="2.5"/>
+<path d="M722.08 178.38L725.89 178.98" stroke="#047467" stroke-width="2.5"/>
+<path d="M725.89 178.98L729.70 179.60" stroke="#047467" stroke-width="2.5"/>
+<path d="M729.70 179.60L733.51 180.25" stroke="#047467" stroke-width="2.5"/>
+<path d="M733.51 180.25L737.31 180.91" stroke="#047467" stroke-width="2.5"/>
+<path d="M737.31 180.91L741.12 181.59" stroke="#047467" stroke-width="2.5"/>
+<path d="M741.12 181.59L744.93 182.29" stroke="#047467" stroke-width="2.5"/>
+<path d="M744.93 182.29L748.74 183.01" stroke="#047467" stroke-width="2.5"/>
+<path d="M748.74 183.01L752.54 183.76" stroke="#047467" stroke-width="2.5"/>
+<path d="M752.54 183.76L756.35 184.53" stroke="#047467" stroke-width="2.5"/>
+<path d="M756.35 184.53L760.16 185.32" stroke="#047467" stroke-width="2.5"/>
+<path d="M760.16 185.32L763.97 186.13" stroke="#047467" stroke-width="2.5"/>
+<path d="M763.97 186.13L767.78 186.97" stroke="#047467" stroke-width="2.5"/>
+<path d="M767.78 186.97L771.58 187.84" stroke="#047467" stroke-width="2.5"/>
+<path d="M771.58 187.84L775.39 188.73" stroke="#047467" stroke-width="2.5"/>
+<path d="M775.39 188.73L779.20 189.65" stroke="#047467" stroke-width="2.5"/>
+<path d="M779.20 189.65L783.01 190.60" stroke="#047467" stroke-width="2.5"/>
+<path d="M783.01 190.60L786.81 191.58" stroke="#047467" stroke-width="2.5"/>
+<path d="M786.81 191.58L790.62 192.58" stroke="#047467" stroke-width="2.5"/>
+<path d="M790.62 192.58L794.43 193.62" stroke="#047467" stroke-width="2.5"/>
+<path d="M794.43 193.62L798.24 194.69" stroke="#047467" stroke-width="2.5"/>
+<path d="M798.24 194.69L802.04 195.79" stroke="#047467" stroke-width="2.5"/>
+<path d="M802.04 195.79L805.85 196.92" stroke="#047467" stroke-width="2.5"/>
+<path d="M805.85 196.92L809.66 198.09" stroke="#047467" stroke-width="2.5"/>
+<path d="M809.66 198.09L813.47 199.29" stroke="#047467" stroke-width="2.5"/>
+<path d="M813.47 199.29L817.27 200.53" stroke="#047467" stroke-width="2.5"/>
+<path d="M817.27 200.53L821.08 201.81" stroke="#047467" stroke-width="2.5"/>
+<path d="M821.08 201.81L824.89 203.13" stroke="#047467" stroke-width="2.5"/>
+<path d="M824.89 203.13L828.70 204.49" stroke="#047467" stroke-width="2.5"/>
+<path d="M828.70 204.49L832.51 205.88" stroke="#047467" stroke-width="2.5"/>
+<path d="M832.51 205.88L836.31 207.33" stroke="#047467" stroke-width="2.5"/>
+<path d="M836.31 207.33L840.12 208.81" stroke="#047467" stroke-width="2.5"/>
+<path d="M840.12 208.81L843.93 210.34" stroke="#047467" stroke-width="2.5"/>
+<path d="M843.93 210.34L847.74 211.92" stroke="#047467" stroke-width="2.5"/>
+<path d="M847.74 211.92L851.54 213.54" stroke="#047467" stroke-width="2.5"/>
+<path d="M851.54 213.54L855.35 215.22" stroke="#047467" stroke-width="2.5"/>
+<path d="M855.35 215.22L859.16 216.94" stroke="#047467" stroke-width="2.5"/>
+<path d="M859.16 216.94L862.97 218.72" stroke="#047467" stroke-width="2.5"/>
+<path d="M862.97 218.72L866.77 220.55" stroke="#047467" stroke-width="2.5"/>
+<path d="M866.77 220.55L870.58 222.44" stroke="#047467" stroke-width="2.5"/>
+<path d="M870.58 222.44L874.39 224.38" stroke="#047467" stroke-width="2.5"/>
+<path d="M874.39 224.38L878.20 226.38" stroke="#047467" stroke-width="2.5"/>
+<path d="M878.20 226.38L882.01 228.45" stroke="#047467" stroke-width="2.5"/>
+<path d="M882.01 228.45L885.81 230.57" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M885.81 230.57L889.62 232.77" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M889.62 232.77L893.43 235.02" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M893.43 235.02L897.24 237.35" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M897.24 237.35L901.04 239.75" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M901.04 239.75L904.85 242.22" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M904.85 242.22L908.66 244.77" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M908.66 244.77L912.47 247.39" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M912.47 247.39L916.27 250.09" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M916.27 250.09L920.08 252.88" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M920.08 252.88L923.89 255.75" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M923.89 255.75L927.70 258.71" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M927.70 258.71L931.51 261.75" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M931.51 261.75L935.31 264.89" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M935.31 264.89L939.12 268.13" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M939.12 268.13L942.93 271.46" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M942.93 271.46L946.74 274.90" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M946.74 274.90L950.54 278.44" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M950.54 278.44L954.35 282.09" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M954.35 282.09L958.16 285.84" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M958.16 285.84L961.97 289.72" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M961.97 289.72L965.77 293.71" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M965.77 293.71L969.58 297.82" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M969.58 297.82L973.39 302.06" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M973.39 302.06L977.20 306.42" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M977.20 306.42L981.01 310.92" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M981.01 310.92L984.81 315.55" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M984.81 315.55L988.62 320.33" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M988.62 320.33L992.43 325.25" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M992.43 325.25L996.24 330.32" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M996.24 330.32L1000.04 335.55" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M1000.04 335.55L1003.85 340.93" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M1003.85 340.93L1007.66 346.48" stroke="#aa3b23" stroke-width="2.5"/>
+<path d="M1007.66 346.48L1011.47 352.20" stroke="#aa3b23" stroke-width="2.5"/>
+<circle cx="752.15" cy="183.68" r="4" fill="#1d3041" stroke="white"/>
+<circle cx="761.57" cy="185.62" r="4" fill="#1d3041" stroke="white"/>
+<circle cx="741.97" cy="181.74" r="4" fill="#1d3041" stroke="white"/>
+<circle cx="690.44" cy="174.00" r="4" fill="#1d3041" stroke="white"/>
+<circle cx="778.54" cy="189.49" r="4" fill="#1d3041" stroke="white"/>
+<circle cx="705.41" cy="175.93" r="4" fill="#1d3041" stroke="white"/>
+<circle cx="998.07" cy="332.83" r="4" fill="#1d3041" stroke="white"/>
+<circle cx="891.78" cy="234.04" r="4" fill="#1d3041" stroke="white"/>
+<text x="850.00" y="170.00" font-size="12" fill="#1d3041" font-weight="bold" text-anchor="start">Other anodes as contact tests</text>
+<path d="M824.00 169.00L798.00 182.00" stroke="#1d3041" stroke-width="1"/>
+<text x="625.00" y="292.00" font-size="13" fill="#aa3b23" font-weight="bold" text-anchor="start">Loss of sufficient margin</text>
+<text x="27.00" y="437.00" font-size="12" fill="#1d3041" font-weight="normal" text-anchor="start">Bands bracket model costs under fixed assumptions. Contact tests use Yoo et al. Table 2 with 40 mg/cm² common mass.</text>
+</g></svg>
