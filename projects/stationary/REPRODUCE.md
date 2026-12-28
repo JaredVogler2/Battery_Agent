@@ -85,3 +85,14 @@ python3 projects/stationary/scripts/test_storage_control.py
 ~~~
 
 Add --write to the first command to regenerate results/control_margin.csv. The time allowance applies independently to each mode. The scale scenarios perturb input and output separately after interpolation.
+
+## Matching terminal energy
+
+[S09](../../manuscripts/output-match/) verifies derived comparisons against the same two hash-pinned S08 extracts. From the repository root use the Python standard library.
+
+~~~sh
+python3 projects/stationary/scripts/output_match.py
+python3 projects/stationary/scripts/test_output_match.py
+~~~
+
+Use --write on the first command to regenerate the output_match tables. The summary retains failures of the assumed shape constraints. No extrapolation beyond measured output is used.

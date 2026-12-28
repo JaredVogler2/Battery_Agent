@@ -6,6 +6,8 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [When a fifth reading matters](manuscripts/uptake-onset/) proves that uncertainty about when a test began can break the four-reading result in an ideal diffusion model. The gain is small in the certified example.
+- [Matching delivered energy](manuscripts/output-match/) shows how changing the selected repeat can reverse a control comparison in all four cells.
 - [Starting a diffusion test late](manuscripts/uptake-delay/) shows how a delay can hide the fastest particles even if the rest of an ideal experiment is observed continuously.
 - [Matching the start of a discharge](manuscripts/sodium-rates/) tests how much the first fraction of a percent of charge matters in 33 sodium-ion histories.
 - [How long to observe diffusion](manuscripts/uptake-horizon/) gives the measurement duration needed to distinguish two ideal uptake models. In one example, having to estimate the baseline adds 58% at 2% reading error.
@@ -122,6 +124,9 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-28 · [Delayed diffusion readings](manuscripts/uptake-delay/) — Derived a latest-start boundary for a specified error allowance and checked 176 bounds. Two model mixtures reverse their order of detectability as the start moves later.
 - 2026-12-28 · [Sodium additives](manuscripts/sodium-comparison/) — About 81% of one first-discharge energy gain lies beyond the control's capacity. Tested a separate 200-cycle charge balance and [pouch-cell mass assumptions](manuscripts/sodium-comparison/core.md).
 - 2026-12-28 · [Storage test timing](manuscripts/storage-control/) — In four-cell CY samples a five-minute allowance per test removes any guaranteed constant-power advantage under the interpolation model.
+- 2026-12-28 · [Uncertain start time](manuscripts/uptake-onset/) — Derived how the first observation moves for small uncertainty. Certified a case where five readings separate the models at 0.554% error and every four-reading schedule fails.
+- 2026-12-28 · [Sodium additive weight](manuscripts/sodium-throughput/) — Inferred mass shares from two normalization conventions, checked three cycling series and quantified the missing-energy assumptions needed to retain a gain.
+- 2026-12-28 · [Storage at equal output](manuscripts/output-match/) — At 3.365 Wh per CY cell and 25 °C, the apparent efficiency advantage reverses across repeats in all four cells under the interpolation restrictions. Retained the three failed shape comparisons.
 
 ## Research decisions
 

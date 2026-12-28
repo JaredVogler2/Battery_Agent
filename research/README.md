@@ -10,6 +10,9 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 
 | Track | Best next step | Why |
 |---|---|---|
+| C47–C49 · Start uncertainty | [Review the five-reading example](../manuscripts/uptake-onset/) and test finite rise time | A 0.195% relative tolerance increase suffices for a strict exception to four readings |
+| M07–M08 · Electrode mass | [Obtain weighed electrodes and per-cycle energies](../manuscripts/sodium-throughput/) for NVP | Four energy measurements constrain a conditional 97-cycle estimate |
+| S09 · Equal energy | [Counterbalance the control comparison](../manuscripts/output-match/) | First and second pairs give opposite results on the same four CY cells |
 | C46 · First observation delay | [Check the cost of starting late](../manuscripts/uptake-delay/) with independent baseline measurements | In one ideal example no later reading can rescue a delay above the critical value |
 | A60–A65 · Discharge starting points | [Match preparation and repeat in both orders](../manuscripts/sodium-rates/) | A shift allowance of about 0.76% of rated capacity erases the positive lower bound on mean gap growth |
 | M05–M06 · Sodium compensation | [Check cycle balances](../manuscripts/sodium-comparison/) and [core masses](../manuscripts/sodium-comparison/core.md) with absolute energies | Small efficiency shifts and uncertain mass normalization can change the interpretation |

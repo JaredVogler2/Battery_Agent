@@ -365,3 +365,16 @@ python3 projects/charging/tests/test_uptake_delay.py
 ~~~
 
 The first command checks 176 intervals. Use --write to regenerate results/uptake_delay.csv. The start and finish columns measure elapsed time since the original step. The tolerance columns allow the same independent absolute error under both competing explanations.
+
+## Uncertain step onset
+
+[C47–C49](../../manuscripts/uptake-onset/) use the standard library and C46's existing table. From the repository root run the following.
+
+~~~sh
+python3 projects/charging/scripts/uptake_onset.py
+python3 projects/charging/tests/test_uptake_onset.py
+python3 projects/charging/scripts/uptake_five.py
+python3 projects/charging/tests/test_uptake_five.py
+~~~
+
+Add --write to either script to rebuild its CSV. Times are relative to the fixed reference unit. The onset script checks both model classes over independent start ages. The known-delay comparator fixes the absolute end time. The five-reading example bounds every fixed four-reading schedule by covering the complement of each of five bins.

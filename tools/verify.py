@@ -92,7 +92,8 @@ if args.all:
                  'tests/test_channel_order.py','tests/test_diffusivity_order.py',
                  'tests/test_diffusivity_bins.py','tests/test_path_spread.py',
                  'tests/test_size_moments.py','tests/test_uptake_timing.py','tests/test_uptake_amplitude.py',
-                 'tests/test_uptake_horizon.py','tests/test_uptake_delay.py'):
+                 'tests/test_uptake_horizon.py','tests/test_uptake_delay.py',
+                 'tests/test_uptake_onset.py','tests/test_uptake_five.py'):
         script = root / 'projects/charging' / name
         subprocess.run([sys.executable, str(script)], check=True, cwd=root,
                        env=dict(os.environ,OPENBLAS_NUM_THREADS='1'))

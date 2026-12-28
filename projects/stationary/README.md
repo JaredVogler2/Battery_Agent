@@ -1,5 +1,7 @@
 # Four-hour storage with sodium-ion or lithium iron phosphate
 
+**Matching delivered energy** · [Control mode and repeat order](../../manuscripts/output-match/) shows when the apparent winner changes between the first and second pairs.
+
 **Duration matching** · [Constant power versus constant current](../../manuscripts/storage-control/) tests how accurately discharge duration must be matched for an apparent efficiency advantage to survive.
 
 **Measurement design** · [Where one extra duration helps most](MEASUREMENT.md) compares the worst uncertainty left after an additional observation at each cell.

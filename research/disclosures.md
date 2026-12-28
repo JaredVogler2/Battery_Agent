@@ -55,5 +55,8 @@ GitHub reported public visibility for JaredVogler2/Battery_Agent on the review d
 | A60–A65 | [Sodium voltage comparison](../manuscripts/sodium-rates/) | CC BY 4.0 public data adaptations, uncertainty calculations and audit |
 | M05–M06 | [Charge accounting](../manuscripts/sodium-comparison/) and [core mass](../manuscripts/sodium-comparison/core.md) | Numerical reanalysis of CC BY 4.0 data and conditional calculations from a CC BY-NC 4.0 supplement. Source files and images excluded |
 | S08 | [Duration mismatch](../manuscripts/storage-control/) | CC BY 4.0 public data adaptations and mathematical bounds on measured energy ratios |
+| C47–C49 | [Uncertain onset](../manuscripts/uptake-onset/) | Mathematical results, model comparisons and synthetic approximation certificates |
+| M07–M08 | [Discharge throughput](../manuscripts/sodium-throughput/) | Adapted CC BY 4.0 checkpoint data, mass assumptions and conditional cumulative energies |
+| S09 | [Control comparisons at matched output](../manuscripts/output-match/) | CC BY 4.0 public data adaptations and bounds under stated interpolation assumptions |
 
 Public disclosure can affect filing options, which vary by jurisdiction. See [EPO guidance on absolute novelty](https://www.epo.org/en/legal/guidelines-epc/2025/g_vi_1.html) and [USPTO guidance on exceptions](https://www.uspto.gov/web/offices/pac/mpep/s2153.html). Do not assume a grace period applies. A scientific result, an inventive contribution and a patent claim require separate assessments.

@@ -20,7 +20,7 @@ def budget():
     return 4*D('96485.33212')/D('3.6')/MOLAR*15/85
 
 
-def sheet(path):
+def sheet(path, columns=COLUMNS):
     raw = path.read_bytes()
     if hashlib.sha256(raw).hexdigest() != ZIP_SHA:
         raise ValueError('wrong Data S1 zip')
@@ -28,7 +28,7 @@ def sheet(path):
         data = z.read('aed4045_data_s1.xlsx')
     if hashlib.sha256(data).hexdigest() != XLSX_SHA:
         raise ValueError('wrong workbook')
-    cols = {col:{} for col in COLUMNS}
+    cols = {col:{} for col in columns}
     with ZipFile(io.BytesIO(data)) as z:
         names = [e.get('name') for e in ET.fromstring(z.read('xl/workbook.xml')).find('{*}sheets')]
         if names[3] != 'Fig4':
