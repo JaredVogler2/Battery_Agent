@@ -15,3 +15,7 @@ Use [Rehm et al.](https://doi.org/10.1016/j.jpowsour.2025.236290), section 2.2, 
 - Stress-test the earlier small-versus-large comparison with short rest, using the small discharge nearest the prior median and the same 1 C step when eligible. Record changes to the plan.
 
 Order, initial state, hysteresis, temperature drift, current measurement and state dependence can confound the result. Do not assign a rejection to a chemical reaction or infer a power, safety or lifetime advantage.
+
+## Extraction decisions after inspecting current and time only
+
+At the planned charge labels 184 of 270 records contain three long discharges above 0.3 A. No triple appears at 15%. The three medians differ from 1:2:3 scaling by less than 0.15%. Require a 2% match and an 8–12 s pulse duration. Use the shortest recorded pre-window covering at least 3000 s (4 s for the short-pulse sensitivity) and check its current bound. Use a 10 ms sampling tolerance for both clocks. The second clock earlier and later readings can use different actual durations. Analyze the short-rest sensitivity for the 44 sodium comparisons at 10 °C in C90. The main long-rest test uses nominal timing and zero added current error, retaining measured current excursions. Both additional current-error cases are in mA per current reading.
