@@ -1,5 +1,7 @@
 # Battery Agent
 
+**[Research archive and illustrated reports](research/artifacts/)** · [Engineering proposals](research/artifacts/8eb7f62c/PRIVATE-REVIEW.md) · [Earlier ageing studies](research/artifacts/A33b/) · [Exploratory calculations](https://github.com/JaredVogler2/Battery_Agent/tree/80fb71acb1a3e31a3064f0a24efb930498e68ce8/research/exploratory/)
+
 We investigate battery designs and test methods that could improve useful life, charging, efficiency and manufacturing. We aim to produce evidence that other researchers can reproduce, methods worth publishing and technical advances suitable for invention review.
 
 **[Publication assessment](research/publication-review.md) · [Research portfolio](research/README.md) · [Claim register](research/claims.csv) · [Prior work](research/prior-work.md) · [Verify results](tools/README.md)**
@@ -70,7 +72,7 @@ We investigate battery designs and test methods that could improve useful life, 
 
 The studies use mathematical models and published measurements. We have not built a prototype, established novelty or filed a patent. The structure adapts the [Agentic Maths problem template](https://github.com/JaredVogler2/agentic_maths/blob/449424e432df32061da2b1daf8223dc614ded4e7/problems/TEMPLATE.md).
 
-**This repository is public.** Keep unpublished inventions and restricted materials outside this checkout. See [disclosure history](research/disclosures.md) and [review workflow](research/README.md) before sharing new work.
+**This repository is public.** Research outputs, including the previously withheld reviews, are archived on GitHub. See the [disclosure history](research/disclosures.md) and [research workflow](research/README.md).
 
 ## Dated changelog
 
@@ -154,6 +156,7 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-28 · [Optical relaxation](manuscripts/optical-relaxation/) — Added amplitude and phase bounds, [charging geometry](manuscripts/optical-depth/), [contact controls](manuscripts/optical-controls/) and a [paired phase prediction](manuscripts/optical-controls/phase.md).
 - 2026-12-28 · [Particle resistance](manuscripts/contact-identification/) — Restricted the earlier timing prediction, derived [spectral bounds](manuscripts/contact-identification/bounds.md), compared [diffusion geometries](manuscripts/contact-diffusion/) and [checked the displayed curves](manuscripts/contact-provenance/).
 - 2026-12-28 · [Cold discharge](manuscripts/pulse-kinetics/) — Derived a finite-time reaction bound, checked [step predictions and timing](manuscripts/impedance-pulses/) and [frequency limits](manuscripts/impedance-extrapolation/) on the Rehm archive. Credited the classical derivative inequality behind the [C74 coefficient](manuscripts/contact-identification/bounds.md).
+- 2026-12-28 · [Research archive](research/artifacts/) — Released illustrated reports, earlier ageing studies, technical proposals, supporting calculations and reproduction packages at the owner’s request.
 
 ## Research decisions
 

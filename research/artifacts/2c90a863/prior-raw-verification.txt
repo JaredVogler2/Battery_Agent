@@ -1,0 +1,3 @@
+Checked 118 HPPC files in three Borealis archives.
+Checked 1471 rested discharge forecasts in 24 OCV exports.
+Checked 1003 1C readings on 48 OCV histories across two cell models.

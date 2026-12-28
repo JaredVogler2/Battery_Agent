@@ -1,0 +1,21 @@
++ python3 --version
+Python 3.12.14
++ python3 -c 'import numpy,scipy; print(numpy.__version__,scipy.__version__)'
+2.3.5 1.17.0
++ node --version
+v24.22.3
++ python3 projects/ageing/scripts/sodium_extract.py --raw /workspace/scratch/ageing-transfer
+Checked 1636 discharges and 13580 window comparisons.
++ python3 projects/ageing/scripts/duque_source.py /workspace/scratch/replication --offline
+Checked 289 1C traces from 9 Borealis archives.
++ python3 projects/ageing/scripts/duque_extract.py --raw /workspace/scratch/replication
+Checked 289 1C traces from 9 Borealis archives.
+Checked 289 traces and 1676 comparison rows.
++ python3 projects/ageing/scripts/cutoff.py --raw /workspace/scratch/a123-capacity
++ python3 projects/ageing/scripts/voltage_windows.py
++ python3 projects/ageing/scripts/order.py
++ python3 projects/charging/scripts/uptake_timing.py
+Checked eight global timing certificates and fixed-time comparisons.
++ git diff --exit-code
++ echo 'Matched all new CSVs to source or model.'
+Matched all new CSVs to source or model.

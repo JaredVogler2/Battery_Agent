@@ -1,0 +1,33 @@
+Battery Agent   /   28 December 2026   /   5708e90d
+
+Open output/pdf/battery-discoveries.pdf for a one-page explanation.
+The technical report output/pdf/battery-materials.pdf includes
+  pp. 1–2   C92   Long rests, timing, interruptions and paired temperatures
+  p.  3     C94   Short rests and the correction using one earlier voltage
+  p.  4           Extraction, interpretation and primary references
+  pp. 5–6   C91   Bounds on memory and response to nonideal currents
+  pp. 7–8   C93   Minimax correction and exact numerical example
+
+Read REVIEW-NOTES.md for the publication assessment and sources.
+Run sha256sum --check SHA256SUMS here to check the files.
+The inner archive is a copy of the tracked repository at the revision
+in revision.txt. Extract it to a clean directory. Follow tools/README.md
+and projects/charging/REPRODUCE.md there.
+
+verification.txt records python3 tools/verify.py --all in a detached copy.
+raw-verification.txt includes the source replays. Set REHM_GEIS to a
+directory containing the three original Rehm MATLAB files to replay the
+five new tables and 17 previous ones. The earlier suites in the log
+concern other datasets. Original publications and raw files are excluded.
+
+Check the example on page 8 with python3 verify-example.py from this
+directory. It uses only the standard library. See example-verification.txt
+for the recorded result. Rebuild the four plots with NumPy, SciPy and
+Matplotlib using python3 render-figures.py /path/to/extracted/repository
+This writes paired.pdf, short.pdf, memory.pdf and peaks.pdf locally.
+
+The offline run listed 394 Python tests including 21 source-dependent
+skips. The 121 tests in the separate source run include those 21 and
+overlap the offline suite. Both runs completed without failures. The full
+check also covered 26 Node.js analyses, 184 claim records and 13 figures.
+These checks concern software and arithmetic, not scientific priority.

@@ -1,0 +1,6 @@
+Raw verification on 525 TUM exports, 27 December 2026
+Checked 132 sampled cycling exports and 46 calendar inputs.
+Checked separate histories from 132 and 183 cycling records.
+Verified cumulative energy, voltage and chronological order on 525 exports.
+Verified C35, 7 rows at 8 diffusion lengths.
+Raw checks passed

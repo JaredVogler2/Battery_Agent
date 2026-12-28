@@ -1,0 +1,43 @@
+Battery Agent   /   28 December 2026   /   b8c32439
+
+Begin with output/pdf/battery-discoveries.pdf for a one-page explanation.
+The technical studies in output/pdf/battery-materials.pdf cover
+  pp. 1–5    C89–C90   The cold pulse observation, proof and voltage sensitivity
+  pp. 6–9    C81–C84   Six readings compared with single-frequency estimates
+             C87–C88   Recording gaps and the charge counter
+  pp. 10–11  C81       Proof of the approximation for ideal circuits
+  pp. 12–16  C85–C86   Bounds at a higher frequency and checks on measured spectra
+
+Read REVIEW-NOTES.md for the interpretation, caveats and proposed next study.
+These are AI-assisted working papers on published data and idealized models.
+No new physical tests were performed. No determination of novelty or patentability
+has been made. These papers have not been submitted to a journal.
+
+Run sha256sum --check SHA256SUMS in this directory. Unzip the inner archive to
+a clean directory. It contains the repository revision in revision.txt.
+Follow tools/README.md inside it for installation and offline checks.
+verification.txt records python3 tools/verify.py --all on that revision.
+
+raw-verification.txt covers optional source checks. The last three test suites
+rebuild 17 aggregate outputs from three GEIS_RDC files. Earlier tests concern
+other data by Li, Roehrich and Niu with coauthors. The original data are
+excluded. See projects/charging/REPRODUCE.md for the source URLs and setup.
+
+To reproduce the five illustrations, use Matplotlib and run
+python3 render-figures.py /path/to/unpacked/repository
+It writes cold.pdf, shares.pdf, precision.pdf, predictions.pdf and timing.pdf
+in the current directory.
+
+For an additional arithmetic check, follow the Rehm setup in REPRODUCE.md.
+Run python3 verify-voltage.py /path/to/unpacked/repository "$REHM_GEIS"
+It checks all 47 cell and temperature rows using rational arithmetic after
+the same pulse selection and envelope extraction. See voltage-verification.txt.
+
+Offline suite totals include 383 Python tests with 20 source-dependent
+skips, 26 Node.js analyses, 180 claim records and 13 figures. The separate
+110 Python tests with original data include the 20 skipped above and
+overlap the offline suite. Do not add the two totals. Neither check
+replicates the physical measurements.
+
+The extra temperature comparison in REVIEW-NOTES.md matches the same
+serial and nominal charge level. It is reproduced by verify-voltage.py.

@@ -1,0 +1,39 @@
+Battery Agent   /   28 December 2026   /   acc24f14
+
+Start with output/pdf/battery-discoveries.pdf for the one-page version.
+The illustrated methods paper is output/pdf/battery-materials.pdf.
+
+  pp. 1–3     Recorded voltage forecasts and the held-out battery tests
+  pp. 4–6     Optimal choice of one past reading and the history cutoff
+  pp. 7–8     Three readings and a bound for continuous observation
+  pp. 9–11    A physical interpretation challenged by duration changes
+  pp. 12–14   Why four readings beat every three including the present
+  p.  15      Four readings on archived timestamps, with counterevidence
+
+For the publication assessment and next experiment, see REVIEW-NOTES.md.
+For file integrity, run sha256sum --check SHA256SUMS from this directory.
+The inner ZIP contains the tracked repository at the SHA in revision.txt.
+Extract it to a clean directory for the full reproducibility instructions
+in tools/README.md and projects/charging/REPRODUCE.md.
+
+For the mathematical examples run python3 -B verify-example.py here.
+Python 3.11+ is sufficient. The two rest_*.py modules are identical to
+those in projects/charging/scripts. See example-verification.txt for the
+results. The optional numerical search uses python3 find-candidates.py
+with mpmath and reproduces the candidate coefficients in candidates.txt.
+The exact checks are independent of this search.
+
+verification.txt records python3 tools/verify.py --all at 5f47713b.
+raw-verification.txt records the three-source replay at that revision.
+The final supplement adds a standalone script and results, with no
+changes to the previous scripts, tests or source tables. On acc24f14,
+supplement-verification.txt records the default verification suite,
+the C101 certificate check and a byte comparison of the new output.
+The original files are external. Use the download instructions
+in the charging guide and set A123_ROOT, MONIKES_ROOT and REHM_GEIS.
+Render the figures with NumPy, SciPy and Matplotlib using
+python3 render-figures.py /path/to/extracted/repository
+This writes figure PDFs in the current directory.
+
+Keep the author, source, change and license notices in REVIEW-NOTES.md
+and on pages 3 and 11 with any shared table or plot adaptations.

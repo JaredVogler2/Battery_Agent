@@ -1,0 +1,5 @@
+Checked 241 capacity CSVs in three Borealis archives.
+Checked 241 exports and 235 distinct capacity tables.
+Checked 118 exports, 114 unique tables and 1066 pauses.
+Checked C40 equal-diffusivity threshold and six continuous-time certificates.
+Checked C42 sharp marginal moments and both shared-law ratio certificates.

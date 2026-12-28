@@ -1,0 +1,27 @@
+Cold sodium 44 pairs
+0 mV 43
+0.5 mV 43
+1 mV 43
+2 mV 36
+3 mV 20
+5 mV 0
+All warmer 288 pairs
+0 mV 32
+0.5 mV 0
+1 mV 0
+2 mV 0
+3 mV 0
+5 mV 0
+Checked all 47 rows and six cutoffs per pair. Current envelopes and pulse selection are shared with the main analysis.
+Exploratory matched comparison at 1 mV per voltage change
+temperature model matches serials separated_at_10 separated_at_warmer
+20 CY 22 2 22 0
+20 HAKADI 12 3 12 0
+25 CY 11 1 11 0
+25 HAKADI 11 3 11 0
+30 CY 22 2 22 0
+30 HAKADI 5 3 5 0
+35 CY 22 2 22 0
+35 HAKADI 5 3 5 0
+45 CY 22 2 22 0
+45 HAKADI 10 3 10 0

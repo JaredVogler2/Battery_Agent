@@ -1,0 +1,27 @@
+Battery Agent   /   28 December 2026   /   c805b4d7
+
+Begin with output/pdf/battery-discoveries.pdf for a one-page explanation.
+The technical studies in output/pdf/battery-materials.pdf cover
+  pp. 1–3    C71–C72   Predicted phase differences and sensitivity
+  pp. 4–7    C69–C70   Contact and bias controls
+  pp. 8–12   C65–C66   Optical relaxation, amplitude and phase tests
+  pp. 13–16  C67–C68   Geometry and charging depth
+
+These are working papers on published data and idealized models. No new
+physical tests were performed. The collection does not establish novelty
+or patentability. The data sources and assumptions are given in each paper.
+
+Run sha256sum --check SHA256SUMS in this directory. Unzip the inner archive
+to a clean directory. It is a git archive of the revision in revision.txt.
+Follow tools/README.md for installation and offline checks. verification.txt
+records python3 tools/verify.py --all from that revision.
+
+raw-verification.txt records source replays of all 16 new aggregate outputs
+and optional source tests, including earlier Li and Roehrich data checks.
+Obtain the Niu workbook linked in each study and set NIU_WORKBOOK to its
+local path to run the new tests. The log shows the versions used. The
+authors' original workbooks and papers are excluded from this package.
+
+To reproduce the three technical PDF illustrations, install Matplotlib and run
+python3 render-figures.py /path/to/unpacked/repository
+It writes lag.pdf, spectra.pdf and depth.pdf to the current directory.

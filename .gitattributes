@@ -1,0 +1,8 @@
+# Historical evidence is verified byte for byte against the original checksums.
+research/artifacts/** -text -whitespace
+research/exploratory/** -text -whitespace
+research/artifacts/**/README.md text eol=lf !whitespace
+research/artifacts/README.md text eol=lf !whitespace
+research/exploratory/README.md text eol=lf !whitespace
+*.pdf binary
+*.zip binary

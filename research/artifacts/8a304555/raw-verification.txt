@@ -1,0 +1,10 @@
+Raw replay from revision 8a304555b69b40fb98d35d16d888b051f1da540c
+Python 3.12.14
+v24.22.3
+{'numpy': '2.3.5', 'scipy': '1.17.0', 'pymupdf': '1.26.6', 'openpyxl': '3.1.5'}
+Checked 1003 1C readings on 48 OCV histories across two cell models.
+Checked 1471 rested discharge forecasts in 24 OCV exports.
+Checked A20 on 496 1C targets in 24 files.
+Checked 2304 worst-error bounds for 48 pulse sequences.
+Checked 1499 forecasts using energy delivered before the target pulse.
+Raw transfer and comparison checks passed.

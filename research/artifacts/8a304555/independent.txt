@@ -1,0 +1,6 @@
+Largest discrepancies in four MAEs and exact voltage gap across 48 files, Wh
+slow 6.675842101344642e-10
+stair 6.066523949854741e-10
+ratio 7.386792150176902e-10
+extrapolation 1.4492851918568306e-09
+gap 7.178504457527879e-10

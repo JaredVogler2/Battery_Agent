@@ -1,0 +1,57 @@
+Battery Agent   /   Five open questions about future batteries
+28 December 2026   /   8eb7f62cde6f58eccc3a7e562fd5df930edf380e
+
+READ FIRST
+Open Five-battery-questions.pdf. Its first page links to five charts. Each
+page links to the evidence in the repository. These are exploratory analyses
+of published work. We have no new laboratory measurements, independent
+confirmation, patentability determination or permission to operate a cell.
+
+REPRODUCE
+From this package directory, use Python 3.11+ with NumPy and SciPy.
+
+  sha256sum -c SHA256SUMS
+  unzip -q Battery_Agent-8eb7f62c.zip -d source
+  cd source
+  python3 -B projects/frontiers/verify.py
+
+Read projects/frontiers/README.md for the research questions, proposed tests
+and links to full methods, references and source downloads. All study paths
+below are relative to projects/frontiers.
+
+  F01  diagnosis/     248 voltage records and fitted alternatives
+  F02  healing/       Dry coating calculations and component controls
+  F03  multivalent/   Calculated ion barriers and a screening benchmark
+  F04  oxygen/        Interval balances and precision requirements
+  F05  adaptive/      Recovery fits, proof.md and time-origin sensitivity
+
+The claim register is research/claims.csv. The manuscript assessment appears
+in research/publication-review.md. For the complete offline run, add Node.js
+20 or later and run OPENBLAS_NUM_THREADS=1 python3 -B tools/verify.py --all
+from inside source. See tools/README.md for individual dependencies.
+
+CHECKS ON THIS REVISION
+verification.txt records the full offline run, with 439 Python tests counted
+across suites, including 26 optional skips. It also covers 26 Node.js analyses,
+13 figures and 199 claim records. The working tree stayed clean.
+
+raw-verification.txt records a separate run of the five studies. All 31
+tests passed, including the four optional checks of published source files.
+F01 starts from stored tables C10 and C12. F02–F05 use the source inputs
+listed in the study pages. The paths shown in this log belong to the
+verification machine. Download the files and set the four environment
+variables to your own locations for this run. The two logs overlap.
+
+Test environment   Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, Node 24.22.3,
+Pillow 13.0.0, openpyxl 3.1.5, PyMuPDF 1.26.6.
+To redraw the PDF from the package folder run python3 render.py source.
+It uses ReportLab 4.4.9 and DejaVu fonts. The default directory on Linux
+is /usr/share/fonts/truetype/dejavu. Override it with DEJAVU_DIR.
+
+SOURCES
+Each study page identifies its authors, linked sources, adaptations and
+license conditions. The PDF shows derived model counts for Attia et al.
+The remaining four data charts adapt, respectively, Yuca et al., Devi et al.,
+Marie et al. and Lan et al. under https://creativecommons.org/licenses/by/4.0/
+as identified on each page. No original figures or raw source archives are
+included for these studies. These credits imply no endorsement.

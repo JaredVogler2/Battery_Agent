@@ -1,0 +1,75 @@
++ git rev-parse HEAD
+acc24f14b2a5c4640b5e2f2d1860411649af7af4
++ git diff --stat 5f47713b2f0aaefd7b6957c3176ca1a0bbf04793 HEAD
+ manuscripts/rest-forecast/README.md   |  2 +-
+ manuscripts/rest-forecast/four.md     |  2 +-
+ manuscripts/rest-forecast/rounded.md  | 24 ++++++++++++++++
+ manuscripts/rest-forecast/rounded.py  | 54 +++++++++++++++++++++++++++++++++++
+ manuscripts/rest-forecast/rounded.txt |  4 +++
+ projects/charging/REPRODUCE.md        |  7 +++++
+ research/README.md                    |  2 +-
+ research/claims.csv                   |  1 +
+ research/disclosures.md               |  2 +-
+ research/publication-review.md        |  2 ++
+ 10 files changed, 96 insertions(+), 4 deletions(-)
++ python3 -B manuscripts/rest-forecast/rounded.py
++ diff -u manuscripts/rest-forecast/rounded.txt /workspace/Battery_review/acc24f14/rounded-times.txt
++ python3 -B projects/charging/scripts/rest_four.py
+Best present plus two past readings, 2 to 2.3 s of history:
+5.9695947178 < worst error in mV < 5.9695947179
+2.069 s of history, full information and four readings:
+5.9695946718 < worst error in mV < 5.9695946719
+2.3 s of history, full information and four readings:
+5.6117642180 < worst error in mV < 5.6117642181
++ python3 -B tools/verify.py
+..................................................................................................................
+----------------------------------------------------------------------
+Ran 114 tests in 29.990s
+
+OK
+Checked 115 pairs, 0 pulse-first visits, 830 forecasts including sensitivities.
+Checked 220 matched charge windows.
+Checked 1003 1C readings on 48 OCV histories across two cell models.
+Checked 2304 worst-error bounds for 48 pulse sequences.
+Checked 1499 forecasts using energy delivered before the target pulse.
+Checked forecast-time and retrospective rules across 503 remaining and 818 pooled files.
+Checked 1471 rested discharge forecasts in 24 OCV exports.
+Checked A20 on 496 1C targets in 24 files.
+Checked 23 minimax certificates and 248 held-cell forecasts.
+Checked 5184 rest_history bounds.
+Checked 2880 rest_timing bounds.
+Checked 1792 matched target rows including the repaired-file sensitivity.
+Checked initial, chronological and sensitivity results for three A123 serials.
+Checked 2175 visits rows.
+Checked 1584 final rows.
+Checked 792 screen rows.
+Checked 318 summary rows.
+Checked 132 sampled cycling exports and 46 calendar inputs.
+Checked separate histories from 132 and 183 cycling records.
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.013s
+
+OK
+.................................
+----------------------------------------------------------------------
+Ran 33 tests in 22.195s
+
+OK
+Verified 10 inventory_budgets rows.
+Verified 208 inventory_contrasts rows.
+Checked 12 output_match rows.
+Checked 40 output_match_witnesses rows.
+Checked 18 output_match_gaps rows.
+Checked 348 output_match_cells rows.
+Checked 40 mode comparisons over continuous discharge duration.
+.....................................
+----------------------------------------------------------------------
+Ran 37 tests in 0.060s
+
+OK
+Checked 192 claim records, relative Markdown paths and 13 figures.
+++ git status --porcelain
++ test -z ''
++ echo 'Supplement and default checks passed.'
+Supplement and default checks passed.

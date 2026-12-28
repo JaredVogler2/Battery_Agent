@@ -1,6 +1,6 @@
 # Blank invention disclosure record
 
-Complete outside public version control in an approved restricted location.
+Record shareable technical findings in the public research archive. Omit personal and privileged information from public records.
 
 - Record ID, version, date, custodian, allowed recipients and original evidence locations
 - Technical problem, existing solutions, citations and specific unresolved constraint
