@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="412" viewBox="0 0 880 412">
+<title>End timing and specimen variation in the 81-minute example</title>
+<desc>Increasing end age uncertainty from zero to two minutes widens the guaranteed intervals. At one point of mismatch the narrow prior starts losing precision above 42 seconds and the wide prior above 64 seconds.</desc>
+<rect width="880" height="412" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#193249">
+<text x="38.00" y="34.00" font-size="23" text-anchor="start" font-weight="700">The same clock gives different guarantees</text>
+<text x="38.00" y="60.00" font-size="16" text-anchor="start" font-weight="400">Limiting width in percentage points, by end age uncertainty</text>
+<line x1="480.00" y1="54.00" x2="504.00" y2="54.00" stroke="#245b94" stroke-width="3"/>
+<text x="510.00" y="58.00" font-size="14" text-anchor="start" font-weight="400">Identical curves</text>
+<line x1="646.00" y1="54.00" x2="670.00" y2="54.00" stroke="#a34119" stroke-width="3"/>
+<text x="676.00" y="58.00" font-size="14" text-anchor="start" font-weight="400">±1 point per specimen</text>
+<text x="248.40" y="99.00" font-size="17" text-anchor="middle" font-weight="700">0 to 100 points</text>
+<line x1="72.00" y1="318.50" x2="424.80" y2="318.50" stroke="#cfdbe2" stroke-width="1"/>
+<text x="58.00" y="323.50" font-size="14" text-anchor="end" font-weight="400">2</text>
+<line x1="72.00" y1="277.50" x2="424.80" y2="277.50" stroke="#cfdbe2" stroke-width="1"/>
+<text x="58.00" y="282.50" font-size="14" text-anchor="end" font-weight="400">3</text>
+<line x1="72.00" y1="236.50" x2="424.80" y2="236.50" stroke="#cfdbe2" stroke-width="1"/>
+<text x="58.00" y="241.50" font-size="14" text-anchor="end" font-weight="400">4</text>
+<line x1="72.00" y1="195.50" x2="424.80" y2="195.50" stroke="#cfdbe2" stroke-width="1"/>
+<text x="58.00" y="200.50" font-size="14" text-anchor="end" font-weight="400">5</text>
+<line x1="72.00" y1="154.50" x2="424.80" y2="154.50" stroke="#cfdbe2" stroke-width="1"/>
+<text x="58.00" y="159.50" font-size="14" text-anchor="end" font-weight="400">6</text>
+<line x1="72.00" y1="339.00" x2="72.00" y2="129.90" stroke="#cfdbe2" stroke-width="1"/>
+<text x="72.00" y="360.00" font-size="14" text-anchor="middle" font-weight="400">0</text>
+<line x1="160.20" y1="339.00" x2="160.20" y2="129.90" stroke="#cfdbe2" stroke-width="1"/>
+<text x="160.20" y="360.00" font-size="14" text-anchor="middle" font-weight="400">30</text>
+<line x1="248.40" y1="339.00" x2="248.40" y2="129.90" stroke="#cfdbe2" stroke-width="1"/>
+<text x="248.40" y="360.00" font-size="14" text-anchor="middle" font-weight="400">60</text>
+<line x1="336.60" y1="339.00" x2="336.60" y2="129.90" stroke="#cfdbe2" stroke-width="1"/>
+<text x="336.60" y="360.00" font-size="14" text-anchor="middle" font-weight="400">90</text>
+<line x1="424.80" y1="339.00" x2="424.80" y2="129.90" stroke="#cfdbe2" stroke-width="1"/>
+<text x="424.80" y="360.00" font-size="14" text-anchor="middle" font-weight="400">120</text>
+<line x1="72.00" y1="284.22" x2="262.19" y2="284.22" stroke="#245b94" stroke-width="3"/>
+<line x1="262.19" y1="284.22" x2="366.47" y2="231.71" stroke="#245b94" stroke-width="3"/>
+<line x1="366.47" y1="231.71" x2="424.80" y2="231.71" stroke="#245b94" stroke-width="3"/>
+<text x="77.88" y="276.22" font-size="14" text-anchor="start" font-weight="700">2.84</text>
+<text x="421.86" y="223.71" font-size="14" text-anchor="end" font-weight="700">4.12</text>
+<line x1="72.00" y1="202.67" x2="261.29" y2="202.67" stroke="#a34119" stroke-width="3"/>
+<line x1="261.29" y1="202.67" x2="365.08" y2="150.41" stroke="#a34119" stroke-width="3"/>
+<line x1="365.08" y1="150.41" x2="424.80" y2="150.41" stroke="#a34119" stroke-width="3"/>
+<text x="77.88" y="194.67" font-size="14" text-anchor="start" font-weight="700">4.83</text>
+<text x="421.86" y="142.41" font-size="14" text-anchor="end" font-weight="700">6.10</text>
+<text x="670.40" y="99.00" font-size="17" text-anchor="middle" font-weight="700">With the six Lan markers</text>
+<line x1="494.00" y1="318.50" x2="846.80" y2="318.50" stroke="#cfdbe2" stroke-width="1"/>
+<text x="480.00" y="323.50" font-size="14" text-anchor="end" font-weight="400">2</text>
+<line x1="494.00" y1="277.50" x2="846.80" y2="277.50" stroke="#cfdbe2" stroke-width="1"/>
+<text x="480.00" y="282.50" font-size="14" text-anchor="end" font-weight="400">3</text>
+<line x1="494.00" y1="236.50" x2="846.80" y2="236.50" stroke="#cfdbe2" stroke-width="1"/>
+<text x="480.00" y="241.50" font-size="14" text-anchor="end" font-weight="400">4</text>
+<line x1="494.00" y1="195.50" x2="846.80" y2="195.50" stroke="#cfdbe2" stroke-width="1"/>
+<text x="480.00" y="200.50" font-size="14" text-anchor="end" font-weight="400">5</text>
+<line x1="494.00" y1="154.50" x2="846.80" y2="154.50" stroke="#cfdbe2" stroke-width="1"/>
+<text x="480.00" y="159.50" font-size="14" text-anchor="end" font-weight="400">6</text>
+<line x1="494.00" y1="339.00" x2="494.00" y2="129.90" stroke="#cfdbe2" stroke-width="1"/>
+<text x="494.00" y="360.00" font-size="14" text-anchor="middle" font-weight="400">0</text>
+<line x1="582.20" y1="339.00" x2="582.20" y2="129.90" stroke="#cfdbe2" stroke-width="1"/>
+<text x="582.20" y="360.00" font-size="14" text-anchor="middle" font-weight="400">30</text>
+<line x1="670.40" y1="339.00" x2="670.40" y2="129.90" stroke="#cfdbe2" stroke-width="1"/>
+<text x="670.40" y="360.00" font-size="14" text-anchor="middle" font-weight="400">60</text>
+<line x1="758.60" y1="339.00" x2="758.60" y2="129.90" stroke="#cfdbe2" stroke-width="1"/>
+<text x="758.60" y="360.00" font-size="14" text-anchor="middle" font-weight="400">90</text>
+<line x1="846.80" y1="339.00" x2="846.80" y2="129.90" stroke="#cfdbe2" stroke-width="1"/>
+<text x="846.80" y="360.00" font-size="14" text-anchor="middle" font-weight="400">120</text>
+<line x1="494.00" y1="317.12" x2="618.86" y2="317.12" stroke="#245b94" stroke-width="3"/>
+<line x1="618.86" y1="317.12" x2="687.32" y2="282.65" stroke="#245b94" stroke-width="3"/>
+<line x1="687.32" y1="282.65" x2="846.80" y2="282.65" stroke="#245b94" stroke-width="3"/>
+<text x="499.88" y="309.12" font-size="14" text-anchor="start" font-weight="700">2.03</text>
+<text x="843.86" y="274.65" font-size="14" text-anchor="end" font-weight="700">2.87</text>
+<line x1="494.00" y1="235.12" x2="618.86" y2="235.12" stroke="#a34119" stroke-width="3"/>
+<line x1="618.86" y1="235.12" x2="687.32" y2="200.65" stroke="#a34119" stroke-width="3"/>
+<line x1="687.32" y1="200.65" x2="846.80" y2="200.65" stroke="#a34119" stroke-width="3"/>
+<text x="499.88" y="227.12" font-size="14" text-anchor="start" font-weight="700">4.03</text>
+<text x="843.86" y="192.65" font-size="14" text-anchor="end" font-weight="700">4.87</text>
+<text x="452.00" y="396.00" font-size="16" text-anchor="middle" font-weight="700">Bound on independent end age error (seconds)</text>
+</g></svg>
