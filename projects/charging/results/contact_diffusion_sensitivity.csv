@@ -1,0 +1,7 @@
+model,subset,r,n,trials,min_error_pct,max_error_pct,found_at_5pct,found_at_7p5pct,exclude_ge20_at_5pct_boxes,deleted_Hz_passing_5pct
+slab,delete_pair,20,15,16,4.12496,5.156328,2,16,,0.01 0.8
+slab,through_1Hz,20,11,1,5.138282,5.138282,0,1,69,
+slab,through_0p5Hz,20,9,1,3.670167,3.670167,1,1,,
+sphere,delete_pair,20,15,16,5.351332,7.177451,0,16,,
+sphere,through_1Hz,20,11,1,7.177451,7.177451,0,1,47,
+sphere,through_0p5Hz,20,9,1,6.523585,6.523585,0,1,52,

@@ -432,3 +432,19 @@ python3 tests/test_contact_phase.py
 ~~~
 
 See [amplitude and phase](../../manuscripts/optical-relaxation/), [depth](../../manuscripts/optical-depth/), [bias and contact](../../manuscripts/optical-controls/) and [contact phases](../../manuscripts/optical-controls/phase.md) for individual calculation commands.
+
+## C73–80 · Particle resistance
+
+Use the same [workbook](https://pmc-oa-opendata.s3.amazonaws.com/PMC9051208.1/41467_2022_30058_MOESM3_ESM.xls), the [supplement](https://pmc-oa-opendata.s3.amazonaws.com/PMC9051208.1/41467_2022_30058_MOESM1_ESM.pdf) and the [review file](https://pmc-oa-opendata.s3.amazonaws.com/PMC9051208.1/41467_2022_30058_MOESM2_ESM.pdf). Store the originals outside Git. Use Python 3.11+, NumPy, SciPy, xlrd 2.0.1 and PyMuPDF 1.26.6. From this project directory run
+
+~~~sh
+export NIU_WORKBOOK=/tmp/niu.xls
+export NIU_SUPPLEMENT=/tmp/niusi.pdf
+export NIU_REVIEW=/tmp/niu-public-review.pdf
+python3 tests/test_contact_matching.py
+python3 tests/test_contact_storage.py
+python3 tests/test_contact_diffusion.py
+python3 tests/test_contact_provenance.py
+~~~
+
+Unset the three variables for offline tests. The [passive circuit](../../manuscripts/contact-identification/bounds.md), [diffusion](../../manuscripts/contact-diffusion/) and [source](../../manuscripts/contact-provenance/) studies give the individual script commands and checks. The four programs reproduce 16 aggregate files.

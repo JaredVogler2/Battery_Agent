@@ -1,0 +1,12 @@
+model,peak_pct,ratio_test,r,result,tan_delta_at_0p4,finite_boxes
+slab,5,at_most,2.5,impossible,,53
+slab,5,at_least,18.7,impossible,,137
+slab,5.138,at_least,20,impossible,,305
+slab,7.5,at_most,5,tan_lt,.375,69
+slab,7.5,at_least,20,tan_gt,.45,84
+sphere,5,at_most,2.5,impossible,,53
+sphere,5,at_least,10.8,impossible,,118
+sphere,7.177,at_least,20,impossible,,596
+sphere,7.5,at_most,5,tan_lt,.375,86
+sphere,7.5,at_least,20,tan_gt,.45,64
+sphere,7.5,at_least,23,impossible,,114

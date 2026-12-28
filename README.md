@@ -6,7 +6,8 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
-- [Can one timing measurement distinguish two explanations?](manuscripts/optical-controls/phase.md) A calculation using one grain's optical signal predicts a gap of more than 17.5° at 0.4 Hz under a 5% amplitude allowance. The actual phase comparison is still missing.
+- [Can the same light signal mean two different things?](manuscripts/contact-identification/) Yes. A fivefold and a twentyfold resistance change can predict identical brightness and timing at both proposed test frequencies. A separate electrical measurement could challenge the larger change.
+- [How the particle stores charge matters](manuscripts/contact-diffusion/) compares two diffusion shapes. [Reading the original graph](manuscripts/contact-provenance/) distinguishes a change in response time from a change in resistance.
 - [When a second response speed helps](manuscripts/optical-relaxation/) gives a mathematical test on seven spectra. [How deep does charging reach?](manuscripts/optical-depth/) checks the size calibration for 29 particles.
 - [Why the scale matters](manuscripts/rate-scaling/) A weighing error cannot explain the two powders across six discharge rates under the tested laws. A separate speed adjustment can match all twelve averages. That fit is fragile.
 - [Sixteen individual particles](manuscripts/particle-kinetics/) test how much of the measured variation one effective length can explain.
@@ -146,6 +147,7 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-28 · [Unknown histories and blends](manuscripts/channel-design/) — Five readings beat every four-time schedule at 0.656% error in a normalized diffusion model, including uncertain diameters and rounded shares.
 - 2026-12-28 · [Six-rate test](manuscripts/rate-scaling/) — Added exact witnesses, joint size bounds and cell sensitivity. [Individual particles](manuscripts/particle-kinetics/) need about 3.155-fold tolerance under a family of size laws. [Sodium polarization](manuscripts/sodium-polarization/) reduces the inventory exclusions from 97 to 43 under the broadest selected loss and registration assumptions.
 - 2026-12-28 · [Optical relaxation](manuscripts/optical-relaxation/) — Added amplitude and phase bounds, [charging geometry](manuscripts/optical-depth/), [contact controls](manuscripts/optical-controls/) and a [paired phase prediction](manuscripts/optical-controls/phase.md).
+- 2026-12-28 · [Particle resistance](manuscripts/contact-identification/) — Restricted the earlier timing prediction, derived [spectral bounds](manuscripts/contact-identification/bounds.md), compared [diffusion geometries](manuscripts/contact-diffusion/) and [checked the displayed curves](manuscripts/contact-provenance/).
 
 ## Research decisions
 

@@ -4,6 +4,8 @@
 
 [Plan](PHASE-PLAN.md) · [Initial contact comparison](README.md) · [Computation](../../projects/charging/scripts/contact_phase.py) · [Tests](../../projects/charging/tests/test_contact_phase.py)
 
+**Scope update from C73–78.** The separation below requires the stated real-capacitance model or a separately bounded loss. [Two passive circuits](../contact-identification/) agree exactly at both proposed frequencies despite a fourfold difference between their resistance ratios. [Finite diffusion](../contact-diffusion/) gives different bounds. Calibrate the loss mechanism before using phases to classify resistance changes.
+
 ## Prediction to test
 
 For the same Prussian blue particle before and after drying, does the effective series resistance change by a factor of at most five, or at least twenty? Under the circuit and error assumptions below, the published *amplitudes* permit both explanations. Their predictions for the change in optical phase lag at **0.4 Hz** differ by more than **17.50°**.

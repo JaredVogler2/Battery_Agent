@@ -10,9 +10,12 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 
 | Track | Best next step | Why |
 |---|---|---|
+| C73–C76 · Passive response | [Measure reactive impedance](../manuscripts/contact-identification/) | Two networks can match both proposed phase readings exactly. Dispersion is constrained |
+| C77–C78 · Finite diffusion | [Test geometry and amplitude uncertainty](../manuscripts/contact-diffusion/) | The minimum error for a twentyfold change depends on shape |
+| C79–C80 · Source audit | [Recover calibration and original fits](../manuscripts/contact-provenance/) | The plotted time ratio need not equal the resistance ratio |
 | C65–C66 · Optical relaxation | [Test calibrated lag and amplitude](../manuscripts/optical-relaxation/) | An exact curvature test separates improvements from unavoidable residuals |
 | C67–C68 · Charging depth | [Measure exposed surface and repeat calibration](../manuscripts/optical-depth/) | Similar prediction errors can accompany different inferred depths |
-| C69–C72 · Electrical contact | [Record matched phase lags](../manuscripts/optical-controls/phase.md) | Timing may distinguish widely separated resistance changes when amplitudes cannot |
+| C69–C72 · Electrical contact | [Record matched phase lags](../manuscripts/optical-controls/phase.md) | The earlier prediction needs independent loss limits. See C73–C78 |
 | C60–C62 · Mass and effective rate | [Retest fixed contrasts on new lots](../manuscripts/rate-scaling/) | Mass correction fails across rates even though a separate horizontal shift permits an exact sample fit |
 | C63–C64 · Individual particles | [Measure active contact and refit spectra](../manuscripts/particle-kinetics/) | Even a free effective length cannot absorb all fitted variation |
 | M13–M14 · Polarization | [Synchronize current reversal and measure relaxation](../manuscripts/sodium-polarization/) | State-dependent voltage loss changes the inventory decision |

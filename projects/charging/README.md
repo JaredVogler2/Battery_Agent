@@ -87,3 +87,7 @@ Run the screen in parallel with full cycling, with no production rejects. Measur
 ## Optical tests of particle dynamics
 
 [C65–66](../../manuscripts/optical-relaxation/) compare one relaxation time with arbitrary positive distributions. [C67–68](../../manuscripts/optical-depth/) quantify depth uncertainty. [C69–70](../../manuscripts/optical-controls/) and [C71–72](../../manuscripts/optical-controls/phase.md) examine sensitivity to contact and a possible phase discriminator. All use distinct sections of one publication.
+
+## Identifying resistance changes
+
+[C73–76](../../manuscripts/contact-identification/) prove that timing alone can leave two resistance changes tied and derive a separate constraint on electrical dispersion. [C77–78](../../manuscripts/contact-diffusion/) compare homogeneous diffusion in two geometries. [C79–80](../../manuscripts/contact-provenance/) check the workbook against two published presentations of the same control.

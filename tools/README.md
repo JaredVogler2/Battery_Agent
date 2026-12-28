@@ -112,3 +112,5 @@ The full offline suite ran natively on 27 December 2026 with Python 3.12.14, Num
 The full suite includes offline checks of [cross-rate scaling](../manuscripts/rate-scaling/), [particle impedance](../manuscripts/particle-kinetics/) and [sodium polarization](../manuscripts/sodium-polarization/). Those notes give the separate source replays. LI_FACET_WORKBOOK and PB_TABLE_S1 enable additional raw-data tests.
 
 [Optical measurement tests](../projects/charging/REPRODUCE.md#c6572--optical-measurements) run in the full suite. Set NIU_WORKBOOK for source checks with xlrd, SymPy and mpmath.
+
+[Particle resistance tests](../projects/charging/REPRODUCE.md#c7380--particle-resistance) run in the full suite. For source checks use NIU_WORKBOOK and, for the plot comparison, NIU_SUPPLEMENT and NIU_REVIEW with xlrd and PyMuPDF.

@@ -98,7 +98,9 @@ if args.all:
                  'tests/test_facet_capacity.py','tests/test_size_response.py',
                  'tests/test_rate_scaling.py','tests/test_particle_kinetics.py',
                  'tests/test_optical_relaxation.py','tests/test_optical_depth.py',
-                 'tests/test_optical_controls.py','tests/test_contact_phase.py'):
+                 'tests/test_optical_controls.py','tests/test_contact_phase.py',
+                 'tests/test_contact_matching.py','tests/test_contact_storage.py',
+                 'tests/test_contact_diffusion.py','tests/test_contact_provenance.py'):
         script = root / 'projects/charging' / name
         subprocess.run([sys.executable, str(script)], check=True, cwd=root,
                        env=dict(os.environ,OPENBLAS_NUM_THREADS='1'))
