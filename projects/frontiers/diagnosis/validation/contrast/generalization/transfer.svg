@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="616" viewBox="0 0 1120 616" role="img" aria-labelledby="title desc">
+<title id="title">Changing the discharge profile changes which meter reconstruction wins</title>
+<desc id="desc">A logarithmic dot plot with numerical values. Without the target meter, subtracting the other two strings from the pack beats pack divided by three for repeated protocols and loses across protocols. With sparse readings, interpolating the difference to peers helps WLTP but loses narrowly on constant demand.</desc>
+<rect width="1120" height="616" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="32" y="40" font-size="27" font-weight="700" fill="#132d44" text-anchor="start">Which branch-current estimate survives a change in load?</text>
+<text x="32" y="72" font-size="17" font-weight="400" fill="#415c71" text-anchor="start">Mean absolute error in measured branch change relative to nominal demand (mS). Lower is better.</text>
+<circle cx="819" cy="104" r="5.5" fill="#1764a7" stroke="white" stroke-width="1.1"/>
+<text x="861" y="109" font-size="14" font-weight="700" fill="#1764a7" text-anchor="middle">Capacity</text>
+<text x="855" y="131" font-size="13" font-weight="400" fill="#415c71" text-anchor="middle">n = 33</text>
+<path d="M910 97 l7 7 -7 7 -7 -7 Z" fill="#ae4a02" stroke="white" stroke-width="1.1"/>
+<text x="952" y="109" font-size="14" font-weight="700" fill="#ae4a02" text-anchor="middle">WLTP</text>
+<text x="946" y="131" font-size="13" font-weight="400" fill="#415c71" text-anchor="middle">n = 28</text>
+<rect x="1003" y="99" width="10" height="10" fill="#237253" stroke="white" stroke-width="1.1"/>
+<text x="1050" y="109" font-size="14" font-weight="700" fill="#237253" text-anchor="middle">C → W</text>
+<text x="1044" y="131" font-size="13" font-weight="400" fill="#415c71" text-anchor="middle">n = 32</text>
+<path d="M309.0 140 L309.0 517" stroke="#cbd6df" stroke-width="1"/>
+<text x="309.0" y="127" font-size="14" font-weight="400" fill="#415c71" text-anchor="middle">0.1</text>
+<path d="M431.0 140 L431.0 517" stroke="#cbd6df" stroke-width="1"/>
+<text x="431.0" y="127" font-size="14" font-weight="400" fill="#415c71" text-anchor="middle">1</text>
+<path d="M553.0 140 L553.0 517" stroke="#cbd6df" stroke-width="1"/>
+<text x="553.0" y="127" font-size="14" font-weight="400" fill="#415c71" text-anchor="middle">10</text>
+<path d="M675.0 140 L675.0 517" stroke="#cbd6df" stroke-width="1"/>
+<text x="675.0" y="127" font-size="14" font-weight="400" fill="#415c71" text-anchor="middle">100</text>
+<path d="M797.0 140 L797.0 517" stroke="#cbd6df" stroke-width="1"/>
+<text x="797.0" y="127" font-size="14" font-weight="400" fill="#415c71" text-anchor="middle">1000</text>
+<text x="551" y="104" font-size="14" font-weight="400" fill="#415c71" text-anchor="middle">Log scale</text>
+<rect x="25" y="141" width="1070" height="25" fill="#e9f0f4"/>
+<text x="34" y="158" font-size="13" font-weight="700" fill="#415c71" text-anchor="start">NO TARGET READINGS</text>
+<rect x="25" y="373" width="1070" height="25" fill="#e9f0f4"/>
+<text x="34" y="390" font-size="13" font-weight="700" fill="#415c71" text-anchor="start">ONE IN 64 + ENDPOINTS</text>
+<text x="35" y="195" font-size="16" font-weight="400" fill="#132d44" text-anchor="start">Predict zero</text>
+<path d="M295 190 L803 190" stroke="#dfE6eb" stroke-width="1"/>
+<circle cx="532.35" cy="182" r="5.5" fill="#1764a7" stroke="white" stroke-width="1.1"/>
+<text x="855" y="195" font-size="16" font-weight="700" fill="#1764a7" text-anchor="middle">6.77</text>
+<path d="M534.79 183 l7 7 -7 7 -7 -7 Z" fill="#ae4a02" stroke="white" stroke-width="1.1"/>
+<text x="946" y="195" font-size="16" font-weight="700" fill="#ae4a02" text-anchor="middle">7.09</text>
+<rect x="620.76" y="193" width="10" height="10" fill="#237253" stroke="white" stroke-width="1.1"/>
+<text x="1044" y="195" font-size="16" font-weight="700" fill="#237253" text-anchor="middle">39.48</text>
+<text x="35" y="235" font-size="16" font-weight="400" fill="#132d44" text-anchor="start">Two voltage landmarks</text>
+<path d="M295 230 L803 230" stroke="#dfE6eb" stroke-width="1"/>
+<circle cx="531.52" cy="222" r="5.5" fill="#1764a7" stroke="white" stroke-width="1.1"/>
+<text x="855" y="235" font-size="16" font-weight="700" fill="#1764a7" text-anchor="middle">6.67</text>
+<path d="M612.75 223 l7 7 -7 7 -7 -7 Z" fill="#ae4a02" stroke="white" stroke-width="1.1"/>
+<text x="946" y="235" font-size="16" font-weight="700" fill="#ae4a02" text-anchor="middle">30.89</text>
+<rect x="713.13" y="233" width="10" height="10" fill="#237253" stroke="white" stroke-width="1.1"/>
+<text x="1044" y="235" font-size="16" font-weight="700" fill="#237253" text-anchor="middle">225.68</text>
+<text x="35" y="275" font-size="16" font-weight="400" fill="#132d44" text-anchor="start">Pack ÷ 3</text>
+<path d="M295 270 L803 270" stroke="#dfE6eb" stroke-width="1"/>
+<circle cx="524.9" cy="262" r="5.5" fill="#1764a7" stroke="white" stroke-width="1.1"/>
+<text x="855" y="275" font-size="16" font-weight="700" fill="#1764a7" text-anchor="middle">5.88</text>
+<path d="M510.83 263 l7 7 -7 7 -7 -7 Z" fill="#ae4a02" stroke="white" stroke-width="1.1"/>
+<text x="946" y="275" font-size="16" font-weight="700" fill="#ae4a02" text-anchor="middle">4.51</text>
+<rect x="555.47" y="273" width="10" height="10" fill="#237253" stroke="white" stroke-width="1.1"/>
+<text x="1044" y="275" font-size="16" font-weight="700" fill="#237253" text-anchor="middle">11.51</text>
+<text x="35" y="315" font-size="16" font-weight="400" fill="#132d44" text-anchor="start">Mean of two peers</text>
+<path d="M295 310 L803 310" stroke="#dfE6eb" stroke-width="1"/>
+<circle cx="544.53" cy="302" r="5.5" fill="#1764a7" stroke="white" stroke-width="1.1"/>
+<text x="855" y="315" font-size="16" font-weight="700" fill="#1764a7" text-anchor="middle">8.52</text>
+<path d="M532.04 303 l7 7 -7 7 -7 -7 Z" fill="#ae4a02" stroke="white" stroke-width="1.1"/>
+<text x="946" y="315" font-size="16" font-weight="700" fill="#ae4a02" text-anchor="middle">6.73</text>
+<rect x="551.81" y="313" width="10" height="10" fill="#237253" stroke="white" stroke-width="1.1"/>
+<text x="1044" y="315" font-size="16" font-weight="700" fill="#237253" text-anchor="middle">10.75</text>
+<text x="35" y="355" font-size="16" font-weight="400" fill="#132d44" text-anchor="start">Pack − both peers</text>
+<path d="M295 350 L803 350" stroke="#dfE6eb" stroke-width="1"/>
+<circle cx="494.77" cy="342" r="5.5" fill="#1764a7" stroke="white" stroke-width="1.1"/>
+<text x="855" y="355" font-size="16" font-weight="700" fill="#1764a7" text-anchor="middle">3.33</text>
+<path d="M464.98 343 l7 7 -7 7 -7 -7 Z" fill="#ae4a02" stroke="white" stroke-width="1.1"/>
+<text x="946" y="355" font-size="16" font-weight="700" fill="#ae4a02" text-anchor="middle">1.90</text>
+<rect x="606.88" y="353" width="10" height="10" fill="#237253" stroke="white" stroke-width="1.1"/>
+<text x="1044" y="355" font-size="16" font-weight="700" fill="#237253" text-anchor="middle">30.38</text>
+<text x="35" y="427" font-size="16" font-weight="400" fill="#132d44" text-anchor="start">Direct interpolation</text>
+<path d="M295 422 L803 422" stroke="#dfE6eb" stroke-width="1"/>
+<circle cx="324.24" cy="414" r="5.5" fill="#1764a7" stroke="white" stroke-width="1.1"/>
+<text x="855" y="427" font-size="16" font-weight="700" fill="#1764a7" text-anchor="middle">0.13</text>
+<path d="M550.75 415 l7 7 -7 7 -7 -7 Z" fill="#ae4a02" stroke="white" stroke-width="1.1"/>
+<text x="946" y="427" font-size="16" font-weight="700" fill="#ae4a02" text-anchor="middle">9.58</text>
+<rect x="549.39" y="425" width="10" height="10" fill="#237253" stroke="white" stroke-width="1.1"/>
+<text x="1044" y="427" font-size="16" font-weight="700" fill="#237253" text-anchor="middle">10.27</text>
+<text x="35" y="467" font-size="16" font-weight="400" fill="#132d44" text-anchor="start">Interpolate vs pack ÷ 3</text>
+<path d="M295 462 L803 462" stroke="#dfE6eb" stroke-width="1"/>
+<circle cx="339.08" cy="454" r="5.5" fill="#1764a7" stroke="white" stroke-width="1.1"/>
+<text x="855" y="467" font-size="16" font-weight="700" fill="#1764a7" text-anchor="middle">0.18</text>
+<path d="M509.0 455 l7 7 -7 7 -7 -7 Z" fill="#ae4a02" stroke="white" stroke-width="1.1"/>
+<text x="946" y="467" font-size="16" font-weight="700" fill="#ae4a02" text-anchor="middle">4.36</text>
+<rect x="471.74" y="465" width="10" height="10" fill="#237253" stroke="white" stroke-width="1.1"/>
+<text x="1044" y="467" font-size="16" font-weight="700" fill="#237253" text-anchor="middle">2.37</text>
+<text x="35" y="507" font-size="16" font-weight="400" fill="#132d44" text-anchor="start">Interpolate vs peers</text>
+<path d="M295 502 L803 502" stroke="#dfE6eb" stroke-width="1"/>
+<circle cx="334.8" cy="494" r="5.5" fill="#1764a7" stroke="white" stroke-width="1.1"/>
+<text x="855" y="507" font-size="16" font-weight="700" fill="#1764a7" text-anchor="middle">0.16</text>
+<path d="M477.07 495 l7 7 -7 7 -7 -7 Z" fill="#ae4a02" stroke="white" stroke-width="1.1"/>
+<text x="946" y="507" font-size="16" font-weight="700" fill="#ae4a02" text-anchor="middle">2.39</text>
+<rect x="460.03" y="505" width="10" height="10" fill="#237253" stroke="white" stroke-width="1.1"/>
+<text x="1044" y="507" font-size="16" font-weight="700" fill="#237253" text-anchor="middle">1.90</text>
+<path d="M29 532 L1090 532" stroke="#cbd6df" stroke-width="1"/>
+<text x="32" y="562" font-size="15" font-weight="400" fill="#415c71" text-anchor="start">C is a capacity check. W is a dynamic WLTP discharge. Each comparison uses the same two voltage windows.</text>
+<text x="32" y="588" font-size="15" font-weight="400" fill="#415c71" text-anchor="start">Reserved episodes from one NCA pack. This measures agreement with a branch meter, without an assigned shunt.</text>
+</g></svg>
