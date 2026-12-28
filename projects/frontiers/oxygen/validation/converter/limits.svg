@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="455" viewBox="0 0 1120 455">
+<title>Routing a 40 Ah discharge at 11.7 A</title>
+<desc>A 480 W path falls below 95 percent on all four tails. On independent 12 V loads the predicted difference between routes can change sign with a one percentage point error in conversion efficiency.</desc>
+<rect width="1120" height="455" fill="white"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="22.0" y="32.0" fill="#12324a" text-anchor="start" font-size="21" font-weight="700">One 48 V, 10 A route</text>
+<text x="22.0" y="59.0" fill="#4a6375" text-anchor="start" font-size="15" font-weight="400">Maximum tail energy delivered before other losses</text>
+<line x1="560.0" y1="18.0" x2="560.0" y2="438.0" stroke="#d0dee7" stroke-width="1"/>
+<text x="581.0" y="32.0" fill="#12324a" text-anchor="start" font-size="21" font-weight="700">Four independent 12 V routes</text>
+<text x="581.0" y="59.0" fill="#4a6375" text-anchor="start" font-size="15" font-weight="400">Modeled series minus conventional output (Wh)</text>
+<circle cx="30.0" cy="89.0" r="5" fill="#006e64"/>
+<text x="46.0" y="94.0" fill="#006e64" text-anchor="start" font-size="15" font-weight="400">480 W nominal</text>
+<path d="M220.0 83.0 l6 6 -6 6 -6 -6 Z" fill="#9b4a08"/>
+<text x="236.0" y="94.0" fill="#9b4a08" text-anchor="start" font-size="15" font-weight="400">489.6 W optimistic</text>
+<circle cx="590.0" cy="89.0" r="5" fill="#006e64"/>
+<text x="606.0" y="94.0" fill="#006e64" text-anchor="start" font-size="15" font-weight="400">Map</text>
+<path d="M685.0 83.0 l6 6 -6 6 -6 -6 Z" fill="#9b4a08"/>
+<text x="701.0" y="94.0" fill="#9b4a08" text-anchor="start" font-size="15" font-weight="400">Sweep shape</text>
+<line x1="835.0" y1="89.0" x2="861.0" y2="89.0" stroke="#4a6375" stroke-width="3"/>
+<text x="870.0" y="94.0" fill="#4a6375" text-anchor="start" font-size="15" font-weight="400">±1 percentage point</text>
+<text x="20.0" y="132.0" fill="#4a6375" text-anchor="start" font-size="14" font-weight="400">Cycle</text>
+<text x="581.0" y="132.0" fill="#4a6375" text-anchor="start" font-size="14" font-weight="400">Cycle</text>
+<line x1="104.0" y1="145.0" x2="104.0" y2="369.0" stroke="#d0dee7" stroke-width="1"/>
+<text x="104.0" y="132.0" fill="#4a6375" text-anchor="middle" font-size="14" font-weight="400">91%</text>
+<line x1="184.0" y1="145.0" x2="184.0" y2="369.0" stroke="#d0dee7" stroke-width="1"/>
+<text x="184.0" y="132.0" fill="#4a6375" text-anchor="middle" font-size="14" font-weight="400">92%</text>
+<line x1="264.0" y1="145.0" x2="264.0" y2="369.0" stroke="#d0dee7" stroke-width="1"/>
+<text x="264.0" y="132.0" fill="#4a6375" text-anchor="middle" font-size="14" font-weight="400">93%</text>
+<line x1="344.0" y1="145.0" x2="344.0" y2="369.0" stroke="#d0dee7" stroke-width="1"/>
+<text x="344.0" y="132.0" fill="#4a6375" text-anchor="middle" font-size="14" font-weight="400">94%</text>
+<line x1="424.0" y1="145.0" x2="424.0" y2="369.0" stroke="#12324a" stroke-width="2"/>
+<text x="424.0" y="132.0" fill="#12324a" text-anchor="middle" font-size="14" font-weight="700">95%</text>
+<line x1="504.0" y1="145.0" x2="504.0" y2="369.0" stroke="#d0dee7" stroke-width="1"/>
+<text x="504.0" y="132.0" fill="#4a6375" text-anchor="middle" font-size="14" font-weight="400">96%</text>
+<line x1="676.0" y1="145.0" x2="676.0" y2="369.0" stroke="#d0dee7" stroke-width="1"/>
+<text x="676.0" y="132.0" fill="#4a6375" text-anchor="middle" font-size="14" font-weight="400">-4</text>
+<line x1="762.0" y1="145.0" x2="762.0" y2="369.0" stroke="#d0dee7" stroke-width="1"/>
+<text x="762.0" y="132.0" fill="#4a6375" text-anchor="middle" font-size="14" font-weight="400">-2</text>
+<line x1="848.0" y1="145.0" x2="848.0" y2="369.0" stroke="#12324a" stroke-width="2"/>
+<text x="848.0" y="132.0" fill="#4a6375" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<line x1="934.0" y1="145.0" x2="934.0" y2="369.0" stroke="#d0dee7" stroke-width="1"/>
+<text x="934.0" y="132.0" fill="#4a6375" text-anchor="middle" font-size="14" font-weight="400">+2</text>
+<line x1="1020.0" y1="145.0" x2="1020.0" y2="369.0" stroke="#d0dee7" stroke-width="1"/>
+<text x="1020.0" y="132.0" fill="#4a6375" text-anchor="middle" font-size="14" font-weight="400">+4</text>
+<text x="53.0" y="177.0" fill="#12324a" text-anchor="middle" font-size="15" font-weight="700">5</text>
+<text x="614.0" y="177.0" fill="#12324a" text-anchor="middle" font-size="15" font-weight="700">5</text>
+<line x1="159.9" y1="172.0" x2="276.7" y2="172.0" stroke="#d0dee7" stroke-width="2"/>
+<circle cx="159.9" cy="172.0" r="5" fill="#006e64"/>
+<path d="M276.7 166.0 l6 6 -6 6 -6 -6 Z" fill="#9b4a08"/>
+<text x="290.7" y="177.0" fill="#9b4a08" text-anchor="start" font-size="14" font-weight="400">93.16%</text>
+<line x1="702.6" y1="172.0" x2="883.5" y2="172.0" stroke="#4a6375" stroke-width="2"/>
+<line x1="702.6" y1="167.0" x2="702.6" y2="177.0" stroke="#4a6375" stroke-width="2"/>
+<line x1="883.5" y1="167.0" x2="883.5" y2="177.0" stroke="#4a6375" stroke-width="2"/>
+<circle cx="792.9" cy="167.0" r="5" fill="#006e64"/>
+<path d="M778.0 171.0 l6 6 -6 6 -6 -6 Z" fill="#9b4a08"/>
+<text x="53.0" y="233.0" fill="#12324a" text-anchor="middle" font-size="15" font-weight="700">50</text>
+<text x="614.0" y="233.0" fill="#12324a" text-anchor="middle" font-size="15" font-weight="700">50</text>
+<line x1="149.9" y1="228.0" x2="268.2" y2="228.0" stroke="#d0dee7" stroke-width="2"/>
+<circle cx="149.9" cy="228.0" r="5" fill="#006e64"/>
+<path d="M268.2 222.0 l6 6 -6 6 -6 -6 Z" fill="#9b4a08"/>
+<text x="282.2" y="233.0" fill="#9b4a08" text-anchor="start" font-size="14" font-weight="400">93.05%</text>
+<line x1="697.4" y1="228.0" x2="965.6" y2="228.0" stroke="#4a6375" stroke-width="2"/>
+<line x1="697.4" y1="223.0" x2="697.4" y2="233.0" stroke="#4a6375" stroke-width="2"/>
+<line x1="965.6" y1="223.0" x2="965.6" y2="233.0" stroke="#4a6375" stroke-width="2"/>
+<circle cx="831.2" cy="223.0" r="5" fill="#006e64"/>
+<path d="M809.4 227.0 l6 6 -6 6 -6 -6 Z" fill="#9b4a08"/>
+<text x="53.0" y="289.0" fill="#12324a" text-anchor="middle" font-size="15" font-weight="700">150</text>
+<text x="614.0" y="289.0" fill="#12324a" text-anchor="middle" font-size="15" font-weight="700">150</text>
+<line x1="157.7" y1="284.0" x2="277.6" y2="284.0" stroke="#d0dee7" stroke-width="2"/>
+<circle cx="157.7" cy="284.0" r="5" fill="#006e64"/>
+<path d="M277.6 278.0 l6 6 -6 6 -6 -6 Z" fill="#9b4a08"/>
+<text x="291.6" y="289.0" fill="#9b4a08" text-anchor="start" font-size="14" font-weight="400">93.17%</text>
+<line x1="692.1" y1="284.0" x2="1021.9" y2="284.0" stroke="#4a6375" stroke-width="2"/>
+<line x1="692.1" y1="279.0" x2="692.1" y2="289.0" stroke="#4a6375" stroke-width="2"/>
+<line x1="1021.9" y1="279.0" x2="1021.9" y2="289.0" stroke="#4a6375" stroke-width="2"/>
+<circle cx="856.8" cy="279.0" r="5" fill="#006e64"/>
+<path d="M830.1 283.0 l6 6 -6 6 -6 -6 Z" fill="#9b4a08"/>
+<text x="53.0" y="345.0" fill="#12324a" text-anchor="middle" font-size="15" font-weight="700">400</text>
+<text x="614.0" y="345.0" fill="#12324a" text-anchor="middle" font-size="15" font-weight="700">400</text>
+<line x1="159.6" y1="340.0" x2="281.5" y2="340.0" stroke="#d0dee7" stroke-width="2"/>
+<circle cx="159.6" cy="340.0" r="5" fill="#006e64"/>
+<path d="M281.5 334.0 l6 6 -6 6 -6 -6 Z" fill="#9b4a08"/>
+<text x="295.5" y="345.0" fill="#9b4a08" text-anchor="start" font-size="14" font-weight="400">93.22%</text>
+<line x1="699.3" y1="340.0" x2="1052.8" y2="340.0" stroke="#4a6375" stroke-width="2"/>
+<line x1="699.3" y1="335.0" x2="699.3" y2="345.0" stroke="#4a6375" stroke-width="2"/>
+<line x1="1052.8" y1="335.0" x2="1052.8" y2="345.0" stroke="#4a6375" stroke-width="2"/>
+<circle cx="875.8" cy="335.0" r="5" fill="#006e64"/>
+<path d="M846.9 339.0 l6 6 -6 6 -6 -6 Z" fill="#9b4a08"/>
+<text x="22.0" y="399.0" fill="#4a6375" text-anchor="start" font-size="15" font-weight="400">The 95% target is out of reach at 11.7 A even with</text>
+<text x="22.0" y="423.0" fill="#4a6375" text-anchor="start" font-size="15" font-weight="400">ideal efficiency, no buffer and a +2% voltage allowance.</text>
+<text x="581.0" y="399.0" fill="#4a6375" text-anchor="start" font-size="15" font-weight="400">Positive favors the series model. Both designs serve</text>
+<text x="581.0" y="423.0" fill="#4a6375" text-anchor="start" font-size="15" font-weight="400">variable loads. The range is an engineering scenario.</text>
+</g></svg>
