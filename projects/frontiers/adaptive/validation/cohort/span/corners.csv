@@ -1,0 +1,4 @@
+origin_error_s,per_group_processing_s,gap_grid_s,cases,clock_assignments,cases_using_all_five,deadline_extensions,deadline_checks,min_spare_s
+60,10,1,69,2208,9,58,2976,0.0041196915
+60,10,60,69,2208,9,58,2976,17.0318449305
+180,10,1,69,2208,9,58,2976,0.0041196915

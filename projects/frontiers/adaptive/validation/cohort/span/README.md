@@ -23,6 +23,10 @@ The rest is a deterministic experiment-design problem. Assume a monotone invento
 
 The six historical observations give a reference interval 416.209–1,000.788 mAh at 330 minutes, with the lower value rounded here. The requirement is a final interval at most 100 mAh **wide** on every compatible transcript. These data do not establish the assumed recovery law, specimen agreement, instrument bounds, availability of replicate cells or exact preparation times. A failure of repeatability at a matched readout rate or an effect of the probe on inventory would undermine the interpretation. No physical experiment, battery improvement, probability of success or operating recommendation is claimed.
 
+## A trial with uncertain cutoff times
+
+The [wall-clock calculation](laboratory.md) admits ±60 s independent error in achieving each planned recovery origin, plus 10 s processing per decision, by reserving 274 minutes. The 266 min 20 s result above assumes perfect alignment and instant decisions. The two plans share the same virtual probe commands.
+
 ## Checks and decision
 
 [Replay](span_replay.py) reconstructs synthetic monotone curves clipped to the measured anchor band. It checks exact first stops, historical compatibility, timing, command quantization and target containment. In 276 deterministic cases for the 266 min 20 s plan, 29 additional reports were used because of deadline extensions. There were 212 still pending when their respective group closed. The largest final interval was 100 mAh. These counts test implementation paths. The continuous guarantee comes from inequalities over the entire domain. [Replay counts](synthetic.csv)

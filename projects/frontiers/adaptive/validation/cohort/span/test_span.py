@@ -70,6 +70,31 @@ def possible(L,after,late):
 
 
 class Bounds(unittest.TestCase):
+    def test_lab_margins(self):
+        import margin as mclock
+        self.assertEqual(mclock.plan(0,0),p.GAPS)
+        self.assertEqual(mclock.plan(60,10,60),(5460,5520,5460))
+        self.assertEqual(mclock.plan(60,10),(5443,5501,5426))
+        self.assertEqual(mclock.reserve(mclock.plan(60,10,60),60,10),p.GAPS)
+        self.assertTrue(F("8.77")<(mclock.slack(replay.MINUTE)-10)/2<F("8.79"))
+        with self.assertRaises(ValueError):
+            mclock.reserve(replay.MINUTE,9,10)
+        for grid in (0,-1,60):
+            with self.assertRaises(ValueError):
+                mclock.allocate(15980,grid)
+        mclock.replay()
+
+    def test_best_reserve(self):
+        from margin import allocate,slack
+        for grid,n in ((1,15980),(60,16080)):
+            for i in range(8):
+                budget=n+i*grid
+                z=allocate(budget,grid)
+                candidates=[(a,b,budget-a-b)
+                            for a in range(((p.GAPS[0]+grid-1)//grid)*grid,z[0]+(i+1)*grid,grid)
+                            for b in range(((p.GAPS[1]+grid-1)//grid)*grid,z[1]+(i+1)*grid,grid)]
+                self.assertEqual(sum(z),budget)
+                self.assertEqual(slack(z),max(map(slack,candidates)))
     def test_ordered_slots(self):
         for k in (1,2,3):
             low,high=m.slots(k)
