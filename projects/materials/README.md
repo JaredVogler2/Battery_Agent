@@ -3,6 +3,8 @@
 **27 December 2026 · M01 and M02 · Exploratory mass and charge balances**  
 [Calculation](scripts/inventory.cjs) · [Reproduce](../../tools/README.md#energy-comparisons) · [Research portfolio](../../research/README.md)
 
+**28 December follow-ups.** [A 200-cycle accounting check](../../manuscripts/sodium-comparison/) uses Wu et al.'s source workbook. [Pouch-cell energy and acetate](../../manuscripts/sodium-comparison/core.md) revisits M02 using the supplementary measurements by Tao Zhang, Ji Kong and colleagues. Zhang and Kong contributed equally.
+
 Two published sodium-ion full-cell results raise different questions. Can additional sodium alone supply an apparent gain in specific capacity? How much of a cell-core energy gain survives packaging and cycling? The calculations below use **indexed primary abstracts**. The full methods, supplementary tables, individual cell masses and absolute capacity traces were unavailable for this analysis. Each paper describes a different system. We keep their values separate.
 
 **28 December follow-up.** [M03–M04](../../manuscripts/sodium-loading/) uses Fang et al.'s supporting information to bound the electrode area ratio and check the initial half-cell charge balance. Kai Fang and Yonglin Tang contributed equally. The original comparison below used the abstract alone.
@@ -57,7 +59,7 @@ See [masses and charge shortfalls](results/throughput.csv). Zero means this nece
 
 ## M02 · How much core gain survives packaging?
 
-[Kong et al., ACS Energy Letters (2023)](https://scispace.com/papers/converting-residual-alkali-into-sodium-compensation-additive-15udw97p1b?utm_source=chatgpt&utm_medium=tool), [DOI 10.1021/acsenergylett.3c02075](https://doi.org/10.1021/acsenergylett.3c02075), report a 2.0 Ah pouch cell, **112 to 130 Wh/kg based on cell-core mass**, and 95.1% capacity retention over 120 cycles. Core-to-finished mass fraction $f$ converts a core-specific value to a finished-cell value by multiplication. For control 0 and modified cell 1, initial finished-cell improvement requires
+[Zhang et al., ACS Energy Letters (2023)](https://scispace.com/papers/converting-residual-alkali-into-sodium-compensation-additive-15udw97p1b?utm_source=chatgpt&utm_medium=tool), [DOI 10.1021/acsenergylett.3c02075](https://doi.org/10.1021/acsenergylett.3c02075), report a 2.0 Ah pouch cell, **112 to 130 Wh/kg based on cell-core mass**, and 95.1% capacity retention over 120 cycles. Core-to-finished mass fraction $f$ converts a core-specific value to a finished-cell value by multiplication. For control 0 and modified cell 1, initial finished-cell improvement requires
 
 $$
 \frac{f_1}{f_0}>\frac{112}{130}=0.861538\ldots

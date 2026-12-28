@@ -74,3 +74,14 @@ The warm manifest adds only HAKADI at 30, 35 and 45 °C (12 files, approximately
 ## Energy ratio decomposition
 
 Run `python scripts/energy.py` offline after the reference extraction. It regenerates energy_factors.csv and energy_contrasts.csv from reference_cells.csv. [S04](ENERGY.md) gives the identity, group weighting, order sensitivity and limitations. The inventory allowance is specific to HAKADI. Missing values in that sensitivity column for other models are intentional.
+
+## Mode comparison under duration uncertainty
+
+[S08](../../manuscripts/storage-control/) uses the same two cycle extracts as S06. From the repository root use the Python standard library.
+
+~~~sh
+python3 projects/stationary/scripts/storage_control.py
+python3 projects/stationary/scripts/test_storage_control.py
+~~~
+
+Add --write to the first command to regenerate results/control_margin.csv. The time allowance applies independently to each mode. The scale scenarios perturb input and output separately after interpolation.

@@ -1,5 +1,7 @@
 # Four-hour storage with sodium-ion or lithium iron phosphate
 
+**Duration matching** · [Constant power versus constant current](../../manuscripts/storage-control/) tests how accurately discharge duration must be matched for an apparent efficiency advantage to survive.
+
 **Measurement design** · [Where one extra duration helps most](MEASUREMENT.md) compares the worst uncertainty left after an additional observation at each cell.
 
 **Auxiliary energy** · [How standby power affects the comparison](AUXILIARY.md) includes two six-hour counterexamples and a measurement priority.

@@ -354,3 +354,14 @@ python3 projects/charging/tests/test_uptake_horizon.py
 ~~~
 
 Add --write to the first command to regenerate results/uptake_horizon.csv. The 84 rows cover 60 fixed horizons and paired brackets for 12 tolerance crossings. The horizon and the diffusion times use the same reference unit. Time zero enters the free-baseline comparison. The methods paper includes the error convention, short-time proof and numerical certificate details.
+
+## Delayed diffusion observations
+
+[C46](../../manuscripts/uptake-delay/) compares a known reference to a free-gain, free-baseline fit with a specified first reading. Use the Python standard library from the root.
+
+~~~sh
+python3 projects/charging/scripts/uptake_delay.py
+python3 projects/charging/tests/test_uptake_delay.py
+~~~
+
+The first command checks 176 intervals. Use --write to regenerate results/uptake_delay.csv. The start and finish columns measure elapsed time since the original step. The tolerance columns allow the same independent absolute error under both competing explanations.

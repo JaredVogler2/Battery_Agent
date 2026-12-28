@@ -6,6 +6,8 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [Starting a diffusion test late](manuscripts/uptake-delay/) shows how a delay can hide the fastest particles even if the rest of an ideal experiment is observed continuously.
+- [Matching the start of a discharge](manuscripts/sodium-rates/) tests how much the first fraction of a percent of charge matters in 33 sodium-ion histories.
 - [How long to observe diffusion](manuscripts/uptake-horizon/) gives the measurement duration needed to distinguish two ideal uptake models. In one example, having to estimate the baseline adds 58% at 2% reading error.
 - [Voltage and temperature](manuscripts/shared-windows/) traces two apparent model failures to individual visits with abrupt temperature changes. The coefficient required elsewhere remains a separate constraint.
 - [Added sodium and electrode area](manuscripts/sodium-loading/) shows why the mass counted in a reported capacity changes what added sodium alone could explain.
@@ -116,6 +118,10 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-28 · [Local voltage and temperature](manuscripts/shared-windows/) — Two histories fail at ±0.5 °C. Each rejection depends on one visit with abrupt changes. After a separate jump screen, 27 of 277 visits still fail if allowed an individual correction of up to 10 mV/K.
 - 2026-12-28 · [Finite diffusion measurements](manuscripts/uptake-horizon/) — Proved the duration dependence for known mixtures with free gain, computed 12 critical-duration brackets and tested short-time estimates with an independent high-precision solver.
 - 2026-12-28 · [Sodium inventory](manuscripts/sodium-loading/) — At nominal equal-area loadings the two-active mass interpretation needs 8.37–17.77 mAh/g more than the added sodium supplies. A cathode-only interpretation fits that budget. The full-cell denominator remains unresolved.
+- 2026-12-28 · [Sodium discharge tests](manuscripts/sodium-rates/) — The voltage gap widened nominally in 30 of 33 histories and clearly in 14 under the stated meter assumptions. Allowing each start to shift independently by up to about 9.45 mAh removes the guarantee on the mean. Audited one counter reversal.
+- 2026-12-28 · [Delayed diffusion readings](manuscripts/uptake-delay/) — Derived a latest-start boundary for a specified error allowance and checked 176 bounds. Two model mixtures reverse their order of detectability as the start moves later.
+- 2026-12-28 · [Sodium additives](manuscripts/sodium-comparison/) — About 81% of one first-discharge energy gain lies beyond the control's capacity. Tested a separate 200-cycle charge balance and [pouch-cell mass assumptions](manuscripts/sodium-comparison/core.md).
+- 2026-12-28 · [Storage test timing](manuscripts/storage-control/) — In four-cell CY samples a five-minute allowance per test removes any guaranteed constant-power advantage under the interpolation model.
 
 ## Research decisions
 

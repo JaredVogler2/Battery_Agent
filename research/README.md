@@ -10,6 +10,10 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 
 | Track | Best next step | Why |
 |---|---|---|
+| C46 · First observation delay | [Check the cost of starting late](../manuscripts/uptake-delay/) with independent baseline measurements | In one ideal example no later reading can rescue a delay above the critical value |
+| A60–A65 · Discharge starting points | [Match preparation and repeat in both orders](../manuscripts/sodium-rates/) | A shift allowance of about 0.76% of rated capacity erases the positive lower bound on mean gap growth |
+| M05–M06 · Sodium compensation | [Check cycle balances](../manuscripts/sodium-comparison/) and [core masses](../manuscripts/sodium-comparison/core.md) with absolute energies | Small efficiency shifts and uncertain mass normalization can change the interpretation |
+| S08 · Storage modes | [Measure both modes at matched durations](../manuscripts/storage-control/) | Even a five-minute allowance can remove the apparent advantage |
 | C45 · Diffusion experiment duration | [Review the finite-duration result](../manuscripts/uptake-horizon/) alongside C44 and test finite observation delay | Freeing the baseline increases one critical duration by 58% |
 | A54–A59 · Temperature records | [Check two influential visits and calibrate the voltage response](../manuscripts/shared-windows/) | Five histories still need a coefficient above 10 mV/K after a jump screen |
 | M03–M04 · Sodium inventory | [Establish full-cell normalization](../manuscripts/sodium-loading/) and measure absolute capacities | At equal areas the two-active mass basis exceeds the nominal sodium budget |

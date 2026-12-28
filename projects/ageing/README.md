@@ -1,5 +1,7 @@
 # Ageing and usable energy across battery histories
 
+[Voltage gaps in 33 sodium-ion cells](../../manuscripts/sodium-rates/) tests the Samsung finding in a second chemistry. Fourteen increases and one decrease survive the meter allowances. The decrease occurs on the only trace with a repeated sample number. [Reproduction](REPRODUCE.md#sodium-rate-and-registration-tests)
+
 [Local voltage tests](../../manuscripts/shared-windows/) show that the two apparent contradictions at ±0.5 °C each depend on a single visit containing abrupt temperature changes. Allowing a separate temperature coefficient up to 10 mV/K per visit still leaves 27 contradictions after the sensitivity screen. [Reproduce](REPRODUCE.md#shared-windows-and-temperature-audit)
 
 [Rate comparisons](../../manuscripts/rate-visits/) pair 287 visits at 0.5C, 1C and 2C. Energy and capacity diverge differently with load. The [temperature study](../../manuscripts/rate-visits/thermal.md) checks a common voltage model across the three currents. [Reproduce](REPRODUCE.md#matched-discharge-rates)

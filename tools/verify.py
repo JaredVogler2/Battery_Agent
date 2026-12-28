@@ -17,7 +17,8 @@ for project in sorted((root/'projects').iterdir()):
     # Python 3.12 exits with status 5 for a Node-only directory.
     if scripts.is_dir() and any(scripts.rglob('test*.py')):
         subprocess.run([sys.executable,'-m','unittest','discover','-s',str(scripts)],check=True,cwd=project)
-subprocess.run([sys.executable,str(root/'projects/materials/tests/test_sodium_loading.py')],check=True,cwd=root)
+materials = root/'projects/materials'
+subprocess.run([sys.executable,'-m','unittest','discover','-s',str(materials/'tests')],check=True,cwd=materials)
 with (root/'research/claims.csv').open() as file:
     claims=list(csv.DictReader(file))
 if len({r['id'] for r in claims})!=len(claims):
@@ -42,7 +43,9 @@ capacity=root/'manuscripts/capacity-energy'
 transfer=root/'manuscripts/window-transfer'
 rates=root/'manuscripts/rate-visits'
 shared=root/'manuscripts/shared-windows'
-figures=[(shared/'figure.py',shared/'thresholds.svg'),
+sodium=root/'manuscripts/sodium-rates'
+figures=[(sodium/'figure.py',sodium/'sodium-gaps.svg'),
+         (shared/'figure.py',shared/'thresholds.svg'),
          (rates/'figure.py',rates/'rate-gaps.svg'),
          (transfer/'figure.py',transfer/'crossings.svg'),
          (capacity/'figure.py',capacity/'windows.svg'),
@@ -89,7 +92,7 @@ if args.all:
                  'tests/test_channel_order.py','tests/test_diffusivity_order.py',
                  'tests/test_diffusivity_bins.py','tests/test_path_spread.py',
                  'tests/test_size_moments.py','tests/test_uptake_timing.py','tests/test_uptake_amplitude.py',
-                 'tests/test_uptake_horizon.py'):
+                 'tests/test_uptake_horizon.py','tests/test_uptake_delay.py'):
         script = root / 'projects/charging' / name
         subprocess.run([sys.executable, str(script)], check=True, cwd=root,
                        env=dict(os.environ,OPENBLAS_NUM_THREADS='1'))

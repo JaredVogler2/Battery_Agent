@@ -325,3 +325,20 @@ Each extractor and analysis compares against disk by default. To regenerate, add
 - models compares sign, cohort, window and drift assumptions. Blank drift fields mean untested or already excluded. support gives the limiting grid inequalities before the temperature allowance. projection gives a compact coefficient interval per visit, sign and test. Empty branches have no endpoints.
 - influence gives the smallest number of whole visits that must be omitted at ±0.5 °C, one example, any unique single omission and the remaining omissions after a specified removal. jumps counts adjacent temperature changes by rate and repeat. coefficient compares minimum absolute common coefficients with the worst separate-visit minimum. Blank common values denote infeasibility. The fail columns allow individual coefficients of either sign.
 - Cycle numbers refer to the 1C filename. Use cohort, cell and cycle together. Compact is a subset of primary and reuses its temperature audit. Repeat cohorts overlap.
+
+## Sodium rate and registration tests
+
+[A60–65](../../manuscripts/sodium-rates/) use the same 818 files as A39. Follow the three acquisition commands under [forecast timing](#forecast-timing-and-pulse-tests) and verify [the two reference cycles](#discharge-windows-and-threshold-order). Keep the source directory outside Git. Use Python 3.11+ and NumPy. The original replay used Python 3.12 and NumPy 2.3.5.
+
+~~~sh
+python3 projects/ageing/scripts/sodium_rate_extract.py --raw /tmp/energy-transfer
+python3 projects/ageing/scripts/sodium_rate.py
+python3 projects/ageing/scripts/sodium_registration.py --raw /tmp/energy-transfer
+python3 projects/ageing/scripts/check_registration.py --raw /tmp/energy-transfer
+python3 projects/ageing/scripts/test_sodium_rate.py
+python3 manuscripts/sodium-rates/figure.py
+~~~
+
+The first three commands compare byte for byte with saved CSVs. Add --write to those three in order to regenerate. The fourth reads the raw endpoint files again with a separate parser and verifies the threshold signs using monotonicity instead of searching the window vertices. The second and last two commands work offline with only the repository. The figure command rewrites the SVG. See [attribution](../../manuscripts/sodium-rates/#source-and-reuse).
+
+The sodium_rate_ filenames distinguish the trace audit, window witnesses, visit pairs (visits), endpoint comparisons (final), record selection (screen), sign counts (summary), local changes at MJBRe021 (nearby) and critical shifts (registration). Use record and role for a trace, baseline and record for a pair. Empty values retain unsupported or unobserved measurements. Cell counts in the summary count serials with comparisons. Widths use Ah and the shifts use mAh except for witness fields ending in skip_Ah. A role of charge measures backward from the end of line 54. The column repeated counts adjacent equal sample IDs. The back_step field uses zero-based indexing for the endpoint of the largest reversal, meaningful only when back_mAh is positive.

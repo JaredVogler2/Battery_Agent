@@ -51,5 +51,9 @@ GitHub reported public visibility for JaredVogler2/Battery_Agent on the review d
 | A54–A59 | [Thermal sensitivity and record audit](../manuscripts/shared-windows/) | Adapted public Samsung tables and figure under CC BY-SA 4.0, numerical bounds and model tests |
 | C45 | [Finite observation times](../manuscripts/uptake-horizon/) | Mathematical proof and synthetic examples under a classical spherical boundary condition |
 | M03–M04 | [Mass balance and electrode areas](../manuscripts/sodium-loading/) | Numerical readings and calculations from cited public evidence. Supplement listed as CC BY-NC 4.0, original PDF and figures excluded |
+| C46 | [Delayed observation](../manuscripts/uptake-delay/) | Mathematical limits on a classical diffusion model and synthetic examples |
+| A60–A65 | [Sodium voltage comparison](../manuscripts/sodium-rates/) | CC BY 4.0 public data adaptations, uncertainty calculations and audit |
+| M05–M06 | [Charge accounting](../manuscripts/sodium-comparison/) and [core mass](../manuscripts/sodium-comparison/core.md) | Numerical reanalysis of CC BY 4.0 data and conditional calculations from a CC BY-NC 4.0 supplement. Source files and images excluded |
+| S08 | [Duration mismatch](../manuscripts/storage-control/) | CC BY 4.0 public data adaptations and mathematical bounds on measured energy ratios |
 
 Public disclosure can affect filing options, which vary by jurisdiction. See [EPO guidance on absolute novelty](https://www.epo.org/en/legal/guidelines-epc/2025/g_vi_1.html) and [USPTO guidance on exceptions](https://www.uspto.gov/web/offices/pac/mpep/s2153.html). Do not assume a grace period applies. A scientific result, an inventive contribution and a patent claim require separate assessments.
