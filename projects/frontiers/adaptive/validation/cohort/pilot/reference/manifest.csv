@@ -1,0 +1,9 @@
+temp,cell,local,original,url,bytes,sha256
+10,1,cell110.mat,Cell_1_Mixed_pulse_MACCOR _6_GP1130614-24mixpulse10deg.mat,https://dspace.lib.cranfield.ac.uk/bitstreams/5b41e2f8-1831-4a9a-b92b-6dba28494533/download,130095,b052b42c3db6f5ccc283760e317432b0a6030a9d778f8f1c227acb2f67de7561
+20,1,cell120.mat,Cell_1_Mixed_pulse_MACCOR _6_GP1130614-24mixpulse20deg.mat,https://dspace.lib.cranfield.ac.uk/bitstreams/e9d90ec2-0968-4e58-bdbd-fd992ec9cc08/download,611587,5a84c72c5ef38632d828913f756142c41b894695db25a7b8d8a02a6c297977d2
+30,1,cell130.mat,Cell_1_Mixed_pulse_MACCOR _6_GP1130614-24mixpulse30deg.mat,https://dspace.lib.cranfield.ac.uk/bitstreams/dc2073e2-3ff8-4ee3-8f43-5581d0d261a9/download,613768,c2cef9e61572ea06af658c41135ccedb19c44f2c4beadcc3bb052e30e3faf961
+50,1,cell150.mat,Cell_1_Mixed_pulse_MACCOR _6_GP1130614-24mixpulse50deg.mat,https://dspace.lib.cranfield.ac.uk/bitstreams/efb4998b-37c6-4517-b480-6bde67791571/download,627097,e64e9ce45c497d5ec862742d14700826098382d10922896d33593dee16eb7565
+10,2,cell210.mat,Cell_2_Mixed_pulse_MACCOR _6_GP1130614-15mixpulse10deg.mat,https://dspace.lib.cranfield.ac.uk/bitstreams/7aeb3e7f-28dc-4303-babf-5c6b19e25d80/download,131177,d25d9be0a035a7aada855ca2396cf2e9e17793822966a891a7965bc646fc6fe4
+20,2,cell220.mat,Cell_2_Mixed_pulse_MACCOR _6_GP1130614-15mixpulse20deg.mat,https://dspace.lib.cranfield.ac.uk/bitstreams/b6ab4c43-df6f-4bb4-9b01-64e760f2c985/download,625196,5044b02928290a33da1f77b550add0164debbb3750cf991a23fa5c3b4618c278
+30,2,cell230.mat,Cell_2_Mixed_pulse_MACCOR _6_GP1130614-15mixpulse30deg.mat,https://dspace.lib.cranfield.ac.uk/bitstreams/536a2984-9908-4ef3-9996-82d1e33cd93b/download,605241,1e0faea393f850781517923b773c38962275d9d1d9c236769908ae923e6a4d02
+50,2,cell250.mat,Cell_2_Mixed_pulse_MACCOR _6_GP1130614-15mixpulse50deg.mat,https://dspace.lib.cranfield.ac.uk/bitstreams/d8dafcd5-1f9b-4420-9d27-b9dfa358b324/download,635053,4cf404f760a9ad3dbbb94ab5ee8fbdb0b4c588bdc462f60fd7b46a8a70671455
