@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 442" role="img" aria-labelledby="title desc">
+<title id="title">The adjustable branch spends its margin before readiness</title>
+<desc id="desc">The adjusted discharge margins for cycles 5 and 400 are initially positive but both turn negative when the converter enters early. Both lose over 4 Wh after all assumed costs.</desc>
+<rect width="900" height="442" fill="#ffffff"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#142e44">
+<text x="28" y="32" font-size="23" text-anchor="start" fill="#142e44" font-weight="700">The 9 V minimum uses up the margin at early entry</text>
+<text x="28" y="56" font-size="14" text-anchor="start" fill="#142e44" font-weight="400">Delivered Wh versus ideal bypass and 98% below 48 V     /     11.7 A     /     Nominal efficiency transfer</text>
+<path d="M300 109 V387" stroke="#d5dfe6" stroke-width="1"/>
+<text x="300" y="102" font-size="14" text-anchor="middle" fill="#142e44" font-weight="400">-5</text>
+<path d="M380 109 V387" stroke="#d5dfe6" stroke-width="1"/>
+<text x="380" y="102" font-size="14" text-anchor="middle" fill="#142e44" font-weight="400">-4</text>
+<path d="M460 109 V387" stroke="#d5dfe6" stroke-width="1"/>
+<text x="460" y="102" font-size="14" text-anchor="middle" fill="#142e44" font-weight="400">-3</text>
+<path d="M540 109 V387" stroke="#d5dfe6" stroke-width="1"/>
+<text x="540" y="102" font-size="14" text-anchor="middle" fill="#142e44" font-weight="400">-2</text>
+<path d="M620 109 V387" stroke="#d5dfe6" stroke-width="1"/>
+<text x="620" y="102" font-size="14" text-anchor="middle" fill="#142e44" font-weight="400">-1</text>
+<path d="M700 109 V387" stroke="#557085" stroke-width="2"/>
+<text x="700" y="102" font-size="14" text-anchor="middle" fill="#142e44" font-weight="400">0</text>
+<path d="M780 109 V387" stroke="#d5dfe6" stroke-width="1"/>
+<text x="780" y="102" font-size="14" text-anchor="middle" fill="#142e44" font-weight="400">+1</text>
+<text x="28" y="96" font-size="15" text-anchor="start" fill="#10656a" font-weight="700">Cycle 5</text>
+<text x="130" y="96" font-size="15" text-anchor="start" fill="#a54722" font-weight="700">Cycle 400</text>
+<text x="28" y="140" font-size="15" text-anchor="start" fill="#142e44" font-weight="600">Convert below 48 V</text>
+<path d="M700 125 H723.61" stroke="#10656a" stroke-width="12"/>
+<text x="733" y="130" font-size="14" text-anchor="start" fill="#10656a" font-weight="700">+0.30</text>
+<path d="M700 147 H755.89" stroke="#a54722" stroke-width="12"/>
+<text x="765" y="152" font-size="14" text-anchor="start" fill="#a54722" font-weight="700">+0.70</text>
+<text x="28" y="195" font-size="15" text-anchor="start" fill="#142e44" font-weight="600">Enter at 49.06 V</text>
+<path d="M700 180 H637.31" stroke="#10656a" stroke-width="12"/>
+<text x="628" y="185" font-size="14" text-anchor="end" fill="#10656a" font-weight="700">-0.78</text>
+<path d="M700 202 H663.92" stroke="#a54722" stroke-width="12"/>
+<text x="655" y="207" font-size="14" text-anchor="end" fill="#a54722" font-weight="700">-0.45</text>
+<text x="28" y="250" font-size="15" text-anchor="start" fill="#142e44" font-weight="600">Pay readiness</text>
+<path d="M700 235 H611.35" stroke="#10656a" stroke-width="12"/>
+<text x="602" y="240" font-size="14" text-anchor="end" fill="#10656a" font-weight="700">-1.11</text>
+<path d="M700 257 H641.13" stroke="#a54722" stroke-width="12"/>
+<text x="632" y="262" font-size="14" text-anchor="end" fill="#a54722" font-weight="700">-0.74</text>
+<text x="28" y="305" font-size="15" text-anchor="start" fill="#142e44" font-weight="600">Pay transfer events</text>
+<path d="M700 290 H608.25" stroke="#10656a" stroke-width="12"/>
+<text x="599" y="295" font-size="14" text-anchor="end" fill="#10656a" font-weight="700">-1.15</text>
+<path d="M700 312 H638.03" stroke="#a54722" stroke-width="12"/>
+<text x="629" y="317" font-size="14" text-anchor="end" fill="#a54722" font-weight="700">-0.77</text>
+<text x="28" y="360" font-size="15" text-anchor="start" fill="#142e44" font-weight="600">Pay electronics overhead</text>
+<path d="M700 345 H338.92" stroke="#10656a" stroke-width="12"/>
+<text x="330" y="350" font-size="14" text-anchor="end" fill="#10656a" font-weight="700">-4.51</text>
+<path d="M700 367 H358.14" stroke="#a54722" stroke-width="12"/>
+<text x="349" y="372" font-size="14" text-anchor="end" fill="#a54722" font-weight="700">-4.27</text>
+<text x="28" y="420" font-size="14" text-anchor="start" fill="#142e44" font-weight="400">Each row includes the previous costs. Values are modeled from cell profiles and standalone component charts.</text>
+</g>
+</svg>

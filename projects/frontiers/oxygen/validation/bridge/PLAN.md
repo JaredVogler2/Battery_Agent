@@ -1,0 +1,10 @@
+# F19 · Test plan for a lower-part-count supply
+
+The [transition study](../transition/) found no robust win for a four-step assembly. Its obstacle is holding the prescribed source current during module entry, including preloads and handovers. This investigation keeps its 16 matched cells, Song 4320 discharges on cycles 5, 50, 150 and 400, charge-weighted energy, 11.7 A source current and 13.497 A fixed-profile stress. The load can vary power but must remain between 48 and 70 V throughout. A different output load or a different number of cells would change the question.
+
+1. Test a single isolated fixed-voltage or fixed-ratio series contribution, powered from the same battery, with an initially ideal high-voltage bypass. Include the feasible bus window, split current, thermal and loss requirements. Seek a favorable upper bound first. Quantify the conditions for an advantage over a strong reference.
+2. Seek a measured practical alternative with no flying change of output path. A synchronous boost or buck-boost with an internal low-loss pass mode may transfer inductor current without engaging a new isolated module. A related catalog points to the TDK-Lambda i9C. Check actual model, transfer limits, high-voltage rating, power and measured data before assigning efficiency. Relate the operating points to the cell traces. Bound what unmeasured parts would need to do. Preserve failures.
+3. Compare direct supply when the load accepts it, ideal-bypass trackers delivering 95% or 98% on the tail, and the existing stepped and hardware comparators. Report how much absolute power is actually available for extra electronics and transfer loss. Do not quietly extrapolate maps, infer lifetime energy from four traces, equate a static map to a transient, or assume an interrupted load is acceptable.
+4. Check prior claims for the actual circuitry and control features. This is an offline calculation. No hardware operation or safety assessment is part of it.
+
+The exact products, interpolation and sensitivity cases are exploratory. This file precedes the numerical scoring. The earlier profile totals and control results were already known.
