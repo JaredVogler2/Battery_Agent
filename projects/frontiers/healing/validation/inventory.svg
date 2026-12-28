@@ -7,9 +7,9 @@
 <text x="33" y="69" font-size="15" fill="#163549" font-weight="400">Kim et al.   •   High-loading silicon / NMC811   •   First cycle   •   Material basis</text>
 <rect x="32.00" y="92.00" width="906.00" height="1.00" fill="#bdd0d2"/>
 <text x="32" y="127" font-size="18" fill="#163549" font-weight="700">A    First charge  (mAh/cm²)</text>
-<text x="512" y="127" font-size="18" fill="#163549" font-weight="700">B    Unused silicon needed for a signal</text>
+<text x="512" y="127" font-size="18" fill="#163549" font-weight="700">B    Low-occupancy Si needed for a signal</text>
 <text x="32" y="155" font-size="14" fill="#163549" font-weight="400">Assume up to 3.75 Li per Si atom</text>
-<text x="512" y="155" font-size="14" fill="#163549" font-weight="400">Minimum fraction under two sets of assumptions</text>
+<text x="512" y="155" font-size="14" fill="#163549" font-weight="400">Thresholds for measured Si atom fractions</text>
 <text x="32" y="205" font-size="15" fill="#163549" font-weight="700">25 °C</text>
 <rect x="95.00" y="185.00" width="260.26" height="27.00" fill="#15816d"/>
 <rect x="355.26" y="185.00" width="23.12" height="27.00" fill="#cc6137"/>
@@ -32,10 +32,10 @@
 <rect x="578.00" y="261.00" width="108.14" height="15.00" fill="#397393"/>
 <text x="695.1361979248605" y="274" font-size="14" fill="#163549" font-weight="700">11.4%</text>
 <text x="512" y="300" font-size="14" fill="#163549" font-weight="400">Stress</text>
-<rect x="578.00" y="287.00" width="289.49" height="15.00" fill="#5a427a"/>
-<text x="876.4943731114116" y="300" font-size="14" fill="#163549" font-weight="700">30.5%</text>
+<rect x="578.00" y="287.00" width="305.08" height="15.00" fill="#5a427a"/>
+<text x="892.0784704546095" y="300" font-size="14" fill="#163549" font-weight="700">32.1%</text>
 <rect x="32.00" y="341.00" width="906.00" height="1.00" fill="#bdd0d2"/>
 <text x="32" y="373" font-size="15" fill="#163549" font-weight="400">A    The orange part can include irreversible reactions. It cannot establish lithium metal.</text>
-<text x="32" y="401" font-size="15" fill="#163549" font-weight="400">B    These are thresholds for a proposed measurement. No bulk fraction was inferred.</text>
+<text x="32" y="401" font-size="15" fill="#163549" font-weight="400">B    Stress allows either return estimate. Both thresholds require a bulk measurement.</text>
 </g>
 </svg>

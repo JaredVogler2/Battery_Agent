@@ -23,9 +23,9 @@ def render():
     label(33, 69, "Kim et al.   •   High-loading silicon / NMC811   •   First cycle   •   Material basis")
     rect(32, 92, 906, 1, "#bdd0d2")
     label(32, 127, "A    First charge  (mAh/cm²)", 18, True)
-    label(512, 127, "B    Unused silicon needed for a signal", 18, True)
+    label(512, 127, "B    Low-occupancy Si needed for a signal", 18, True)
     label(32, 155, "Assume up to 3.75 Li per Si atom", 14)
-    label(512, 155, "Minimum fraction under two sets of assumptions", 14)
+    label(512, 155, "Thresholds for measured Si atom fractions", 14)
     for i, r in enumerate(z for z in benchmark() if z[1] == 0):
         y = 196 + 77 * i
         label(32, y + 9, f"{r[0]} °C", 15, True)
@@ -34,7 +34,7 @@ def render():
         label(104, y + 8, f"{r[9]:.2f}", 15, True, "white")
         label(105 + 26 * r[2], y + 8, f"{r[2]:.2f}", 15, True)
         label(95, y + 39, f"{r[13]:.2f} above the host limit", 14)
-        for j, (mode, nu, limit) in enumerate([("central", 3.75, 0), ("stress", 4.4, 0.25)]):
+        for j, (mode, nu, limit) in enumerate([("central", 3.75, 0), ("either", 4.4, 0.25)]):
             v = next(a[7] for a in witness() if a[:2] == (r[0], mode) and a[4:7] == (nu, limit, limit))
             color = "#397393" if j == 0 else "#5a427a"
             label(512, y + 1 + j * 26, ["Base", "Stress"][j], 14)
@@ -42,7 +42,7 @@ def render():
             label(587 + v * 950, y + 1 + j * 26, f"{v * 100:.1f}%", 14, True)
     rect(32, 341, 906, 1, "#bdd0d2")
     label(32, 373, "A    The orange part can include irreversible reactions. It cannot establish lithium metal.", 15)
-    label(32, 401, "B    These are thresholds for a proposed measurement. No bulk fraction was inferred.", 15)
+    label(32, 401, "B    Stress allows either return estimate. Both thresholds require a bulk measurement.", 15)
     out += ["</g>", "</svg>"]
     return "\n".join(out) + "\n"
 

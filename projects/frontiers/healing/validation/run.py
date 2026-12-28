@@ -7,12 +7,12 @@ from design import candidate, envelopes, projections
 from positive import substitution, thin_stack
 from budget import trials
 from stack import trajectories, mass, frontier, lee_ratio
-from kim import benchmark, reserve, operating, tradeoff
+from kim import benchmark, consistency, discs, reserve, operating, tradeoff
 from transfer import integrated, transfer
 
 OUTPUTS = (acceptance, speciation, projections, envelopes, candidate, trajectories,
            frontier, mass, lee_ratio, integrated, transfer, trials, substitution, thin_stack,
-           benchmark, reserve, operating, tradeoff, witness, graf)
+           benchmark, consistency, discs, reserve, operating, tradeoff, witness, graf)
 
 
 def replay(write=False):

@@ -1,0 +1,3 @@
+temperature_C,shared_ICE_low,shared_ICE_high,printed_ICE_low,printed_ICE_high,overlaps,input_direct_low,input_direct_high,input_from_return_low,input_from_return_high,return_direct_low,return_direct_high,return_from_input_low,return_from_input_high,nominal_CAM_mg_cm2,implied_CAM_mg_cm2,reported_material_mg_cm2,Wh_kg_if_exact_CAM_at_80pct
+25,0.81372549,0.841584158,0.8275,0.8285,True,10.7438753,11.0561798,10.7097782,11.0798058,8.87305122,9.16853933,8.89055679,9.16004494,45,44.96,80.2,388.109563
+50,0.801932367,0.829268293,0.7965,0.7975,False,12.2575107,12.6060606,12.5068952,12.9353802,9.97424893,10.3030303,9.7631073,10.0533333,50,50.64,85.9,406.369149

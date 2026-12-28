@@ -1,7 +1,7 @@
 """One-sided certificates for a proposed bulk assay. No phase fraction is inferred."""
 import math
 from core import F, SI, ENDPOINTS
-from kim import SOURCES, benchmark
+from kim import SOURCES, MASS_ROUNDING, alternatives, benchmark
 
 
 def amount(mg_si, nu, quiet, f):
@@ -26,10 +26,15 @@ def witness():
            "quiet", "other_mAh_cm2", "critical_fraction", "min_reading_if_err_0p03",
            "bound_at_20pct_lower", "bound_at_30pct_lower", "bound_at_40pct_lower")
     results = list(benchmark())[1:]
-    for temp, (_, neg, *_) in SOURCES.items():
-        obs = [r for r in results if r[0] == temp]
-        for mode, m, q in (("central", neg * 0.999, obs[1][3]),
-                           ("stress", neg + 0.05, obs[0][3])):
+    for checks in alternatives():
+        temp = checks["temperature_C"]
+        neg = SOURCES[temp][1]
+        central = next(r[3] for r in results if r[:2] == (temp, 0))
+        direct, implied = checks["return_direct_low"], checks["return_from_input_low"]
+        for mode, m, q in (("central", neg * 0.999, central),
+                           ("stress", neg + MASS_ROUNDING, direct),
+                           ("from_input", neg + MASS_ROUNDING, implied),
+                           ("either", neg + MASS_ROUNDING, min(direct, implied))):
             for nu in ENDPOINTS:
                 for quiet in (0, 0.25):
                     for other in (0, 0.25, 0.5):

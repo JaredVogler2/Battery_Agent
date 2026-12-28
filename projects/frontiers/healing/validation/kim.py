@@ -1,4 +1,6 @@
 """Recheck high-loading µSi cells, then compare a mass-matched design change."""
+from itertools import product
+from math import pi
 from statistics import mean, median
 from core import F, SI, read, tie
 from transfer import energies
@@ -11,30 +13,95 @@ SOURCES = {
 }
 
 
+CE_ROUNDING = 0.0005       # percentage printed to one decimal
+MASS_ROUNDING = 0.05       # mg/cm²
+DISC_AREA = pi * 0.3**2    # cm², Kim Methods, 6 mm
+K = 0.999 * F * 3.75 / (SI * 1000)   # mAh/mg negative composite
+
+
+def efficiency_range(temp):
+    """First charge and return have independent endpoints but one origin and scale."""
+    _, _, _, _, _, zero, _, _, charge = SOURCES[temp]
+    returned = [float(r["discharge_x"]) for r in read("kim.csv")
+                if int(r["temp_C"]) == temp][-1]
+    # Common scale cancels. At positive ordered endpoints, extrema occur at corners.
+    ratios = [(returned + dy - zero - dz) / (charge + dx - zero - dz)
+              for dy, dx, dz in product((-3, 3), (-3, 3), (-1, 1))]
+    return min(ratios), (returned-zero)/(charge-zero), max(ratios)
+
+
 def benchmark():
-    yield ("temperature_C", "stress", "mAh_cm2_in", "mAh_cm2_out", "ICE_curve",
+    """Each column is a marginal range. A row need not describe one realizable trace."""
+    yield ("temperature_C", "stress", "mAh_cm2_in", "mAh_cm2_out", "ICE_shared_axis",
            "ICE_stated", "mWh_cm2", "Wh_kg_integral", "Wh_kg_stated",
            "Si_capacity_3p75", "net_over_input", "eq_x", "nonhost_fraction_3p75",
            "nonhost_mAh_cm2_3p75", "input_if_stated_ICE", "nonhost_if_stated_ICE")
     for temp, (pos, neg, electrolyte, ce, E, x0, scale, units, end) in SOURCES.items():
-        for d, (out, e) in zip((-1, 0, 1), energies(temp, kim=True), strict=True):
+        for d, (out, e), ice in zip((-1, 0, 1), energies(temp, kim=True),
+                                    efficiency_range(temp), strict=True):
             q_in = (end - x0 - 4 * d) * units / (scale + 2 * d)
             # Stress for the host limit includes ±0.05 mg/cm² rounding.
-            cap = (neg + 0.05 * d) * 0.999 * F * 3.75 / (SI * 1000)
-            yield (temp, d, q_in, out, out / q_in, ce, e, 1000 * e / (pos + neg + electrolyte),
+            cap = (neg + MASS_ROUNDING * d) * K
+            inferred_input = out / (ce - CE_ROUNDING*d)
+            # Inferred input increases with d, plotted input decreases with d.
+            adverse_cap = (neg - MASS_ROUNDING * d) * K
+            yield (temp, d, q_in, out, ice, ce, e, 1000 * e / (pos + neg + electrolyte),
                    E, cap, cap / q_in, 3.75 * q_in / cap, max(0, 1 - cap / q_in),
-                   max(0, q_in - cap), out / ce, max(0, out / ce - cap))
+                   max(0, q_in - cap), inferred_input, max(0, inferred_input - adverse_cap))
+
+
+def alternatives():
+    """Separate branches for inconsistent readings, never intersect disjoint ranges."""
+    all_rows = list(benchmark())[1:]
+    for temp, (pos, neg, el, ce, *_) in SOURCES.items():
+        low, center, high = [r for r in all_rows if r[0] == temp]
+        nominal = {25: 45, 50: 50}[temp]
+        yield dict(temperature_C=temp, shared_ICE_low=low[4], shared_ICE_high=high[4],
+                   printed_ICE_low=ce-CE_ROUNDING, printed_ICE_high=ce+CE_ROUNDING,
+                   overlaps=low[4] <= ce+CE_ROUNDING and high[4] >= ce-CE_ROUNDING,
+                   input_direct_low=high[2], input_direct_high=low[2],
+                   input_from_return_low=low[14], input_from_return_high=high[14],
+                   return_direct_low=low[3], return_direct_high=high[3],
+                   return_from_input_low=high[2]*(ce-CE_ROUNDING),
+                   return_from_input_high=low[2]*(ce+CE_ROUNDING),
+                   nominal_CAM_mg_cm2=nominal, implied_CAM_mg_cm2=pos*.80,
+                   reported_material_mg_cm2=pos+neg+el,
+                   Wh_kg_if_exact_CAM_at_80pct=1000*center[6]/(nominal/.80+neg+el))
+
+
+def consistency():
+    rows = list(alternatives())
+    yield tuple(rows[0])
+    for row in rows:
+        yield tuple(row.values())
+
+
+def discs():
+    """How little extra error would consume a 5% input surplus on a 6 mm disc?"""
+    yield ("temperature_C", "input_basis", "min_input_mAh_cm2", "max_neg_mg_cm2",
+           "min_surplus_fraction", "area_cm2", "min_input_uAh", "max_neg_ug",
+           "neg_ug_at_5pct", "extra_mass_to_5pct_ug", "input_drop_to_5pct_uAh",
+           "margin_at_5pct_uAh", "margin_at_zero_uAh")
+    for r in alternatives():
+        t = r["temperature_C"]
+        max_mass = SOURCES[t][1] + MASS_ROUNDING
+        for label, q in [("plotted", r["input_direct_low"]),
+                         ("return_over_ICE", r["input_from_return_low"])]:
+            uah, ug = 1000*DISC_AREA*q, 1000*DISC_AREA*max_mass
+            margin = .95*uah - K*ug
+            yield (t, label, q, max_mass, 1-K*max_mass/q, DISC_AREA, uah, ug,
+                   .95*uah/K, margin/K, margin/.95, margin, uah-K*ug)
 
 
 def reserve():
     yield ("temperature_C", "input_rule", "input_mAh_cm2", "endpoint", "accessible",
            "requested_ratio", "original_neg_mg_cm2", "min_neg_mg_cm2", "extra_mg_cm2",
            "specific_energy_penalty_pct", "Wh_kg_if_output_unchanged", "extra_energy_fraction_to_tie")
-    data = list(benchmark())[1:]
-    for temp, (pos, neg, el, ce, E, *_) in SOURCES.items():
-        cells = [x for x in data if x[0] == temp]
-        direct = cells[1][2]
-        worst = max(max(r[2], r[3] / (ce - 0.0005)) for r in cells)
+    for row in alternatives():
+        temp = row["temperature_C"]
+        pos, neg, el, _, E, x0, span, unit, end = SOURCES[temp]
+        direct = (end-x0)*unit/span
+        worst = max(row["input_direct_high"], row["input_from_return_high"])
         for mode, q in [("central", direct), ("stress", worst)]:
             for nu in (3.75, 4.2, 4.4):
                 for u in (1, 0.95, 0.85, 0.70):

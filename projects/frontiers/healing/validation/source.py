@@ -10,7 +10,7 @@ import io
 from pathlib import Path
 from urllib.request import Request, urlopen
 from zipfile import ZipFile
-from kim_source import recover_plots
+from kim_source import recover_plots, dense_profiles
 
 HERE = Path(__file__).resolve().parent
 SOURCES = {
@@ -179,7 +179,10 @@ def s11_audit(cache):
 def audit(cache, fetch=False, write=False):
     recover(cache, fetch)
     s11_audit(cache)
-    for name, rows in (("kim_markers.csv", recover_plots(cache)), ("lee25.csv", lee25(cache)), ("cycles.csv", workbook(cache)), ("pixels.csv", pixels(cache))):
+    for name, rows in (("kim_markers.csv", recover_plots(cache)),
+                       ("kim_dense.csv", dense_profiles(cache)),
+                       ("lee25.csv", lee25(cache)), ("cycles.csv", workbook(cache)),
+                       ("pixels.csv", pixels(cache))):
         stream = io.StringIO()
         csv.writer(stream, lineterminator="\n").writerows(rows)
         raw = stream.getvalue().encode()

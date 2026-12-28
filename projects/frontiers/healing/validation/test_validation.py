@@ -140,14 +140,68 @@ class Evidence(unittest.TestCase):
             self.assertLess(block[0][7], block[1][8])
             self.assertGreater(block[2][7], block[1][8])
             self.assertGreater(min(r[12] for r in block), .05)
-            self.assertLess(block[0][4], block[0][5])
-            self.assertGreater(block[2][4], block[2][5])
+            self.assertAlmostEqual(block[1][4], block[1][3] / block[1][2])
+            self.assertLess(block[0][3] / block[0][2], block[0][4])
+            self.assertGreater(block[2][3] / block[2][2], block[2][4])
         self.assertLess(max(r[7] for r in list(kim.operating())[1:] if r[0] == "3b"), 174)
         self.assertAlmostEqual(list(kim.tradeoff())[8][4], 5.9349182, places=6)
         for r in list(kim.reserve())[1:]:
             if r[1] == "stress" and r[3:6] == (3.75, .95, 1.05):
                 self.assertLess(r[9], 1)
                 self.assertGreater(r[8], .6)
+
+    def test_common_axis_and_dense_recheck(self):
+        c25, c50 = list(kim.alternatives())
+        self.assertTrue(c25["overlaps"])
+        self.assertFalse(c50["overlaps"])
+        self.assertGreater(c50["shared_ICE_low"], c50["printed_ICE_high"])
+        summary = list(kim.benchmark())[1:]
+        dense = list(core.read("kim_dense.csv"))
+        self.assertEqual(len(dense), 2)
+        for t, a, b, z, r in [(25, 443, 513, 107, c25), (50, 444, 520, 108, c50)]:
+            # Exhaust integer errors including the shared span. It cancels exactly.
+            ratios = []
+            span = kim.SOURCES[t][6]
+            for dx, dy, dz, ds in product(range(-3, 4), range(-3, 4), range(-1, 2), range(-2, 3)):
+                qi = (b+dx-z-dz)/(span+ds)
+                qo = (a+dy-z-dz)/(span+ds)
+                ratios.append(qo/qi)
+            self.assertAlmostEqual(r["shared_ICE_low"], min(ratios))
+            self.assertAlmostEqual(r["shared_ICE_high"], max(ratios))
+            check = next(x for x in dense if int(x["temp_C"]) == t)
+            self.assertGreaterEqual(int(check["used_columns"]), 300)
+            self.assertLess(min(ratios), float(check["ICE"]))
+            self.assertGreater(max(ratios), float(check["ICE"]))
+            base = next(x for x in summary if x[:2] == (t, 0))
+            self.assertLess(abs(float(check["Wh_kg_material"]) / base[7] - 1), .0033)
+        self.assertAlmostEqual(c50["implied_CAM_mg_cm2"], 50.64)
+        self.assertAlmostEqual(c50["return_from_input_low"], 9.763107296, places=8)
+
+    def test_disc_error_budget(self):
+        rows = list(kim.discs())[1:]
+        self.assertEqual(len(rows), 4)
+        for item, slack in zip(rows, [1.408750, -1.153092, 2.036469, 20.773651], strict=True):
+            _, _, q, m, frac, area, uah, ug, limit, extra, drop, margin, margin_zero = item
+            self.assertAlmostEqual(extra, slack, places=6)
+            self.assertAlmostEqual(uah, q * 1000 * math.pi * (6/20)**2)
+            self.assertAlmostEqual(ug, m * 1000 * area)
+            self.assertAlmostEqual(margin_zero/uah, frac)
+            self.assertAlmostEqual(ug + extra, limit)
+            self.assertAlmostEqual(kim.K * limit, .95 * uah)
+            self.assertAlmostEqual(kim.K * ug, .95 * (uah - drop))
+            self.assertAlmostEqual(margin, kim.K * extra)
+            self.assertGreater(margin_zero, 0)
+        self.assertLess(rows[1][4], .05)
+        for temp, lo, hi in [(25, .5209091, 1.2484409), (50, .8880094, 1.6739985)]:
+            data = [r for r in list(kim.benchmark())[1:] if r[0] == temp]
+            self.assertAlmostEqual(data[0][15], lo, places=6)
+            self.assertAlmostEqual(data[2][15], hi, places=6)
+            corners = [q / ce - mass * kim.K
+                       for q, ce, mass in product((data[0][3], data[2][3]),
+                             (data[1][5]-.0005, data[1][5]+.0005),
+                             (kim.SOURCES[temp][1]-.05, kim.SOURCES[temp][1]+.05))]
+            self.assertAlmostEqual(min(corners), data[0][15])
+            self.assertAlmostEqual(max(corners), data[2][15])
 
     def test_conditional_rejection(self):
         for r in list(positive.substitution())[1:]:
@@ -169,12 +223,26 @@ class Evidence(unittest.TestCase):
         self.assertEqual(len(v), 2)
         self.assertTrue(all(r[11] > 1 for r in v))
 
+    def test_ambiguity_in_returned_charge(self):
+        rows = {r[:2]: r for r in assay.witness() if r[4:7] == (4.4, .25, .25)}
+        for t, binding in [(25, "stress"), (50, "from_input")]:
+            self.assertEqual(rows[t, "either"][2:], rows[t, binding][2:])
+            self.assertEqual(rows[t, "either"][3],
+                             min(rows[t, "stress"][3], rows[t, "from_input"][3]))
+        self.assertAlmostEqual(rows[50, "either"][7], .321135232, places=8)
+        self.assertAlmostEqual(rows[50, "either"][8], .351135232, places=8)
+        self.assertAlmostEqual(rows[50, "either"][11], 1.01507669, places=8)
+
     def test_external_diffraction_control(self):
         v = [r for r in assay.graf() if r[7:9] == (105, 3.75)]
         self.assertEqual(sum(r[10] > 0 for r in v), 3)
         for row in v:
             self.assertLess(abs(row[5] - row[3]), 0.05)
             self.assertEqual(row[-2:], (0, 0))
+
+        original = [r for r in assay.graf() if r[7:9] == (105, 3.5)]
+        self.assertEqual([round(r[-2], 2) for r in original], [30.25, 0, 0, 7.17])
+        self.assertTrue(all(r[-1] == 0 for r in original))
 
     def test_graphic(self):
         self.assertEqual((core.HERE / "inventory.svg").read_text(), figure.render())
