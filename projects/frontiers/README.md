@@ -6,6 +6,8 @@
 
 **[Read the five follow-up investigations](round-two.md)** · F06–F10 test the previous conclusions. The original 50-minute proposal distinguishes just two examples. Under the broader model comparison, the whole first hour can be ambiguous.
 
+**[Five proposed experiments and new validation results](round-three.md)** · [U.S. patent review](../../research/patents/) · F11–F15 extend all five directions. F15 tests how the duration of a capacity measurement changes the F10 conclusion.
+
 ## What we learned
 
 | Question and evidence | Result in plain language | What remains unknown |

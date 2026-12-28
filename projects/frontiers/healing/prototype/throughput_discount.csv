@@ -1,0 +1,7 @@
+red_threshold,case,result,positive_at,nonpositive_at
+60,stroke,crossing,0.999763677,0.999763678
+60,wider,crossing,0.996236733,0.996236734
+90,stroke,all,,
+90,wider,crossing,0.996730146,0.996730147
+120,stroke,all,,
+120,wider,crossing,0.997372070,0.997372071

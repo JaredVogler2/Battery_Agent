@@ -8,7 +8,7 @@ The program seeks advances that improve batteries in practice. A useful outcome 
 
 ## Current portfolio
 
-The [claim register](claims.csv) is the decision record. IDs link to source data, evidence, counterevidence and the next experiment. Candidates are provisional. No patent search, patentability opinion, formal submission or new physical experiment has been completed.
+The [claim register](claims.csv) is the decision record. IDs link to source data, evidence, counterevidence and the next experiment. Candidates are provisional. The [third round](../projects/frontiers/round-three.md) includes a [limited U.S. patent screen](patents/). No patentability opinion, formal submission or new physical experiment has been completed.
 
 | Track | Best next step | Why |
 |---|---|---|

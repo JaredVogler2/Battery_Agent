@@ -102,7 +102,7 @@ Develop the [one-observation proof](../manuscripts/pulse-history/bounds.md) as t
 
 ## Five future battery studies · 28 December 2026
 
-**Recommendation for this group.** Develop [F05](../projects/frontiers/adaptive/) as a methods note on what sparse recovery measurements can distinguish. Keep [F03](../projects/frontiers/multivalent/) as a separate benchmark. Neither a novel composition nor demonstrated cell improvement follows. No patent search or submission has been made.
+**Recommendation for this group.** Develop [F05](../projects/frontiers/adaptive/) as a methods note on what sparse recovery measurements can distinguish. Keep [F03](../projects/frontiers/multivalent/) as a separate benchmark. Neither a novel composition nor demonstrated cell improvement follows. This assessment preceded the [limited grant screen](patents/).
 
 **Working abstract for F05.** We bound the error of two classes of monotone recovery curves using six digitized capacity ratios from a published thermoresponsive electrolyte study. With the plotted time origin, immediate nonnegative mixtures of first-order recoveries require at least 7.36 percentage points of maximum error. Mixtures with up to four independent exponential waits per path still require more than 1.73 points. We construct a five-stage mixture and a delayed parallel model that each fit within one point. Their predictions differ by 7.55 points at 50 minutes. A shift in time origin changes the inference and the reported reference capacities require clarification. Early measurements with synchronized timing could distinguish the two examples. A fit does not identify a microscopic process.
 
@@ -114,4 +114,12 @@ Develop the [one-observation proof](../manuscripts/pulse-history/bounds.md) as t
 
 **Second candidate.** [Paired rest diagnosis](../projects/frontiers/diagnosis/next/) bounds the mismatch that cancels a persistent loss even with continuous voltage records. Check its assumptions on opposite histories and measure calibration drift. A laboratory guarantee is still missing.
 
-[Silicon controls, multivalent benchmarks and oxygen attribution](../projects/frontiers/round-two.md) are candidates for validation studies. There is no demonstrated improvement in a battery, patent search or submission.
+[Silicon controls, multivalent benchmarks and oxygen attribution](../projects/frontiers/round-two.md) are candidates for validation studies. This stage lacked device validation and preceded the patent screen.
+
+## 28 December · Prototype decisions
+
+**First paper for these five investigations.** Combine [F10](../projects/frontiers/adaptive/next/) and [F15](../projects/frontiers/adaptive/prototype/) as a study of how observation duration changes discrimination of kinetic models. Publish the all-rate inequalities, refits and counterexamples together. An independent two-current dataset and original clock verification would materially strengthen the physical case. Include the sensitivity to a 0.3-point increase in reading tolerance.
+
+**Second paper.** [F13](../projects/frontiers/multivalent/prototype/) suggests a cumulative chemical inventory audit and a switchable reservoir experiment. Obtain the original time series and verify the effect of relaxation, counterelectrode and formation history before claiming excess current in a real cell. A small hidden chemical reset can resolve the model contradiction.
+
+**Materials priority.** [F14](../projects/frontiers/oxygen/prototype/) defines a testable coating study. Obtain a replicated interaction between core and coating and measure full-cell lithium loss before drafting a performance paper. [F11 and F12](../projects/frontiers/round-three.md) supply exploratory signal checks. Neither has a labeled validation set. See the [patent comparisons](patents/) before describing novelty.

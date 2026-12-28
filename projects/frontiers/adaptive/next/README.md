@@ -6,6 +6,8 @@ F10 · Methods manuscript · 28 December 2026 · [First analysis](../) · [Proof
 
 Two models of electrolyte recovery can look identical during the entire first hour yet make incompatible predictions just 21 minutes later. We compare mixtures of first-order processes starting at different times by hour one with mixtures of immediate paths of at most five sequential exponential waits. Both can match six published capacity ratios to within one percentage point each. We show that **81 minutes uniquely maximizes the worst-case separation over all nonnegative whole minutes**. At that time the first family predicts at least 28.1159% recovery and the second at most 23.9826%. Relaxing the timing or complexity assumptions can eliminate the separation. This is a conditional observation-design result. No laboratory measurements, recovery mechanism or safe restart policy are inferred.
 
+**Update from [F15](../prototype/)** · The proof assumes instantaneous capacity observations. Measuring while recovery continues can change which model families fit. Do not schedule a single 81-minute test without checking the readout law.
+
 ## Why the recommended time changed
 
 The [earlier study](../README.md) compared **two fixed curves** that differed by 7.55 points at minute 50. A laboratory may instead want to reject a model family, allowing each explanation to refit its rates and amplitudes. The same six observations now admit two curves that agree for the entire first hour. Even noiseless continuous monitoring of that hour alone cannot guarantee discrimination.

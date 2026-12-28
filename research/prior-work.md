@@ -168,3 +168,7 @@ The [five analyses](../projects/frontiers/) use prior measurements or published 
 - **F10.** [Hauber et al.](https://scispace.com/papers/estimating-chain-length-for-time-delays-in-dynamical-systems-3ivhmlkxlq) discuss delay chains. [Yu et al.](https://scispace.com/papers/smart-electrolytes-for-lithium-batteries-with-reversible-3636s0wekw) study reversible protection. The [new timing result](../projects/frontiers/adaptive/next/) addresses worst-case separation after both models refit all rates, weights and permitted onset times. Priority is unresolved.
 
 This targeted literature comparison leaves systematic review and patent-family searches open. Additional method references and source licenses appear in each follow-up.
+
+## F11–F15 · Testing hardware proposals against published work
+
+[Study index](../projects/frontiers/round-three.md) · [Grant screen and limitations](patents/). Rehm, Foss, Trócoli, Zhang and Lan provide the cell records, plots or workbooks reanalyzed in the linked studies. Their materials and observations predate this analysis. Investigate sensor claim language around opposing pulses, Si differential-capacity ratios, switched electrolyte inventory, Zr and phosphate coating combinations, and thermal phase transitions. The ten grant notes and four supplemental first-claim comparisons are selective. Establish priority separately for each proposed technical improvement.

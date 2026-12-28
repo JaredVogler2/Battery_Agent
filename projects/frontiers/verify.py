@@ -11,12 +11,15 @@ STUDIES = ('diagnosis/test_diagnosis.py','healing/test_healing.py',
 
 def verify():
     followups = tuple(Path(name).parent/'next'/'test_next.py' for name in STUDIES)
-    for study in STUDIES + followups:
+    prototypes = tuple(Path(name).parent/'prototype'/'test_prototype.py' for name in STUDIES)
+    for study in STUDIES + followups + prototypes:
         path = HERE/study
         print(f'Checking {study}',flush=True)
         subprocess.run([sys.executable,'-B',str(path),'-v'],cwd=path.parent,check=True,
                        env=dict(os.environ,OPENBLAS_NUM_THREADS='1'))
-    print('Checked five battery studies and all five follow-ups.')
+    patent = HERE.parents[1]/'research'/'patents'/'test_patents.py'
+    subprocess.run([sys.executable,'-B',str(patent),'-v'],cwd=patent.parent,check=True)
+    print('Checked fifteen battery investigations and the US patent screen.')
 
 
 if __name__=='__main__':
