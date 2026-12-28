@@ -1,0 +1,5 @@
+panel,label,n,max_vs_isotropic_1,best_max_vs_anisotropic,duplicated_points
+4g,anisotropic,70,0.00492000,71.46628000,
+4g,isotropic,70,0.00000000,71.47000000,
+4h,anisotropic,166,,,166
+4h,isotropic,94,,,94

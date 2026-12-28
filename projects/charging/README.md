@@ -2,6 +2,8 @@
 
 [Research log](../../README.md) · [Evidence](SOURCES.md) · [Reproduce](REPRODUCE.md)
 
+[NMC811 at high rate](../../manuscripts/facet-kinetics/) compares ten half-cell histories with a size-only prediction. The [variation analysis](../../manuscripts/size-response/) provides an exact lower limit on how sharply capacity must change with size. [Uncertain size channels](../../manuscripts/channel-design/) tests the diffusion schedule separately.
+
 [Gradual starts and rounded powder shares](../../manuscripts/uptake-ramp/) extend the observation-count test to linear concentration ramps. The fifth reading helps in both powder models only at the larger of two tested onset uncertainties to the resolution used.
 
 [When the start time is uncertain](../../manuscripts/uptake-onset/) identifies a limit of four observations. Under specified onset uncertainty, five readings separate two ideal model classes at an error where every fixed set of four fails.

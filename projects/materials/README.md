@@ -3,6 +3,8 @@
 **27 December 2026 · M01 and M02 · Exploratory mass and charge balances**  
 [Calculation](scripts/inventory.cjs) · [Reproduce](../../tools/README.md#energy-comparisons) · [Research portfolio](../../research/README.md)
 
+**28 December · M11–M12.** [Sodium inventory](../../manuscripts/sodium-inventory/) combines stoichiometry, net charge and voltage crossings to challenge a joint loss interpretation.
+
 **28 December · M09–M10.** [Two hundred measured profiles](../../manuscripts/sodium-profiles/) from Qin et al. allow a second check of sparse energy estimation and mass normalization. The study includes source replay instructions.
 
 **28 December follow-up on mass and throughput.** [M07–M08](../../manuscripts/sodium-throughput/) reconstruct the effect of counting the additive mass and test the impact of 93 missing energy values per arm.

@@ -6,6 +6,9 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [Can size explain the high-rate capacity gap?](manuscripts/size-response/) A peak or valley is insufficient for the two NMC811 sample means at equal rate. We find the least variation a more complex response needs. The [underlying rate study](manuscripts/facet-kinetics/) checks labels and mass sensitivity.
+- [Sodium inventory and voltage](manuscripts/sodium-inventory/) tests whether enough mobile sodium can remain after accounting for previous losses.
+- [Five readings with uncertain sizes](manuscripts/channel-design/) gives a common schedule for two powder models and unknown blends.
 - [Gradual diffusion tests](manuscripts/uptake-ramp/) show when a fifth observation helps even after allowing for rounding in measured powder volume shares.
 - [Checking 200 sodium-ion profiles](manuscripts/sodium-profiles/) reveals small failures in an energy estimate that still bounded the cumulative totals.
 - [Stored energy between repeats](manuscripts/storage-inventory/) quantifies how little unmeasured energy can change a control comparison.
@@ -133,6 +136,9 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-28 · [Gradual starts](manuscripts/uptake-ramp/) — Four readings recovered nearly all available information at the planned uncertainty in two powder models. At five times that uncertainty a fifth reading strictly improved the error guarantee, including rounded shares.
 - 2026-12-28 · [Sodium discharge profiles](manuscripts/sodium-profiles/) — A second dataset exposed voltage misses of up to 0.34 mV. Counting starting salt changed the 97-discharge energy gain from 56.40% to 45.78% on the two specified mass bases.
 - 2026-12-28 · [Inventory sensitivity](manuscripts/storage-inventory/) — A 2.618 mWh allowance per pair per cell can erase the guaranteed reversal at 3.365 Wh. The measured sequence also shows sensitivity to rest voltage and meter assumptions.
+- 2026-12-28 · [Particle size and rate](manuscripts/facet-kinetics/) — Ten NMC811 histories show a 62.60 mAh/g mean gap at 10 C. [An exact variation bound](manuscripts/size-response/) quantifies the size dependence needed to explain it and the limits of that interpretation.
+- 2026-12-28 · [Charge and sodium accounting](manuscripts/sodium-inventory/) — The first extra charge exceeds the nominal additive allowance by 24.70 mAh/g NVP. All 97 matched profiles challenge a joint explanation based on irreversible losses and redistribution alone.
+- 2026-12-28 · [Unknown histories and blends](manuscripts/channel-design/) — Five readings beat every four-time schedule at 0.656% error in a normalized diffusion model, including uncertain diameters and rounded shares.
 
 ## Research decisions
 

@@ -1,0 +1,17 @@
+weights,diameters,power,comparison,infeasible_pct,feasible_pct
+nominal,labels,1,mean,6.32911000,6.32912000
+nominal,labels,1,weakest,6.32911000,6.32912000
+nominal,labels,2,mean,12.50305000,12.50306000
+nominal,labels,2,weakest,8.90161000,8.90162000
+nominal,edges,1,mean,0.64038000,0.64039000
+nominal,edges,1,weakest,0.00000000,0.00001000
+nominal,edges,2,mean,0.64038000,0.64039000
+nominal,edges,2,weakest,0.00000000,0.00001000
+rounded,labels,1,mean,6.32911000,6.32912000
+rounded,labels,1,weakest,6.32911000,6.32912000
+rounded,labels,2,mean,12.50305000,12.50306000
+rounded,labels,2,weakest,8.76439000,8.76440000
+rounded,edges,1,mean,0.50060000,0.50061000
+rounded,edges,1,weakest,0.00000000,0.00001000
+rounded,edges,2,mean,0.50060000,0.50061000
+rounded,edges,2,weakest,0.00000000,0.00001000

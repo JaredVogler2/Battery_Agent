@@ -10,7 +10,10 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 
 | Track | Best next step | Why |
 |---|---|---|
-| C50–C53 · Gradual starts | [Test uncertainty in the ramp and channel locations](../manuscripts/uptake-ramp/) | Both nominal powder examples show a fifth-reading advantage only at the larger tested age allowance to the specified resolution |
+| C56–C59 · NMC811 high-rate gap | [Reconcile the source export](../manuscripts/facet-kinetics/) and [measure size fractions](../manuscripts/size-response/) | At equal rate, two turns attain the nominal minimum variation |
+| M11–M12 · Mobile sodium | [Test charge accounting](../manuscripts/sodium-inventory/) | Profile shape and initial stock jointly constrain how much excess charge could be lost irreversibly |
+| C54–C55 · Uncertain sizes | [Check time scale and surface kinetics](../manuscripts/channel-design/) | The five-reading example survives unknown monotone histories |
+| C50–C53 · Gradual starts | [Review the ramp proof](../manuscripts/uptake-ramp/) with its C54–55 extension | Both nominal powder examples show a fifth-reading advantage only at the larger tested age allowance to the specified resolution |
 | M09–M10 · Cumulative discharge | [Obtain synchronized curves and masses](../manuscripts/sodium-profiles/) | Four checkpoints miss a few voltages but capture both totals in a second study |
 | S10–S11 · Stored energy | [Measure starting and ending inventory](../manuscripts/storage-inventory/) | Small changes in stored energy can alter the control comparison |
 | C47–C49 · Start uncertainty | [Review the five-reading example](../manuscripts/uptake-onset/) and compare with [finite rise time](../manuscripts/uptake-ramp/) | A 0.195% relative tolerance increase suffices for a strict exception to four readings |

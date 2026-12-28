@@ -389,3 +389,18 @@ python3 scripts/uptake_ramp.py --check
 python3 scripts/uptake_ramp.py --workbook "$WORKBOOK" --check
 python3 scripts/ramp_rounding.py "$WORKBOOK" --check
 ~~~
+
+## NMC811 particle size and high-rate performance
+
+Use the original [Li workbook](../../manuscripts/facet-kinetics/) for all three analyses. Set WORKBOOK to its absolute path. From this directory run the following commands with openpyxl. The optional linear program uses SciPy and NumPy.
+
+~~~sh
+python3 scripts/channel_design.py "$WORKBOOK"
+python3 scripts/facet_capacity.py --workbook "$WORKBOOK"
+python3 scripts/size_response.py "$WORKBOOK"
+python3 tests/test_channel_design.py
+LI_FACET_WORKBOOK="$WORKBOOK" python3 tests/test_facet_capacity.py
+python3 tests/test_size_response.py
+~~~
+
+See [the five-reading bound](../../manuscripts/channel-design/) and [the capacity variation study](../../manuscripts/size-response/) for the different roles of the size data. Add --write to an analysis command to rebuild its aggregate outputs.
