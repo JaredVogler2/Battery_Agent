@@ -1,0 +1,144 @@
+{
+  "files": {
+    "9339": {
+      "file": "CY_18650-12P-Na_MJBRe021_CH05__9339.txt",
+      "start": "2025-01-13T15:39:27",
+      "end": "2025-01-16T06:48:40",
+      "channel": "1282 CH05 CTS",
+      "elapsed_s": 227363.82441,
+      "repeats": [],
+      "slow_mAh": 1146.9835,
+      "arrival_mAh": 245.72753,
+      "arrival_Wh": 0.4587554
+    },
+    "9386": {
+      "file": "CY_18650-12P-Na_MJBRe021_CH05__9386.txt",
+      "start": "2025-02-04T04:58:35",
+      "end": "2025-02-06T20:03:16",
+      "channel": "1282 CH05 CTS",
+      "elapsed_s": 227092.7907,
+      "repeats": [],
+      "slow_mAh": 1146.21187,
+      "arrival_mAh": 245.75622,
+      "arrival_Wh": 0.4587322
+    },
+    "9494": {
+      "file": "CY_18650-12P-Na_MJBRe021_CH05__9494.txt",
+      "start": "2025-03-05T13:52:43",
+      "end": "2025-03-08T05:05:20",
+      "channel": "1282 CH05 CTS",
+      "elapsed_s": 223855.09363,
+      "repeats": [
+        {
+          "line": 56,
+          "sample": 33674,
+          "states": [
+            1,
+            4
+          ],
+          "t_s": 163468.533884,
+          "delta_mV": -63.12194,
+          "rollback_mAh": 1.827717
+        }
+      ],
+      "slow_mAh": 1092.30371,
+      "arrival_mAh": 246.80434,
+      "arrival_Wh": 0.4605027
+    },
+    "9360": {
+      "file": "CY_18650-12P-Na_MJBRe077_CH24__9360.txt",
+      "start": "2025-01-23T15:53:51",
+      "end": "2025-01-25T21:31:07",
+      "channel": "1282 CH24 CTS",
+      "elapsed_s": 193049.26229,
+      "repeats": [],
+      "slow_mAh": 971.16512,
+      "arrival_mAh": 815.79249,
+      "arrival_Wh": 2.0762552
+    },
+    "9496": {
+      "file": "CY_18650-12P-Na_MJBRe077_CH24__9496.txt",
+      "start": "2025-03-07T08:46:16",
+      "end": "2025-03-09T14:42:39",
+      "channel": "1282 CH24 CTS",
+      "elapsed_s": 191084.2448,
+      "repeats": [
+        {
+          "line": 11,
+          "sample": 918,
+          "states": [
+            1,
+            4
+          ],
+          "t_s": 9050.607819,
+          "delta_mV": -1141.0673,
+          "rollback_mAh": 8.330609
+        }
+      ],
+      "slow_mAh": 978.02955,
+      "arrival_mAh": 347.89808,
+      "arrival_Wh": 1.0649247
+    },
+    "9552": {
+      "file": "CY_18650-12P-Na_MJBRe077_CH24__9552.txt",
+      "start": "2025-03-19T05:53:53",
+      "end": "2025-03-21T11:37:39",
+      "channel": "1282 CH24 CTS",
+      "elapsed_s": 193378.26396,
+      "repeats": [],
+      "slow_mAh": 974.56837,
+      "arrival_mAh": 818.63928,
+      "arrival_Wh": 2.0863092
+    }
+  },
+  "comparison": [
+    {
+      "old": 9339,
+      "new": 9386,
+      "start_mAh": 20,
+      "stop_mAh": 90,
+      "mae_mV": 0.2425,
+      "offset_mae_mV": 1.1033
+    },
+    {
+      "old": 9339,
+      "new": 9386,
+      "start_mAh": 120,
+      "stop_mAh": 500,
+      "mae_mV": 1.1683,
+      "offset_mae_mV": 0.3292
+    },
+    {
+      "old": 9339,
+      "new": 9386,
+      "start_mAh": 500,
+      "stop_mAh": 1000,
+      "mae_mV": 1.8147,
+      "offset_mae_mV": 0.397
+    },
+    {
+      "old": 9386,
+      "new": 9494,
+      "start_mAh": 20,
+      "stop_mAh": 90,
+      "mae_mV": 0.2752,
+      "offset_mae_mV": 82.508
+    },
+    {
+      "old": 9386,
+      "new": 9494,
+      "start_mAh": 120,
+      "stop_mAh": 500,
+      "mae_mV": 78.4994,
+      "offset_mae_mV": 0.6524
+    },
+    {
+      "old": 9386,
+      "new": 9494,
+      "start_mAh": 500,
+      "stop_mAh": 1000,
+      "mae_mV": 105.6329,
+      "offset_mae_mV": 0.6511
+    }
+  ]
+}
