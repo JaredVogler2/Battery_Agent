@@ -1,6 +1,6 @@
 # Five staggered specimens on a one-second clock
 
-F20 · [Proof](proof.md) · [Commands](policy.csv) · [Offline decoder](observe.py) · [Unrestricted lower bound](../lower/) · [Comparison with 50 specimens](../../)
+F20 · [Proof](proof.md) · [Commands](policy.csv) · [Offline decoder](observe.py) · [Unrestricted lower bound](general/) · [Comparison with 50 specimens](../../)
 
 **265 min 7 s between the first and last recovery origins is enough under the model.** The earlier plan needed 266 min 20 s. The improvement comes from solving directly for the integer commands. Rounding a continuous solution would consume part of a narrow timing allowance.
 
@@ -9,7 +9,7 @@ F20 · [Proof](proof.md) · [Commands](policy.csv) · [Offline decoder](observe.
 | Continuous | 15,186.6467 and 16,174.8357 | 5,153.8769 / 5,373.5835 / 5,296.1725 | 263.727215… min |
 | Whole seconds | 15,201 and 16,182 | 5,241 / 5,371 / 5,295 | 265 min 7 s |
 
-The continuous row shows rounded values for orientation only. Each result is **optimal within the specified interval certificates** over all 16 ways to split the five specimens into ordered groups. The proof includes nonlinear and discontinuous monotone choices in that class. Other strategies may still improve it. For the broader scheduling problem [215.242551… min is necessary](../lower/). The goal is estimating recovery at age 330 minutes to a **100 mAh total interval**. The span measures when the first discharges finish. With the integer schedule, a decision can take another **332 min 55.2 s** after the last origin.
+The continuous row shows rounded values for orientation only. Each result is **optimal within the specified interval certificates** over all 16 ways to split the five specimens into ordered groups. The proof includes nonlinear and discontinuous monotone choices in that class. Other strategies may still improve it. For the broader scheduling problem [220.243053… min is necessary](general/). The goal is estimating recovery at age 330 minutes to a **100 mAh total interval**. The span measures when the first discharges finish. With the integer schedule, a decision can take another **332 min 55.2 s** after the last origin.
 
 ## What the controller sees
 

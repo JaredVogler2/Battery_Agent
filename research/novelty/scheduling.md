@@ -4,6 +4,8 @@
 
 **The count comparison holds under the stated model. The exact timing optimum has a narrower scope.** The question is whether a reference cell's accessible inventory 330 minutes after cutoff can be confined to a 100 mAh **total width**. With one-second commands, 50 specimens starting recovery together are necessary and sufficient. Five specimens are necessary and sufficient if their origins can be staggered. A span of 265 min 7 s between first and last origins suffices, followed by up to 332 min 55.2 s to decide. These are worst-case information limits under assumed tolerances. There is no measured tenfold gain in laboratory throughput.
 
+**Subsequent result.** A [different lower-bound argument](../../projects/frontiers/adaptive/validation/cohort/span/clock/general/) now requires an origin span of at least 220.243053 min. The calculation below addresses the restricted optimum and sensitivity.
+
 ## A sensitivity large enough to change the conclusion
 
 I changed just the allowed departure $u$ of every specimen from the reference, including the six historical constraints. The trimmed prior stays at 448.209–968.788 mAh to display precision. The available width inside the trim becomes $100-2u$ mAh.

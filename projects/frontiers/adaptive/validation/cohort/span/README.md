@@ -2,11 +2,11 @@
 
 28 December 2026 · [Previous timing bounds](../deadlines/) · [Lower proof](necessity.md) · [Schedule proof](schedule.md) · [Measured inputs](../../variation/evidence.md)
 
-**The [stronger lower bound](lower/) requires at least 215 min 14.55 s between the first and last recovery origins. A [whole-second plan spanning 265 min 7 s](clock/) suffices.** The exact optimum remains open outside a [specified family of interval policies](clock/proof.md). The latest bounds narrow the original 166.4178–285 minute bracket by about 58%. Time to the last readout is longer. An origin is the cutoff of the first discharge on a fresh specimen. The later trial measures recovery through a second discharge.
+**The [stronger lower bound](clock/general/) requires at least 220 min 14.58 s between the first and last recovery origins. A [whole-second plan spanning 265 min 7 s](clock/) suffices.** The exact optimum remains open outside a [specified family of interval policies](clock/proof.md). The latest bounds narrow the original 166.4178–285 minute bracket by about 62%. Time to the last readout is longer. An origin is the cutoff of the first discharge on a fresh specimen. The later trial measures recovery through a second discharge.
 
 | Quantity | Necessary | Sufficient |
 |---|---:|---:|
-| Origin span, minutes | 215.242551… | 265.116666… |
+| Origin span, minutes | 220.243053… | 265.116666… |
 | Nominal start resolution used in proof | Continuous | 1 s |
 | Stop timestamp error used in proof | Exact | ±30 s |
 | Feedback | All returned data and pending status | Use a moving deadline for the current group |
@@ -14,6 +14,8 @@
 The [earlier 196.828034 minute lower bound](necessity.md) couples two possible histories through the very same five origin times. For a short campaign the first useful probe cannot even begin until all origins have been assigned. One high-target subfamily then forces several origins to be relatively late. A different admissible history demands several feedback rounds on those same specimens. The result allows deterministic adaptive decisions, unequal gaps, overlapping tests, arbitrarily many channels and exact clocks on the lower-bound side. [Eight rational cases](branches.csv)
 
 The [215.242551 minute proof](lower/proof.md) further limits the order of assays on the same five physical specimens. It checks whether the adjacent laboratory decisions can actually use the preceding results. [Fifteen alternatives](lower/bounds.csv)
+
+A [further improvement to 220.243053 minutes](clock/general/) uses two incompatible next decisions during the same silent interval. It also uses the same specimen start times in competing histories. This bound applies beyond the monotone interval schedules. The continuous-command gap remains 43.48 minutes.
 
 The [new schedule](clock/) commits the two initial probes at 15,201 and 16,182 s and places later origins 5,241, 5,371 and 5,295 s apart. An explicit command table covers continuous observations. A 273-minute plan adds ten seconds of processing per decision and independent ±60 s cutoff error, with the gaps rounded up to whole minutes.
 

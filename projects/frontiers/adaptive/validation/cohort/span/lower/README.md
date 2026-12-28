@@ -2,6 +2,8 @@
 
 F20 · 28 December 2026 · [Experiment and earlier bound](../README.md) · [Proof](proof.md) · [Exact calculation](chain.py) · [Case ledger](bounds.csv)
 
+**[Stronger result using two competing pairs](../clock/general/)** · The updated necessary time is 220.243053 minutes. The proof here supplies its starting lemmas.
+
 **Any five-assay guarantee in the stated model requires an origin span of at least 215.2425519705 minutes**, about 215 min 14.55 s. This improves the previous 196.828034 minute obstruction by 18.41 minutes. The result allows continuous nominal start times, exact end timestamps, overlapping assays and decisions that exploit which results are still pending. It gives no schedule attaining this number. The earliest sufficient time and the earliest necessary time can differ.
 
 The physical question is whether five independently prepared lithium–sulfur specimens could measure recovery to a 100 mAh **diameter** at 330 min. Each fresh specimen starts recovering when its first discharge stops. An assay then draws at an unknown constant rate until the first equality of demand and accessible inventory. These probes destroy the state they are measuring. We ask how close together the five initial cutoffs can be, allowing arbitrary choices of when to assay each specimen. The end of the campaign is later than the last origin.

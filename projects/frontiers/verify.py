@@ -24,7 +24,7 @@ VALIDATION = {
     'adaptive': ('test_sequence.py', 'check', 'rates', 'physical', 'variation',
                  'review', 'cohort', 'cohort/audit', 'cohort/pathcheck',
                  'cohort/deadlines', 'cohort/alkaline',
-                 'cohort/span', 'cohort/span/lower', 'cohort/span/clock',
+                 'cohort/span', 'cohort/span/lower', 'cohort/span/clock', 'cohort/span/clock/general',
                  'cohort/pilot', 'cohort/pilot/reference', 'cohort/pilot/forecast',
                  'cohort/pilot/forecast/art'),
 }
