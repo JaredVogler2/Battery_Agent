@@ -1,6 +1,6 @@
 # What can missing charge tell us about a known battery bypass?
 
-[Test complete histories against 65 CALCE workbooks and programmed bypasses](extension/)
+[Test complete histories against 65 CALCE workbooks and programmed bypasses](extension/) · [4,700 discharge-only holdouts](challenge/)
 
 **F16 · 28 December 2026 · Retrospective validation with external resistors**
 
@@ -11,6 +11,10 @@
 **Screening a cell of unknown status is a separate problem.** A simpler calibrated loss fraction matched the combined screen on the stronger bypasses with fewer false alerts. On four NCM523 cells the combined screen flagged 25 of 52 ordinary cycles. Neither the low-conductance results nor the cross-profile results support using these thresholds for safety.
 
 ![Fifty cycles with nominal bypasses. The 0.5C cell loses a larger fraction at 50 mS than the 2C cell at 100 mS. Dividing net charge by integrated voltage estimates 49.5 and 104.1 mS respectively.](measurement.svg)
+
+## What happens when the resistor stays in place?
+
+A [separate challenge](challenge/) studies 12 further cells with one discharge profile and fixed load assignments. No charge traces were available for these runs, ruling out a complete balance. Allowing a separate capacity scale made **zero leakage** the best fit to all 12 histories, including 11 with assigned loads. On the only ordinary cell a three-window regression rose from zero to 33.48 mS. An independent measurement of accessible capacity may be necessary to distinguish cell variation or ageing from a sustained load.
 
 ## What changed from the earlier voltage studies
 

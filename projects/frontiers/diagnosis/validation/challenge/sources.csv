@@ -1,0 +1,14 @@
+cell,ohms,file,bytes,blob_sha1,url
+58,,811_DST_normal.csv,94178054,f9053db6ca84f6222665cdd3bbe2de58708f21ab,https://raw.githubusercontent.com/swhlqu/voltage_prediction_and_ISC_detection/V1.0/NCM811_full_life_cycle_dataset/811_DST_normal.csv
+59,10,811_DST_10ohm.csv,62261314,11bb4b1e626ef22692359a6e16ea963a0d1f96cf,https://raw.githubusercontent.com/swhlqu/voltage_prediction_and_ISC_detection/V1.0/NCM811_full_life_cycle_dataset/811_DST_10ohm.csv
+60,20,811_DST_20ohm.csv,74179056,e5a015ccf5e8e4f4763bec2a9493b05c89568dbd,https://raw.githubusercontent.com/swhlqu/voltage_prediction_and_ISC_detection/V1.0/NCM811_full_life_cycle_dataset/811_DST_20ohm.csv
+61,30,811_DST_30ohm.csv,73398830,8ec6392a2139a08836f32784a955af729fc735d1,https://raw.githubusercontent.com/swhlqu/voltage_prediction_and_ISC_detection/V1.0/NCM811_full_life_cycle_dataset/811_DST_30ohm.csv
+62,50,811_DST_50ohm.csv,76121548,739b8a24312f8bb04da0932d8a4d8bc21b03d9e4,https://raw.githubusercontent.com/swhlqu/voltage_prediction_and_ISC_detection/V1.0/NCM811_full_life_cycle_dataset/811_DST_50ohm.csv
+63,100,811_DST_100ohm.csv,79429572,f189390dfb24cbc22a03a428539cdc1bc5612404,https://raw.githubusercontent.com/swhlqu/voltage_prediction_and_ISC_detection/V1.0/NCM811_full_life_cycle_dataset/811_DST_100ohm.csv
+64,200,811_DST_200ohm.csv,69368166,6877502f0605cfb310a0b4f6b4490f6f801a9eef,https://raw.githubusercontent.com/swhlqu/voltage_prediction_and_ISC_detection/V1.0/NCM811_full_life_cycle_dataset/811_DST_200ohm.csv
+65,300,811_DST_300ohm.csv,77803469,aa3ba4123529204a4b38ad0f2ad875e34c7ffeaa,https://raw.githubusercontent.com/swhlqu/voltage_prediction_and_ISC_detection/V1.0/NCM811_full_life_cycle_dataset/811_DST_300ohm.csv
+66,400,811_DST_400ohm.csv,90427341,9060f3b6fbea1c2ffee10a9fbf94ab7bf456ab44,https://raw.githubusercontent.com/swhlqu/voltage_prediction_and_ISC_detection/V1.0/NCM811_full_life_cycle_dataset/811_DST_400ohm.csv
+67,500,811_DST_500ohm.csv,64353959,da50d0b3befb01e78e0fafa8c8d37b5a2a00a265,https://raw.githubusercontent.com/swhlqu/voltage_prediction_and_ISC_detection/V1.0/NCM811_full_life_cycle_dataset/811_DST_500ohm.csv
+68,600,811_DST_600ohm.csv,78319024,b87721de9ab4772444ebebfafafd7f6c7f0efd74,https://raw.githubusercontent.com/swhlqu/voltage_prediction_and_ISC_detection/V1.0/NCM811_full_life_cycle_dataset/811_DST_600ohm.csv
+69,700,811_DST_700ohm.csv,74377141,2c6dd767bcc51a213a5b49b7b55c8905a48fcf41,https://raw.githubusercontent.com/swhlqu/voltage_prediction_and_ISC_detection/V1.0/NCM811_full_life_cycle_dataset/811_DST_700ohm.csv
+70,800,811_DST_800ohm.csv,85629574,a43fc6184429841cb74be93173f3d60b1ad19995,https://raw.githubusercontent.com/swhlqu/voltage_prediction_and_ISC_detection/V1.0/NCM811_full_life_cycle_dataset/811_DST_800ohm.csv
