@@ -12,6 +12,10 @@ F19 · 28 December 2026 · [Pack calculations](../) · [Selected claims](selecte
 
 The [transcriptions](selected.csv) also cover selectable series and parallel modules in [US7075194B2](https://patents.justia.com/patent/7075194), permanent parallel members in [US7456521B2](https://patents.justia.com/patent/7456521), star variants [US7893561B2](https://patents.justia.com/patent/7893561) and [US8084887B2](https://patents.justia.com/patent/8084887), [US9450274B2](https://patents.justia.com/patent/9450274) switch-module counts, load-aware backup [US9891685B1](https://patents.justia.com/patent/9891685) and [US9910471B1](https://patents.justia.com/patent/9910471), and distinct output potentials in [US11327901B2](https://patents.justia.com/patent/11327901).
 
+## What happened after publication?
+
+A [second check](families.csv) followed five publications in Google Patents on 28 December 2026. The [events for US20230336015A1](https://patents.google.com/patent/US20230336015A1/en#legalEvents) include an STCB abandonment entry dated 19 September 2026 for failure to respond. The [events for US20240063642A1](https://patents.google.com/patent/US20240063642A1/en#legalEvents) include a non-final action sent 21 July 2026. See also [WO2024039738A1](https://patents.google.com/patent/WO2024039738A1/en). The [parent US10074997B2](https://patents.google.com/patent/US10074997B2/en#claims) of the third document describes series and/or bypass connections with polarity reversal in claim 1. These are secondary index leads. Review the file history, related claims and national registers before interpreting status. Published teaching can matter even if an application later lapses.
+
 ## Two calculations to test superficial differences
 
 A doubling step cannot stay inside 48–70 V on both sides of an instantaneous change with identical loaded cell voltages and lossless connections. Before the step the pack must be at least 48 V. Doubling then produces at least 96 V. With a 1 V guard at each end the maximum admissible ratio is 69/49. A factor of two has an excess of at least 29 V, or 29/98 of the smallest doubled voltage. Other current schedules, impedance, storage or conversion can change this. The [120 and 240 cell designs](../paths.csv) use largest ratios of 4/3 and 5/4. Changing the step size alone is a weak candidate for protection.
@@ -44,7 +48,7 @@ Full-paper SHA-256 for the copies read, in the order Gong, Hassan
 
 [IFI CLAIMS Patent Services and Google, via patgr-data](https://huggingface.co/datasets/patgr-data/us-patent-claims/tree/8dcd3fd4ea75d3aa6a5ff8786bc4363b4ab37a3d), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Reused the [13-shard filtered records and source checks](../../../../../../research/patents/international/). [New selectors](landscape.py) look for battery titles, series counts, voltage tracking, switching modes and balancing. [Filtered and whitespace-normalized results](matches.csv) cover 821 US records with claims and titles for another US record, 65 EP and 57 WO. Latest hit 16 September 2026. We deliberately chose 11 US publications near the proposed functions. [39 selected claims](selected.csv) had their numbering separated and whitespace normalized. All 39 [match a second transcription](comparison.csv) after retaining only lowercase alphanumeric content. That comparison drops punctuation and cannot establish accurate inequality signs. [Image checks](pages.csv) identify specific pages reviewed at the USPTO. Some additional PDF transfers were incomplete. Only the pages listed were relied upon as primary scan checks.
 
-The initial gate misses known battery work. Our title and language filters, absence of most non-US claim text, no comprehensive classification search, and no follow-up on office actions or families preclude clearance. Two transcriptions may trace to the same data provider. A published application can affect novelty even without a grant. No opinion on legal status, validity, patentability or infringement.
+The initial gate misses known battery work. Our title and language filters, absence of most non-US claim text, no comprehensive classification search, and incomplete review of office actions and families preclude clearance. Two transcriptions may trace to the same data provider. A published application can affect novelty even without a grant. No opinion on legal status, validity, patentability or infringement.
 
 ~~~sh
 python3 -B counting.py
@@ -52,6 +56,7 @@ python3 -B test_art.py
 # Optional after reproducing the central patgr cache
 python3 -B landscape.py /cache/records --keep /cache/reconf
 python3 -B review.py --claims /cache/reconf --documents /cache/docs --fetch
+python3 -B families.py /cache/docs --fetch
 ~~~
 
 Use Python 3.12. Offline checks use the standard library. Full checks also use the central reader's dependencies and lxml. The optional tests read directories F19_ROUTE_HITS and F19_ART_DOCS. Omit --fetch for a local cache. Use --write only to regenerate reviewed results. [Oxide review](../../redox/tungsten/) shares this extraction code.

@@ -1,0 +1,72 @@
+# Who already describes this tungsten treatment?
+
+F19 · 28 December 2026 · [Starting observation](../wash.md) · [Proposed separation tests](../fractions/) · [Calculation](inventory.py) · [Selected claims](selected.csv)
+
+**Do not pitch tungsten addition, a spinel coating, hot aqueous impregnation, washing, creating lithium vacancies or controlling the filtrate as the discovery.** Each has substantial prior work. A more useful investigation is a process decision. Can two separately measured losses, with corrections for liquid retained by the cake, tell us when to stop washing while preserving the greatest cumulative discharge energy per gram of *incoming* powder? Tests must beat a fixed time, a fixed volume and established conductivity control on new lots. Existing data do not establish that benefit.
+
+This is a technical overlap screen. A document can anticipate a broad concept or make it obvious to combine familiar operations without covering a particular implementation. Conversely, omitting an element of one claim says little about other claims. Published applications, examination records and examples have different evidentiary roles. Consult the [disclosure record](../../../../../../research/disclosures.md) before relying on any novelty date. This public work may itself affect rights.
+
+## 1. The precursor has already been named
+
+[Ying et al.](https://doi.org/10.1126/sciadv.aei9538) describe a commercial ammonium tungstate precursor whose printed formula is (NH₄)₁₀H₂(W₂O₇)₆. That has exactly the same atom counts as the ammonium **paratungstate** example (NH₄)₁₀(H₂W₁₂O₄₂) in [US20250105270A1](https://patents.justia.com/patent/20250105270), published 27 March 2025. Molecular identity in solution and hydration still require characterization.
+
+| Document element | Comparison with Ying |
+|---|---|
+| Claims 1–2, Li–Mn rich core and lithium manganese spinel coating, W among the dependent options | Strong conceptual overlap. A microscopy label alone cannot establish phase, stoichiometry or W partition. |
+| Claims 8 and 10, aqueous oxide salt, mixing and heating to 60–125 °C, solids separation and calcination, paratungstate expressly listed | Ying use pH 9–10, 80 °C evaporation and two heat treatments. Whether the form of separation and the resulting surface match is unanswered. The application illustrates molybdate. Listing a W option is weaker experimental evidence than testing it. |
+| Claim 15, filtration, rinse and drying before calcination | Ying describe a final wash after heating. That order matters to this dependent claim. Claim 8 does not require that rinse. |
+
+Related published claims 6–7 in both [CN119673984A, PDF p. 2](https://patentimages.storage.googleapis.com/b6/88/6f/ce2f7795d24492/CN119673984A.pdf) and [DE102023131742A1, PDF p. 7](https://patentimages.storage.googleapis.com/ee/fb/dd/133e3ac70b9ef3/DE102023131742A1.pdf) include the salt option. [Indexed US events](https://patents.google.com/patent/US20250105270A1/en#legalEvents) include **final rejection mailed on 1 December 2026**. This does not establish abandonment or the reason for the rejection. We have not reviewed the examiner's file or verified later amendments. The publication still supplies technical teaching.
+
+### Feed, deposited W and coating mass are different denominators
+
+At 6 g precursor per 100 g starting oxide, [the arithmetic](dose.csv) gives 5.660% of the two-material blend. Using the written formula with no extra water predicts 43.25 mg W per gram of host, or 0.02006 W per pristine formula unit. After hypothetical loss of only precursor volatiles, this corresponds to 5.172% WO₃ equivalent of the mixture. Four or ten extra waters per formula would give 5.059% or 4.899%. These are sensitivity cases. No measured hydrate state or coating yield is assigned. Converting all feed W to Li₂WO₄ using Li and O from the host would give about 5.84% on the no-extra-water basis.
+
+At conserved Mn, the [reported elemental ratios](../wash_icp.csv) account for 85.2% of the nominal anhydrous W charge before washing and 62.3% after. These are relative inventory proxies. To recover *all* W before washing at the printed ratio would require 17.3% more Mn on that normalization. A feed certificate, masses, recovery of wash streams and replicate bulk assays matter. The 4 and 8 g rows are comparisons with the **same** reported 6 g composition, not measurements on other batches.
+
+[US11289695B2](https://patents.justia.com/patent/11289695), claims 1, 6–11, describes a lithium-rich manganese oxide having a coating containing a Li–W compound, possibly with another W compound, 0.1–7 wt% on final active material. Claim 6 includes 0.1–5 wt% W-containing raw material on the mixture basis and heat treatment. Dependent claims include WO₃, dry mixing and 300–800 °C. The printed host Li₁.₂Ni₀.₁₃Co₀.₁₃Mn₀.₅₄O₂ falls numerically inside the listed major-cation bounds before treatment. W is absent from the list for the additional **core** element M. The post-treatment host and remaining coating would have to be resolved separately. An input mass just above 5% cannot settle the product question.
+
+The [EP3576193B1 grant](https://data.epo.org/publication-server/rest/v1.2/publication-dates/20221102/patents/EP3576193NWB1/document.pdf), ¶0072–81 and Table 1, gives a useful control. Examples 2 and 3 each use 4 g WO₃ in 100 g feed, yet the reported lithium tungsten compound ranges are **4.1–5** and **2.1–2.5 wt%** on different host powders. If the product were exclusively Li₂WO₄ and total feed mass were conserved, the available W could supply 4.516 wt%. [Calculated fractions](coatings.csv) over one mark a limit of the assumed identity or mass basis. In Example 3 just 46.5–55.4% of W would be booked to that phase. The reported 0.5 C / 0.1 C charge-discharge ratios in Examples 1 and 2 are 81% and 83.1%, against 70.3% for Comparative 1. This liquid-electrolyte 2.5–4.6 V comparison supports testing rate dependence. It cannot establish the benefit in the later solid-state cells.
+
+## 2. Does an independent wash example also defy a dilution-only account?
+
+**Yes, under fairly fragile assumptions.** [US11532815B2](https://patents.justia.com/patent/11532815), [grant pp. 12–13](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11532815), Tables 1–2, gives an unusually useful pair. Example 1 and Comparative 2 have the same nominal Ni-rich composition, LiNi₀.₈₅₈₅₇Co₀.₀₉₉₉₅Mn₀.₀₁₉₉₉W₀.₀₀₁₅Al₀.₀₁₉₉₉O₂. Example 1 includes the water wash after firing at 800 °C. The comparator omits it.
+
+| Printed property | Unwashed C2 | Washed E1 |
+|---|---:|---:|
+| First discharge, mAh/g | 190–195 | 199–200 |
+| Surface Li₂WO₄, ppm | ≥3,000 | ≤100 |
+| W attributed to crystal, ppm | 2,700 | 2,700 |
+| Crystallite size along c, μm | 0.220 | 0.110 |
+| Median diameter, μm | 9.4 | 10.5 |
+
+The [inventory check](pools.csv) has two parts. These conditional calculations are ours.
+
+* **Count each W once.** The formula gives 2,839 ppm W on a whole-powder basis. A 3,000 ppm Li₂WO₄ phase needs at least 2,107 ppm W. If separate from 2,700 ppm on Ni sites, the two pools need at least **4,807 ppm**, 1.69 times nominal. Even dividing by the mass of non-Li metals alone gives 4,738 ppm, a much closer comparison sensitive to rounding and conventions. If 2,700 ppm is actually a total digest on the same basis as the salt, at most 593 ppm remains elsewhere. Bulk acid digestion alone cannot locate an atom. Resolve the denominator, phase selectivity, recovery and uncertainty before inferring substitution from the numbers.
+* **Give dilution its best case.** With the input inventory fixed at the nominal formula, removal of *every* W as inactive Li₂WO₄ sheds at most **0.404%** of mass. Lifting 195 to 199 mAh/g requires at least **2.01%**. Per gram entering the wash this leaves at least 3.196 mAh unexplained. Even adding one electron for each of two Li per W from an external reservoir gives only 0.828 mAh/g, leaving 2.368 mAh/g. Equal and opposite scale errors of **0.602%** on the two capacities close this last gap. The deliberately extreme metals-only denominator reduces that tolerance to 0.325%.
+
+This resembles the [larger mismatch](../wash.md) in the manganese-rich host. It is a second reason to measure initial and final dry mass, fines, Li and dissolved W with recoveries. Other phases, oxygen changes, loss of particles, batch effects and capacity normalization are alternatives. The examples do not supply the necessary cell-level replicates or pairing. Ni-rich powder and the target manganese-rich powder are different materials.
+
+Claim 1 includes co-precipitation with W and Ni, Co and Mn sources, W on Ni sites and washing. [Parent US11152617B2](https://patents.justia.com/patent/11152617), claims 1–3, includes a product with at most 1,000 ppm surface lithium tungsten oxide and describes ranges of 10–5,000 and 2,000–3,000 ppm W. Assaying total W and testing the specific surface species separately therefore matters for both chemistry and claim mapping.
+
+## 3. Removing more tungsten can be the wrong objective
+
+[US11437609B2](https://patents.justia.com/patent/11437609), [grant pp. 9–10](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11437609), claims 1 and 4, already describes stirring and adding hydroxide during washing and reusing dissolved tungstate to form a coating. [Tables 1–4](sequence.csv) compare addition of 0.87 g Al(OH)₃ after ten minutes in the wash (E1) with a route adding it by milling after drying (C2). Both report **207.6 mAh/g** discharge at 25 °C. The powder contains **3,440 vs 1,800 ppm W**, while a separate two-week 60 °C charged-electrode exposure to 15 mL electrolyte gives **31 vs 141 ppm W** in the liquid. The 45 °C, 30-cycle retention figures are **97.2% vs 94.4%**.
+
+Across the four examples, even the worst example beats the best comparator by [1.6 percentage points on retention and 0.3 points on rate](efficiency.csv) at the reported centers. Neither a single cutoff on W in the powder nor the first discharge separates those groups in the same direction. All four examples have less W in the exposure liquid than any comparator. This last measurement is a delayed challenge on a charged electrode, distinct from W in a manufacturing rinse. Doses and treatments differ, and the 25 °C discharge spans 4.25–2.5 V while the retention protocol uses 4.55–3 V. Multiplying capacity by retention across these protocols would misstate the result. Also, E1's 207.6 / 232.8 implies 89.18%, incompatible with 89.9% even allowing nearest-tenth rounding of all three entries. We exclude that efficiency from inference. The other seven pass this limited check.
+
+**Implication for the experiment.** Include a branch that retains some surface W. Measure phase, thickness, and release after cycling alongside W in the manufacturing liquid. For the technology decision, score delivered energy and total cost. A high percentage dissolved is only an analytical test target.
+
+## 4. Why a single surface-lithium value cannot be the endpoint
+
+[US11424448B2](https://patents.justia.com/patent/11424448) already describes regulating a spray by monitoring the filtrate. The [US scan](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11424448), pp. 18–20, has missing table bodies and a unit problem in column 33 of claim 1 (“30 S/cm to 60 mS/cm”). We leave that wording unresolved. We transcribed [six comparisons](rinse.csv) from the **Japanese-language WO2019004148A1**, [PDF pp. 46–47](https://patentimages.storage.googleapis.com/cc/e8/64/d07ee3efd1e4e9/WO2019004148A1.pdf), Tables 1–2. The related [US11777090B2](https://patents.justia.com/patent/11777090), claims 1 and 5, covers product attributes including Li, surface area, carbon and a surface Li titration criterion.
+
+For a nickel-cobalt-aluminum oxide series at 2,000 g/L and 20 °C, the 45 mS/cm specimen E3 has higher first discharge, lower relative charge-transfer resistance and lower relative gas at the printed values than no spray, 70, 60 or 30 mS/cm. The 20 mS/cm sample C5 has slightly less gas (5.1 vs 5.2, E1 reference 5 after 24 h at 80 °C), much higher relative resistance (174 vs 97, E1 reference 100) and **132.6 vs 186.1 mAh/g**. Both E3 and C5 print **0.03% surface Li**. Any rule giving a single capacity from that field at that precision must miss at least one by **26.75 mAh/g**, half the spread. [Calculation](filtrate.csv). Measurement noise, rounding or other data could change the conclusion about finer measurements. This comparison does not establish a universal optimum or an effect of a particular dissolved species.
+
+One further caution. Taking the E3 formula in Table 2 literally gives Li/(Ni+Co+Al) = 0.91/(0.92+0.17+0.03) = 0.8125, outside 0.85–1.05. We have neither rebalanced the entries nor treated them as verified phase compositions. The [time-dependent evidence](../fractions/control/) independently tests why a time, water dose and a chemistry measurement need separate controls.
+
+## 5. Check the grant as well as the application
+
+[US20230231125A1](https://patents.justia.com/patent/20230231125), claims 1–8, concerns deliberate delithiation of a lithium-rich layered oxide followed by heat. Its broad element description mentions 3d, 4d and 5d metals. The 50–300 °C condition is dependent. In the [US12785091B2 grant of 3 November 2026](https://patents.justia.com/patent/12785091), [PDF p. 12](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12785091), claim 1 includes 50–200 °C, maintenance of the layered structure and redistribution through cation diffusion. The M′ and M list names Al, Mg, Mn, Ni, Co, Cr, V and Fe. W is absent. Claim 2 adds 10–30 mol% removal. See also [WO2021246830A1](https://patents.google.com/patent/WO2021246830A1/en).
+
+A prescribed substitution and two missing Li atoms in a computational cell involve no such process. A high-temperature precursor treatment followed by washing also differs from first removing Li, then heat treating to redistribute it. This distinction alone cannot secure rights. The published family teaches vacancy engineering. [Zhang et al.](https://doi.org/10.1039/D2NR04894A) already study W in Li₂MnO₃ computationally. The testable opportunity lies in **how the location of a vacancy pair affects a measured process decision**, if that link can be demonstrated. At present neither the location in a real powder nor a predictive link is established.

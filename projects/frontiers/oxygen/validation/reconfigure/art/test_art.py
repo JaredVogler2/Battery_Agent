@@ -6,11 +6,19 @@ from pathlib import Path
 import unittest
 
 import review as r
+import families
 from landscape import tags
 import counting
 
 
 class Art(unittest.TestCase):
+    def test_related(self):
+        families.check(self,r.HERE)
+        papers={p['publication']:p for p in r.read(r.HERE,'families.csv')}
+        self.assertEqual(papers['US20230336015A1']['code'],'STCB')
+        self.assertIn('US10074997B2',papers['US10305298B2']['parentApps'])
+        self.assertIn('WO2024039738A1',papers['US20240063642A1']['countryStatus'])
+
     def test_controls(self):
         self.assertIn('title',tags('Reconfigurable battery'))
         self.assertIn('count',tags('Pack','Battery switch voltage controls number of cells in series and parallel'))
@@ -61,6 +69,9 @@ class Art(unittest.TestCase):
         documents = Path(os.environ['F19_ART_DOCS'])
         r.verify(r.HERE,'comparison.csv',r.compare(r.HERE,documents))
         r.verify(r.HERE,'pages.csv',r.scans(r.HERE,documents))
+        if os.getenv('F19_FAMILY_DOCS'):
+            cache=Path(os.environ['F19_FAMILY_DOCS'])
+            r.verify(r.HERE,'families.csv',families.families(r.HERE,cache))
 
 
 def check_claims(test, base, n, total, exact):
