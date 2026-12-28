@@ -1,0 +1,46 @@
+# Evidence and replay
+
+[Decision](README.md) · [Hashes](sources.csv) · [Readout](replay.py) · [Analysis](study.py) · [Tests](test_evidence.py)
+
+## Published measurements
+
+* Jiachen Ying et al., [*A unified lattice–surface engineering strategy stabilizing oxygen redox in Li-rich cathodes for all-solid-state batteries*](https://doi.org/10.1126/sciadv.aei9538), Science Advances 12 (2026), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). [XML](https://pmc-oa-opendata.s3.amazonaws.com/PMC13715697.1/PMC13715697.1.xml), [Fig. 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC13715697.1/sciadv.aei9538-f1.webp), [supplement](https://pmc-oa-opendata.s3.amazonaws.com/PMC13715697.1/sciadv.aei9538_sm.pdf). Fig. 1D–H, S2–6 and Tables S1–2. The source lists the paper and supplement for data availability. We found plotted spectra, maps and a refinement summary. We did not obtain the absorption scans, diffraction counts, unrendered EDS channels, calibration records or replicate digests.
+* Wei-Jin Kong et al., [*Bulk/Interfacial Structure Design of Li-Rich Mn-Based Cathodes for All-Solid-State Lithium Batteries*](https://doi.org/10.1021/jacs.4c08115), JACS 146 (2024), [article CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). [XML](https://pmc-oa-opendata.s3.amazonaws.com/PMC11488500.1/PMC11488500.1.xml), [supplement](https://pmc-oa-opendata.s3.amazonaws.com/PMC11488500.1/ja4c08115_si_001.pdf), [SI record](https://doi.org/10.1021/jacs.4c08115.s001), [SI CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Fig. S11–12, SI15–16. The two articles use different powder treatments. See [separate comparison](../../yield/).
+* Compositions are the [prior transcription](../../wash_icp.csv) of Ying Table S2. All reported energies, spacing labels and crystallographic constants used outside the extraction code are identified in the text. XAS rows are measured numerical apex locations, and XRD rows are plot coordinates. No article text, images or supplements are bundled. Credit for all experimental measurements belongs to the original authors. Respect source terms for protected material.
+
+## What the X-ray absorption can discriminate
+
+Ying's W 4f signals after nominal 30 and 60 nm sputtering at 35.2 and 37.3 eV are assigned to W⁶⁺. Surface Li₂WO₄ is independently reported (S5) and also contains W⁶⁺. The FIB cross-section maps in Fig. 1G support interior-associated W. These observations do not measure W substitution fraction. They cannot exclude projection, boundary phases, depth mixing or nonuniform sputter removal on powder.
+
+For a check on the rendered map we fixed regions using HAADF and oxygen, then measured color contrast, clipped at zero. In the W tile at (697,1051) we used blue minus red. The core rectangle x = 76–138, y = 75–134 averages 23.1 levels versus 12.4 in the off-particle comparison x = 172–191, y = 174–192. The difference stays positive under ±2 pixel registration changes, but the outside mean is **54%** of the core value. Fraction above a 40-level threshold gives 18% versus 8%. Intensities, backgrounds and scaling are display-dependent. These are neither counts nor a W concentration or radial profile. [Readings](image_contrast.csv) · [Stress](contrast.csv)
+
+### Mn K-edge
+
+We use a reproducible proxy for the authors' 6558.6 eV marker, the white-line maximum. This is distinct from thresholds, pre-edge fits and derivative maxima. Read the W and pristine peaks in Fig. 1H, with MnO₂ and Mn₂O₃ references. Axis x = 20.5 to 441.5 in the crop beginning (1130,1040) maps to 6520–6600 eV. Mask the dashed marker and use median y of selected colored pixels by column. Report the median x of the highest visible columns and change the top tolerance. Also fit a local parabola over the fixed windows in [replay.py](replay.py). [Points](peak_points.csv) · [Peak locations](peaks.csv)
+
+* Both top readings give **6558.57 eV**, and MnO₂ gives 6559.52. Using the larger top tolerances gives W minus pristine from zero to −0.095 eV and the parabola gives −0.123. The broad Mn₂O₃ top makes calibration uncertain. The reference top separation of 4.09 eV ranges from 2.09 to 6.08 eV if we independently choose the extremes of the columns within half a pixel of each reference apex. Neither range includes unknown spectral processing or instrumentation errors.
+* A purely illustrative linear transfer of the 4.09 eV separation per Mn oxidation unit gives −0.189 eV for 2 × 0.0125/0.540 reduced Mn, **−0.095 eV** at half that host W, and −0.545 eV for the concentrated Li₃₂Mn₁₅WO₄ model if both electrons go to Mn. The calculations compare shifts in average formal valence. Covalency, phase mixtures, environment and nonlinear motion of spectral features prevent conversion of these displacements into an oxidation-state measurement.
+* Under that linearization, with exact slope and two independently bounded peak errors ±u, a zero measured displacement excludes a proposed displacement d only if 2u < |d|. Guaranteed disjoint bands for two candidate displacements require 4u below their separation. At half host W this gives **u < 0.024 eV** to separate zero from full host reduction against a known fixed shell. The paper's one decimal place supplies no such calibration guarantee. Published raster resolution does not bound the resolution of the underlying instrument. The paired [counterexample](balance.md) has the same mean Mn in both models, so even ideal average-valence precision would not suffice there.
+* An independent challenge comes from Kong's co-fired Li₂WO₄ route. They already infer Mn reduction from a left-moving prepeak in S12, while their surface XPS S11 labels **52.4% → 47.7% Mn³⁺** (52.3% initial in text). We read S12a on x = 147.4–580.5 for 6500–6600 eV. Its main maximum shifts −0.15 to −0.81 eV across peak choices, the small first feature about −0.23 to 0 eV. The latter is sensitive to one pixel and feature definition. Different lineshapes, instruments and absolute axes forbid pooling the two papers' peak locations. Surface fit fractions and a bulk-sensitive marker can change differently. [Comparisons](comparison.csv) · [Sensitivity](sensitivity.csv)
+
+## Crystallographic sources
+
+We used the Crystallography Open Database (COD) records below. These are experimental reference structures of separate materials, with the entries' own phase assignments and uncertainties. Extracted numerical cell lengths include parenthetical uncertainties. Symmetry positions are expanded from the supplied cubic CIF operations in rational arithmetic. The [site list](sites.csv) supports direct summation of the geometric structure factors. COD holdings are [open data](https://www.crystallography.net/cod/), subject to record-specific credit notices.
+
+* K. Mukai et al., [chemically delithiated LiₓMn₂O₄](https://doi.org/10.1016/j.jssc.2011.03.019), J. Solid State Chem. 184, 1096–1104 (2011), COD [1514072](https://www.crystallography.net/cod/1514072.cif), [1514073](https://www.crystallography.net/cod/1514073.cif), [1514074](https://www.crystallography.net/cod/1514074.cif), [1514075](https://www.crystallography.net/cod/1514075.cif). The x = 0.55 and 0.1 entries refer to major and minor phases. Interpolation using them is a stress, not a continuous solid-solution calibration.
+* H. Berg, H. Rundlöf and J. O. Thomas, [in situ neutron diffraction](https://doi.org/10.1016/S0167-2738%2801%2900894-3), Solid State Ionics 144, 65–69 (2001), COD [1514008](https://www.crystallography.net/cod/1514008.cif) through [1514014](https://www.crystallography.net/cod/1514014.cif). J. Akimoto et al., [single-crystal LiMn₂O₄](https://doi.org/10.1021/cm0003673), Chem. Mater. 12, 3246–3248 (2000), COD [4001896](https://www.crystallography.net/cod/4001896.cif).
+* W. H. Zachariasen and H. A. Plettinger, *The crystal structure of lithium tungstate*, Acta Crystallographica 14, 229–230 (1961), COD [2310515](https://www.crystallography.net/cod/2310515.cif) from IUCr. Used only for comparison metrics. S. Lee et al., [Li₂MnO₃](https://doi.org/10.1088/0953-8984/24/45/456004), COD [1514066](../1514066.cif), separate monoclinic comparison lattice.
+
+## Replay
+
+Use Python 3.12 from this directory. The default test checks numerical artifacts and derivations with no network access or third-party packages. For optional replay put the two linked XML files, both SI PDFs, the Ying figure and 13 external CIFs in one local cache under the exact names in [sources.csv](sources.csv), renaming Kong's XML to `kong.xml`. Use https://www.crystallography.net/cod/ followed by the numeric CIF filename for each COD download. The two relative inputs are already in the repository. Manual transcriptions of HRTEM and SI labels remain subject to visual review.
+
+```sh
+python3 -B test_evidence.py
+python3 -B study.py
+F19_IONS=/path/to/files python3 -B test_evidence.py
+python3 -B replay.py /path/to/files
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -B lp_check.py
+```
+
+The third and fourth commands require Pillow and PyMuPDF (tested 13.0.0 and 1.26.6). The last uses SciPy (tested 1.17.0) with one HiGHS thread for 288 independent feasibility and endpoint checks. Scripts verify the existing files unless `--write` is added to `study.py` or `replay.py`. Verify source changes before regenerating tables. No calculation reads or modifies electronic-structure jobs.

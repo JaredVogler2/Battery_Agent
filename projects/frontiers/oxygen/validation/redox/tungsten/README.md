@@ -1,6 +1,6 @@
 # Tungsten in a lithium-rich cathode
 
-[Main result](../wash.md) · [Claim comparisons and four preparation histories](prior.md) · [Next experiment](../fractions/) · [Defect calculation plan](plan.md)
+[Main result](../wash.md) · [Claim comparisons and four preparation histories](prior.md) · [Next experiment](../fractions/) · [Defect calculation plan](plan.md) · [Which findings distinguish the mechanisms?](evidence/)
 
 **The best experiment is a mass balance coupled to discharge tests.** A wash can remove inactive material, exchange Li, carry off active particles or change how easily the electrode passes current. In two published preparations the reported improvement would take more mass loss than removing tungsten salt alone can supply under the stated accounting assumptions. That narrows the explanations. It does not yet establish which one works. A third preparation suggests testing deliberate retention of some W. A fourth shows why a single residual-Li result can be misleading.
 
