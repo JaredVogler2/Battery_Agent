@@ -1,6 +1,6 @@
 # When three voltage readings suffice, and why they fail on the next cell
 
-F20 · 28 December 2026 · [Proof](proof.md) · [Outside tests](external.md) · [Plans](../prefix-plan.md) for [sample count](sparse-plan.md) and [transfer](external-plan.md) · [Five-cell decision](../)
+F20 · 28 December 2026 · [Proof](proof.md) · [Outside tests](external.md) · [Plans](../prefix-plan.md) for [sample count](sparse-plan.md) and [transfer](external-plan.md) · [Five-cell decision](../) · [Calibration errors and related claims](art/)
 
 **Keep the scheduling result. Drop the voltage shortcut from a trial on unfamiliar cells.** A timing rule can be mathematically optimal when the true discharge curve is already in its library and give no forecast at all on a later discharge. Here both statements hold. Knowing the allowable family of curves is itself a strong assumption.
 

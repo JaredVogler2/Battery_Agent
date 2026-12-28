@@ -1,0 +1,5 @@
+clock,quantity,exact_mV,approx_mV,pair,half_gap_s
+index,first_constant_bias_at_2mV,2/5,0.400000000,2-4,115.9884
+index,first_noise_at_bias_ge_2.15mV,51/40,1.275000000,7-10,109.7442
+grid,first_constant_bias_at_2mV,22346659/55664496,0.401452642,2-4,115.9884
+grid,first_noise_at_bias_ge_2.15mV,33577713481294447/26309865515072040,1.276240407,7-10,109.7442
