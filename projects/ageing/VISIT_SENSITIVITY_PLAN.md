@@ -1,0 +1,5 @@
+# Can a single schedule drive the apparent contradiction?
+
+**A57 · 28 December 2026.** The A55 local test already rejected BOOST and CC over complete histories at ±0.5 °C. Early supporting positions include BOOST #1085 at 0.05 and 0.10 Ah and CC #1123 at 0.60 Ah. This follow-up is retrospective. The number of histories is six. There is no population significance test here.
+
+At a given sign of the common temperature coefficient and 0.5 °C independent sensor allowance, compute the allowed reciprocal coefficient range for each individual visit. Test the grid and the combined constraints separately. Check whether either model rejects at the individual visit level. Then compute the fewest whole visits that must be omitted for a common finite coefficient to survive each relaxation, allowing arbitrary omissions. Distinguish that result from deliberately removing the known early supporting visit. Include the alternative half-rate repeat and the compact histories. Treat exclusions as sensitivity analysis, never as justification for removing a difficult case from the primary evidence. Verify any small witness sets against raw samples.
