@@ -332,3 +332,14 @@ python3 projects/charging/tests/test_uptake_timing.py
 ~~~
 
 Add --write to the first command to regenerate results/uptake_timing.csv. The rational time proposals use dimensionless z. The reported tolerances are fractions of the normalized step. The tests include independent series checks and certificate replay.
+
+## Unknown amplitude and baseline
+
+The [C44 proof](../../manuscripts/uptake-amplitude/) and examples use the C41 spherical mixtures and C43 timing proposals. Run from the root with Python 3.11+.
+
+~~~sh
+python3 projects/charging/scripts/uptake_amplitude.py
+python3 projects/charging/tests/test_uptake_amplitude.py
+~~~
+
+Use --write on the first command to replace results/uptake_amplitude.csv. The tolerance columns use fractions of the reference step and allow reading error under each competing model. The free-offset examples include a zero-time reading.

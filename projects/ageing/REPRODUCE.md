@@ -270,3 +270,29 @@ python3 projects/ageing/scripts/cutoff.py --raw /tmp/borealis-capacity
 The Samsung downloader checks the [v2.0 catalog](https://doi.org/10.5683/SP3/UYPYDJ), ZIP directories and [289-member inventory](duque.tsv) across nine archives. It uses HTTP range requests and checks member lengths, CRC and SHA-256 locally. Whole ZIP checksums are catalog identifiers only. Use --offline on duque_source.py to verify existing members without network access. The sodium importer uses the A16 inventory and SHA3-512. The cutoff script checks the A34 audit and selects A38 pairs. See [Samsung and sodium licenses](../../manuscripts/window-transfer/#data-changes-and-reuse) and [A123 terms](A123_DATA.md).
 
 Analysis commands compare generated CSVs by default. Add --write to regenerate, first the raw analyses then the offline analyses. The figure generator rewrites its SVG. Inspect git diff. Audits describe original exports. Comparison rows keep the reference for each retained visit and exact endpoint choice. The frequency table gives pooled counts and equal-serial percentages. Agreement rows show matched decisions. Life tables give start and end observations, first low reading, prior check before a confirmed pair, pair start and confirmation. Empty crossing fields indicate censoring. The order table gives one row per possible Ah pair. See the [inequalities and explicit tie checks](../../manuscripts/window-transfer/order.md). Threshold order is evaluated on the fixed right-endpoint spans only.
+
+## Matched discharge rates
+
+[Matched rates](../../manuscripts/rate-visits/) · [Thermal supplement](../../manuscripts/rate-visits/thermal.md) · [Primary plan](RATE_VISIT_PLAN.md) · [Exploratory plan](THERMAL_RATE_PLAN.md) · [Data credit and adaptation terms](../../manuscripts/rate-visits/#data-and-terms)
+
+For offline reproduction from the root use Python 3.11+ with NumPy, plus SciPy for the LP cross-check. Run the following sequence.
+
+~~~sh
+python3 projects/ageing/scripts/rate_visits.py
+python3 projects/ageing/scripts/rate_thermal.py
+python3 projects/ageing/scripts/test_rates.py
+python3 projects/ageing/scripts/check_rate_lp.py
+python3 manuscripts/rate-visits/figure.py
+~~~
+
+To rebuild from source, first obtain the nine-archive subset of nominal 1C tests as above and add 1,135 half-rate and 289 double-rate extracts in the same external folder. Both manifests are pinned to Borealis v2.0. [Additional manifest](duque_rates.tsv) · [Retrieval](scripts/duque_rates_source.py). Use SciPy with MATLAB support. The full run used Python 3.12, NumPy 2.3.5 and SciPy 1.17.0.
+
+~~~sh
+python3 projects/ageing/scripts/duque_source.py /tmp/duque-1c
+python3 projects/ageing/scripts/duque_rates_source.py /tmp/duque-1c
+python3 projects/ageing/scripts/rate_extract.py --raw /tmp/duque-1c
+~~~
+
+Both fetchers accept --offline. Each analysis compares to disk by default. To regenerate, add --write to rate_extract.py, rate_visits.py and rate_thermal.py in that order and rerun the offline checks. The figure script rewrites its SVG.
+
+The rates_ files distinguish input screening (audit), test matching (visits), full and partial work (parts and prefix), events (life), normalized gaps (retention), fixed-charge differences (contrast and summary), model contradictions (current), coefficient constraints (thermal) and independent temperature error thresholds (threshold). Join by record name, or by case and schedule folder. In the life and model results cycle refers to the corresponding 1C label. First selects the earliest initial half-rate test per visit. Second moves the baseline to the second matched visit. Matched requires valid temperature and a starting spread at most 2 °C. Compact limits between-test gaps to 4 hours. Both requires two clean distinct initial half-rate tests. Adjacent requires the next original schedule folder for confirmation. See the [supplement](../../manuscripts/rate-visits/thermal.md) for sign conventions and limiting values.

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="600" viewBox="0 0 1160 600">
+<title>Meter bounds on energy retention gaps and growth in mean voltage separation</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="28" y="43" fill="#172f43" text-anchor="start" font-size="26" font-weight="700" font-family="DejaVu Sans, sans-serif">Samsung 30T  /  Last matched visit in each history</text>
+<text x="28" y="79" fill="#425b6a" text-anchor="start" font-size="18" font-weight="400" font-family="DejaVu Sans, sans-serif">Each dot compares 0.5C with 2C. The lines show bounds under ±24 mA and ±2 mV per reading.</text>
+<text x="158" y="132" fill="#006963" text-anchor="start" font-size="21" font-weight="700" font-family="DejaVu Sans, sans-serif">A   Energy retention gap</text>
+<text x="158" y="160" fill="#425b6a" text-anchor="start" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif">0.5C minus 2C, percentage points</text>
+<text x="662" y="132" fill="#943c1e" text-anchor="start" font-size="21" font-weight="700" font-family="DejaVu Sans, sans-serif">B   Growth in the voltage gap</text>
+<text x="662" y="160" fill="#425b6a" text-anchor="start" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif">Since the first visit, over the first 1.50 Ah, mV</text>
+<line x1="171.0" y1="184" x2="171.0" y2="474" stroke="#d5dfe3" stroke-width="1"/>
+<text x="171.0" y="501" fill="#425b6a" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif">−1</text>
+<line x1="213.0" y1="184" x2="213.0" y2="474" stroke="#425b6a" stroke-width="1.6"/>
+<text x="213.0" y="501" fill="#425b6a" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif">0</text>
+<line x1="255.0" y1="184" x2="255.0" y2="474" stroke="#d5dfe3" stroke-width="1"/>
+<text x="255.0" y="501" fill="#425b6a" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif">1</text>
+<line x1="297.0" y1="184" x2="297.0" y2="474" stroke="#d5dfe3" stroke-width="1"/>
+<text x="297.0" y="501" fill="#425b6a" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif">2</text>
+<line x1="339.0" y1="184" x2="339.0" y2="474" stroke="#d5dfe3" stroke-width="1"/>
+<text x="339.0" y="501" fill="#425b6a" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif">3</text>
+<line x1="381.0" y1="184" x2="381.0" y2="474" stroke="#d5dfe3" stroke-width="1"/>
+<text x="381.0" y="501" fill="#425b6a" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif">4</text>
+<line x1="423.0" y1="184" x2="423.0" y2="474" stroke="#d5dfe3" stroke-width="1"/>
+<text x="423.0" y="501" fill="#425b6a" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif">5</text>
+<line x1="465.0" y1="184" x2="465.0" y2="474" stroke="#d5dfe3" stroke-width="1"/>
+<text x="465.0" y="501" fill="#425b6a" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif">6</text>
+<line x1="507.0" y1="184" x2="507.0" y2="474" stroke="#d5dfe3" stroke-width="1"/>
+<text x="507.0" y="501" fill="#425b6a" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif">7</text>
+<line x1="549.0" y1="184" x2="549.0" y2="474" stroke="#d5dfe3" stroke-width="1"/>
+<text x="549.0" y="501" fill="#425b6a" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif">8</text>
+<line x1="680.0" y1="184" x2="680.0" y2="474" stroke="#425b6a" stroke-width="1.6"/>
+<text x="680.0" y="501" fill="#425b6a" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif">0</text>
+<line x1="762.8" y1="184" x2="762.8" y2="474" stroke="#d5dfe3" stroke-width="1"/>
+<text x="762.8" y="501" fill="#425b6a" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif">45</text>
+<line x1="845.6" y1="184" x2="845.6" y2="474" stroke="#d5dfe3" stroke-width="1"/>
+<text x="845.6" y="501" fill="#425b6a" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif">90</text>
+<line x1="928.4" y1="184" x2="928.4" y2="474" stroke="#d5dfe3" stroke-width="1"/>
+<text x="928.4" y="501" fill="#425b6a" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif">135</text>
+<line x1="1011.2" y1="184" x2="1011.2" y2="474" stroke="#d5dfe3" stroke-width="1"/>
+<text x="1011.2" y="501" fill="#425b6a" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif">180</text>
+<line x1="1094.0" y1="184" x2="1094.0" y2="474" stroke="#d5dfe3" stroke-width="1"/>
+<text x="1094.0" y="501" fill="#425b6a" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif">225</text>
+<text x="28" y="215" fill="#172f43" text-anchor="start" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif">BCNP1s</text>
+<line x1="172.210476372" y1="209" x2="392.279666412" y2="209" stroke="#006963" stroke-width="3"/>
+<line x1="172.210476372" y1="202" x2="172.210476372" y2="216" stroke="#006963" stroke-width="2"/>
+<line x1="392.279666412" y1="202" x2="392.279666412" y2="216" stroke="#006963" stroke-width="2"/>
+<circle cx="280.915109934" cy="209" r="7" fill="#006963" stroke="white" stroke-width="1.4"/>
+<line x1="870.44676568" y1="209" x2="939.6876750399999" y2="209" stroke="#943c1e" stroke-width="3"/>
+<line x1="870.44676568" y1="202" x2="870.44676568" y2="216" stroke="#943c1e" stroke-width="2"/>
+<line x1="939.6876750399999" y1="202" x2="939.6876750399999" y2="216" stroke="#943c1e" stroke-width="2"/>
+<circle cx="905.0930052" cy="209" r="7" fill="#943c1e" stroke="white" stroke-width="1.4"/>
+<text x="28" y="263" fill="#172f43" text-anchor="start" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif">BOOST</text>
+<line x1="171.446310858" y1="257" x2="389.488450026" y2="257" stroke="#006963" stroke-width="3"/>
+<line x1="171.446310858" y1="250" x2="171.446310858" y2="264" stroke="#006963" stroke-width="2"/>
+<line x1="389.488450026" y1="250" x2="389.488450026" y2="264" stroke="#006963" stroke-width="2"/>
+<circle cx="279.15405787199995" cy="257" r="7" fill="#006963" stroke="white" stroke-width="1.4"/>
+<line x1="880.06782208" y1="257" x2="949.95811528" y2="257" stroke="#943c1e" stroke-width="3"/>
+<line x1="880.06782208" y1="250" x2="880.06782208" y2="264" stroke="#943c1e" stroke-width="2"/>
+<line x1="949.95811528" y1="250" x2="949.95811528" y2="264" stroke="#943c1e" stroke-width="2"/>
+<circle cx="915.0316566399999" cy="257" r="7" fill="#943c1e" stroke="white" stroke-width="1.4"/>
+<text x="28" y="311" fill="#172f43" text-anchor="start" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif">CC</text>
+<line x1="207.568831866" y1="305" x2="430.391736534" y2="305" stroke="#006963" stroke-width="3"/>
+<line x1="207.568831866" y1="298" x2="207.568831866" y2="312" stroke="#006963" stroke-width="2"/>
+<line x1="430.391736534" y1="298" x2="430.391736534" y2="312" stroke="#006963" stroke-width="2"/>
+<circle cx="317.63024796" cy="305" r="7" fill="#006963" stroke="white" stroke-width="1.4"/>
+<line x1="901.73275304" y1="305" x2="971.4747201600001" y2="305" stroke="#943c1e" stroke-width="3"/>
+<line x1="901.73275304" y1="298" x2="901.73275304" y2="312" stroke="#943c1e" stroke-width="2"/>
+<line x1="971.4747201600001" y1="298" x2="971.4747201600001" y2="312" stroke="#943c1e" stroke-width="2"/>
+<circle cx="936.6267504" cy="305" r="7" fill="#943c1e" stroke="white" stroke-width="1.4"/>
+<text x="28" y="359" fill="#172f43" text-anchor="start" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif">CC2</text>
+<line x1="254.87202003599998" y1="353" x2="477.67303275" y2="353" stroke="#006963" stroke-width="3"/>
+<line x1="254.87202003599998" y1="346" x2="254.87202003599998" y2="360" stroke="#006963" stroke-width="2"/>
+<line x1="477.67303275" y1="346" x2="477.67303275" y2="360" stroke="#006963" stroke-width="2"/>
+<circle cx="364.91493899399995" cy="353" r="7" fill="#006963" stroke="white" stroke-width="1.4"/>
+<line x1="973.85092928" y1="353" x2="1047.18360304" y2="353" stroke="#943c1e" stroke-width="3"/>
+<line x1="973.85092928" y1="346" x2="973.85092928" y2="360" stroke="#943c1e" stroke-width="2"/>
+<line x1="1047.18360304" y1="346" x2="1047.18360304" y2="360" stroke="#943c1e" stroke-width="2"/>
+<circle cx="1010.59967792" cy="353" r="7" fill="#943c1e" stroke="white" stroke-width="1.4"/>
+<text x="28" y="407" fill="#172f43" text-anchor="start" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif">NEGPulse</text>
+<line x1="284.83422267000003" y1="401" x2="508.593593694" y2="401" stroke="#006963" stroke-width="3"/>
+<line x1="284.83422267000003" y1="394" x2="284.83422267000003" y2="408" stroke="#006963" stroke-width="2"/>
+<line x1="508.593593694" y1="394" x2="508.593593694" y2="408" stroke="#006963" stroke-width="2"/>
+<circle cx="395.34935086200005" cy="401" r="7" fill="#006963" stroke="white" stroke-width="1.4"/>
+<line x1="900.20805728" y1="401" x2="975.20785568" y2="401" stroke="#943c1e" stroke-width="3"/>
+<line x1="900.20805728" y1="394" x2="900.20805728" y2="408" stroke="#943c1e" stroke-width="2"/>
+<line x1="975.20785568" y1="394" x2="975.20785568" y2="408" stroke="#943c1e" stroke-width="2"/>
+<circle cx="937.8824841600001" cy="401" r="7" fill="#943c1e" stroke="white" stroke-width="1.4"/>
+<text x="28" y="455" fill="#172f43" text-anchor="start" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif">RESTPulse</text>
+<line x1="245.56332525599998" y1="449" x2="477.271472346" y2="449" stroke="#006963" stroke-width="3"/>
+<line x1="245.56332525599998" y1="442" x2="245.56332525599998" y2="456" stroke="#006963" stroke-width="2"/>
+<line x1="477.271472346" y1="442" x2="477.271472346" y2="456" stroke="#006963" stroke-width="2"/>
+<circle cx="360.00823128599995" cy="449" r="7" fill="#006963" stroke="white" stroke-width="1.4"/>
+<line x1="854.965922" y1="449" x2="926.812586" y2="449" stroke="#943c1e" stroke-width="3"/>
+<line x1="854.965922" y1="442" x2="854.965922" y2="456" stroke="#943c1e" stroke-width="2"/>
+<line x1="926.812586" y1="442" x2="926.812586" y2="456" stroke="#943c1e" stroke-width="2"/>
+<circle cx="891.01722784" cy="449" r="7" fill="#943c1e" stroke="white" stroke-width="1.4"/>
+<line x1="28" y1="519" x2="1128" y2="519" stroke="#d5dfe3" stroke-width="1"/>
+<text x="28" y="550" fill="#172f43" text-anchor="start" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif">Energy retention uses the first discharge at each rate as its reference. Three energy intervals include zero.</text>
+<text x="28" y="577" fill="#172f43" text-anchor="start" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif">The voltage gap widened in all six histories, including after accounting for uncertainty in delivered charge.</text>
+</svg>

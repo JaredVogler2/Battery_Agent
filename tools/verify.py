@@ -39,7 +39,9 @@ chemistry=root/'manuscripts/chemistry-transfer'
 rest=root/'manuscripts/rest-information'
 capacity=root/'manuscripts/capacity-energy'
 transfer=root/'manuscripts/window-transfer'
-figures=[(transfer/'figure.py',transfer/'crossings.svg'),
+rates=root/'manuscripts/rate-visits'
+figures=[(rates/'figure.py',rates/'rate-gaps.svg'),
+         (transfer/'figure.py',transfer/'crossings.svg'),
          (capacity/'figure.py',capacity/'windows.svg'),
          (rest/'figure.py',rest/'timing.svg'),
          (chemistry/'figure.py',chemistry/'plateau.svg'),
@@ -74,13 +76,15 @@ if args.all:
             subprocess.run(['node', str(script)], check=True, cwd=root)
             count += 1
     print(f'Checked {count} Node.js analyses.')
+    subprocess.run([sys.executable, str(ageing/'scripts/check_rate_lp.py')], check=True, cwd=root,
+                   env=dict(os.environ, OPENBLAS_NUM_THREADS='1'))
     for name in ('scripts/check_interface.py','scripts/check_nonlinear.py',
                  'scripts/quantiles.py','tests/test_quantiles.py',
                  'scripts/area_moment.py','tests/test_area_moment.py',
                  'scripts/powder_curve.py','tests/test_powder_curve.py',
                  'tests/test_channel_order.py','tests/test_diffusivity_order.py',
                  'tests/test_diffusivity_bins.py','tests/test_path_spread.py',
-                 'tests/test_size_moments.py','tests/test_uptake_timing.py'):
+                 'tests/test_size_moments.py','tests/test_uptake_timing.py','tests/test_uptake_amplitude.py'):
         script = root / 'projects/charging' / name
         subprocess.run([sys.executable, str(script)], check=True, cwd=root,
                        env=dict(os.environ,OPENBLAS_NUM_THREADS='1'))

@@ -1,5 +1,7 @@
 # Ageing and usable energy across battery histories
 
+[Rate comparisons](../../manuscripts/rate-visits/) pair 287 visits at 0.5C, 1C and 2C. Energy and capacity diverge differently with load. The [temperature study](../../manuscripts/rate-visits/thermal.md) checks a common voltage model across the three currents. [Reproduce](REPRODUCE.md#matched-discharge-rates)
+
 [Energy and capacity](../../manuscripts/window-transfer/) compares 818 sodium-ion check-ups and 289 Samsung 30T tests. The six Samsung cases reached 80% of reference energy before 80% of charge. [A joint error test](../../manuscripts/window-transfer/order.md) establishes a strict lead in four cases. [LFP cutoff sensitivity](../../manuscripts/cutoff-sensitivity/) shows why recorded endpoints and perturbed first crossings need separate comparisons. [Reproduction](REPRODUCE.md#discharge-windows-and-threshold-order)
 
 [Voltage timing](../../manuscripts/rest-information/) compares 1,355 readings at seven times during each original rest. On HAIDI the early estimate usually reproduced the pulse-position baseline. The [A123 follow-up](../../manuscripts/a123-ageing/) tested a different laboratory and three driving histories. Both timing comparisons failed the planned improvement criterion there. [A123 audit and license](A123_DATA.md) · [Reproduction](REPRODUCE.md#voltage-during-rest)

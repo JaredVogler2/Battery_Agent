@@ -1,0 +1,861 @@
+cohort,cell,visit,required_C,positive_min_C,positive_gamma_mV_K,positive_left,positive_right,negative_min_C,negative_gamma_mV_K,negative_left,negative_right
+primary,BCNP1s,41,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BCNP1s,79,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BCNP1s,116,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BCNP1s,154,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BCNP1s,229,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BCNP1s,266,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BCNP1s,304,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BCNP1s,341,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BCNP1s,379,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BCNP1s,416,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BCNP1s,454,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BCNP1s,491,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BCNP1s,529,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BCNP1s,566,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BCNP1s,604,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BCNP1s,641,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BCNP1s,679,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BCNP1s,716,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BCNP1s,754,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BCNP1s,791,0.0,0.0,0.975586458,zero error,791/0.75/below,0.015095789,20.030750024,791/1.5/below,791/0.75/below
+primary,BCNP1s,829,0.0,0.0,8.902140185,zero error,829/0.75/below,0.03723329,13.951921537,829/1.0/below,829/0.75/below
+primary,BCNP1s,866,0.0,0.0,24.20036264,zero error,866/0.75/below,0.020110944,16.198317525,866/1.5/below,866/0.75/below
+primary,BCNP1s,904,0.0,0.0,15.945045732,zero error,904/0.75/below,0.038040816,16.762786449,904/1.5/below,904/0.75/below
+primary,BCNP1s,941,0.0,0.0,50.664541532,zero error,941/0.75/below,0.053600937,12.575931373,941/1.5/below,941/0.75/below
+primary,BCNP1s,979,0.0,0.0,59.330457452,zero error,979/0.75/below,0.063516521,11.301156481,979/1.5/below,979/0.75/below
+primary,BCNP1s,1016,0.0,0.0,71.236402703,zero error,1016/0.75/below,0.072138296,45.769025157,1016/1.5/one_high,1016/1.5/below
+primary,BCNP1s,1054,0.0,0.0,88.455531155,zero error,1054/0.75/below,0.074481695,45.982295513,1054/1.5/one_high,1054/1.5/below
+primary,BCNP1s,1091,0.0,0.0,78.421248533,zero error,1091/0.75/below,0.078010829,45.997454543,1091/1.5/one_high,1091/1.5/below
+primary,BCNP1s,1129,0.008836369,0.008836369,1826.955799677,1129/1.5/above,1129/0.75/below,0.069159149,45.884212425,1129/1.5/one_high,1129/1.5/below
+primary,BCNP1s,1166,0.006754849,0.006754849,832.600003292,1166/1.5/above,1166/0.75/below,0.078700482,45.341434362,1166/1.5/one_high,1166/1.5/below
+primary,BCNP1s,1204,0.016121554,0.016121554,limit,infinite coefficient,1204/0.75/below,0.058201422,44.891772924,1204/1.5/one_high,1204/1.5/below
+primary,BCNP1s,1241,0.018416805,0.018416805,limit,infinite coefficient,1241/0.75/below,0.084278568,43.814856308,1241/1.5/one_high,1241/1.5/below
+primary,BCNP1s,1279,0.048171935,0.048171935,limit,infinite coefficient,1279/0.75/below,0.05636965,45.344044997,1279/1.5/one_high,1279/1.5/below
+primary,BCNP1s,1354,0.0,0.0,199.799453736,zero error,1354/0.75/below,0.125159685,43.569050398,1354/1.5/one_high,1354/1.5/below
+primary,BCNP1s,1391,0.008288095,0.008288095,limit,infinite coefficient,1391/0.75/below,0.108031581,42.84907202,1391/1.5/one_high,1391/1.5/below
+primary,BCNP1s,1429,0.03239593,0.103811872,limit,infinite coefficient,1429/0.75/below,0.03239593,43.376750563,1429/1.5/one_high,1429/1.5/below
+primary,BCNP1s,1466,0.0,0.0,282.971564966,zero error,1466/0.75/below,0.128017858,42.193898568,1466/1.5/one_high,1466/1.5/below
+primary,BCNP1s,1504,0.042418551,0.042418551,limit,infinite coefficient,1504/0.75/below,0.11872548,41.26251607,1504/1.5/one_high,1504/1.5/below
+primary,BCNP1s,1541,0.035213259,0.035213259,limit,infinite coefficient,1541/0.75/below,0.12438045,42.301085031,1541/1.5/one_high,1541/1.5/below
+primary,BCNP1s,1579,0.01882001,0.01882001,limit,infinite coefficient,1579/0.75/below,0.159252404,40.063068917,1579/1.5/one_high,1579/1.5/below
+primary,BCNP1s,1616,0.009843493,0.009843493,limit,infinite coefficient,1616/0.75/below,0.174031148,40.166843637,1616/1.5/one_high,1616/1.5/below
+primary,BCNP1s,1654,0.022922036,0.022922036,limit,infinite coefficient,1654/0.75/below,0.188936971,38.476159351,1654/1.5/one_high,1654/1.5/below
+primary,BCNP1s,1691,0.038039674,0.038039674,limit,infinite coefficient,1691/0.75/below,0.18858834,37.985808291,1691/1.5/one_high,1691/1.5/below
+primary,BCNP1s,1729,0.027431956,0.027431956,limit,infinite coefficient,1729/0.75/below,0.212657305,36.685762742,1729/1.5/one_high,1729/1.5/below
+primary,BCNP1s,1766,0.030751976,0.030751976,limit,infinite coefficient,1766/0.75/below,0.217985756,35.440921778,1766/1.5/one_high,1766/1.5/below
+primary,BCNP1s,1804,0.04532834,0.04532834,limit,infinite coefficient,1804/0.75/below,0.155938431,49.757327912,1804/1.5/one_high,1804/1.5/below
+primary,BCNP1s,1841,0.052380614,0.052380614,limit,infinite coefficient,1841/0.75/below,0.160154353,47.622401474,1841/1.5/one_high,1841/1.5/below
+primary,BCNP1s,1879,0.056451408,0.056451408,limit,infinite coefficient,1879/0.75/below,0.177950839,45.865179771,1879/1.5/one_high,1879/1.5/below
+primary,BCNP1s,all,0.103811872,0.103811872,limit,infinite coefficient,1429/0.75/below,0.239547691,35.949690578,1766/1.5/one_high,1879/1.5/below
+compact,BCNP1s,41,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BCNP1s,79,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BCNP1s,116,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BCNP1s,154,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BCNP1s,229,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BCNP1s,266,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BCNP1s,304,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BCNP1s,341,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BCNP1s,379,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BCNP1s,416,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BCNP1s,491,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BCNP1s,529,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BCNP1s,566,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BCNP1s,604,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BCNP1s,641,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BCNP1s,679,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BCNP1s,716,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BCNP1s,754,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BCNP1s,791,0.0,0.0,0.975586458,zero error,791/0.75/below,0.015095789,20.030750024,791/1.5/below,791/0.75/below
+compact,BCNP1s,829,0.0,0.0,8.902140185,zero error,829/0.75/below,0.03723329,13.951921537,829/1.0/below,829/0.75/below
+compact,BCNP1s,866,0.0,0.0,24.20036264,zero error,866/0.75/below,0.020110944,16.198317525,866/1.5/below,866/0.75/below
+compact,BCNP1s,904,0.0,0.0,15.945045732,zero error,904/0.75/below,0.038040816,16.762786449,904/1.5/below,904/0.75/below
+compact,BCNP1s,941,0.0,0.0,50.664541532,zero error,941/0.75/below,0.053600937,12.575931373,941/1.5/below,941/0.75/below
+compact,BCNP1s,979,0.0,0.0,59.330457452,zero error,979/0.75/below,0.063516521,11.301156481,979/1.5/below,979/0.75/below
+compact,BCNP1s,1016,0.0,0.0,71.236402703,zero error,1016/0.75/below,0.072138296,45.769025157,1016/1.5/one_high,1016/1.5/below
+compact,BCNP1s,1054,0.0,0.0,88.455531155,zero error,1054/0.75/below,0.074481695,45.982295513,1054/1.5/one_high,1054/1.5/below
+compact,BCNP1s,1091,0.0,0.0,78.421248533,zero error,1091/0.75/below,0.078010829,45.997454543,1091/1.5/one_high,1091/1.5/below
+compact,BCNP1s,1129,0.008836369,0.008836369,1826.955799677,1129/1.5/above,1129/0.75/below,0.069159149,45.884212425,1129/1.5/one_high,1129/1.5/below
+compact,BCNP1s,1166,0.006754849,0.006754849,832.600003292,1166/1.5/above,1166/0.75/below,0.078700482,45.341434362,1166/1.5/one_high,1166/1.5/below
+compact,BCNP1s,1204,0.016121554,0.016121554,limit,infinite coefficient,1204/0.75/below,0.058201422,44.891772924,1204/1.5/one_high,1204/1.5/below
+compact,BCNP1s,1241,0.018416805,0.018416805,limit,infinite coefficient,1241/0.75/below,0.084278568,43.814856308,1241/1.5/one_high,1241/1.5/below
+compact,BCNP1s,1279,0.048171935,0.048171935,limit,infinite coefficient,1279/0.75/below,0.05636965,45.344044997,1279/1.5/one_high,1279/1.5/below
+compact,BCNP1s,1354,0.0,0.0,199.799453736,zero error,1354/0.75/below,0.125159685,43.569050398,1354/1.5/one_high,1354/1.5/below
+compact,BCNP1s,1391,0.008288095,0.008288095,limit,infinite coefficient,1391/0.75/below,0.108031581,42.84907202,1391/1.5/one_high,1391/1.5/below
+compact,BCNP1s,1429,0.03239593,0.103811872,limit,infinite coefficient,1429/0.75/below,0.03239593,43.376750563,1429/1.5/one_high,1429/1.5/below
+compact,BCNP1s,1466,0.0,0.0,282.971564966,zero error,1466/0.75/below,0.128017858,42.193898568,1466/1.5/one_high,1466/1.5/below
+compact,BCNP1s,1504,0.042418551,0.042418551,limit,infinite coefficient,1504/0.75/below,0.11872548,41.26251607,1504/1.5/one_high,1504/1.5/below
+compact,BCNP1s,1541,0.035213259,0.035213259,limit,infinite coefficient,1541/0.75/below,0.12438045,42.301085031,1541/1.5/one_high,1541/1.5/below
+compact,BCNP1s,1579,0.01882001,0.01882001,limit,infinite coefficient,1579/0.75/below,0.159252404,40.063068917,1579/1.5/one_high,1579/1.5/below
+compact,BCNP1s,1616,0.009843493,0.009843493,limit,infinite coefficient,1616/0.75/below,0.174031148,40.166843637,1616/1.5/one_high,1616/1.5/below
+compact,BCNP1s,1654,0.022922036,0.022922036,limit,infinite coefficient,1654/0.75/below,0.188936971,38.476159351,1654/1.5/one_high,1654/1.5/below
+compact,BCNP1s,1691,0.038039674,0.038039674,limit,infinite coefficient,1691/0.75/below,0.18858834,37.985808291,1691/1.5/one_high,1691/1.5/below
+compact,BCNP1s,1729,0.027431956,0.027431956,limit,infinite coefficient,1729/0.75/below,0.212657305,36.685762742,1729/1.5/one_high,1729/1.5/below
+compact,BCNP1s,1766,0.030751976,0.030751976,limit,infinite coefficient,1766/0.75/below,0.217985756,35.440921778,1766/1.5/one_high,1766/1.5/below
+compact,BCNP1s,1804,0.04532834,0.04532834,limit,infinite coefficient,1804/0.75/below,0.155938431,49.757327912,1804/1.5/one_high,1804/1.5/below
+compact,BCNP1s,1841,0.052380614,0.052380614,limit,infinite coefficient,1841/0.75/below,0.160154353,47.622401474,1841/1.5/one_high,1841/1.5/below
+compact,BCNP1s,1879,0.056451408,0.056451408,limit,infinite coefficient,1879/0.75/below,0.177950839,45.865179771,1879/1.5/one_high,1879/1.5/below
+compact,BCNP1s,all,0.103811872,0.103811872,limit,infinite coefficient,1429/0.75/below,0.239547691,35.949690578,1766/1.5/one_high,1879/1.5/below
+first,BCNP1s,41,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,79,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,116,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,154,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,229,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,266,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,304,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,341,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,379,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,416,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,454,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,491,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,529,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,566,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,604,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,641,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,679,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,716,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,754,0.00539268,0.00539268,4.704256346,754/0.75/below,754/1.5/below,0.054756585,49.932362174,754/1.5/one_high,754/1.5/below
+first,BCNP1s,791,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,829,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,866,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,904,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,941,0.0,0.0,3.435960275,zero error,941/1.5/below,0.099347807,48.931716983,941/1.5/one_high,941/1.5/below
+first,BCNP1s,979,0.0,0.0,1.766722689,zero error,979/1.5/below,0.093715633,48.336169502,979/1.5/one_high,979/1.5/below
+first,BCNP1s,1016,0.0,0.0,6.382057594,zero error,1016/1.5/below,0.11936801,48.27784554,1016/1.5/one_high,1016/1.5/below
+first,BCNP1s,1054,0.0,0.0,3.106677609,zero error,1054/1.5/below,0.096960295,47.13522352,1054/1.5/one_high,1054/1.5/below
+first,BCNP1s,1091,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BCNP1s,1129,0.0,0.0,11.76395629,zero error,1129/1.5/below,0.098879174,47.368393278,1129/1.5/one_high,1129/1.5/below
+first,BCNP1s,1166,0.0,0.0,7.952391607,zero error,1166/1.5/below,0.104388342,46.568796895,1166/1.5/one_high,1166/1.5/below
+first,BCNP1s,1204,0.0,0.0,13.55110416,zero error,1204/1.5/below,0.060799146,45.008981311,1204/1.5/one_high,1204/1.5/below
+first,BCNP1s,1241,0.0,0.0,8.103943934,zero error,1241/1.5/below,0.11075808,44.965229285,1241/1.5/one_high,1241/1.5/below
+first,BCNP1s,1279,0.038043862,0.038043862,25.033181597,1279/0.75/below,1279/1.0/below,0.059114767,45.467083288,1279/1.5/one_high,1279/1.5/below
+first,BCNP1s,1354,0.0,0.0,33.768253899,zero error,1354/1.0/below,0.16572841,45.253811141,1354/1.5/one_high,1354/1.5/below
+first,BCNP1s,1391,0.0,0.0,21.943620765,zero error,1391/1.5/below,0.125569583,43.527326107,1391/1.5/one_high,1391/1.5/below
+first,BCNP1s,1429,0.075526904,0.091581762,limit,infinite coefficient,1429/0.75/below,0.075526904,45.09611705,1429/1.5/one_high,1429/1.5/below
+first,BCNP1s,1466,0.0,0.0,18.958889019,zero error,1466/1.5/below,0.113164501,41.671377793,1466/1.5/one_high,1466/1.5/below
+first,BCNP1s,1504,0.0,0.0,173.865793652,zero error,1504/0.75/below,0.180538822,43.427549828,1504/1.5/one_high,1504/1.5/below
+first,BCNP1s,1541,0.023216237,0.023216237,10301.898942495,1541/1.5/above,1541/0.75/below,0.162217652,43.640296456,1541/1.5/one_high,1541/1.5/below
+first,BCNP1s,1579,0.0,0.0,325.7871297,zero error,1579/0.75/below,0.203770741,41.457733055,1579/1.5/one_high,1579/1.5/below
+first,BCNP1s,1616,0.01841773,0.01841773,limit,infinite coefficient,1616/0.75/below,0.156377677,39.642293153,1616/1.5/one_high,1616/1.5/below
+first,BCNP1s,1654,0.003594545,0.003594545,limit,infinite coefficient,1654/0.75/below,0.220385489,39.360937478,1654/1.5/one_high,1654/1.5/below
+first,BCNP1s,1691,0.021328545,0.021328545,limit,infinite coefficient,1691/0.75/below,0.207626887,38.499187008,1691/1.5/one_high,1691/1.5/below
+first,BCNP1s,1729,0.0,0.0,1088.609669543,zero error,1729/0.75/below,0.256189889,37.801180444,1729/1.5/one_high,1729/1.5/below
+first,BCNP1s,1766,0.113923892,0.113923892,limit,infinite coefficient,1766/0.75/below,0.114686636,33.190577219,1766/1.5/one_high,1766/1.5/below
+first,BCNP1s,1804,0.0,0.0,66.496197267,zero error,1804/1.5/above,0.246768498,40.614976425,1804/1.5/low_high,1804/0.75/above
+first,BCNP1s,1841,0.016729411,0.046269257,69.381918108,1841/0.75/below,1841/1.5/below,0.016729411,42.146476255,1841/1.5/one_high,1841/1.5/below
+first,BCNP1s,1879,0.043835547,0.043835547,limit,infinite coefficient,1879/0.75/below,0.079186942,42.213641488,1879/1.5/one_high,1879/1.5/below
+first,BCNP1s,all,0.113923892,0.113923892,limit,infinite coefficient,1766/0.75/below,0.263852478,36.540979507,1766/1.5/one_high,1804/0.75/above
+primary,BOOST,3,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,38,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,74,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,110,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,148,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,185,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,223,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,260,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,298,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,335,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,373,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,410,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,448,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,485,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,523,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,560,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,598,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,635,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,673,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,710,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,748,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,785,0.0,0.0,1.44454413,zero error,785/0.75/below,0.387126866,17.947522922,785/1.5/below,785/1.0/below
+primary,BOOST,823,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,860,0.0,0.0,2.677274278,zero error,860/0.75/below,0.383719098,52.563547698,860/1.5/one_high,860/1.5/below
+primary,BOOST,898,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,935,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,973,0.0,0.0,4.216885138,zero error,973/0.75/below,0.282252502,53.717386892,973/1.5/one_high,973/1.5/below
+primary,BOOST,1010,0.0,0.0,3.528925708,zero error,1010/0.75/below,0.297071692,107.304962291,1010/1.5/one_high,1010/1.5/below
+primary,BOOST,1048,0.0,0.0,2.033826761,zero error,1048/0.75/below,0.131490719,129.385911817,1048/1.5/one_high,1048/1.0/below
+primary,BOOST,1085,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,1123,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,1160,0.0,0.0,23.463465293,zero error,1160/0.75/below,0.154522815,54.611751492,1160/1.5/one_high,1160/1.5/below
+primary,BOOST,1198,0.0,0.0,9.29213619,zero error,1198/1.0/below,0.374382062,61.598117306,1198/1.5/one_high,1198/0.75/below
+primary,BOOST,1235,0.0,0.0,18.949137357,zero error,1235/0.75/below,0.200025993,54.381643061,1235/1.5/one_high,1235/1.5/below
+primary,BOOST,1273,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,BOOST,1310,0.0,0.0,11.153125875,zero error,1310/0.75/below,0.280252143,76.410014725,1310/1.5/one_high,1310/1.5/below
+primary,BOOST,1348,0.0,0.0,13.820547582,zero error,1348/1.5/below,0.244608815,75.458822671,1348/1.5/one_high,1348/0.75/below
+primary,BOOST,1385,0.0,0.0,32.536334372,zero error,1385/0.75/below,0.245041878,48.104310879,1385/1.5/one_high,1385/1.5/below
+primary,BOOST,1423,0.0,0.0,15.216219749,zero error,1423/0.75/below,0.30604932,74.02175328,1423/1.5/one_high,1423/1.5/below
+primary,BOOST,1498,0.037827752,0.051726141,limit,infinite coefficient,1498/1.5/below,0.037827752,76.80304875,1498/1.5/one_high,1498/0.75/below
+primary,BOOST,1535,0.076599541,0.087157281,limit,infinite coefficient,1535/0.75/below,0.076599541,48.122830715,1535/1.5/one_high,1535/1.5/below
+primary,BOOST,1573,0.01998387,0.143106629,limit,infinite coefficient,1573/0.75/below,0.01998387,47.106189294,1573/1.5/one_high,1573/1.5/below
+primary,BOOST,1610,0.0,0.0,57.844695916,zero error,1610/0.75/below,0.336648342,43.886713741,1610/1.5/one_high,1610/1.5/below
+primary,BOOST,1648,0.009464973,0.009464973,212.543298094,1648/1.5/above,1648/0.75/below,0.303331391,46.557943631,1648/1.5/one_high,1648/1.5/below
+primary,BOOST,1685,0.0,0.0,58.124110372,zero error,1685/0.75/below,0.261225522,64.98199176,1685/1.5/one_high,1685/1.5/below
+primary,BOOST,1723,0.0,0.0,127.435911675,zero error,1723/0.75/below,0.319255045,40.79889923,1723/1.5/one_high,1723/1.5/below
+primary,BOOST,1760,0.090921193,0.090921193,limit,infinite coefficient,1760/1.5/below,0.109004982,48.347612977,1760/1.5/one_high,1760/0.75/below
+primary,BOOST,1798,0.050050082,0.132954837,limit,infinite coefficient,1798/0.75/below,0.050050082,39.588582361,1798/1.5/one_high,1798/1.5/below
+primary,BOOST,1835,0.0,0.177312036,limit,infinite coefficient,1835/0.75/below,0.0,41.883291562,zero error,1835/1.5/below
+primary,BOOST,1873,0.0,0.0,173.383851791,zero error,1873/1.5/below,0.287221569,45.516959067,1873/1.5/one_high,1873/1.0/below
+primary,BOOST,1910,0.0,0.0,56.998109717,zero error,1910/1.5/below,0.546704023,37.981530123,1910/1.5/one_high,1910/1.5/below
+primary,BOOST,all,0.477922596,0.477922596,21.028706105,1273/0.75/below,1798/1.5/below,0.546704023,37.981530123,1910/1.5/one_high,1910/1.5/below
+compact,BOOST,3,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,38,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,74,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,110,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,148,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,185,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,223,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,260,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,298,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,335,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,373,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,410,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,448,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,485,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,523,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,560,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,598,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,635,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,673,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,710,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,748,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,785,0.0,0.0,1.44454413,zero error,785/0.75/below,0.387126866,17.947522922,785/1.5/below,785/1.0/below
+compact,BOOST,823,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,860,0.0,0.0,2.677274278,zero error,860/0.75/below,0.383719098,52.563547698,860/1.5/one_high,860/1.5/below
+compact,BOOST,898,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,935,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,973,0.0,0.0,4.216885138,zero error,973/0.75/below,0.282252502,53.717386892,973/1.5/one_high,973/1.5/below
+compact,BOOST,1010,0.0,0.0,3.528925708,zero error,1010/0.75/below,0.297071692,107.304962291,1010/1.5/one_high,1010/1.5/below
+compact,BOOST,1048,0.0,0.0,2.033826761,zero error,1048/0.75/below,0.131490719,129.385911817,1048/1.5/one_high,1048/1.0/below
+compact,BOOST,1085,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,1123,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,1160,0.0,0.0,23.463465293,zero error,1160/0.75/below,0.154522815,54.611751492,1160/1.5/one_high,1160/1.5/below
+compact,BOOST,1198,0.0,0.0,9.29213619,zero error,1198/1.0/below,0.374382062,61.598117306,1198/1.5/one_high,1198/0.75/below
+compact,BOOST,1235,0.0,0.0,18.949137357,zero error,1235/0.75/below,0.200025993,54.381643061,1235/1.5/one_high,1235/1.5/below
+compact,BOOST,1273,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,BOOST,1310,0.0,0.0,11.153125875,zero error,1310/0.75/below,0.280252143,76.410014725,1310/1.5/one_high,1310/1.5/below
+compact,BOOST,1348,0.0,0.0,13.820547582,zero error,1348/1.5/below,0.244608815,75.458822671,1348/1.5/one_high,1348/0.75/below
+compact,BOOST,1385,0.0,0.0,32.536334372,zero error,1385/0.75/below,0.245041878,48.104310879,1385/1.5/one_high,1385/1.5/below
+compact,BOOST,1423,0.0,0.0,15.216219749,zero error,1423/0.75/below,0.30604932,74.02175328,1423/1.5/one_high,1423/1.5/below
+compact,BOOST,1498,0.037827752,0.051726141,limit,infinite coefficient,1498/1.5/below,0.037827752,76.80304875,1498/1.5/one_high,1498/0.75/below
+compact,BOOST,1535,0.076599541,0.087157281,limit,infinite coefficient,1535/0.75/below,0.076599541,48.122830715,1535/1.5/one_high,1535/1.5/below
+compact,BOOST,1573,0.01998387,0.143106629,limit,infinite coefficient,1573/0.75/below,0.01998387,47.106189294,1573/1.5/one_high,1573/1.5/below
+compact,BOOST,1610,0.0,0.0,57.844695916,zero error,1610/0.75/below,0.336648342,43.886713741,1610/1.5/one_high,1610/1.5/below
+compact,BOOST,1648,0.009464973,0.009464973,212.543298094,1648/1.5/above,1648/0.75/below,0.303331391,46.557943631,1648/1.5/one_high,1648/1.5/below
+compact,BOOST,1685,0.0,0.0,58.124110372,zero error,1685/0.75/below,0.261225522,64.98199176,1685/1.5/one_high,1685/1.5/below
+compact,BOOST,1723,0.0,0.0,127.435911675,zero error,1723/0.75/below,0.319255045,40.79889923,1723/1.5/one_high,1723/1.5/below
+compact,BOOST,1760,0.090921193,0.090921193,limit,infinite coefficient,1760/1.5/below,0.109004982,48.347612977,1760/1.5/one_high,1760/0.75/below
+compact,BOOST,1798,0.050050082,0.132954837,limit,infinite coefficient,1798/0.75/below,0.050050082,39.588582361,1798/1.5/one_high,1798/1.5/below
+compact,BOOST,1835,0.0,0.177312036,limit,infinite coefficient,1835/0.75/below,0.0,41.883291562,zero error,1835/1.5/below
+compact,BOOST,1873,0.0,0.0,173.383851791,zero error,1873/1.5/below,0.287221569,45.516959067,1873/1.5/one_high,1873/1.0/below
+compact,BOOST,1910,0.0,0.0,56.998109717,zero error,1910/1.5/below,0.546704023,37.981530123,1910/1.5/one_high,1910/1.5/below
+compact,BOOST,all,0.477922596,0.477922596,21.028706105,1273/0.75/below,1798/1.5/below,0.546704023,37.981530123,1910/1.5/one_high,1910/1.5/below
+first,BOOST,3,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,38,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,74,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,110,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,148,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,185,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,260,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,298,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,335,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,373,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,410,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,448,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,485,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,523,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,560,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,598,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,635,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,673,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,710,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,748,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,785,0.0,0.0,1.887747454,zero error,785/1.5/below,0.278555615,47.802731958,785/1.5/one_high,785/0.75/below
+first,BOOST,823,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,860,0.0,0.0,3.586221059,zero error,860/1.5/below,0.257835554,44.234465975,860/1.5/one_high,860/0.75/below
+first,BOOST,898,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,935,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,973,0.0,0.0,4.464380993,zero error,973/1.5/below,0.404974894,65.17082219,973/1.5/one_high,973/0.75/below
+first,BOOST,1010,0.0,0.0,3.587796315,zero error,1010/1.5/below,0.043114299,63.773885981,1010/1.5/one_high,1010/1.5/below
+first,BOOST,1048,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,1085,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,BOOST,1123,0.0,0.191001632,17.984401621,1123/1.0/below,1123/1.5/below,0.0,0.463410768,zero error,1123/1.5/below
+first,BOOST,1160,0.0,0.0,8.202073894,zero error,1160/1.5/below,0.390235649,79.331814175,1160/1.5/one_high,1160/1.5/below
+first,BOOST,1198,0.0,0.0,6.926505844,zero error,1198/1.5/below,0.577908028,88.482135363,1198/1.5/one_high,1198/0.75/below
+first,BOOST,1235,0.0,0.0,9.752783891,zero error,1235/1.5/below,0.387242201,71.567909195,1235/1.5/one_high,1235/1.0/below
+first,BOOST,1273,0.0,0.251677161,10.317711877,1273/1.0/below,1273/1.5/below,0.0,0.539577667,zero error,1273/1.5/below
+first,BOOST,1310,0.0,0.0,12.102310704,zero error,1310/1.5/below,0.101110684,58.77792461,1310/1.5/one_high,1310/1.5/below
+first,BOOST,1348,0.027596157,0.035619726,limit,infinite coefficient,1348/0.75/below,0.027596157,55.878934969,1348/1.5/one_high,1348/1.5/below
+first,BOOST,1385,0.0,0.0,9.878748639,zero error,1385/1.5/below,0.414273258,58.845073095,1385/1.5/one_high,1385/1.5/below
+first,BOOST,1423,0.0,0.0,30.778214462,zero error,1423/1.5/below,0.118083026,57.540904067,1423/1.5/one_high,1423/1.5/below
+first,BOOST,1498,0.0,0.23823331,96.376800955,1498/0.75/below,1498/1.0/below,0.0,9.253557679,zero error,1498/1.5/below
+first,BOOST,1535,0.0,0.0,22.646645898,zero error,1535/0.75/below,0.23120925,56.505213406,1535/1.5/one_high,1535/1.5/below
+first,BOOST,1573,0.100042486,0.135404638,limit,infinite coefficient,1573/0.75/below,0.100042486,50.779580179,1573/1.5/one_high,1573/1.5/below
+first,BOOST,1610,0.0,0.0,18.353841132,zero error,1610/1.5/below,0.478809826,50.202113608,1610/1.5/one_high,1610/1.5/below
+first,BOOST,1648,0.0,0.0,66.994906043,zero error,1648/0.75/below,0.393546056,50.671285996,1648/1.5/one_high,1648/1.5/below
+first,BOOST,1685,0.0,0.0,171.067180078,zero error,1685/0.75/below,0.107470433,55.436297704,1685/1.5/one_high,1685/1.5/below
+first,BOOST,1723,0.0,0.0,34.579702952,zero error,1723/1.5/below,0.514264427,48.334955588,1723/1.5/one_high,1723/1.5/below
+first,BOOST,1760,0.062414773,0.062414773,limit,infinite coefficient,1760/0.75/below,0.074843409,46.980114385,1760/1.5/one_high,1760/1.5/below
+first,BOOST,1798,0.07405476,0.139729455,limit,infinite coefficient,1798/0.75/below,0.07405476,40.296405757,1798/1.5/one_high,1798/1.5/below
+first,BOOST,1835,0.0,0.291834908,29.575772064,1835/0.75/below,1835/1.5/below,0.0,6.419844902,zero error,1835/1.5/below
+first,BOOST,1873,0.036770307,0.138747113,limit,infinite coefficient,1873/1.5/below,0.036770307,37.826781339,1873/1.5/one_high,1873/1.5/below
+first,BOOST,1910,0.096615671,0.096615671,limit,infinite coefficient,1910/0.75/below,0.25686646,31.058444788,1910/1.5/one_high,1910/1.5/below
+first,BOOST,all,0.40667779,0.40667779,29.475209445,298/0.75/above,1873/1.5/below,0.616142313,40.124280549,1910/1.5/one_high,1198/0.75/below
+primary,CC,3,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,38,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,74,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,110,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,148,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,185,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,260,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,298,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,335,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,373,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,410,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,448,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,485,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,523,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,560,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,598,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,635,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,673,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,710,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,748,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,785,0.0,0.0,1.080482281,zero error,785/0.75/below,0.380493609,17.247129787,785/1.5/below,785/1.0/below
+primary,CC,823,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,860,0.0,0.0,1.943078604,zero error,860/0.75/below,0.368233582,15.344104867,860/1.5/below,860/1.0/below
+primary,CC,898,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,935,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,973,0.0,0.0,4.12953048,zero error,973/0.75/below,0.237422666,9.042156167,973/1.5/below,973/1.0/below
+primary,CC,1010,0.0,0.0,2.999491732,zero error,1010/0.75/below,0.323109532,108.93523295,1010/1.5/one_high,1010/1.5/below
+primary,CC,1048,0.0,0.0,1.506519171,zero error,1048/0.75/below,0.106987861,38.863732644,1048/1.0/below,1048/0.75/below
+primary,CC,1085,0.0,0.0,5.200410524,zero error,1085/0.75/below,0.445973918,58.541658759,1085/1.5/one_high,1085/1.5/below
+primary,CC,1123,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,1160,0.0,0.0,6.061250016,zero error,1160/0.75/below,0.399748791,56.031884159,1160/1.5/one_high,1160/1.5/below
+primary,CC,1198,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,1235,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,1273,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC,1310,0.0,0.0,10.030413802,zero error,1310/0.75/below,0.305484178,78.575352459,1310/1.5/one_high,1310/1.5/below
+primary,CC,1348,0.0,0.0,9.536610816,zero error,1348/0.75/below,0.52675262,52.09661104,1348/1.5/one_high,1348/1.5/below
+primary,CC,1423,0.060762855,0.060762855,limit,infinite coefficient,1423/0.75/below,0.076760751,51.033986567,1423/1.5/one_high,1423/1.5/below
+primary,CC,1460,0.0,0.0,37.911044977,zero error,1460/0.75/below,0.276534063,50.040368742,1460/1.5/one_high,1460/1.5/below
+primary,CC,1535,0.0,0.0,16.871116442,zero error,1535/0.75/below,0.307018359,56.991799199,1535/1.5/one_high,1535/1.5/below
+primary,CC,1573,0.0,0.0,48.319472171,zero error,1573/0.75/below,0.31964195,46.711522339,1573/1.5/one_high,1573/1.5/below
+primary,CC,1610,0.0,0.0,27.553366115,zero error,1610/1.5/below,0.323550109,67.451534349,1610/1.5/one_high,1610/1.0/below
+primary,CC,1648,0.0,0.30420012,limit,infinite coefficient,1648/0.75/below,0.0,7.239767009,zero error,1648/1.5/below
+primary,CC,1685,0.0,0.0,90.116030081,zero error,1685/0.75/below,0.255388274,70.48158222,1685/1.5/one_high,1685/1.5/below
+primary,CC,1723,0.063761389,0.192935317,limit,infinite coefficient,1723/0.75/below,0.063761389,45.591531616,1723/1.5/one_high,1723/1.5/below
+primary,CC,1760,0.089904684,0.089904684,limit,infinite coefficient,1760/1.5/below,0.112213547,45.975659387,1760/1.5/one_high,1760/0.75/below
+primary,CC,1798,0.026946226,0.203158412,limit,infinite coefficient,1798/0.75/below,0.026946226,42.624077711,1798/1.5/one_high,1798/1.5/below
+primary,CC,1835,0.059560494,0.169810454,limit,infinite coefficient,1835/0.75/below,0.059560494,43.765808234,1835/1.5/one_high,1835/1.5/below
+primary,CC,1873,0.0,0.0,83.33171055,zero error,1873/0.75/below,0.426144884,42.32845726,1873/1.5/one_high,1873/1.5/below
+primary,CC,all,0.446883819,0.446883819,23.956650156,1273/0.75/below,1835/1.5/below,0.537975333,44.767912901,898/1.5/low_high,1348/1.5/below
+compact,CC,3,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,38,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,74,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,110,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,148,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,185,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,260,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,298,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,335,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,373,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,410,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,448,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,485,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,523,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,560,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,598,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,635,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,673,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,710,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,748,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,785,0.0,0.0,1.080482281,zero error,785/0.75/below,0.380493609,17.247129787,785/1.5/below,785/1.0/below
+compact,CC,823,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,860,0.0,0.0,1.943078604,zero error,860/0.75/below,0.368233582,15.344104867,860/1.5/below,860/1.0/below
+compact,CC,898,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,935,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,973,0.0,0.0,4.12953048,zero error,973/0.75/below,0.237422666,9.042156167,973/1.5/below,973/1.0/below
+compact,CC,1010,0.0,0.0,2.999491732,zero error,1010/0.75/below,0.323109532,108.93523295,1010/1.5/one_high,1010/1.5/below
+compact,CC,1048,0.0,0.0,1.506519171,zero error,1048/0.75/below,0.106987861,38.863732644,1048/1.0/below,1048/0.75/below
+compact,CC,1085,0.0,0.0,5.200410524,zero error,1085/0.75/below,0.445973918,58.541658759,1085/1.5/one_high,1085/1.5/below
+compact,CC,1123,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,1160,0.0,0.0,6.061250016,zero error,1160/0.75/below,0.399748791,56.031884159,1160/1.5/one_high,1160/1.5/below
+compact,CC,1198,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,1235,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,1273,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC,1310,0.0,0.0,10.030413802,zero error,1310/0.75/below,0.305484178,78.575352459,1310/1.5/one_high,1310/1.5/below
+compact,CC,1348,0.0,0.0,9.536610816,zero error,1348/0.75/below,0.52675262,52.09661104,1348/1.5/one_high,1348/1.5/below
+compact,CC,1423,0.060762855,0.060762855,limit,infinite coefficient,1423/0.75/below,0.076760751,51.033986567,1423/1.5/one_high,1423/1.5/below
+compact,CC,1460,0.0,0.0,37.911044977,zero error,1460/0.75/below,0.276534063,50.040368742,1460/1.5/one_high,1460/1.5/below
+compact,CC,1535,0.0,0.0,16.871116442,zero error,1535/0.75/below,0.307018359,56.991799199,1535/1.5/one_high,1535/1.5/below
+compact,CC,1573,0.0,0.0,48.319472171,zero error,1573/0.75/below,0.31964195,46.711522339,1573/1.5/one_high,1573/1.5/below
+compact,CC,1610,0.0,0.0,27.553366115,zero error,1610/1.5/below,0.323550109,67.451534349,1610/1.5/one_high,1610/1.0/below
+compact,CC,1648,0.0,0.30420012,limit,infinite coefficient,1648/0.75/below,0.0,7.239767009,zero error,1648/1.5/below
+compact,CC,1685,0.0,0.0,90.116030081,zero error,1685/0.75/below,0.255388274,70.48158222,1685/1.5/one_high,1685/1.5/below
+compact,CC,1723,0.063761389,0.192935317,limit,infinite coefficient,1723/0.75/below,0.063761389,45.591531616,1723/1.5/one_high,1723/1.5/below
+compact,CC,1760,0.089904684,0.089904684,limit,infinite coefficient,1760/1.5/below,0.112213547,45.975659387,1760/1.5/one_high,1760/0.75/below
+compact,CC,1798,0.026946226,0.203158412,limit,infinite coefficient,1798/0.75/below,0.026946226,42.624077711,1798/1.5/one_high,1798/1.5/below
+compact,CC,1835,0.059560494,0.169810454,limit,infinite coefficient,1835/0.75/below,0.059560494,43.765808234,1835/1.5/one_high,1835/1.5/below
+compact,CC,1873,0.0,0.0,83.33171055,zero error,1873/0.75/below,0.426144884,42.32845726,1873/1.5/one_high,1873/1.5/below
+compact,CC,all,0.446883819,0.446883819,23.956650156,1273/0.75/below,1835/1.5/below,0.537975333,44.767912901,898/1.5/low_high,1348/1.5/below
+first,CC,3,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,38,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,74,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,110,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,148,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,185,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,223,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,260,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,298,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,335,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,373,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,410,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,448,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,485,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,523,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,560,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,598,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,635,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,673,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,710,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,748,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,785,0.0,0.0,1.573277401,zero error,785/1.0/below,0.287169983,49.026434106,785/1.5/one_high,785/1.5/below
+first,CC,823,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,860,0.0,0.0,2.719979549,zero error,860/1.5/below,0.27930693,46.217398302,860/1.5/one_high,860/0.75/below
+first,CC,898,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,935,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,973,0.0,0.0,4.141067006,zero error,973/1.5/below,0.386257448,70.694036951,973/1.5/one_high,973/1.0/below
+first,CC,1010,0.0,0.0,2.115737831,zero error,1010/1.5/below,0.067599383,63.821319295,1010/1.5/one_high,1010/1.5/below
+first,CC,1048,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,1085,0.0,0.0,7.944629969,zero error,1085/1.5/below,0.238645905,44.431876101,1085/1.5/one_high,1085/1.5/below
+first,CC,1123,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,1160,0.0,0.0,5.751122758,zero error,1160/1.5/below,0.381833043,54.659693627,1160/1.5/one_high,1160/0.75/below
+first,CC,1198,0.0,0.0,5.152231045,zero error,1198/1.5/below,0.074895019,79.835934785,1198/1.5/one_high,1198/1.5/below
+first,CC,1235,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,1273,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC,1310,0.0,0.0,7.953376619,zero error,1310/1.5/below,0.140512568,61.149909592,1310/1.5/one_high,1310/1.5/below
+first,CC,1348,0.0,0.0,11.236362743,zero error,1348/1.5/below,0.400413128,45.163535104,1348/1.5/one_high,1348/1.5/below
+first,CC,1423,0.0,0.0,32.407337075,zero error,1423/0.75/below,0.221483555,60.444376673,1423/1.5/one_high,1423/1.5/below
+first,CC,1460,0.0,0.0,11.921797648,zero error,1460/1.5/below,0.497265189,65.501744128,1460/1.5/one_high,1460/1.5/below
+first,CC,1535,0.0,0.0,8.739535403,zero error,1535/1.5/below,0.448821493,67.332626887,1535/1.5/one_high,1535/1.5/below
+first,CC,1573,0.0,0.0,20.099296654,zero error,1573/1.5/below,0.489883201,55.523628812,1573/1.5/one_high,1573/1.5/below
+first,CC,1610,0.002031505,0.002031505,limit,infinite coefficient,1610/0.75/below,0.088814647,52.514872471,1610/1.5/one_high,1610/1.5/below
+first,CC,1648,0.0,0.3676255,57.574128557,1648/0.75/below,1648/1.5/below,0.0,8.279545965,zero error,1648/1.5/below
+first,CC,1685,0.012811147,0.012811147,limit,infinite coefficient,1685/0.75/below,0.098836938,59.640789299,1685/1.5/one_high,1685/1.5/below
+first,CC,1723,0.108660973,0.108660973,limit,infinite coefficient,1723/0.75/below,0.182930224,50.390353873,1723/1.5/one_high,1723/1.5/below
+first,CC,1760,0.062172841,0.062172841,limit,infinite coefficient,1760/0.75/below,0.091671027,45.237537708,1760/1.5/one_high,1760/1.5/below
+first,CC,1798,0.036368319,0.245291775,limit,infinite coefficient,1798/0.75/below,0.036368319,42.927226945,1798/1.5/one_high,1798/1.5/below
+first,CC,1835,0.0,0.295609077,31.360559986,1835/0.75/below,1835/1.5/below,0.0,13.316170722,zero error,1835/1.5/below
+first,CC,1873,0.0,0.0,79.852383801,zero error,1873/1.5/below,0.427992686,42.390217837,1873/1.5/one_high,1873/1.0/below
+first,CC,all,0.39449913,0.39449913,37.002190893,185/0.75/below,1648/1.5/below,0.578099486,33.451017889,523/0.75/below,1573/1.5/below
+primary,CC2,4,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,41,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,79,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,116,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,154,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,191,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,229,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,266,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,304,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,341,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,379,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,416,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,454,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,491,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,529,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,566,0.0,0.0,0.198281205,zero error,566/0.75/below,0.375642015,18.830933318,566/1.0/below,566/0.75/below
+primary,CC2,604,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,641,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,679,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,716,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,754,0.0,0.01293435,17.502012754,754/1.0/below,754/0.75/below,0.0,8.703733635,zero error,754/0.75/below
+primary,CC2,791,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,829,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,866,0.0,0.0,2.910828376,zero error,866/0.75/below,0.477941028,72.370754348,866/1.5/one_high,866/1.5/below
+primary,CC2,904,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,941,0.0,0.0,3.908861989,zero error,941/0.75/below,0.395386692,58.895798749,941/1.5/one_high,941/1.5/below
+primary,CC2,979,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,1016,0.0,0.0,4.58999705,zero error,1016/0.75/below,0.474340061,68.915007781,1016/1.5/one_high,1016/0.75/below
+primary,CC2,1054,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,1091,0.0,0.0,4.25001237,zero error,1091/0.75/below,0.176889081,138.184347301,1091/1.5/one_high,1091/0.75/below
+primary,CC2,1129,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,1166,0.0,0.0,6.223111368,zero error,1166/0.75/below,0.468335353,63.784075072,1166/1.5/one_high,1166/1.5/below
+primary,CC2,1204,0.0,0.0,44.6889574,zero error,1204/0.75/below,0.122446627,61.019077531,1204/1.5/one_high,1204/1.5/below
+primary,CC2,1241,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,1279,0.0,0.0,14.094246631,zero error,1279/1.5/below,0.157858949,109.020522898,1279/1.5/one_high,1279/0.75/below
+primary,CC2,1316,0.0,0.0,11.815931454,zero error,1316/0.75/below,0.301309331,56.02389662,1316/1.5/one_high,1316/1.5/below
+primary,CC2,1354,0.0,0.0,10.280143772,zero error,1354/0.75/below,0.230740248,132.485455107,1354/1.5/one_high,1354/1.0/below
+primary,CC2,1391,0.0,0.0,10.429402787,zero error,1391/1.5/below,0.42559794,78.440629028,1391/1.5/one_high,1391/0.75/below
+primary,CC2,1429,0.0,0.0,10.870279063,zero error,1429/0.75/below,0.354903997,84.557420832,1429/1.5/one_high,1429/1.5/below
+primary,CC2,1466,0.0,0.0,112.787194724,zero error,1466/0.75/below,0.139647044,57.653403494,1466/1.5/one_high,1466/1.5/below
+primary,CC2,1504,0.0,0.248132833,limit,infinite coefficient,1504/1.5/below,0.0,3.887771637,zero error,1504/0.75/below
+primary,CC2,1541,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,1579,0.0,0.0,52.704654,zero error,1579/0.75/below,0.184873042,59.958985701,1579/1.5/one_high,1579/1.5/below
+primary,CC2,1616,0.0,0.0,34.921052241,zero error,1616/0.75/below,0.221551423,60.524607249,1616/1.5/one_high,1616/1.5/below
+primary,CC2,1654,0.0,0.0,17.880676736,zero error,1654/0.75/below,0.420025959,57.51498784,1654/1.5/one_high,1654/1.5/below
+primary,CC2,1691,0.0,0.0,18.345187566,zero error,1691/0.75/below,0.41138474,72.368674477,1691/1.5/one_high,1691/1.5/below
+primary,CC2,1729,0.0,0.0,459.617221807,zero error,1729/0.75/below,0.103245995,52.902355636,1729/1.5/one_high,1729/1.5/below
+primary,CC2,1766,0.012221525,0.083430635,limit,infinite coefficient,1766/0.75/below,0.012221525,48.572606497,1766/1.5/one_high,1766/1.5/below
+primary,CC2,1804,0.0,0.0,142.282093425,zero error,1804/0.75/below,0.145429553,49.309353312,1804/1.5/one_high,1804/1.5/below
+primary,CC2,1841,0.0,0.0,337.894065598,zero error,1841/0.75/below,0.159221697,45.188886653,1841/1.5/one_high,1841/1.5/below
+primary,CC2,1879,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,CC2,all,0.406995193,0.406995193,13.501455756,1541/1.0/below,1841/1.5/below,0.482406261,54.366452624,191/1.5/low_high,1016/0.75/below
+compact,CC2,4,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,41,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,79,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,116,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,154,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,191,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,229,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,266,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,304,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,341,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,379,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,416,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,454,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,491,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,529,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,566,0.0,0.0,0.198281205,zero error,566/0.75/below,0.375642015,18.830933318,566/1.0/below,566/0.75/below
+compact,CC2,604,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,641,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,679,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,716,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,754,0.0,0.01293435,17.502012754,754/1.0/below,754/0.75/below,0.0,8.703733635,zero error,754/0.75/below
+compact,CC2,791,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,829,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,866,0.0,0.0,2.910828376,zero error,866/0.75/below,0.477941028,72.370754348,866/1.5/one_high,866/1.5/below
+compact,CC2,904,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,941,0.0,0.0,3.908861989,zero error,941/0.75/below,0.395386692,58.895798749,941/1.5/one_high,941/1.5/below
+compact,CC2,979,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,1016,0.0,0.0,4.58999705,zero error,1016/0.75/below,0.474340061,68.915007781,1016/1.5/one_high,1016/0.75/below
+compact,CC2,1054,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,1091,0.0,0.0,4.25001237,zero error,1091/0.75/below,0.176889081,138.184347301,1091/1.5/one_high,1091/0.75/below
+compact,CC2,1129,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,1166,0.0,0.0,6.223111368,zero error,1166/0.75/below,0.468335353,63.784075072,1166/1.5/one_high,1166/1.5/below
+compact,CC2,1204,0.0,0.0,44.6889574,zero error,1204/0.75/below,0.122446627,61.019077531,1204/1.5/one_high,1204/1.5/below
+compact,CC2,1241,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,1279,0.0,0.0,14.094246631,zero error,1279/1.5/below,0.157858949,109.020522898,1279/1.5/one_high,1279/0.75/below
+compact,CC2,1316,0.0,0.0,11.815931454,zero error,1316/0.75/below,0.301309331,56.02389662,1316/1.5/one_high,1316/1.5/below
+compact,CC2,1354,0.0,0.0,10.280143772,zero error,1354/0.75/below,0.230740248,132.485455107,1354/1.5/one_high,1354/1.0/below
+compact,CC2,1391,0.0,0.0,10.429402787,zero error,1391/1.5/below,0.42559794,78.440629028,1391/1.5/one_high,1391/0.75/below
+compact,CC2,1429,0.0,0.0,10.870279063,zero error,1429/0.75/below,0.354903997,84.557420832,1429/1.5/one_high,1429/1.5/below
+compact,CC2,1466,0.0,0.0,112.787194724,zero error,1466/0.75/below,0.139647044,57.653403494,1466/1.5/one_high,1466/1.5/below
+compact,CC2,1504,0.0,0.248132833,limit,infinite coefficient,1504/1.5/below,0.0,3.887771637,zero error,1504/0.75/below
+compact,CC2,1541,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,CC2,1579,0.0,0.0,52.704654,zero error,1579/0.75/below,0.184873042,59.958985701,1579/1.5/one_high,1579/1.5/below
+compact,CC2,1616,0.0,0.0,34.921052241,zero error,1616/0.75/below,0.221551423,60.524607249,1616/1.5/one_high,1616/1.5/below
+compact,CC2,1654,0.0,0.0,17.880676736,zero error,1654/0.75/below,0.420025959,57.51498784,1654/1.5/one_high,1654/1.5/below
+compact,CC2,1691,0.0,0.0,18.345187566,zero error,1691/0.75/below,0.41138474,72.368674477,1691/1.5/one_high,1691/1.5/below
+compact,CC2,1729,0.0,0.0,459.617221807,zero error,1729/0.75/below,0.103245995,52.902355636,1729/1.5/one_high,1729/1.5/below
+compact,CC2,1766,0.012221525,0.083430635,limit,infinite coefficient,1766/0.75/below,0.012221525,48.572606497,1766/1.5/one_high,1766/1.5/below
+compact,CC2,1804,0.0,0.0,142.282093425,zero error,1804/0.75/below,0.145429553,49.309353312,1804/1.5/one_high,1804/1.5/below
+compact,CC2,1841,0.0,0.0,337.894065598,zero error,1841/0.75/below,0.159221697,45.188886653,1841/1.5/one_high,1841/1.5/below
+compact,CC2,all,0.406995193,0.406995193,13.501455756,1541/1.0/below,1841/1.5/below,0.482406261,54.366452624,191/1.5/low_high,1016/0.75/below
+first,CC2,4,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,41,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,79,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,116,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,154,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,191,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,229,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,266,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,304,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,341,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,379,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,416,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,454,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,491,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,529,0.0,0.0,1.526574294,zero error,529/0.75/below,0.316556613,121.176864295,529/1.5/one_high,529/0.75/below
+first,CC2,566,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,604,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,641,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,679,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,716,0.0,0.0,1.480473602,zero error,716/1.5/below,0.316782732,136.94539651,716/1.5/one_high,716/1.5/below
+first,CC2,754,0.0,0.0,0.969364289,zero error,754/1.5/below,0.069250391,55.316898619,754/1.5/one_high,754/1.5/below
+first,CC2,791,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,829,0.0,0.0,3.173318162,zero error,829/1.5/below,0.041589714,73.265309978,829/0.75/above,829/1.5/below
+first,CC2,866,0.0,0.0,1.887121833,zero error,866/1.5/below,0.260201371,50.321161812,866/1.5/one_high,866/1.5/below
+first,CC2,904,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,941,0.0,0.0,2.780349542,zero error,941/1.5/below,0.376821939,57.206913153,941/1.5/one_high,941/0.75/below
+first,CC2,979,0.04823685,0.04823685,6.723566922,979/0.75/below,979/1.5/below,0.068522849,92.270884295,979/1.5/one_high,979/1.5/below
+first,CC2,1016,0.0,0.0,3.656216744,zero error,1016/1.5/below,0.217188078,47.046052622,1016/1.5/one_high,1016/1.5/below
+first,CC2,1054,0.0,0.059131978,14.085769036,1054/0.75/below,1054/1.5/below,0.0,10.826480852,zero error,1054/1.5/below
+first,CC2,1091,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,1129,0.0,0.179034256,17.819618285,1129/0.75/below,1129/1.5/below,0.0,1.036602361,zero error,1129/1.5/below
+first,CC2,1166,0.0,0.0,5.756000803,zero error,1166/1.5/below,0.203891285,45.031579262,1166/1.5/one_high,1166/1.5/below
+first,CC2,1204,0.0,0.0,9.550913882,zero error,1204/1.5/below,0.377633894,95.913916744,1204/1.5/one_high,1204/1.5/below
+first,CC2,1241,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,1279,0.0,0.124753979,47.155126516,1279/0.75/below,1279/1.5/below,0.0,15.60480618,zero error,1279/1.5/below
+first,CC2,1316,0.0,0.0,7.527998214,zero error,1316/1.5/below,0.395433048,63.71467281,1316/1.5/one_high,1316/1.5/below
+first,CC2,1354,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,1391,0.0,0.0,5.413213889,zero error,1391/1.5/below,0.109751537,50.604712815,1391/1.5/one_high,1391/1.5/below
+first,CC2,1429,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,1466,0.0,0.0,12.356331362,zero error,1466/1.5/below,0.333864595,75.341548443,1466/1.5/one_high,1466/1.5/below
+first,CC2,1504,0.0,0.315441552,65.732654101,1504/0.75/below,1504/1.0/below,0.0,4.265003545,zero error,1504/1.5/below
+first,CC2,1541,0.0,0.318478656,11.74421773,1541/1.0/below,1541/1.5/below,0.0,2.48995307,zero error,1541/1.5/below
+first,CC2,1579,0.0,0.0,16.433411271,zero error,1579/1.5/below,0.404480763,80.927461504,1579/1.5/one_high,1579/1.5/below
+first,CC2,1616,0.0,0.0,15.167976072,zero error,1616/1.5/below,0.448573568,82.085809622,1616/1.5/one_high,1616/1.5/below
+first,CC2,1654,0.0,0.0,15.975819639,zero error,1654/1.5/below,0.578722443,70.221561519,1654/1.5/one_high,1654/1.0/below
+first,CC2,1691,0.0,0.0,12.055040303,zero error,1691/1.5/below,0.127542534,52.521796968,1691/1.5/one_high,1691/1.5/below
+first,CC2,1729,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,1766,0.013337272,0.055385439,69.559592539,1766/0.75/below,1766/1.0/below,0.013337272,48.619212449,1766/1.5/one_high,1766/1.5/below
+first,CC2,1804,0.0,0.0,85.980279255,zero error,1804/1.5/below,0.188384596,51.231617595,1804/1.5/one_high,1804/1.5/below
+first,CC2,1841,0.0,0.0,51.314181273,zero error,1841/1.5/below,0.138426268,44.440325433,1841/1.5/one_high,1841/1.5/below
+first,CC2,1879,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,CC2,all,0.344729424,0.344729424,21.155548938,1541/1.0/below,1504/1.5/below,0.595703892,57.917903316,191/1.5/low_high,1654/1.0/below
+primary,NEGPulse,3,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,38,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,74,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,110,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,148,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,185,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,223,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,260,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,298,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,335,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,373,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,410,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,448,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,485,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,523,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,560,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,598,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,635,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,673,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,710,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,748,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,785,0.0,0.0,2.120137845,zero error,785/0.75/below,0.427313239,12.973202592,785/1.5/below,785/1.0/below
+primary,NEGPulse,823,0.0,0.0,2.419960169,zero error,823/0.75/below,0.408311887,11.253559976,823/1.5/below,823/1.0/below
+primary,NEGPulse,860,0.0,0.0,3.363779417,zero error,860/0.75/below,0.413835292,50.103497213,860/1.5/one_high,860/1.5/below
+primary,NEGPulse,898,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,935,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,973,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,1010,0.0,0.0,3.814664002,zero error,1010/0.75/below,0.365586418,75.990116252,1010/1.5/one_high,1010/1.5/below
+primary,NEGPulse,1048,0.0,0.0,13.003787307,zero error,1048/0.75/below,0.145029763,51.0412271,1048/1.5/one_high,1048/1.5/below
+primary,NEGPulse,1085,0.0,0.0,5.304594545,zero error,1085/0.75/below,0.478280092,53.882708152,1085/1.5/one_high,1085/1.5/below
+primary,NEGPulse,1133,0.0,0.0,12.75342156,zero error,1133/0.75/below,0.22136758,49.829959972,1133/1.5/one_high,1133/1.5/below
+primary,NEGPulse,1170,0.0,0.0,6.098046325,zero error,1170/0.75/below,0.381499165,53.929772033,1170/1.5/one_high,1170/1.5/below
+primary,NEGPulse,1208,0.0,0.0,7.726196305,zero error,1208/0.75/below,0.282375289,45.202241652,1208/1.5/one_high,1208/1.5/below
+primary,NEGPulse,1245,0.0,0.0,7.517229798,zero error,1245/0.75/below,0.116140815,107.923418964,1245/1.5/one_high,1245/0.75/below
+primary,NEGPulse,1283,0.0,0.0,7.868553636,zero error,1283/0.75/below,0.445974593,51.663336701,1283/1.5/one_high,1283/1.5/below
+primary,NEGPulse,1320,0.0,0.0,7.982793171,zero error,1320/1.0/below,0.480402223,55.663087458,1320/1.5/one_high,1320/1.5/below
+primary,NEGPulse,1358,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,1395,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,1433,0.0,0.0,15.785383743,zero error,1433/0.75/below,0.317769765,47.454126283,1433/1.5/one_high,1433/1.5/below
+primary,NEGPulse,1470,0.0,0.0,12.382066933,zero error,1470/0.75/below,0.400349578,47.824567624,1470/1.5/one_high,1470/1.5/below
+primary,NEGPulse,1508,0.0,0.0,17.005075072,zero error,1508/0.75/below,0.286925072,50.405492229,1508/1.5/one_high,1508/1.5/below
+primary,NEGPulse,1545,0.0,0.0,15.048430354,zero error,1545/1.5/below,0.391896354,60.276722389,1545/1.5/one_high,1545/0.75/below
+primary,NEGPulse,1583,0.0,0.173474315,limit,infinite coefficient,1583/0.75/below,0.0,36.638019636,zero error,1583/1.5/below
+primary,NEGPulse,1620,0.0,0.0,74.27251409,zero error,1620/0.75/below,0.192375615,48.90717036,1620/1.5/one_high,1620/1.5/below
+primary,NEGPulse,1658,0.0,0.0,28.440603607,zero error,1658/0.75/below,0.307770603,49.001448312,1658/1.5/one_high,1658/1.5/below
+primary,NEGPulse,1695,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,NEGPulse,1733,0.033442878,0.033442878,7778.060566547,1733/0.75/above,1733/1.5/below,0.12811619,56.393563574,1733/1.5/one_high,1733/0.75/below
+primary,NEGPulse,all,0.416390961,0.416390961,9.994521897,1695/1.0/below,1733/1.5/below,0.500020928,41.779313132,898/1.5/low_high,1320/1.5/below
+compact,NEGPulse,3,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,38,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,74,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,110,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,148,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,185,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,223,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,260,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,298,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,335,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,373,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,410,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,448,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,485,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,523,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,560,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,598,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,635,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,673,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,710,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,748,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,785,0.0,0.0,2.120137845,zero error,785/0.75/below,0.427313239,12.973202592,785/1.5/below,785/1.0/below
+compact,NEGPulse,823,0.0,0.0,2.419960169,zero error,823/0.75/below,0.408311887,11.253559976,823/1.5/below,823/1.0/below
+compact,NEGPulse,860,0.0,0.0,3.363779417,zero error,860/0.75/below,0.413835292,50.103497213,860/1.5/one_high,860/1.5/below
+compact,NEGPulse,898,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,935,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,973,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,1010,0.0,0.0,3.814664002,zero error,1010/0.75/below,0.365586418,75.990116252,1010/1.5/one_high,1010/1.5/below
+compact,NEGPulse,1048,0.0,0.0,13.003787307,zero error,1048/0.75/below,0.145029763,51.0412271,1048/1.5/one_high,1048/1.5/below
+compact,NEGPulse,1085,0.0,0.0,5.304594545,zero error,1085/0.75/below,0.478280092,53.882708152,1085/1.5/one_high,1085/1.5/below
+compact,NEGPulse,1133,0.0,0.0,12.75342156,zero error,1133/0.75/below,0.22136758,49.829959972,1133/1.5/one_high,1133/1.5/below
+compact,NEGPulse,1170,0.0,0.0,6.098046325,zero error,1170/0.75/below,0.381499165,53.929772033,1170/1.5/one_high,1170/1.5/below
+compact,NEGPulse,1208,0.0,0.0,7.726196305,zero error,1208/0.75/below,0.282375289,45.202241652,1208/1.5/one_high,1208/1.5/below
+compact,NEGPulse,1245,0.0,0.0,7.517229798,zero error,1245/0.75/below,0.116140815,107.923418964,1245/1.5/one_high,1245/0.75/below
+compact,NEGPulse,1283,0.0,0.0,7.868553636,zero error,1283/0.75/below,0.445974593,51.663336701,1283/1.5/one_high,1283/1.5/below
+compact,NEGPulse,1320,0.0,0.0,7.982793171,zero error,1320/1.0/below,0.480402223,55.663087458,1320/1.5/one_high,1320/1.5/below
+compact,NEGPulse,1358,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,1395,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,1433,0.0,0.0,15.785383743,zero error,1433/0.75/below,0.317769765,47.454126283,1433/1.5/one_high,1433/1.5/below
+compact,NEGPulse,1470,0.0,0.0,12.382066933,zero error,1470/0.75/below,0.400349578,47.824567624,1470/1.5/one_high,1470/1.5/below
+compact,NEGPulse,1508,0.0,0.0,17.005075072,zero error,1508/0.75/below,0.286925072,50.405492229,1508/1.5/one_high,1508/1.5/below
+compact,NEGPulse,1545,0.0,0.0,15.048430354,zero error,1545/1.5/below,0.391896354,60.276722389,1545/1.5/one_high,1545/0.75/below
+compact,NEGPulse,1583,0.0,0.173474315,limit,infinite coefficient,1583/0.75/below,0.0,36.638019636,zero error,1583/1.5/below
+compact,NEGPulse,1620,0.0,0.0,74.27251409,zero error,1620/0.75/below,0.192375615,48.90717036,1620/1.5/one_high,1620/1.5/below
+compact,NEGPulse,1658,0.0,0.0,28.440603607,zero error,1658/0.75/below,0.307770603,49.001448312,1658/1.5/one_high,1658/1.5/below
+compact,NEGPulse,1695,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,NEGPulse,1733,0.033442878,0.033442878,7778.060566547,1733/0.75/above,1733/1.5/below,0.12811619,56.393563574,1733/1.5/one_high,1733/0.75/below
+compact,NEGPulse,all,0.416390961,0.416390961,9.994521897,1695/1.0/below,1733/1.5/below,0.500020928,41.779313132,898/1.5/low_high,1320/1.5/below
+first,NEGPulse,3,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,38,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,74,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,110,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,148,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,185,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,223,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,260,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,298,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,335,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,373,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,410,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,448,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,485,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,523,0.0,0.0,1.564005916,zero error,523/1.0/below,0.549169023,107.844595255,523/1.5/one_high,523/1.5/below
+first,NEGPulse,560,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,598,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,635,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,673,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,710,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,748,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,785,0.0,0.0,2.070236379,zero error,785/1.5/below,0.266657645,42.873325514,785/1.5/one_high,785/1.5/below
+first,NEGPulse,823,0.0,0.0,1.629662445,zero error,823/1.5/below,0.269906618,43.023271682,823/1.5/one_high,823/1.5/below
+first,NEGPulse,860,0.0,0.0,3.345882374,zero error,860/1.5/below,0.242400426,41.055788335,860/1.5/one_high,860/1.5/below
+first,NEGPulse,898,0.0,0.150221387,5.60945341,898/0.75/below,898/1.5/below,0.0,2.968296964,zero error,898/1.5/below
+first,NEGPulse,935,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,973,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,1010,0.0,0.0,2.947585585,zero error,1010/1.5/below,0.108212992,52.406427516,1010/1.5/one_high,1010/1.5/below
+first,NEGPulse,1048,0.0,0.0,6.954907816,zero error,1048/1.5/below,0.412107893,74.216411183,1048/1.5/one_high,1048/1.5/below
+first,NEGPulse,1085,0.0,0.0,6.600819739,zero error,1085/1.5/below,0.251389699,42.020623358,1085/1.5/one_high,1085/1.5/below
+first,NEGPulse,1133,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,1170,0.0,0.0,4.266424605,zero error,1170/1.5/below,0.350507054,51.878597859,1170/1.5/one_high,1170/0.75/below
+first,NEGPulse,1208,0.0,0.0,15.404165321,zero error,1208/1.5/below,0.269376273,44.586789209,1208/1.5/one_high,1208/1.5/below
+first,NEGPulse,1245,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,1283,0.0,0.0,12.190787375,zero error,1283/1.5/below,0.351967327,46.552957977,1283/1.5/one_high,1283/1.5/below
+first,NEGPulse,1320,0.0,0.0,10.098567769,zero error,1320/1.5/below,0.199983211,41.267839162,1320/1.5/one_high,1320/1.5/below
+first,NEGPulse,1358,0.0,0.256657755,23.334600849,1358/1.0/below,1358/1.5/below,0.0,3.252867228,zero error,1358/1.5/below
+first,NEGPulse,1395,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,NEGPulse,1433,0.0,0.0,14.051097983,zero error,1433/1.5/below,0.43610717,53.697510012,1433/1.5/one_high,1433/1.5/below
+first,NEGPulse,1470,0.0,0.0,9.585073101,zero error,1470/1.5/below,0.484478314,52.10880219,1470/1.5/one_high,1470/1.5/below
+first,NEGPulse,1508,0.0,0.0,3.728793671,zero error,1508/1.5/below,0.430976924,58.863786926,1508/1.5/one_high,1508/1.0/below
+first,NEGPulse,1545,0.0,0.0,13.834336283,zero error,1545/1.5/below,0.097070914,44.88836568,1545/1.5/one_high,1545/1.5/below
+first,NEGPulse,1583,0.003581918,0.003581918,123.924631893,1583/1.5/above,1583/0.75/below,0.238309824,68.280656699,1583/1.5/one_high,1583/1.5/below
+first,NEGPulse,1620,0.0,0.0,14.334138477,zero error,1620/1.5/below,0.414638047,60.824007148,1620/1.5/one_high,1620/1.5/below
+first,NEGPulse,1658,0.0,0.0,17.586323708,zero error,1658/1.5/below,0.564023165,63.168117826,1658/1.5/one_high,1658/1.5/below
+first,NEGPulse,1695,0.0,0.286618392,14.053154209,1695/1.0/below,1695/1.5/below,0.0,4.549505848,zero error,1695/1.5/below
+first,NEGPulse,1733,0.045213348,0.093670382,limit,infinite coefficient,1733/0.75/below,0.045213348,52.482817047,1733/1.5/one_high,1733/1.5/below
+first,NEGPulse,all,0.309915915,0.309915915,22.655782489,1695/1.0/below,1733/1.5/below,0.626134992,42.434232368,898/1.5/low_high,1658/1.5/below
+primary,RESTPulse,3,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,38,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,74,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,110,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,148,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,185,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,223,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,260,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,298,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,335,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,373,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,410,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,448,0.0,0.0,0.066456048,zero error,448/0.75/below,0.411816252,3.964923292,448/1.0/below,448/0.75/below
+primary,RESTPulse,485,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,523,0.0,0.0,0.060075047,zero error,523/0.75/below,0.383225936,8.10199646,523/1.0/below,523/0.75/below
+primary,RESTPulse,560,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,598,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,635,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,673,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,710,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,748,0.0,0.0,2.022634328,zero error,748/0.75/below,0.278938058,10.265404864,748/1.5/below,748/1.0/below
+primary,RESTPulse,785,0.0,0.0,2.336104278,zero error,785/0.75/below,0.385147239,68.719296042,785/1.5/one_high,785/1.5/below
+primary,RESTPulse,823,0.0,0.0,3.007044365,zero error,823/0.75/below,0.264802824,99.174858538,823/1.5/one_high,823/0.75/below
+primary,RESTPulse,860,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,898,0.0,0.0,5.316579371,zero error,898/0.75/below,0.209436757,59.627335691,898/1.5/one_high,898/1.5/below
+primary,RESTPulse,935,0.0,0.0,10.980680281,zero error,935/0.75/below,0.160614312,69.601331796,935/1.5/one_high,935/1.5/below
+primary,RESTPulse,973,0.0,0.0,6.402983354,zero error,973/0.75/below,0.247988499,72.237843461,973/1.5/one_high,973/1.5/below
+primary,RESTPulse,1010,0.0,0.0,5.318124012,zero error,1010/0.75/below,0.46764246,73.263637029,1010/1.5/one_high,1010/1.0/below
+primary,RESTPulse,1048,0.0,0.0,79.815569816,zero error,1048/0.75/below,0.100309732,60.528952158,1048/1.5/one_high,1048/1.5/below
+primary,RESTPulse,1085,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,1123,0.0,0.0,7.001169141,zero error,1123/1.0/below,0.450714472,60.550622146,1123/1.5/one_high,1123/1.5/below
+primary,RESTPulse,1160,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,1198,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,1235,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,1273,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+primary,RESTPulse,1310,0.0,0.0,200.703509822,zero error,1310/0.75/below,0.067887977,50.917310412,1310/1.5/one_high,1310/1.5/below
+primary,RESTPulse,1348,0.0,0.0,103.122998216,zero error,1348/0.75/below,0.082445368,51.587585661,1348/1.5/one_high,1348/1.5/below
+primary,RESTPulse,all,0.264588784,0.264588784,6.832088342,1273/1.0/below,1348/1.0/below,0.490793023,41.619709148,448/1.5/below,1010/1.0/below
+compact,RESTPulse,3,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,38,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,74,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,110,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,148,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,185,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,260,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,298,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,335,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,373,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,410,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,448,0.0,0.0,0.066456048,zero error,448/0.75/below,0.411816252,3.964923292,448/1.0/below,448/0.75/below
+compact,RESTPulse,485,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,523,0.0,0.0,0.060075047,zero error,523/0.75/below,0.383225936,8.10199646,523/1.0/below,523/0.75/below
+compact,RESTPulse,560,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,598,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,635,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,673,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,710,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,748,0.0,0.0,2.022634328,zero error,748/0.75/below,0.278938058,10.265404864,748/1.5/below,748/1.0/below
+compact,RESTPulse,785,0.0,0.0,2.336104278,zero error,785/0.75/below,0.385147239,68.719296042,785/1.5/one_high,785/1.5/below
+compact,RESTPulse,823,0.0,0.0,3.007044365,zero error,823/0.75/below,0.264802824,99.174858538,823/1.5/one_high,823/0.75/below
+compact,RESTPulse,860,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,898,0.0,0.0,5.316579371,zero error,898/0.75/below,0.209436757,59.627335691,898/1.5/one_high,898/1.5/below
+compact,RESTPulse,935,0.0,0.0,10.980680281,zero error,935/0.75/below,0.160614312,69.601331796,935/1.5/one_high,935/1.5/below
+compact,RESTPulse,973,0.0,0.0,6.402983354,zero error,973/0.75/below,0.247988499,72.237843461,973/1.5/one_high,973/1.5/below
+compact,RESTPulse,1010,0.0,0.0,5.318124012,zero error,1010/0.75/below,0.46764246,73.263637029,1010/1.5/one_high,1010/1.0/below
+compact,RESTPulse,1048,0.0,0.0,79.815569816,zero error,1048/0.75/below,0.100309732,60.528952158,1048/1.5/one_high,1048/1.5/below
+compact,RESTPulse,1085,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,1123,0.0,0.0,7.001169141,zero error,1123/1.0/below,0.450714472,60.550622146,1123/1.5/one_high,1123/1.5/below
+compact,RESTPulse,1160,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,1198,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,1235,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,1273,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+compact,RESTPulse,1310,0.0,0.0,200.703509822,zero error,1310/0.75/below,0.067887977,50.917310412,1310/1.5/one_high,1310/1.5/below
+compact,RESTPulse,1348,0.0,0.0,103.122998216,zero error,1348/0.75/below,0.082445368,51.587585661,1348/1.5/one_high,1348/1.5/below
+compact,RESTPulse,all,0.264588784,0.264588784,6.832088342,1273/1.0/below,1348/1.0/below,0.490793023,41.619709148,448/1.5/below,1010/1.0/below
+first,RESTPulse,3,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,38,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,74,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,110,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,148,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,185,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,223,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,260,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,298,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,335,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,373,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,410,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,448,0.0,0.0,1.881527599,zero error,448/0.75/below,0.664108795,83.981038681,448/1.5/one_high,448/1.5/below
+first,RESTPulse,485,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,523,0.0,0.0,0.750479027,zero error,523/0.75/below,0.185401211,45.985450285,523/1.5/one_high,523/0.75/below
+first,RESTPulse,560,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,598,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,635,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,673,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,710,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,748,0.0,0.0,1.678681821,zero error,748/0.75/below,0.409381327,73.034372237,748/1.5/one_high,748/0.75/below
+first,RESTPulse,785,0.0,0.0,0.480784384,zero error,785/1.5/below,0.256844708,57.278567113,785/1.5/one_high,785/1.5/below
+first,RESTPulse,823,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,860,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,898,0.0,0.0,9.567946398,zero error,898/1.5/below,0.328630743,71.591736636,898/1.5/one_high,898/0.75/below
+first,RESTPulse,935,0.0,0.0,6.944502992,zero error,935/1.5/below,0.263408783,82.91435163,935/1.5/one_high,935/1.5/below
+first,RESTPulse,973,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,1010,0.0,0.0,2.810106485,zero error,1010/1.5/below,0.187568718,49.480399333,1010/1.5/one_high,1010/1.5/below
+first,RESTPulse,1085,0.0,0.0,11.148624411,zero error,1085/1.5/below,0.124839977,84.763318305,1085/1.5/one_high,1085/1.5/below
+first,RESTPulse,1123,0.0,0.0,12.958076348,zero error,1123/1.5/below,0.357187431,53.810083547,1123/1.5/one_high,1123/1.0/below
+first,RESTPulse,1160,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,1198,0.0,0.24109745,23.705242,1198/1.0/below,1198/1.5/below,0.0,2.569143272,zero error,1198/1.5/below
+first,RESTPulse,1235,0.0,0.244802647,22.756369119,1235/1.0/below,1235/1.5/below,0.0,0.34971643,zero error,1235/1.5/below
+first,RESTPulse,1273,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,1310,0.0,0.0,0.0,zero slope,zero slope,0.0,0.0,zero slope,zero slope
+first,RESTPulse,1348,0.0,0.0,40.156159937,zero error,1348/1.5/below,0.142489324,54.597905346,1348/1.5/one_high,1348/1.5/below
+first,RESTPulse,all,0.282196293,0.282196293,10.076072739,1273/1.5/below,1348/1.5/below,0.664108795,83.981038681,448/1.5/one_high,448/1.5/below

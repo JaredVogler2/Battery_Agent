@@ -46,5 +46,7 @@ GitHub reported public visibility for JaredVogler2/Battery_Agent on the review d
 | C40–C42 | [Size uncertainty](../manuscripts/diffusivity-bins/), [step responses](../manuscripts/path-spread/) and [size moments](../manuscripts/size-moments/) | Mathematical model comparisons, synthetic examples and aggregate results. No source workbook or proposed particle design |
 | A39–A45 | [Sodium and Samsung](../manuscripts/window-transfer/), [order](../manuscripts/window-transfer/order.md) and [A123](../manuscripts/cutoff-sensitivity/) | Public measurement adaptations under the cited terms, retrospective comparisons and mathematical sensitivity analysis |
 | C43 | [Two uptake times](../manuscripts/uptake-timing/) | Abstract spherical diffusion model, proof and synthetic benchmarks |
+| A46–A53 | [Matched diagnostic rates](../manuscripts/rate-visits/), [temperature tests](../manuscripts/rate-visits/thermal.md) | Public data adaptations under CC BY-SA 4.0, retrospective analysis and bounds for existing measurements |
+| C44 | [Calibration study](../manuscripts/uptake-amplitude/) | Synthetic calculations and a mathematical comparison of classical diffusion models |
 
 Public disclosure can affect filing options, which vary by jurisdiction. See [EPO guidance on absolute novelty](https://www.epo.org/en/legal/guidelines-epc/2025/g_vi_1.html) and [USPTO guidance on exceptions](https://www.uspto.gov/web/offices/pac/mpep/s2153.html). Do not assume a grace period applies. A scientific result, an inventive contribution and a patent claim require separate assessments.

@@ -6,6 +6,8 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [Discharge rate and useful energy](manuscripts/rate-visits/) follows six cells through 287 visits. The voltage difference between 0.5C and 2C widened in every history. [Temperature sensitivity](manuscripts/rate-visits/thermal.md) tests one possible explanation.
+- [How many diffusion readings are needed?](manuscripts/uptake-amplitude/) shows how unknown amplitude and baseline change what a measurement can establish.
 - [Does capacity track usable energy?](manuscripts/window-transfer/) Six Samsung 30T histories lost 20% of measured 1C energy before losing 20% of capacity. [Meter error bounds](manuscripts/window-transfer/order.md) preserve a strict lead in four cases.
 - [Where a discharge ends](manuscripts/cutoff-sensitivity/) tests whether uncertain cutoff readings change the sign of a voltage comparison. [Timing two diffusion readings](manuscripts/uptake-timing/) examines a separate measurement limit.
 - [What a shorter discharge can hide](manuscripts/capacity-energy/) checks 115 paired LFP visits. In 117 of 220 later unflagged discharges the full mean voltage rose while the mean over equal delivered charge fell.
@@ -105,11 +107,15 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-28 · [Energy versus capacity](manuscripts/window-transfer/) — The 80% energy event led capacity by 75–225 recorded cycle labels in six Samsung histories. [Shared current errors](manuscripts/window-transfer/order.md) permit two ties. In ten uncensored sodium histories, energy led in three at constant current and five with the hold included.
 - 2026-12-28 · [Cutoff sensitivity](manuscripts/cutoff-sensitivity/) — With ±1 mV and ±1% gain, 88 LFP reversals survived at 2.51 V and 18 at 3 V. A 2.50 V crossing was outside guaranteed support.
 - 2026-12-28 · [Two diffusion readings](manuscripts/uptake-timing/) — In a synthetic mixture an eightfold uncertainty in diffusion time reduced the best allowable reading error from 0.991% to 0.289% of the full step.
+- 2026-12-28 · [Matched discharge rates](manuscripts/rate-visits/) — All six Samsung 30T histories reached the 80% energy threshold earlier under the 2C diagnostic than under 0.5C. The difference was 75–113 recorded labels. Over the first 1.50 Ah the mean voltage gap grew at least 95 mV in each history under the chosen errors.
+- 2026-12-28 · [Current and temperature](manuscripts/rate-visits/thermal.md) — Allowing current variation still left 112 of 287 tests inconsistent with a common voltage curve and nonnegative resistance. Independent temperature uncertainty can make a thermal correction hard to rule out.
+- 2026-12-28 · [Calibration and diffusion](manuscripts/uptake-amplitude/) — A homogeneous model with adjustable amplitude fits any two exact spherical uptake readings from a mixture. A third distinguishes the models if the baseline is known. With an adjustable baseline too, four are needed.
 
 ## Research decisions
 
 | Question | Current decision | Evidence still needed |
 |---|---|---|
+| Can two rates predict a third? | [Check interpolation on matched Ah](manuscripts/rate-visits/) | Reversed order, independent metering and controlled temperatures |
 | Can capacity stand in for energy? | [Keep both thresholds](manuscripts/window-transfer/) for a specified load and cutoff | Matched current rates, paired metering and more cells |
 | Does rising mean voltage indicate improvement? | [Compare equal delivered charge](manuscripts/capacity-energy/) | Repeat at matched temperatures and controlled starting states |
 | Is an early voltage enough? | [Keep position and history controls](manuscripts/a123-ageing/) | Separate measurement time from physical rest duration on new lots |

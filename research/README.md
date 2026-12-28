@@ -8,6 +8,8 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 
 | Track | Best next step | Why |
 |---|---|---|
+| A46–A53 · Diagnostic rates | [Separate order from rate](../manuscripts/rate-visits/) and [measure temperature drift](../manuscripts/rate-visits/thermal.md) | Mean voltage separates even at equal delivered charge |
+| C44 · Calibration | [Test uncertain amplitude with limited follow-up](../manuscripts/uptake-amplitude/) | A homogeneous response can match two exact observations or three with a free baseline |
 | A39–A45 · Discharge endpoints | [Compare rates within the same histories](../manuscripts/window-transfer/) and [check crossing support](../manuscripts/cutoff-sensitivity/) | The same 80% rule gives different results for Wh and Ah |
 | C43 · Timing diffusion measurements | [Include amplitude and timing uncertainty](../manuscripts/uptake-timing/) | Two readings can separate ideal models but require increasingly precise measurements |
 | A34–A38 · Energy and capacity | [Replicate the two voltage comparisons](../manuscripts/capacity-energy/) | Losing the end of a discharge can reverse the apparent voltage trend |
