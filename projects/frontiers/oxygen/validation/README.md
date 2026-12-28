@@ -1,6 +1,6 @@
 # How much surface can half a percent of phosphate protect?
 
-[Full-cell energy below the device voltage limit](extension/) · [Working C meter](instrument/) · [Measured converter benchmarks](converter/) · [Four-step module comparison and branch meter](bench/)
+[Full-cell energy below the device voltage limit](extension/) · [Working C meter](instrument/) · [Measured converter benchmarks](converter/) · [Four-step module comparison and branch meter](bench/) · [Transfer delay and conventional comparators](transition/)
 
 F19 · Oxygen storage · Independent reanalysis of published experiments
 
