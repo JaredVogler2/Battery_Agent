@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 440" width="1080" height="440" role="img" aria-labelledby="title desc">
+<title id="title">Discharge energy accounting and apparent pouch return</title>
+<desc id="desc">Calcium pouch energy per kilogram of COF and magnesium coin energy per kilogram of electrode materials fall below the published values. Estimated energy returned in the magnesium pouch also declines.</desc>
+<rect width="1080" height="440" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="28" y="36" font-size="21" font-weight="700" fill="#18344b" text-anchor="start">A   Energy on two mass bases</text>
+<text x="28" y="65" font-size="15" font-weight="400" fill="#18344b" text-anchor="start">Wh/kg of the stated materials at first discharge</text>
+<line x1="529" y1="20" x2="529" y2="419" stroke="#d4dfe5" stroke-width="1"/>
+<rect x="30" y="92" width="16" height="16" fill="#9badbd"/>
+<text x="55" y="105" font-size="15" font-weight="400" fill="#18344b" text-anchor="start">Reported</text>
+<rect x="184" y="92" width="16" height="16" fill="#006c5c"/>
+<text x="209" y="105" font-size="15" font-weight="400" fill="#18344b" text-anchor="start">Integrated curve</text>
+<text x="30" y="156" font-size="16" font-weight="700" fill="#18344b" text-anchor="start">Ca pouch   /   positive active COF</text>
+<rect x="30" y="170" width="394.21000000000004" height="24" fill="#9badbd"/>
+<text x="434.21000000000004" y="188" font-size="16" font-weight="400" fill="#18344b" text-anchor="start">499.0</text>
+<rect x="30" y="202" width="234.3559958075" height="24" fill="#006c5c"/>
+<text x="274.3559958075" y="220" font-size="16" font-weight="400" fill="#18344b" text-anchor="start">296.7</text>
+<text x="30" y="277" font-size="16" font-weight="700" fill="#18344b" text-anchor="start">Mg coin   /   both electrode coatings</text>
+<rect x="30" y="291" width="267.81" height="24" fill="#9badbd"/>
+<text x="307.81" y="309" font-size="16" font-weight="400" fill="#18344b" text-anchor="start">339.0</text>
+<rect x="30" y="323" width="203.21859184226673" height="24" fill="#006c5c"/>
+<text x="243.21859184226673" y="341" font-size="16" font-weight="400" fill="#18344b" text-anchor="start">257.2</text>
+<text x="30" y="398" font-size="14" font-weight="400" fill="#18344b" text-anchor="start">Collectors and electrolyte excluded in panel A.</text>
+<text x="555" y="36" font-size="21" font-weight="700" fill="#18344b" text-anchor="start">B   Apparent energy return</text>
+<text x="555" y="65" font-size="15" font-weight="400" fill="#18344b" text-anchor="start">Mg pouch, next discharge divided by prior charge</text>
+<line x1="663.0" y1="116" x2="663.0" y2="343" stroke="#d4dfe5" stroke-width="1"/>
+<text x="663.0" y="102" font-size="14" font-weight="400" fill="#18344b" text-anchor="middle">0%</text>
+<line x1="725.0" y1="116" x2="725.0" y2="343" stroke="#d4dfe5" stroke-width="1"/>
+<text x="725.0" y="102" font-size="14" font-weight="400" fill="#18344b" text-anchor="middle">10%</text>
+<line x1="787.0" y1="116" x2="787.0" y2="343" stroke="#d4dfe5" stroke-width="1"/>
+<text x="787.0" y="102" font-size="14" font-weight="400" fill="#18344b" text-anchor="middle">20%</text>
+<line x1="849.0" y1="116" x2="849.0" y2="343" stroke="#d4dfe5" stroke-width="1"/>
+<text x="849.0" y="102" font-size="14" font-weight="400" fill="#18344b" text-anchor="middle">30%</text>
+<line x1="911.0" y1="116" x2="911.0" y2="343" stroke="#d4dfe5" stroke-width="1"/>
+<text x="911.0" y="102" font-size="14" font-weight="400" fill="#18344b" text-anchor="middle">40%</text>
+<line x1="973.0" y1="116" x2="973.0" y2="343" stroke="#d4dfe5" stroke-width="1"/>
+<text x="973.0" y="102" font-size="14" font-weight="400" fill="#18344b" text-anchor="middle">50%</text>
+<text x="645" y="140" font-size="16" font-weight="700" fill="#18344b" text-anchor="end">1–5</text>
+<line x1="663" y1="135" x2="973" y2="135" stroke="#e5ebef" stroke-width="1"/>
+<line x1="940.2392035139274" y1="135" x2="960.9606844116702" y2="135" stroke="#a83813" stroke-width="6"/>
+<line x1="940.2392035139274" y1="128" x2="940.2392035139274" y2="142" stroke="#a83813" stroke-width="2"/>
+<line x1="960.9606844116702" y1="128" x2="960.9606844116702" y2="142" stroke="#a83813" stroke-width="2"/>
+<text x="970.9606844116702" y="140" font-size="14" font-weight="400" fill="#a83813" text-anchor="start">44.7–48.1</text>
+<text x="645" y="187" font-size="16" font-weight="700" fill="#18344b" text-anchor="end">1–20</text>
+<line x1="663" y1="182" x2="973" y2="182" stroke="#e5ebef" stroke-width="1"/>
+<line x1="908.3010903123959" y1="182" x2="928.2798934752998" y2="182" stroke="#a83813" stroke-width="6"/>
+<line x1="908.3010903123959" y1="175" x2="908.3010903123959" y2="189" stroke="#a83813" stroke-width="2"/>
+<line x1="928.2798934752998" y1="175" x2="928.2798934752998" y2="189" stroke="#a83813" stroke-width="2"/>
+<text x="938.2798934752998" y="187" font-size="14" font-weight="400" fill="#a83813" text-anchor="start">39.6–42.8</text>
+<text x="645" y="234" font-size="16" font-weight="700" fill="#18344b" text-anchor="end">21–40</text>
+<line x1="663" y1="229" x2="973" y2="229" stroke="#e5ebef" stroke-width="1"/>
+<line x1="866.6907501430859" y1="229" x2="881.1028225524867" y2="229" stroke="#a83813" stroke-width="6"/>
+<line x1="866.6907501430859" y1="222" x2="866.6907501430859" y2="236" stroke="#a83813" stroke-width="2"/>
+<line x1="881.1028225524867" y1="222" x2="881.1028225524867" y2="236" stroke="#a83813" stroke-width="2"/>
+<text x="891.1028225524867" y="234" font-size="14" font-weight="400" fill="#a83813" text-anchor="start">32.9–35.2</text>
+<text x="645" y="281" font-size="16" font-weight="700" fill="#18344b" text-anchor="end">41–47</text>
+<line x1="663" y1="276" x2="973" y2="276" stroke="#e5ebef" stroke-width="1"/>
+<line x1="845.7913237289903" y1="276" x2="858.7380184391411" y2="276" stroke="#a83813" stroke-width="6"/>
+<line x1="845.7913237289903" y1="269" x2="845.7913237289903" y2="283" stroke="#a83813" stroke-width="2"/>
+<line x1="858.7380184391411" y1="269" x2="858.7380184391411" y2="283" stroke="#a83813" stroke-width="2"/>
+<text x="868.7380184391411" y="281" font-size="14" font-weight="400" fill="#a83813" text-anchor="start">29.5–31.6</text>
+<text x="645" y="328" font-size="16" font-weight="700" fill="#18344b" text-anchor="end">48–50</text>
+<line x1="663" y1="323" x2="973" y2="323" stroke="#e5ebef" stroke-width="1"/>
+<line x1="772.6485731742195" y1="323" x2="781.2727031688763" y2="323" stroke="#a83813" stroke-width="6"/>
+<line x1="772.6485731742195" y1="316" x2="772.6485731742195" y2="330" stroke="#a83813" stroke-width="2"/>
+<line x1="781.2727031688763" y1="316" x2="781.2727031688763" y2="330" stroke="#a83813" stroke-width="2"/>
+<text x="791.2727031688763" y="328" font-size="14" font-weight="400" fill="#a83813" text-anchor="start">17.7–19.1</text>
+<text x="555" y="375" font-size="14" font-weight="400" fill="#18344b" text-anchor="start">Rows show pairs. Ranges vary transition accounting</text>
+<text x="555" y="398" font-size="14" font-weight="400" fill="#18344b" text-anchor="start">and interpolation. Current direction is inferred.</text>
+</g>
+</svg>

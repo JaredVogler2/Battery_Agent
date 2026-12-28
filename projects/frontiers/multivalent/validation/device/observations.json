@@ -1,0 +1,1282 @@
+{
+  "curves": {
+    "Ca50": {
+      "discharge": {
+        "samples": 15611,
+        "maximum_step": 0.014,
+        "start": 0,
+        "stop": 216.7781,
+        "capacity": 216.7781,
+        "start_V": 3.4052,
+        "stop_V": 0.5,
+        "mean_V": 1.36846462,
+        "energy": 296.65315925,
+        "low": 296.62387826,
+        "high": 296.68244025
+      },
+      "charge": {
+        "samples": 19324,
+        "maximum_step": 0.014,
+        "start": 0,
+        "stop": 268.3333,
+        "capacity": 268.3333,
+        "start_V": 0.6146,
+        "stop_V": 3.6,
+        "mean_V": 3.14168322,
+        "energy": 843.01822697,
+        "low": 842.99270006,
+        "high": 843.04375388
+      }
+    },
+    "Ca50_20": {
+      "discharge": {
+        "samples": 11213,
+        "maximum_step": 0.014,
+        "start": 0,
+        "stop": 155.6875,
+        "capacity": 155.6875,
+        "start_V": 3.3176,
+        "stop_V": 0.5,
+        "mean_V": 1.11647341,
+        "energy": 173.82095458,
+        "low": 173.79389147,
+        "high": 173.8480177
+      },
+      "charge": {
+        "samples": 12182,
+        "maximum_step": 0.014,
+        "start": 0,
+        "stop": 169.1376,
+        "capacity": 169.1376,
+        "start_V": 0.7056,
+        "stop_V": 3.6002,
+        "mean_V": 3.10177605,
+        "energy": 524.62695704,
+        "low": 524.57225333,
+        "high": 524.68166075
+      }
+    },
+    "Ca100": {
+      "discharge": {
+        "samples": 11801,
+        "maximum_step": 0.0167,
+        "start": 0,
+        "stop": 196.6081,
+        "capacity": 196.6081,
+        "start_V": 2.3554,
+        "stop_V": 0.5,
+        "mean_V": 1.21063699,
+        "energy": 238.02103787,
+        "low": 237.99995098,
+        "high": 238.04212476
+      },
+      "charge": {
+        "samples": 8977,
+        "maximum_step": 0.0333,
+        "start": 0,
+        "stop": 149.5735,
+        "capacity": 149.5735,
+        "start_V": 0.616,
+        "stop_V": 3.7001,
+        "mean_V": 3.14404023,
+        "energy": 470.26510197,
+        "low": 470.2391742,
+        "high": 470.29102975
+      }
+    },
+    "Ca200": {
+      "discharge": {
+        "samples": 3838,
+        "maximum_step": 0.0334,
+        "start": 0,
+        "stop": 127.8786,
+        "capacity": 127.8786,
+        "start_V": 3.391,
+        "stop_V": 0.4999,
+        "mean_V": 1.38003199,
+        "energy": 176.47655889,
+        "low": 176.40197664,
+        "high": 176.55114115
+      },
+      "charge": {
+        "samples": 3703,
+        "maximum_step": 0.0555,
+        "start": 0,
+        "stop": 119.4099,
+        "capacity": 119.4099,
+        "start_V": 0.6853,
+        "stop_V": 3.7001,
+        "mean_V": 3.13765659,
+        "energy": 374.66725909,
+        "low": 374.61661267,
+        "high": 374.71790551
+      }
+    },
+    "Ca500": {
+      "discharge": {
+        "samples": 4010,
+        "maximum_step": 0.0278,
+        "start": 0,
+        "stop": 111.3407,
+        "capacity": 111.3407,
+        "start_V": 3.4787,
+        "stop_V": 0.4999,
+        "mean_V": 1.37457201,
+        "energy": 153.04581034,
+        "low": 152.98387425,
+        "high": 153.10774643
+      },
+      "charge": {
+        "samples": 3482,
+        "maximum_step": 0.0278,
+        "start": 0,
+        "stop": 96.6734,
+        "capacity": 96.6734,
+        "start_V": 0.6609,
+        "stop_V": 3.7001,
+        "mean_V": 3.13803508,
+        "energy": 303.36452032,
+        "low": 303.32223952,
+        "high": 303.40680112
+      }
+    },
+    "MgSS1": {
+      "discharge": {
+        "samples": 184,
+        "maximum_step": 3.00485,
+        "start": 0,
+        "stop": 522.2,
+        "capacity": 522.2,
+        "start_V": 1.9346,
+        "stop_V": 0.4,
+        "mean_V": 1.00644451,
+        "energy": 525.56532373,
+        "low": 523.32123718,
+        "high": 527.80941029
+      },
+      "charge": {
+        "samples": 277,
+        "maximum_step": 1.81004,
+        "start": 0,
+        "stop": 475.26392,
+        "capacity": 475.26392,
+        "start_V": 0.4849,
+        "stop_V": 2,
+        "mean_V": 1.85552781,
+        "energy": 881.86542301,
+        "low": 880.54981703,
+        "high": 883.18102899
+      }
+    },
+    "MgSS2": {
+      "discharge": {
+        "samples": 221,
+        "maximum_step": 2.19939,
+        "start": 0,
+        "stop": 459.2,
+        "capacity": 459.2,
+        "start_V": 1.9368,
+        "stop_V": 0.4,
+        "mean_V": 1.00259183,
+        "energy": 460.39016606,
+        "low": 458.73816151,
+        "high": 462.04217061
+      },
+      "charge": {
+        "samples": 370,
+        "maximum_step": 1.3039,
+        "start": 0,
+        "stop": 458.69065,
+        "capacity": 458.69065,
+        "start_V": 0.4822,
+        "stop_V": 2,
+        "mean_V": 1.85431582,
+        "energy": 850.55732687,
+        "low": 849.60829814,
+        "high": 851.5063556
+      }
+    },
+    "MgSS3": {
+      "discharge": {
+        "samples": 279,
+        "maximum_step": 1.41183,
+        "start": 0,
+        "stop": 373.02472,
+        "capacity": 373.02472,
+        "start_V": 1.9391,
+        "stop_V": 0.4,
+        "mean_V": 1.00673282,
+        "energy": 375.53622803,
+        "low": 374.48386266,
+        "high": 376.58859339
+      },
+      "charge": {
+        "samples": 460,
+        "maximum_step": 1.06682,
+        "start": 0,
+        "stop": 466.42524,
+        "capacity": 466.42524,
+        "start_V": 0.4801,
+        "stop_V": 2,
+        "mean_V": 1.83853691,
+        "energy": 857.54002096,
+        "low": 856.76408683,
+        "high": 858.31595509
+      }
+    },
+    "MgFast1": {
+      "discharge": {
+        "samples": 177,
+        "maximum_step": 2.38702,
+        "start": 0,
+        "stop": 398.11984,
+        "capacity": 398.11984,
+        "start_V": 1.5968,
+        "stop_V": 0.4,
+        "mean_V": 1.01651924,
+        "energy": 404.69647743,
+        "low": 403.28582891,
+        "high": 406.10712595
+      },
+      "charge": {
+        "samples": 161,
+        "maximum_step": 2.35985,
+        "start": 1.13593,
+        "stop": 373.29169,
+        "capacity": 372.15576,
+        "start_V": 0.6785,
+        "stop_V": 2,
+        "mean_V": 1.85650703,
+        "energy": 690.90978374,
+        "low": 689.35220127,
+        "high": 692.46736621
+      }
+    },
+    "MgFast2": {
+      "discharge": {
+        "samples": 174,
+        "maximum_step": 4.29317,
+        "start": 0,
+        "stop": 371.28001,
+        "capacity": 371.28001,
+        "start_V": 1.9097,
+        "stop_V": 0.4,
+        "mean_V": 1.02423671,
+        "energy": 380.27861759,
+        "low": 378.61400367,
+        "high": 381.9432315
+      },
+      "charge": {
+        "samples": 151,
+        "maximum_step": 2.46123,
+        "start": 1.18503,
+        "stop": 366.44872,
+        "capacity": 365.26369,
+        "start_V": 0.6875,
+        "stop_V": 2,
+        "mean_V": 1.86268959,
+        "energy": 680.37287369,
+        "low": 678.75621008,
+        "high": 681.98953731
+      }
+    },
+    "MgFast3": {
+      "discharge": {
+        "samples": 168,
+        "maximum_step": 4.37173,
+        "start": 0,
+        "stop": 364.79708,
+        "capacity": 364.79708,
+        "start_V": 1.9181,
+        "stop_V": 0.4,
+        "mean_V": 1.01177902,
+        "energy": 369.09403225,
+        "low": 367.39382349,
+        "high": 370.79424101
+      },
+      "charge": {
+        "samples": 136,
+        "maximum_step": 2.53194,
+        "start": 1.21908,
+        "stop": 337.59198,
+        "capacity": 336.3729,
+        "start_V": 0.7087,
+        "stop_V": 2,
+        "mean_V": 1.8652941,
+        "energy": 627.4343855,
+        "low": 625.79658135,
+        "high": 629.07218964
+      }
+    }
+  },
+  "calcium": {
+    "ragone": [
+      [
+        115,
+        499
+      ],
+      [
+        230,
+        344
+      ],
+      [
+        460,
+        275
+      ],
+      [
+        1150,
+        222
+      ]
+    ],
+    "additives": {
+      "COF": [
+        224.88,
+        227.12
+      ],
+      "SuperP": [
+        10.5277,
+        8.2279
+      ],
+      "CNT": [
+        22.4869,
+        16.4421
+      ]
+    },
+    "first_g": 216.78,
+    "last_g": 136.04,
+    "count": 20
+  },
+  "magnesium": {
+    "SS_Q": [
+      522.2,
+      459.2,
+      438.6
+    ],
+    "SS_n": 52,
+    "SS_CE_n": 53,
+    "fast1": 389.12,
+    "fast200": 390.96,
+    "fast225": 381.2,
+    "fast5_end": 357.71772,
+    "fast5_restart": 352.43447,
+    "duplicate_fast_charge": true,
+    "controls": {
+      "1": [
+        455.981,
+        222.1512
+      ],
+      "10": [
+        4288.595,
+        2384.5078
+      ],
+      "25": [
+        10399.661,
+        5975.049
+      ],
+      "50": [
+        20874.119,
+        11352.0198
+      ]
+    },
+    "duplicate_micro": true,
+    "stock": [
+      {
+        "cycles": 50,
+        "shift": 0,
+        "available_uL": 0,
+        "ce_shift_pp": 0.0,
+        "discharge": 108.766472,
+        "intervening_charge": 106.74697897,
+        "alpha_min": 0.97346574,
+        "alpha_max": 0.99488932,
+        "binding_low": 49,
+        "binding_high": 18,
+        "feasible": 1,
+        "minimum_metal": 2.56504293,
+        "minimum_reserve": 0.0,
+        "excess_if_all": 0.26384693,
+        "min_nonreturned": 0.26384693,
+        "eta_min": 0.97575668
+      },
+      {
+        "cycles": 50,
+        "shift": 0,
+        "available_uL": 100,
+        "ce_shift_pp": 0.0,
+        "discharge": 108.766472,
+        "intervening_charge": 106.74697897,
+        "alpha_min": 0.97346574,
+        "alpha_max": 1.0,
+        "binding_low": 49,
+        "binding_high": 0,
+        "feasible": 1,
+        "minimum_metal": 2.256896,
+        "minimum_reserve": 0.0,
+        "excess_if_all": 0.26384693,
+        "min_nonreturned": 0.0,
+        "eta_min": 0.97575668
+      },
+      {
+        "cycles": 50,
+        "shift": 0,
+        "available_uL": 200,
+        "ce_shift_pp": 0.0,
+        "discharge": 108.766472,
+        "intervening_charge": 106.74697897,
+        "alpha_min": 0.97346574,
+        "alpha_max": 1.0,
+        "binding_low": 49,
+        "binding_high": 0,
+        "feasible": 1,
+        "minimum_metal": 2.256896,
+        "minimum_reserve": 0.0,
+        "excess_if_all": 0.26384693,
+        "min_nonreturned": 0.0,
+        "eta_min": 0.97575668
+      },
+      {
+        "cycles": 50,
+        "shift": 1,
+        "available_uL": 0,
+        "ce_shift_pp": 0.0,
+        "discharge": 108.766472,
+        "intervening_charge": 106.78456758,
+        "alpha_min": 0.97312308,
+        "alpha_max": 0.99677349,
+        "binding_low": 49,
+        "binding_high": 24,
+        "feasible": 1,
+        "minimum_metal": 2.34902223,
+        "minimum_reserve": 0.0,
+        "excess_if_all": 0.28821558,
+        "min_nonreturned": 0.28821558,
+        "eta_min": 0.97575668
+      },
+      {
+        "cycles": 50,
+        "shift": 1,
+        "available_uL": 100,
+        "ce_shift_pp": 0.0,
+        "discharge": 108.766472,
+        "intervening_charge": 106.78456758,
+        "alpha_min": 0.97312308,
+        "alpha_max": 1.0,
+        "binding_low": 49,
+        "binding_high": 0,
+        "feasible": 1,
+        "minimum_metal": 2.256896,
+        "minimum_reserve": 0.0,
+        "excess_if_all": 0.28821558,
+        "min_nonreturned": 0.0,
+        "eta_min": 0.97575668
+      },
+      {
+        "cycles": 50,
+        "shift": 1,
+        "available_uL": 200,
+        "ce_shift_pp": 0.0,
+        "discharge": 108.766472,
+        "intervening_charge": 106.78456758,
+        "alpha_min": 0.97312308,
+        "alpha_max": 1.0,
+        "binding_low": 49,
+        "binding_high": 0,
+        "feasible": 1,
+        "minimum_metal": 2.256896,
+        "minimum_reserve": 0.0,
+        "excess_if_all": 0.28821558,
+        "min_nonreturned": 0.0,
+        "eta_min": 0.97575668
+      },
+      {
+        "cycles": 100,
+        "shift": 0,
+        "available_uL": 0,
+        "ce_shift_pp": 0.0,
+        "discharge": 225.348328,
+        "intervening_charge": 226.5451875,
+        "alpha_min": 0.97538046,
+        "alpha_max": 0.98429998,
+        "binding_low": 54,
+        "binding_high": 99,
+        "feasible": 1,
+        "minimum_metal": 3.79701682,
+        "minimum_reserve": 0.0,
+        "excess_if_all": 3.5567635,
+        "min_nonreturned": 3.5567635,
+        "eta_min": 0.98882435
+      },
+      {
+        "cycles": 100,
+        "shift": 0,
+        "available_uL": 100,
+        "ce_shift_pp": 0.0,
+        "discharge": 225.348328,
+        "intervening_charge": 226.5451875,
+        "alpha_min": 0.97538046,
+        "alpha_max": 0.99266837,
+        "binding_low": 54,
+        "binding_high": 99,
+        "feasible": 1,
+        "minimum_metal": 2.80727295,
+        "minimum_reserve": 0.0,
+        "excess_if_all": 3.5567635,
+        "min_nonreturned": 1.66094652,
+        "eta_min": 0.98882435
+      },
+      {
+        "cycles": 100,
+        "shift": 0,
+        "available_uL": 200,
+        "ce_shift_pp": 0.0,
+        "discharge": 225.348328,
+        "intervening_charge": 226.5451875,
+        "alpha_min": 0.97538046,
+        "alpha_max": 1.0,
+        "binding_low": 54,
+        "binding_high": 0,
+        "feasible": 1,
+        "minimum_metal": 2.256896,
+        "minimum_reserve": 0.0,
+        "excess_if_all": 3.5567635,
+        "min_nonreturned": 0.0,
+        "eta_min": 0.98882435
+      },
+      {
+        "cycles": 100,
+        "shift": 1,
+        "available_uL": 0,
+        "ce_shift_pp": 0.0,
+        "discharge": 225.348328,
+        "intervening_charge": 226.68545504,
+        "alpha_min": 0.97458885,
+        "alpha_max": 0.98367312,
+        "binding_low": 53,
+        "binding_high": 98,
+        "feasible": 1,
+        "minimum_metal": 3.79804818,
+        "minimum_reserve": 0.0,
+        "excess_if_all": 3.69703104,
+        "min_nonreturned": 3.69703104,
+        "eta_min": 0.98882435
+      },
+      {
+        "cycles": 100,
+        "shift": 1,
+        "available_uL": 100,
+        "ce_shift_pp": 0.0,
+        "discharge": 225.348328,
+        "intervening_charge": 226.68545504,
+        "alpha_min": 0.97458885,
+        "alpha_max": 0.99205413,
+        "binding_low": 53,
+        "binding_high": 99,
+        "feasible": 1,
+        "minimum_metal": 2.83810243,
+        "minimum_reserve": 0.0,
+        "excess_if_all": 3.69703104,
+        "min_nonreturned": 1.80121406,
+        "eta_min": 0.98882435
+      },
+      {
+        "cycles": 100,
+        "shift": 1,
+        "available_uL": 200,
+        "ce_shift_pp": 0.0,
+        "discharge": 225.348328,
+        "intervening_charge": 226.68545504,
+        "alpha_min": 0.97458885,
+        "alpha_max": 1.0,
+        "binding_low": 53,
+        "binding_high": 0,
+        "feasible": 1,
+        "minimum_metal": 2.256896,
+        "minimum_reserve": 0.0,
+        "excess_if_all": 3.69703104,
+        "min_nonreturned": 0.0,
+        "eta_min": 0.98882435
+      },
+      {
+        "cycles": 200,
+        "shift": 0,
+        "available_uL": 0,
+        "ce_shift_pp": 0.0,
+        "discharge": 459.937912,
+        "intervening_charge": 468.15660866,
+        "alpha_min": 0.97651951,
+        "alpha_max": 0.97753225,
+        "binding_low": 125,
+        "binding_high": 190,
+        "feasible": 1,
+        "minimum_metal": 4.59744896,
+        "minimum_reserve": 0.0,
+        "excess_if_all": 10.48626466,
+        "min_nonreturned": 10.48626466,
+        "eta_min": 0.99445578
+      },
+      {
+        "cycles": 200,
+        "shift": 0,
+        "available_uL": 100,
+        "ce_shift_pp": 0.0,
+        "discharge": 459.937912,
+        "intervening_charge": 468.15660866,
+        "alpha_min": 0.97651951,
+        "alpha_max": 0.98165048,
+        "binding_low": 125,
+        "binding_high": 199,
+        "feasible": 1,
+        "minimum_metal": 4.11037789,
+        "minimum_reserve": 0.0,
+        "excess_if_all": 10.48626466,
+        "min_nonreturned": 8.59044767,
+        "eta_min": 0.99445578
+      },
+      {
+        "cycles": 200,
+        "shift": 0,
+        "available_uL": 200,
+        "ce_shift_pp": 0.0,
+        "discharge": 459.937912,
+        "intervening_charge": 468.15660866,
+        "alpha_min": 0.97651951,
+        "alpha_max": 0.98570002,
+        "binding_low": 125,
+        "binding_high": 199,
+        "feasible": 1,
+        "minimum_metal": 3.63143194,
+        "minimum_reserve": 0.0,
+        "excess_if_all": 10.48626466,
+        "min_nonreturned": 6.69463069,
+        "eta_min": 0.99445578
+      },
+      {
+        "cycles": 200,
+        "shift": 1,
+        "available_uL": 0,
+        "ce_shift_pp": 0.0,
+        "discharge": 459.937912,
+        "intervening_charge": 468.24429623,
+        "alpha_min": 0.97595772,
+        "alpha_max": 0.97729653,
+        "binding_low": 124,
+        "binding_high": 188,
+        "feasible": 1,
+        "minimum_metal": 4.53781784,
+        "minimum_reserve": 0.0,
+        "excess_if_all": 10.57395223,
+        "min_nonreturned": 10.57395223,
+        "eta_min": 0.99445578
+      },
+      {
+        "cycles": 200,
+        "shift": 1,
+        "available_uL": 100,
+        "ce_shift_pp": 0.0,
+        "discharge": 459.937912,
+        "intervening_charge": 468.24429623,
+        "alpha_min": 0.97595772,
+        "alpha_max": 0.98141354,
+        "binding_low": 124,
+        "binding_high": 198,
+        "feasible": 1,
+        "minimum_metal": 4.06018884,
+        "minimum_reserve": 0.0,
+        "excess_if_all": 10.57395223,
+        "min_nonreturned": 8.67813525,
+        "eta_min": 0.99445578
+      },
+      {
+        "cycles": 200,
+        "shift": 1,
+        "available_uL": 200,
+        "ce_shift_pp": 0.0,
+        "discharge": 459.937912,
+        "intervening_charge": 468.24429623,
+        "alpha_min": 0.97595772,
+        "alpha_max": 0.98548271,
+        "binding_low": 124,
+        "binding_high": 198,
+        "feasible": 1,
+        "minimum_metal": 3.58811129,
+        "minimum_reserve": 0.0,
+        "excess_if_all": 10.57395223,
+        "min_nonreturned": 6.78231827,
+        "eta_min": 0.99445578
+      },
+      {
+        "cycles": 225,
+        "shift": 0,
+        "available_uL": 0,
+        "ce_shift_pp": 0.0,
+        "discharge": 516.21508,
+        "intervening_charge": 527.45277003,
+        "alpha_min": 0.97651951,
+        "alpha_max": 0.97450265,
+        "binding_low": 125,
+        "binding_high": 224,
+        "feasible": 0,
+        "minimum_metal": 5.43432727,
+        "minimum_reserve": 1.06380291,
+        "excess_if_all": 13.44865003,
+        "min_nonreturned": 13.44865003,
+        "eta_min": 0.99487264
+      },
+      {
+        "cycles": 225,
+        "shift": 0,
+        "available_uL": 0,
+        "ce_shift_pp": -0.5,
+        "discharge": 516.21508,
+        "intervening_charge": 530.17394936,
+        "alpha_min": 0.97156229,
+        "alpha_max": 0.9695009,
+        "binding_low": 125,
+        "binding_high": 224,
+        "feasible": 0,
+        "minimum_metal": 5.45021951,
+        "minimum_reserve": 1.09289403,
+        "excess_if_all": 16.16982936,
+        "min_nonreturned": 16.16982936,
+        "eta_min": 0.99487264
+      },
+      {
+        "cycles": 225,
+        "shift": 0,
+        "available_uL": 0,
+        "ce_shift_pp": 0.5,
+        "discharge": 516.21508,
+        "intervening_charge": 524.75939124,
+        "alpha_min": 0.98147673,
+        "alpha_max": 0.97950438,
+        "binding_low": 125,
+        "binding_high": 224,
+        "feasible": 0,
+        "minimum_metal": 5.41859806,
+        "minimum_reserve": 1.03501346,
+        "excess_if_all": 10.75527124,
+        "min_nonreturned": 10.75527124,
+        "eta_min": 0.99487264
+      },
+      {
+        "cycles": 225,
+        "shift": 0,
+        "available_uL": 100,
+        "ce_shift_pp": 0.0,
+        "discharge": 516.21508,
+        "intervening_charge": 527.45277003,
+        "alpha_min": 0.97651951,
+        "alpha_max": 0.97809693,
+        "binding_low": 125,
+        "binding_high": 224,
+        "feasible": 1,
+        "minimum_metal": 4.53066261,
+        "minimum_reserve": 1.06380291,
+        "excess_if_all": 13.44865003,
+        "min_nonreturned": 11.55283305,
+        "eta_min": 0.99487264
+      },
+      {
+        "cycles": 225,
+        "shift": 0,
+        "available_uL": 100,
+        "ce_shift_pp": -0.5,
+        "discharge": 516.21508,
+        "intervening_charge": 530.17394936,
+        "alpha_min": 0.97156229,
+        "alpha_max": 0.97307674,
+        "binding_low": 125,
+        "binding_high": 224,
+        "feasible": 1,
+        "minimum_metal": 4.54432123,
+        "minimum_reserve": 1.09289403,
+        "excess_if_all": 16.16982936,
+        "min_nonreturned": 14.27401238,
+        "eta_min": 0.99487264
+      },
+      {
+        "cycles": 225,
+        "shift": 0,
+        "available_uL": 100,
+        "ce_shift_pp": 0.5,
+        "discharge": 516.21508,
+        "intervening_charge": 524.75939124,
+        "alpha_min": 0.98147673,
+        "alpha_max": 0.98311711,
+        "binding_low": 125,
+        "binding_high": 224,
+        "feasible": 1,
+        "minimum_metal": 4.51714232,
+        "minimum_reserve": 1.03501346,
+        "excess_if_all": 10.75527124,
+        "min_nonreturned": 8.85945426,
+        "eta_min": 0.99487264
+      },
+      {
+        "cycles": 225,
+        "shift": 0,
+        "available_uL": 200,
+        "ce_shift_pp": 0.0,
+        "discharge": 516.21508,
+        "intervening_charge": 527.45277003,
+        "alpha_min": 0.97651951,
+        "alpha_max": 0.98169122,
+        "binding_low": 125,
+        "binding_high": 224,
+        "feasible": 1,
+        "minimum_metal": 4.1055597,
+        "minimum_reserve": 1.06380291,
+        "excess_if_all": 13.44865003,
+        "min_nonreturned": 9.65701607,
+        "eta_min": 0.99487264
+      },
+      {
+        "cycles": 225,
+        "shift": 0,
+        "available_uL": 200,
+        "ce_shift_pp": -0.5,
+        "discharge": 516.21508,
+        "intervening_charge": 530.17394936,
+        "alpha_min": 0.97156229,
+        "alpha_max": 0.97665258,
+        "binding_low": 125,
+        "binding_high": 224,
+        "feasible": 1,
+        "minimum_metal": 4.11926851,
+        "minimum_reserve": 1.09289403,
+        "excess_if_all": 16.16982936,
+        "min_nonreturned": 12.3781954,
+        "eta_min": 0.99487264
+      },
+      {
+        "cycles": 225,
+        "shift": 0,
+        "available_uL": 200,
+        "ce_shift_pp": 0.5,
+        "discharge": 516.21508,
+        "intervening_charge": 524.75939124,
+        "alpha_min": 0.98147673,
+        "alpha_max": 0.98672985,
+        "binding_low": 125,
+        "binding_high": 224,
+        "feasible": 1,
+        "minimum_metal": 4.09198972,
+        "minimum_reserve": 1.03501346,
+        "excess_if_all": 10.75527124,
+        "min_nonreturned": 6.96363728,
+        "eta_min": 0.99487264
+      },
+      {
+        "cycles": 225,
+        "shift": 1,
+        "available_uL": 0,
+        "ce_shift_pp": 0.0,
+        "discharge": 516.21508,
+        "intervening_charge": 527.53146012,
+        "alpha_min": 0.97595772,
+        "alpha_max": 0.97435728,
+        "binding_low": 124,
+        "binding_high": 224,
+        "feasible": 0,
+        "minimum_metal": 5.3104652,
+        "minimum_reserve": 0.84427998,
+        "excess_if_all": 13.52734012,
+        "min_nonreturned": 13.52734012,
+        "eta_min": 0.99487264
+      },
+      {
+        "cycles": 225,
+        "shift": 1,
+        "available_uL": 0,
+        "ce_shift_pp": -0.5,
+        "discharge": 516.21508,
+        "intervening_charge": 530.25370085,
+        "alpha_min": 0.97100278,
+        "alpha_max": 0.96935508,
+        "binding_low": 124,
+        "binding_high": 224,
+        "feasible": 0,
+        "minimum_metal": 5.32641456,
+        "minimum_reserve": 0.87369767,
+        "excess_if_all": 16.24958085,
+        "min_nonreturned": 16.24958085,
+        "eta_min": 0.99487264
+      },
+      {
+        "cycles": 225,
+        "shift": 1,
+        "available_uL": 0,
+        "ce_shift_pp": 0.5,
+        "discharge": 516.21508,
+        "intervening_charge": 524.83703742,
+        "alpha_min": 0.98091265,
+        "alpha_max": 0.97935946,
+        "binding_low": 124,
+        "binding_high": 224,
+        "feasible": 0,
+        "minimum_metal": 5.29467948,
+        "minimum_reserve": 0.81516741,
+        "excess_if_all": 10.83291742,
+        "min_nonreturned": 10.83291742,
+        "eta_min": 0.99487264
+      },
+      {
+        "cycles": 225,
+        "shift": 1,
+        "available_uL": 100,
+        "ce_shift_pp": 0.0,
+        "discharge": 516.21508,
+        "intervening_charge": 527.53146012,
+        "alpha_min": 0.97595772,
+        "alpha_max": 0.97795103,
+        "binding_low": 124,
+        "binding_high": 224,
+        "feasible": 1,
+        "minimum_metal": 4.46188626,
+        "minimum_reserve": 0.84427998,
+        "excess_if_all": 13.52734012,
+        "min_nonreturned": 11.63152314,
+        "eta_min": 0.99487264
+      },
+      {
+        "cycles": 225,
+        "shift": 1,
+        "available_uL": 100,
+        "ce_shift_pp": -0.5,
+        "discharge": 516.21508,
+        "intervening_charge": 530.25370085,
+        "alpha_min": 0.97100278,
+        "alpha_max": 0.97293038,
+        "binding_low": 124,
+        "binding_high": 224,
+        "feasible": 1,
+        "minimum_metal": 4.47539646,
+        "minimum_reserve": 0.87369767,
+        "excess_if_all": 16.24958085,
+        "min_nonreturned": 14.35376387,
+        "eta_min": 0.99487264
+      },
+      {
+        "cycles": 225,
+        "shift": 1,
+        "available_uL": 100,
+        "ce_shift_pp": 0.5,
+        "discharge": 516.21508,
+        "intervening_charge": 524.83703742,
+        "alpha_min": 0.98091265,
+        "alpha_max": 0.98297167,
+        "binding_low": 124,
+        "binding_high": 224,
+        "feasible": 1,
+        "minimum_metal": 4.44851287,
+        "minimum_reserve": 0.81516741,
+        "excess_if_all": 10.83291742,
+        "min_nonreturned": 8.93710044,
+        "eta_min": 0.99487264
+      },
+      {
+        "cycles": 225,
+        "shift": 1,
+        "available_uL": 200,
+        "ce_shift_pp": 0.0,
+        "discharge": 516.21508,
+        "intervening_charge": 527.53146012,
+        "alpha_min": 0.97595772,
+        "alpha_max": 0.98154479,
+        "binding_low": 124,
+        "binding_high": 224,
+        "feasible": 1,
+        "minimum_metal": 4.04496316,
+        "minimum_reserve": 0.84427998,
+        "excess_if_all": 13.52734012,
+        "min_nonreturned": 9.73570616,
+        "eta_min": 0.99487264
+      },
+      {
+        "cycles": 225,
+        "shift": 1,
+        "available_uL": 200,
+        "ce_shift_pp": -0.5,
+        "discharge": 516.21508,
+        "intervening_charge": 530.25370085,
+        "alpha_min": 0.97100278,
+        "alpha_max": 0.97650569,
+        "binding_low": 124,
+        "binding_high": 224,
+        "feasible": 1,
+        "minimum_metal": 4.058523,
+        "minimum_reserve": 0.87369767,
+        "excess_if_all": 16.24958085,
+        "min_nonreturned": 12.45794689,
+        "eta_min": 0.99487264
+      },
+      {
+        "cycles": 225,
+        "shift": 1,
+        "available_uL": 200,
+        "ce_shift_pp": 0.5,
+        "discharge": 516.21508,
+        "intervening_charge": 524.83703742,
+        "alpha_min": 0.98091265,
+        "alpha_max": 0.98658387,
+        "binding_low": 124,
+        "binding_high": 224,
+        "feasible": 1,
+        "minimum_metal": 4.03154063,
+        "minimum_reserve": 0.81516741,
+        "excess_if_all": 10.83291742,
+        "min_nonreturned": 7.04128346,
+        "eta_min": 0.99487264
+      }
+    ],
+    "tol_pp": [
+      0.22336707,
+      0.17561074
+    ]
+  },
+  "pouch": {
+    "samples": 122452,
+    "smallest_step": 0.00326,
+    "largest_step": 0.00327,
+    "transitions": 50,
+    "shift": 30,
+    "same_markers": 9,
+    "final_low": 372.4686,
+    "tail_end": 400.00987,
+    "first": {
+      "samples": 961,
+      "maximum_step": 0.00327,
+      "start": 0.00327,
+      "stop": 3.13927,
+      "capacity": 3.136,
+      "start_V": 1.65514,
+      "stop_V": 0.40196,
+      "mean_V": 1.23626694,
+      "energy": 3.87693312,
+      "low": 3.87474554,
+      "high": 3.8791207
+    },
+    "full": {
+      "1-5": {
+        "output": {
+          "capacity": 13.30514,
+          "low": 16.27349509,
+          "energy": 16.28780434,
+          "high": 16.30211358
+        },
+        "input": {
+          "capacity": 17.84252,
+          "low": 34.24097185,
+          "energy": 34.25517725,
+          "high": 34.26938265
+        },
+        "charge_high": 1.95019
+      },
+      "1-19": {
+        "output": {
+          "capacity": 48.22254,
+          "low": 55.25001716,
+          "energy": 55.303663,
+          "high": 55.35730885
+        },
+        "input": {
+          "capacity": 68.39746,
+          "low": 129.2135835,
+          "energy": 129.26757418,
+          "high": 129.32156486
+        },
+        "charge_high": 9.08131
+      },
+      "1-20": {
+        "output": {
+          "capacity": 50.97961,
+          "low": 58.1792328,
+          "energy": 58.2356891,
+          "high": 58.29214541
+        },
+        "input": {
+          "capacity": 72.83359,
+          "low": 137.39779033,
+          "energy": 137.45463048,
+          "high": 137.51147063
+        },
+        "charge_high": 9.83264
+      },
+      "21-40": {
+        "output": {
+          "capacity": 58.32307,
+          "low": 64.46859674,
+          "energy": 64.5261901,
+          "high": 64.58378347
+        },
+        "input": {
+          "capacity": 99.68233,
+          "low": 184.63569147,
+          "energy": 184.69297504,
+          "high": 184.75025861
+        },
+        "charge_high": 17.77068
+      },
+      "41-47": {
+        "output": {
+          "capacity": 19.66859,
+          "low": 22.81267194,
+          "energy": 22.8336162,
+          "high": 22.85456046
+        },
+        "input": {
+          "capacity": 37.57974,
+          "low": 72.78813665,
+          "energy": 72.80867751,
+          "high": 72.82921837
+        },
+        "charge_high": 14.46808
+      },
+      "48-50": {
+        "output": {
+          "capacity": 7.81713,
+          "low": 8.58472977,
+          "energy": 8.59518337,
+          "high": 8.60563696
+        },
+        "input": {
+          "capacity": 22.44527,
+          "low": 45.3363732,
+          "energy": 45.34716531,
+          "high": 45.35795742
+        },
+        "charge_high": 13.75593
+      },
+      "1-50": {
+        "output": {
+          "capacity": 136.7884,
+          "low": 154.04523124,
+          "energy": 154.19067877,
+          "high": 154.3361263
+        },
+        "input": {
+          "capacity": 232.54093,
+          "low": 440.15799165,
+          "energy": 440.30344834,
+          "high": 440.44890503
+        },
+        "charge_high": 55.82733
+      }
+    },
+    "omit": {
+      "1-5": {
+        "output": {
+          "capacity": 12.81514,
+          "low": 15.32389734,
+          "energy": 15.33633552,
+          "high": 15.3487737
+        },
+        "input": {
+          "capacity": 17.35252,
+          "low": 33.92162439,
+          "energy": 33.93306351,
+          "high": 33.94450264
+        },
+        "charge_high": 1.95019
+      },
+      "1-19": {
+        "output": {
+          "capacity": 46.36054,
+          "low": 51.66475541,
+          "energy": 51.71084234,
+          "high": 51.75692926
+        },
+        "input": {
+          "capacity": 66.53546,
+          "low": 128.10532603,
+          "energy": 128.15108406,
+          "high": 128.19684209
+        },
+        "charge_high": 9.08131
+      },
+      "1-20": {
+        "output": {
+          "capacity": 49.01961,
+          "low": 54.4059898,
+          "energy": 54.45447125,
+          "high": 54.5029527
+        },
+        "input": {
+          "capacity": 70.87359,
+          "low": 136.23772869,
+          "energy": 136.28605016,
+          "high": 136.33437162
+        },
+        "charge_high": 9.83264
+      },
+      "21-40": {
+        "output": {
+          "capacity": 56.36307,
+          "low": 60.69664317,
+          "energy": 60.74600942,
+          "high": 60.79537567
+        },
+        "input": {
+          "capacity": 97.72233,
+          "low": 183.59205664,
+          "energy": 183.64345674,
+          "high": 183.69485683
+        },
+        "charge_high": 17.77068
+      },
+      "41-47": {
+        "output": {
+          "capacity": 18.98259,
+          "low": 21.4718536,
+          "energy": 21.49040624,
+          "high": 21.50895888
+        },
+        "input": {
+          "capacity": 36.89374,
+          "low": 72.39180001,
+          "energy": 72.40956916,
+          "high": 72.4273383
+        },
+        "charge_high": 14.46808
+      },
+      "48-50": {
+        "output": {
+          "capacity": 7.52313,
+          "low": 8.02166986,
+          "energy": 8.03094314,
+          "high": 8.04021641
+        },
+        "input": {
+          "capacity": 22.15127,
+          "low": 45.11180325,
+          "energy": 45.12044143,
+          "high": 45.1290796
+        },
+        "charge_high": 13.75593
+      },
+      "1-50": {
+        "output": {
+          "capacity": 131.8884,
+          "low": 144.59615643,
+          "energy": 144.72183005,
+          "high": 144.84750366
+        },
+        "input": {
+          "capacity": 227.64093,
+          "low": 437.3333886,
+          "energy": 437.45951748,
+          "high": 437.58564636
+        },
+        "charge_high": 55.82733
+      }
+    }
+  },
+  "plot": {
+    "image_mean": 1.24616613,
+    "from_q": 26.4084507,
+    "to_q": 213.02816901,
+    "implied_mg": 8.94736842,
+    "count": 264,
+    "reference_mean": 1.23919337
+  }
+}

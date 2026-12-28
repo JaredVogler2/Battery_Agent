@@ -1,0 +1,14 @@
+# F18 device · From discharge curves to the mass that has to move
+
+28 December 2026. Working research record, without a public preregistration. We screened open literature after [F18](../) on chemical charge accounting. We have read the article text and supplementary-file names. Two papers explicitly distinguish long plateaus from average cell voltage. We selected them because this difference might matter. We have not yet opened their data workbooks, supplementary figures or tables. Test both even if the effect has the opposite sign to expectation.
+
+## Two distinct full-cell experiments
+
+* Zhao et al., [2024, Mg@BP against nano-CuS](https://doi.org/10.1038/s41467-024-52949-4). The article mentions a 1.15 V average and uses 1.25 V for the energy calculation. Check the initial trace against both values, at the reported loading. Compare later cycling and Mg control data as available. Test whether a deposited metal configuration can beat a simpler metal electrode after allowing mass for its substrate and current collector.
+* Ma et al., [2026, Ca against PQ0.5PT0.5COF](https://doi.org/10.1038/s41467-026-77167-y). The pouch article distinguishes a 2.3 V plateau from a 2.0 V mean. Check its four rate curves and the energy/power table. Separate pouch cycling from activated-carbon counter tests. Compare the measured thick Ca configuration to independent [Ca film data](https://doi.org/10.3390/nano15060454) if warranted.
+
+Integrate voltage over **delivered charge** by trapezoids. Compare support points and denominator choices, report grid spacing and an adjacent-value envelope conditional on no overshoot. Keep discharges and charges separate. If pairing or curve completeness fails, report it and restrict conclusions. Use complete measured discharge rather than the product of a plateau and capacity for available energy. Preserve both published reference values and reconstructed quantities. Do not claim a calibrated device measurement from a calculated stack.
+
+## Decision
+
+Compare active-material, coating-pair, collector and electrolyte mass conventions. Where applicable quantify the maximum additional mass that would still allow 100 Wh/kg, a round reference for this analysis. Test a claim of improved cell energy against the best matched available simpler electrode control. Distinguish missing component weights, packaging, areal capacity and metal excess. If no matched measurements exist, calculate an explicit crossover and state what experiment would reject the comparison. Check lifetime limits from cycling and/or independently characterized metal capacity if the data allow. Treat model extrapolations and any material loading target as conditional. Do not merge curves or life and power measured under different configurations. Report all deviations and later questions.

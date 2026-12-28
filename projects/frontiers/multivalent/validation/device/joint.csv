@@ -1,0 +1,3 @@
+shift,ce_independent_threshold_pp,max_metal_plus_electrolyte_mg_cm2,required_reserve_mAh_cm2,equivalent_uL,metal_and_solute,remaining_if_salt,closed_metal_mg_cm2,remaining_if_closed,upper_fill_any_metal_uL,max_Cu_um_at_100uL
+0,0.22336707,3.15221331,1.06380291,56.11316498,6.56994792,-3.41773462,2.46406763,0.68814567,9.93263596,4.37106291
+1,0.17561074,3.15221331,0.84427998,44.53383363,5.66817959,-2.51596629,2.40790529,0.74430801,10.74327833,4.37106291
