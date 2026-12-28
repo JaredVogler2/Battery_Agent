@@ -15,8 +15,8 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 | Track | Best next step | Why |
 |---|---|---|
 | F16–F20 · Five validation studies | [Test methods and material decisions](../projects/frontiers/round-four.md) | Verify specimen mismatch, isolate the tungsten wash effect and measure false alarms |
-| A66–72 · Ageing audit | [Verify the tester clocks](novelty/ageing_station/) and [meter assumptions](novelty/ageing.md) | Three unusual transitions link two earlier anomalies and a new record |
-| C103–105, C107–108 · Electrical test | [Bound fast relaxation](../manuscripts/contact-band/) | A finite measurement can challenge a large inferred change in particle resistance |
+| A66–74 · Ageing audit | [Verify the tester clocks](novelty/ageing_station/) and [meter assumptions](novelty/ageing.md) | Three unusual transitions link two earlier anomalies and a new record |
+| C103–105, C107–110 · Electrical test | [Bound fast relaxation](../manuscripts/contact-band/) | A finite measurement can challenge a large inferred change in particle resistance |
 | C106, M15, S12 · Measurement conventions | [Test powder weighting, electrode mass and energy errors](novelty/materials.md) | The conclusions depend on what is allowed to vary |
 | A33–A33b · Forecast drift | [Completed tests](artifacts/A33/) and [paired challenge](artifacts/A33b/) | Large underestimates increased despite smaller mean errors |
 | F06–F10 · Follow-up experiments | [Review the second round](../projects/frontiers/round-two.md) | Recheck recovery timing and distinguish lost access from changes in utilization |

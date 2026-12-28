@@ -1,0 +1,8 @@
+# Why does the selected discharge change?
+
+This is an exploratory follow-up to [the 250-row comparison](IMPACT.md). The cycling results, including all 18 equalities and the absence of 8186, are already known. The calendar table and individual check-up MATLAB exports have been requested but their contents have yet to be analyzed.
+
+* Establish whether the two separate cycles survive conversion to the source check-up MAT files across the transition. Compare those with the combined reduction, using the included discharge data and quantities before and after it if available. Check the test plan, clock, program, discharge current and durations. Seek public metadata on any intentional filtering.
+* Treat the numbered curve as a possible ordinal among qualifying discharges. Compare entry discharge, first pass and second pass against common single-variable thresholds on duration, capacity, sample count and voltage. Use all matched rows. Keep the differences between ordinal, pass and raw cycle number explicit. A rule fitted after seeing cases can be consistent without identifying the software.
+* Check for an equal-field pattern in the calendar reduction, including all available measures of the second cycle. Where text exports are available, verify the discharge identity independently. No inference of causes or instrument calibration from equality alone.
+* Quantify any independent consequence in other variables. Determine whether the public reduction and article figures are consistent. Treat all patterns as data-specific. Do not assume a shared algorithm for different releases or infer an error in a published conclusion solely from a column name.

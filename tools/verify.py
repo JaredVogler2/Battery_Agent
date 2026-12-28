@@ -66,6 +66,9 @@ print(f"Checked {len(claims)} claim records, relative Markdown paths and {len(fi
 if args.all:
     subprocess.run([sys.executable,'-B',str(root/'projects/frontiers/verify.py')],check=True,cwd=root)
     subprocess.run([sys.executable,'-B',str(root/'research/novelty/check.py')],check=True,cwd=root)
+    contact=root/'manuscripts/contact-band/dispersion'
+    for script in ('test_envelope.py','audit/sturm.py','audit/checks.py'):
+        subprocess.run([sys.executable,'-B',str(contact/script)],check=True,cwd=contact)
     # Only explicit offline entry points. Helpers and raw fetchers are excluded.
     suites = {
         'ageing': 'history',

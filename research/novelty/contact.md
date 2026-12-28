@@ -1,5 +1,7 @@
 # C108 · What would a hidden twentyfold resistance change look like at 100 and 500 Hz?
 
+**[Update after a stronger test](../../manuscripts/contact-band/dispersion/)** · The first illustration below, with $P\le250$ and $d\le4$, is now proved impossible. Even a measured upper bound of four and ±2% errors require $P>1402.57$. The bounds on the contribution above 40 Hz remain valid, as does the example at a ceiling of 1,520.
+
 **Conditional prediction for an experiment.** [Niu et al.](https://doi.org/10.1038/s41467-022-30058-4) reported optical measurements including one Prussian blue particle before and after drying. Suppose its weak-state particle resistance was at least 20 times its enhanced-state resistance. Under the shared passive model with absolute optical errors up to 5% of each measured peak, **a modest change in the imaginary response through 10 Hz forces a large contribution from faster processes**. With a separate upper bound on their strength, we can predict a measurable rise in the magnitude of imaginary impedance from 10 to 100 Hz. No such electrical measurement or strength bound has been established for this particle.
 
 [Independent verification](contact_check.py) · [Underlying study and notation](../../manuscripts/contact-band/) · [Proof under review](../../manuscripts/contact-band/proof.md) · [Earlier ambiguity](../../manuscripts/contact-identification/) · [Priority assessment](materials.md)
@@ -8,7 +10,7 @@
 
 At frequency $f$ in Hz write $J(f)=-f\operatorname{Im} Z(if)$ and $d_f=J(f)/J(0.001)$. Put $d=d_{10}$. When the limiting series capacitances exist, let $P=C_s(0^+)/C_s(\infty)$ and $p=J(\infty)/J(0.001)\le P$. The inequalities below require a shared storage spectrum and constant optical gain within each condition. The gains can differ between conditions.
 
-For illustration suppose **$d\le4$ and independently $P\le250$**. The second value is a stress budget, chosen just above the previous necessary threshold. Neither is a measured input. **No feasible twentyfold fit with both of these restrictions has been established.** The table gives necessary rejection thresholds. The assumptions could already be incompatible, in which case no particle satisfying all of them would exhibit these responses. A less restrictive scenario with a feasible example follows.
+For illustration suppose **$d\le4$ and independently $P\le250$**. The second value is a stress budget, chosen just above the previous necessary threshold. Neither is a measured input. **The later proof rules out any twentyfold fit with both restrictions.** The table preserves the earlier calculation for comparison. No particle satisfying all of these assumptions could exhibit these responses. A less restrictive scenario with a feasible example follows.
 
 | Quantity | Required at true $d\le4$ | Required measured value when measured $d\le4$ and each $J$ has ±2% relative error |
 |---|---:|---:|
@@ -62,7 +64,7 @@ The last two take the form $(1-\gamma)d+\gamma d_F+\lambda(p-1)>b$. For an obser
 
 ## Constructive challenge
 
-A search over two positive modes found a feasible twentyfold explanation with **$d=3.9999132$**. Use $R_X=2.78136828$, $R_Y=20R_X$, gains 0.987047230 and 1.25710248, and mode pairs (Hz, mass) of (0.232360274, 1.03556391) and (277.722930, 1517.55835). I minimized the log of total mode mass numerically subject to optical intervals and $J(10)<4$, then verified these rounded parameters by rational substitution into all 32 intervals. The largest absolute error is under 0.04999901 of peak. This gives $P=1519.59391391$, $d_{100}=176.204$ and $d_{500}=1161.765$ approximately. Neither this circuit nor the much faster [C105 example](../../projects/charging/results/contact_band_examples.csv) is evidence that the corresponding modes exist. The large gap between necessary and feasible strengths remains open.
+A search over two positive modes found a feasible twentyfold explanation with **$d=3.9999132$**. Use $R_X=2.78136828$, $R_Y=20R_X$, gains 0.987047230 and 1.25710248, and mode pairs (Hz, mass) of (0.232360274, 1.03556391) and (277.722930, 1517.55835). I minimized the log of total mode mass numerically subject to optical intervals and $J(10)<4$, then verified these rounded parameters by rational substitution into all 32 intervals. The largest absolute error is under 0.04999901 of peak. This gives $P=1519.59391391$, $d_{100}=176.204$ and $d_{500}=1161.765$ approximately. Neither this circuit nor the much faster [C105 example](../../projects/charging/results/contact_band_examples.csv) is evidence that the corresponding modes exist. The [later proof](../../manuscripts/contact-band/dispersion/) closes the total-strength gap to under 0.00044. The earlier tail inequalities constrain which rates contribute.
 
 ## Proof of C108 and independent check of C75, C103–105 and C107
 

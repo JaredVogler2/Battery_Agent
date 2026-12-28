@@ -6,6 +6,8 @@
 
 We compared all 818 cycling check-up exports with the authors' 250-row table `all_good_cell_cyc_DMA`. We matched **all 250 rows** uniquely by cell serial and recorded discharge capacity, then checked duration and reconstructed efficiencies without using them to choose the match. The relevant source is [Bahrke, Rehm, Natterer, Wendlandt & Jossen, EES Batteries 2, 1157–1175 (2026)](https://doi.org/10.1039/D6EB00020G), especially §§2.4–2.5, 3.2–3.3, Table 4 and Figs. 9 and 11. [Data and reduction](https://doi.org/10.14459/2026mp1840745) · [PDF](https://mediatum.ub.tum.de/doc/1861435/1861435.pdf)
 
+**[Follow-up in the cycling and calendar releases](REPEATS.md)** · The two cycles survive in individual files. The joint table changes the selected pass. No unique trigger is identifiable from the values alone.
+
 ## One charge record, two ways to count it
 
 A check-up includes two capacity-check cycles. Equation 3 divides discharge Ah by charge Ah for the **same** cycle, including the constant-voltage holds. In file **8981** on cell MJBRe049 the first charge contains the repeated sample identifier, state 1→4 and 16.22 mAh counter rollback found in the [station scan](README.md). Taking final step counters gives **0.82346 Ah charged, 1.21204 Ah discharged and 147.19% apparent efficiency**. Integrating the sampled currents instead gives 0.83896 Ah, 1.21129 Ah and **144.38%**. The rollback alone is far too small to reconcile the quantities. Both reconstructions share the recording and its incomplete time information.
