@@ -42,3 +42,7 @@ C17–C19 use the same seven measurement files listed above, with the Temperatur
 ### Voltage response and temperature lag
 
 C20–C22 reuse the same C14 observations, temperature readings and C17 numerical contrasts. The [working paper](../../manuscripts/voltage-response/) distinguishes model bounds from prior electrode-level observations. The results use no new cell measurements.
+
+### Rest forecasts and duration comparisons
+
+For C95–100 see [source notes](../../manuscripts/rest-forecast/#data-and-rights), the [Mönikes checksums](monikes.sha256), the [A123 notices](../ageing/A123_DATA.md) and [Rehm data](../../manuscripts/rest-diffusion/#sampling-and-sources). The HAKADI label appears in two archives. The cell identified as 2 belongs to Mönikes. The three MRe serials belong to Rehm et al.

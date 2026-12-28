@@ -483,3 +483,31 @@ python3 -B scripts/pulse_history.py "$REHM_GEIS"
 ~~~
 
 The optional test replays all five tables so the second command is only needed for direct inspection. Omit REHM_GEIS for ten offline tests. The script checks the stored CSVs by default. Add --write to regenerate. Read the [study](../../manuscripts/pulse-history/) for units and screens. In pulse_history_primary.csv, max_step is the maximum rest sample interval in seconds and stress_mV is the signed margin under the higher current and polarization allowances. Compare it to 5 mV. The matched table uses the original timing selection before the additional rest gap screen. For the screened match also restrict max_step to at most 61 in both temperatures, then pair by model, cell and soc.
+
+## C95–100 · Voltage forecasts during rest
+
+From projects/charging the following commands check the [exact example](../../manuscripts/rest-forecast/bounds.md), the 60 scenario designs and offline tests. The first needs only standard Python 3.11+. The others use NumPy and SciPy.
+
+~~~sh
+python3 -B scripts/rest_certificate.py
+python3 -B scripts/rest_forecast.py
+python3 -B tests/test_rest_forecast.py -v
+~~~
+
+For all 12 tables set REHM_GEIS as in C81–90 and install h5py. Use the 118 HPPC files from the [A123 instructions](../ageing/REPRODUCE.md#a123-checks). The commands below assume these are under /tmp/borealis-csv. Verify the [Mönikes measurements](monikes.sha256) too.
+
+~~~sh
+export A123_ROOT=/tmp/borealis-csv MONIKES_ROOT=/tmp/monikes-hppc
+mkdir -p "$MONIKES_ROOT"
+ref=a13c42d6191927a813bdb9e4ea525579c1c8a130
+base="https://raw.githubusercontent.com/MaxMax-embedded/hakadi_soidum_ion_18650/$ref/Measurement_Data/HPPC_Test"
+while read -r hash file; do
+    curl -fL "$base/$file" -o "$MONIKES_ROOT/$file" || exit 1
+done < monikes.sha256
+sha256sum --check <(sed "s|  |  $MONIKES_ROOT/|" monikes.sha256)
+python3 -B tests/test_rest_forecast.py -v
+~~~
+
+The download example uses Bash. With all three variables set the optional test reads the primary sources, verifies checksums and checks all tables. To regenerate use scripts/rest_forecast.py with --a123 "$A123_ROOT" --monikes "$MONIKES_ROOT" --write and scripts/rest_diffusion.py with the same flags plus --rehm "$REHM_GEIS". See [forecast](../../manuscripts/rest-forecast/) and [duration comparisons](../../manuscripts/rest-diffusion/). Keep [A123 attribution and license](../ageing/A123_DATA.md) with derived data.
+
+Times in columns L, T of the forecast scores and rest, ahead of diffusion scores are milliseconds. T in the diffusion temperature table is degrees Celsius. Voltage errors are in mV. The diffusion columns nominal, ten, duration and offset correspond to nominal timestamps, actual prior timestamps with fixed 10 s pulse, recorded duration and the additional A123 time-origin correction. Bias means prediction minus observation. The file-level and pulse-level counters use strict wins. The nearest anchor, past and target readings break ties toward earlier timestamps. Missing targets produce blank errors. See the paper for the 63 extended A123 protocol exclusions before grouping.

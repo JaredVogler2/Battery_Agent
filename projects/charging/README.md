@@ -2,6 +2,8 @@
 
 [Research log](../../README.md) · [Evidence](SOURCES.md) · [Reproduce](REPRODUCE.md)
 
+[Forecasting voltage](../../manuscripts/rest-forecast/) links a [measurement limit](../../manuscripts/rest-forecast/bounds.md) to recorded rest tests. A [duration comparison](../../manuscripts/rest-diffusion/) tests how well a familiar diffusion curve explains them.
+
 [After partial rest](../../manuscripts/pulse-history/), what can two current pulses establish about a battery? The analysis includes the [optimal single-measurement correction](../../manuscripts/pulse-history/bounds.md) for free decay.
 
 [NMC811 at high rate](../../manuscripts/facet-kinetics/) compares ten half-cell histories with a size-only prediction. The [variation analysis](../../manuscripts/size-response/) provides an exact lower limit on how sharply capacity must change with size. [Uncertain size channels](../../manuscripts/channel-design/) tests the diffusion schedule separately.

@@ -1,5 +1,7 @@
 # Reproduce a research milestone
 
+The [rest forecast checks](../projects/charging/REPRODUCE.md#c95100--voltage-forecasts-during-rest) include two rational certificates with --all. For the optional raw replay set A123_ROOT, MONIKES_ROOT and REHM_GEIS.
+
 The [rest history tests](../projects/charging/REPRODUCE.md) run with --all. Set REHM_GEIS for the optional raw comparison.
 
 For the full offline check, use Python 3.11+ with NumPy and SciPy plus Node.js 20 or later. From the repository root run `python3 tools/verify.py --all`. This includes the default Python checks, 26 JavaScript analyses, independent linear programs, spectral comparisons, powder percentile and area bounds, curve reconstruction, size channel bounds and checks on diffusivity, time distributions, [two-reading discrimination](../manuscripts/uptake-timing/), [amplitude uncertainty](../manuscripts/uptake-amplitude/) and size moments. The [multi-rate study](../projects/ageing/REPRODUCE.md#matched-discharge-rates) includes an independent check of 36 temperature bounds using linear programs. The C38–C40 and C42 source replay separately requires the [original workbook](../manuscripts/channel-order/#reproduction).
