@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="562" viewBox="0 0 1000 562" role="img" aria-labelledby="title desc">
+<title id="title">An outer layer and a full electrode carry different inventories</title>
+<desc id="desc">The compact 5 nm Li15Si4 skin model permits 0.042 mAh in the half cell. The plotted half-cell extraction is 0.557 mAh. During three activation cycles, the full-cell cumulative difference rises to 0.308 mAh per square centimetre after falling on charges two and three.</desc>
+<rect width="1000" height="562" fill="#f8faf8"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#193746">
+<text x="35" y="42" font-size="27" text-anchor="start" font-weight="700">Does a thin surface layer carry the full reserve?</text>
+<text x="35" y="76" font-size="17" text-anchor="start" font-weight="400">Wang et al.  •  Two independent checks using reported silicon cell data</text>
+<path d="M35,97 L965,97" stroke="#bdc8ce" stroke-width="1"/>
+<text x="35" y="137" font-size="19" text-anchor="start" font-weight="700">A   Outward charge in a half cell</text>
+<text x="35" y="166" font-size="15" text-anchor="start" font-weight="400">mAh per 1.5 mg Si</text>
+<text x="506" y="137" font-size="19" text-anchor="start" font-weight="700">B   Full cells during activation</text>
+<text x="506" y="166" font-size="15" text-anchor="start" font-weight="400">Cumulative net input difference, mAh/cm²</text>
+<path d="M473,127 L473,468" stroke="#bdc8ce" stroke-width="1"/>
+<text x="36" y="210" font-size="15" text-anchor="start" font-weight="700">5 nm layer, crystal density</text>
+<rect x="36" y="225" width="25.06" height="24" fill="#b75125"/>
+<text x="70.058727977" y="243" font-size="16" text-anchor="start" font-weight="700">0.042</text>
+<text x="36" y="298" font-size="15" text-anchor="start" font-weight="700">5 nm layer, no expansion</text>
+<rect x="36" y="313" width="94.07" height="24" fill="#b75125"/>
+<text x="139.06541513000002" y="331" font-size="16" text-anchor="start" font-weight="700">0.159</text>
+<text x="36" y="386" font-size="15" text-anchor="start" font-weight="700">Measured outward, plot</text>
+<rect x="36" y="401" width="328.47" height="24" fill="#21635e"/>
+<text x="373.47438337" y="419" font-size="16" text-anchor="start" font-weight="700">0.557</text>
+<text x="35" y="459" font-size="14" text-anchor="start" font-weight="400">Model uses 1 µm initial spheres.</text>
+<path d="M550,409 L921,409" stroke="#bdc8ce" stroke-width="1"/>
+<text x="538" y="414" font-size="14" text-anchor="end" font-weight="400">0.0</text>
+<path d="M550,350.4 L921,350.4" stroke="#bdc8ce" stroke-width="1"/>
+<text x="538" y="355.4" font-size="14" text-anchor="end" font-weight="400">0.1</text>
+<path d="M550,291.8 L921,291.8" stroke="#bdc8ce" stroke-width="1"/>
+<text x="538" y="296.8" font-size="14" text-anchor="end" font-weight="400">0.2</text>
+<path d="M550,233.20000000000002 L921,233.20000000000002" stroke="#bdc8ce" stroke-width="1"/>
+<text x="538" y="238.20000000000002" font-size="14" text-anchor="end" font-weight="400">0.3</text>
+<path d="M607,386.4903292636 L615,386.4903292636" stroke="#59727b" stroke-width="2"/>
+<path d="M607,309.992817118 L615,309.992817118" stroke="#59727b" stroke-width="2"/>
+<path d="M611,386.4903292636 L611,309.992817118" stroke="#59727b" stroke-width="2"/>
+<path d="M668,334.919206704 L676,334.919206704" stroke="#59727b" stroke-width="2"/>
+<path d="M668,318.94730556 L676,318.94730556" stroke="#59727b" stroke-width="2"/>
+<path d="M672,334.919206704 L672,318.94730556" stroke="#59727b" stroke-width="2"/>
+<path d="M729,401.9140792686 L737,401.9140792686" stroke="#59727b" stroke-width="2"/>
+<path d="M729,315.06134032 L737,315.06134032" stroke="#59727b" stroke-width="2"/>
+<path d="M733,401.9140792686 L733,315.06134032" stroke="#59727b" stroke-width="2"/>
+<path d="M790,279.10132491599995 L798,279.10132491599995" stroke="#59727b" stroke-width="2"/>
+<path d="M790,260.076438194 L798,260.076438194" stroke="#59727b" stroke-width="2"/>
+<path d="M794,279.10132491599995 L794,260.076438194" stroke="#59727b" stroke-width="2"/>
+<path d="M851,411.1334236835 L859,411.1334236835" stroke="#59727b" stroke-width="2"/>
+<path d="M851,325.699192872 L859,325.699192872" stroke="#59727b" stroke-width="2"/>
+<path d="M855,411.1334236835 L855,325.699192872" stroke="#59727b" stroke-width="2"/>
+<path d="M912,238.692177176 L920,238.692177176" stroke="#59727b" stroke-width="2"/>
+<path d="M912,217.418851818 L920,217.418851818" stroke="#59727b" stroke-width="2"/>
+<path d="M916,238.692177176 L916,217.418851818" stroke="#59727b" stroke-width="2"/>
+<circle cx="550" cy="409" r="5" fill="#21635e"/>
+<text x="550" y="442" font-size="13" text-anchor="middle" font-weight="400">Start</text>
+<path d="M550,409 L611,350.355480408" stroke="#21635e" stroke-width="2.8"/>
+<rect x="606" y="345.355480408" width="10" height="10" fill="#b75125"/>
+<text x="611" y="442" font-size="13" text-anchor="middle" font-weight="400">C1</text>
+<path d="M611,350.355480408 L672,327.366249188" stroke="#21635e" stroke-width="2.8"/>
+<circle cx="672" cy="327.366249188" r="5" fill="#21635e"/>
+<text x="672" y="442" font-size="13" text-anchor="middle" font-weight="400">D1</text>
+<path d="M672,327.366249188 L733,360.4090421462" stroke="#21635e" stroke-width="2.8"/>
+<rect x="728" y="355.4090421462" width="10" height="10" fill="#b75125"/>
+<text x="733" y="442" font-size="13" text-anchor="middle" font-weight="400">C2</text>
+<path d="M733,360.4090421462 L794,270.094207228" stroke="#21635e" stroke-width="2.8"/>
+<circle cx="794" cy="270.094207228" r="5" fill="#21635e"/>
+<text x="794" y="442" font-size="13" text-anchor="middle" font-weight="400">D2</text>
+<path d="M794,270.094207228 L855,368.1864318022" stroke="#21635e" stroke-width="2.8"/>
+<rect x="850" y="363.1864318022" width="10" height="10" fill="#b75125"/>
+<text x="855" y="442" font-size="13" text-anchor="middle" font-weight="400">C3</text>
+<path d="M855,368.1864318022 L916,228.60895956000002" stroke="#21635e" stroke-width="2.8"/>
+<circle cx="916" cy="228.60895956000002" r="5" fill="#21635e"/>
+<text x="916" y="442" font-size="13" text-anchor="middle" font-weight="400">D3</text>
+<text x="520" y="470" font-size="14" text-anchor="start" font-weight="400">C  charge      D  discharge      Bars show reading stress.</text>
+<path d="M35,490 L965,490" stroke="#bdc8ce" stroke-width="1"/>
+<text x="35" y="519" font-size="15" text-anchor="start" font-weight="400">B subtracts the treated cell’s net input from the control at each endpoint.</text>
+<text x="35" y="543" font-size="15" text-anchor="start" font-weight="400">Different cells and units. Neither measurement identifies where lithium resides.</text>
+</g></svg>

@@ -1,0 +1,13 @@
+model,kind,rate_C,min_feasible_px,min_px_no_edge
+bracket,ratio,0.2,0,0
+bracket,ratio,0.5,0,0
+bracket,ratio,1,0,7.19433605
+bracket,absolute,0.2,0,0
+bracket,absolute,0.5,0,0
+bracket,absolute,1,0,0
+identified,ratio,0.2,0.999999995,0.999999995
+identified,ratio,0.5,0.999999995,1.62475923
+identified,ratio,1,0.999999995,8.30343398
+identified,absolute,0.2,1,1
+identified,absolute,0.5,1,1
+identified,absolute,1,1,1

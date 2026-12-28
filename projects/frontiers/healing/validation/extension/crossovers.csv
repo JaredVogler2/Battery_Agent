@@ -1,0 +1,7 @@
+match,corner,medium_current,thick_current,medium_mWh_cm2,thick_mWh_cm2,medium_electrode_mg_cm2,thick_electrode_mg_cm2,extra_mg_per_face_at_tie,medium_faces,medium_time_h,thick_time_h
+neighboring_per_g,lower,0.42,1.2,13.8895587,33.182021,46.4858644,127.43124,11.7905507,1,,
+neighboring_per_g,central,0.42,1.2,14.3695835,32.1654774,45.404887,130.53905,23.3380752,1,9.44055947,7.82150652
+same_area,lower,2.1,1.2,12.2993319,33.182021,46.4858644,127.43124,1.18874443,1,,
+same_area,upper,0.84,1.2,14.2290705,31.1786102,44.3239096,133.64686,30.6623488,1,,
+parallel_pair,lower,0.84,1.2,13.3365484,33.182021,46.4858644,127.43124,7.91102221,2,,
+parallel_pair,upper,0.42,1.2,14.8580829,31.1786102,44.3239096,133.64686,36.9950194,2,,
