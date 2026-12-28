@@ -64,6 +64,7 @@ for script,svg in figures:
 print(f"Checked {len(claims)} claim records, relative Markdown paths and {len(figures)} figures.")
 
 if args.all:
+    subprocess.run([sys.executable,'-B',str(root/'projects/frontiers/verify.py')],check=True,cwd=root)
     # Only explicit offline entry points. Helpers and raw fetchers are excluded.
     suites = {
         'ageing': 'history',

@@ -1,0 +1,15 @@
+id,file,any_drift,min_exceeds_mV_h,min_at_most_mV_h,zero_drift_C14_cap302
+18,fast15,out,,,excluded
+52,fast16,out,,,excluded
+59,fast16,out,,,excluded
+96,slow14,out,,,fit
+98,slow14,fit,7.2,7.3,fit
+99,slow14,fit,5.2,5.3,fit
+100,slow14,fit,1.2,1.3,fit
+101,slow14,fit,0.1,0.2,fit
+131,slow15,out,,,fit
+167,slow16,out,,,excluded
+203,aged34,out,,,excluded
+211,aged34,out,,,fit
+230,aged33,out,,,excluded
+239,aged33,out,,,excluded

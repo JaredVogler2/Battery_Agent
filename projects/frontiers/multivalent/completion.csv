@@ -1,0 +1,4 @@
+gain,max_error_meV,missing_residual_min_meV,missing_residual_max_meV
+0.0,98.875,-83.0,567.0
+0.5,122.375,-416.5,354.5
+1.0,145.875,-750.0,142.0

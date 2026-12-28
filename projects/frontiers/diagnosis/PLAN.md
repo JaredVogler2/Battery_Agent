@@ -1,0 +1,7 @@
+# Can a falling rest voltage identify a persistent loss?
+
+Exploratory track 1, 28 December 2026. Written before fitting the new drift models. C14 already established the zero-drift count and investigated anomalous records. This is a reanalysis with shared observations, without held-out or labelled microscopic outcomes.
+
+* Use C14's 248 charge rests, actual available readings near 2 through 60 minutes, free offset and nonnegative exponential relaxation capped at 200 mV **at the start of rest**. Add constant decline in mV/hour as a local surrogate for parasitic charge loss where the equilibrium voltage–charge relation has positive slope. Do not infer a microscopic cause from that surrogate.
+* Compare zero and 1 mV/hour at ±0.1 mV per reading. Repeat for 0.1, 0.5, 2 and 5 mV/hour and with ±0.05 and ±0.25 mV. Report both-compatible, excluded and unresolved counts, by source where practical. A solver search failure alone cannot reject a model. Check explicit curves at logged times and use continuous-rate exclusions where possible. Compare zero drift to the archived classifications.
+* Derive a separate best-case detection limit for a pure line against free relaxation over a continuous interval. Quantify the role of the amplitude cap, calibration, observation duration and an independent charge measurement. Retain negative results and specify what evidence would support a microscopic interpretation.
