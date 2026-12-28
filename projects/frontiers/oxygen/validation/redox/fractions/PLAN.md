@@ -1,0 +1,8 @@
+# F19 · Fractionated washing as a diagnostic
+
+This follow-up uses Ying et al.'s exact observations and counterfactuals from [the prior analysis](../wash.md). A 1 g unwashed aliquot is the unit basis. Data inspection preceding this plan includes the Ying endpoints, Hartmann tables and Figs. 7–8, and Oswald's NCM tables. All comparisons are retrospective and exploratory. No wash kinetic trace of Ying powder was supplied.
+
+1. Determine whether fraction-specific net Li minus twice W distinguishes a tungstate wash from a second process. Resolve retained liquor and escaped particles. Model correlated analytical error and a censoring limit. Require absolute elemental closure across product, liquor, captured fines and residues. Test late excess against a control for particle carryover and a bare heat blank.
+2. Prove what the measured elements cannot identify. Model carbonate and surface hydroxide, lattice H exchange, W-bearing reconstruction and physical loss. Add an orthogonal isotope/proton measurement, ask how precise and selective it must be and show a counterexample whenever alternatives fit.
+3. Use primary experiments as stress tests. Compare acid and phosphate leachates in Hartmann et al., exchange measurements in Oswald et al., and the high-rate, return and later-life graphite data in Hartmann Figs. 7–8. Distinguish a static dilution explanation from a changing rate response. Check cycles 8, 10, 12, 14, 17, 18, 20 and 100. Keep common history, cutoff, preparation and chemistry distinctions visible.
+4. Compare actionable alternatives to a simple one-hour wash. Optimize the measured mass-corrected energy and tolerance for W/host loss in a fixed output series. Avoid inferring useful energy from a post-wash mass or a single capacity alone.

@@ -1,0 +1,7 @@
+source,variable,Li_mgL,Ni_mgL,Co_mgL,Mn_mgL,first_charge_mAhg,first_discharge_mAhg,third_discharge_mAhg
+IV,acid,1234,830.1,326.7,830.0,,,
+V,buffer,1223,19,0.43,0.86,,,
+VI,received,,,,,303.4,262.5,255.2
+VI,120,,,,,180.1,164.9,168.2
+VI,300,,,,,253.2,238.8,227.1
+VI,450,,,,,237.4,222.5,205.4

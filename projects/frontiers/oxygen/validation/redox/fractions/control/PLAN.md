@@ -1,0 +1,8 @@
+# Endpoint question and scope
+
+28 December 2026. Exploratory design after reading the source results. Neither preregistered nor a prospective validation.
+
+1. Probe US20210066715A1 Table 1 with a rule fit only on the duration set (24, 22, 8, 23, 25), targeting the largest reported first capacity and a rejection of excessive washing. Use the patent's printed 0.10% alkali-equivalent Li ceiling and 1.3 g/L secondary Al assay ceiling. Add a lower Al threshold centered between the best time and its nearest qualifying lower-Al competitor. Compare the earliest passing time, fixed time, and lower-tech alternatives. Inspect generalization across separately varied water dose and temperature and changed firing. Distinguish assay methods before attempting mass balance.
+2. Test sensitivity to process and measurement variation, including the independent US20260062317A1 dose × time series. Expose ambiguity where inferred lifecycle benefits depend on the denominator. Challenge transfer with a W-specific measurement in US12100832B2 and conductivity controls.
+3. Develop a real-time, history-only alternative to the [offline fraction selection](../README.md) for a fixed exposure bath or repeatable process. Derive a bound on future W removal, expose assumptions and permit refusal on inadequate precision or model violations. Compare direct and proxy observations, real Li series and synthetic paired W scenarios. Separate eligibility to stop from a demonstration of superior cell performance.
+4. Check selected prior claims and examples. No rights conclusion. Keep raw outside material outside this directory.

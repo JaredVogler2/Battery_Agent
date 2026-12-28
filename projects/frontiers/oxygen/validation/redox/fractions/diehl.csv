@@ -1,0 +1,7 @@
+table,component,step,Li6_pct,reported_pm_pct
+1,cathode,pristine,8.40,0.17
+1,electrolyte,enriched,93.25,2.12
+2,electrolyte,formation,49.56,0.64
+2,electrolyte,10cycles_C5,43.42,2.30
+2,cathode,formation,31.04,0.85
+2,cathode,storage,6.77,0.30
