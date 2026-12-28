@@ -83,3 +83,7 @@ Run the screen in parallel with full cycling, with no production rejects. Measur
 ## Comparing size and speed
 
 [C60–62](../../manuscripts/rate-scaling/) test a common response across six discharge rates and distinguish weighing errors from rate shifts. [C63–64](../../manuscripts/particle-kinetics/) check a family of geometry and transport laws using individual Prussian blue particles. See [reproduction](REPRODUCE.md) for the independent data sources.
+
+## Optical tests of particle dynamics
+
+[C65–66](../../manuscripts/optical-relaxation/) compare one relaxation time with arbitrary positive distributions. [C67–68](../../manuscripts/optical-depth/) quantify depth uncertainty. [C69–70](../../manuscripts/optical-controls/) and [C71–72](../../manuscripts/optical-controls/phase.md) examine sensitivity to contact and a possible phase discriminator. All use distinct sections of one publication.

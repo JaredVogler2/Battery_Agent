@@ -1,0 +1,10 @@
+# C69–70 · Niu single-particle controls
+
+**28 December 2026 · Exploratory secondary analysis, before scoring.** The article, supplementary interpretation, workbook headers and frequency axes are known. Reading headers also exposed the first response in each series. The complete response arrays have yet to be compared. Use all 16 paired frequencies in Supplementary Figures 18a and 19, retaining the exported frequency near 2 Hz. These are within-panel comparisons. Do not assume the same particle across panels.
+
+Use −25 mV as the reference against −40 and −10 mV, also compare −40 to −10 mV. Compare enhanced contact against weak contact. Work with positive optical amplitudes. For each model, minimize the largest multiplicative factor K by which any single observation in either series may move up or down. No assumed error distribution. Check sensitivity to deleting one matched frequency at a time.
+
+1. Compare gain alone at equal frequency against arbitrary gains plus horizontal shifts. For the shifted model use an unknown positive decreasing or flat response with every log–log slope in [−1,0]. Compare equal frequencies, the nominal resistance ratio as an illustrative shift, and any shift leaving at least one frequency decade of overlap. Check whether 5%, 10% and 20% multiplicative allowances leave a feasible shift. Separate individual curve shape violations from cross-curve disagreement.
+2. Test the source optical circuit with a common, otherwise unrestricted, frequency-dependent capacitance. Allow arbitrary frequency-independent gains and compare equal resistance, the reported ratio and arbitrary ordered resistances. Use the inverse squared frequency-weighted amplitude to eliminate the capacitance. Check equal gains separately where amplitudes are unnormalized. Assess whether the reported resistance ratio is identifiable. Source normalization in Figure 19 precludes taking the ratio of raw optical amplitudes as the gain calibration.
+
+All results concern compatibility of measured spectra with stated models. Bias and contact controls are single examples and cannot establish material properties or a battery-level performance change.

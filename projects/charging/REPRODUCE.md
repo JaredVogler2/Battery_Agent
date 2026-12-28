@@ -418,3 +418,17 @@ PB_TABLE_S1="$PB_TABLE_S1" python3 tests/test_particle_kinetics.py
 ~~~
 
 Omit the two environment variables for offline unit tests. Use --write on an analysis command to rebuild its aggregate files.
+
+## C65–72 · Optical measurements
+
+Download the [Niu et al. workbook](https://pmc-oa-opendata.s3.amazonaws.com/PMC9051208.1/41467_2022_30058_MOESM3_ESM.xls) and set NIU_WORKBOOK to its path. Use Python 3.11+, NumPy, SciPy, xlrd, mpmath and SymPy. The tests below also check all source-derived tables. Unset NIU_WORKBOOK for offline checks.
+
+~~~sh
+export NIU_WORKBOOK=/tmp/niu.xls
+python3 tests/test_optical_relaxation.py
+python3 tests/test_optical_depth.py
+python3 tests/test_optical_controls.py
+python3 tests/test_contact_phase.py
+~~~
+
+See [amplitude and phase](../../manuscripts/optical-relaxation/), [depth](../../manuscripts/optical-depth/), [bias and contact](../../manuscripts/optical-controls/) and [contact phases](../../manuscripts/optical-controls/phase.md) for individual calculation commands.

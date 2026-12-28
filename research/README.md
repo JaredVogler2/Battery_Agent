@@ -10,6 +10,9 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 
 | Track | Best next step | Why |
 |---|---|---|
+| C65–C66 · Optical relaxation | [Test calibrated lag and amplitude](../manuscripts/optical-relaxation/) | An exact curvature test separates improvements from unavoidable residuals |
+| C67–C68 · Charging depth | [Measure exposed surface and repeat calibration](../manuscripts/optical-depth/) | Similar prediction errors can accompany different inferred depths |
+| C69–C72 · Electrical contact | [Record matched phase lags](../manuscripts/optical-controls/phase.md) | Timing may distinguish widely separated resistance changes when amplitudes cannot |
 | C60–C62 · Mass and effective rate | [Retest fixed contrasts on new lots](../manuscripts/rate-scaling/) | Mass correction fails across rates even though a separate horizontal shift permits an exact sample fit |
 | C63–C64 · Individual particles | [Measure active contact and refit spectra](../manuscripts/particle-kinetics/) | Even a free effective length cannot absorb all fitted variation |
 | M13–M14 · Polarization | [Synchronize current reversal and measure relaxation](../manuscripts/sodium-polarization/) | State-dependent voltage loss changes the inventory decision |

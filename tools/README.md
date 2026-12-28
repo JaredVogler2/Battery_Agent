@@ -110,3 +110,5 @@ Run with `--write` on an individual command to regenerate its tables and figures
 The full offline suite ran natively on 27 December 2026 with Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and Node.js 24.22.3. This run also rechecked the previously V8-only results against the committed files. It used the local extracts and did not reacquire original experimental data.
 
 The full suite includes offline checks of [cross-rate scaling](../manuscripts/rate-scaling/), [particle impedance](../manuscripts/particle-kinetics/) and [sodium polarization](../manuscripts/sodium-polarization/). Those notes give the separate source replays. LI_FACET_WORKBOOK and PB_TABLE_S1 enable additional raw-data tests.
+
+[Optical measurement tests](../projects/charging/REPRODUCE.md#c6572--optical-measurements) run in the full suite. Set NIU_WORKBOOK for source checks with xlrd, SymPy and mpmath.

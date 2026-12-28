@@ -67,5 +67,6 @@ GitHub reported public visibility for JaredVogler2/Battery_Agent on the review d
 | C60–C62 | [Rate scaling](../manuscripts/rate-scaling/) | Mathematical bounds, model constructions and aggregate comparisons |
 | C63–C64 | [Particle kinetics](../manuscripts/particle-kinetics/) | Reanalysis of published fitted values under CC BY 4.0 with attribution |
 | M13–M14 | [Polarization](../manuscripts/sodium-polarization/) | Aggregate voltage and charge-accounting checks only |
+| C65–C72 | [Optical response](../manuscripts/optical-relaxation/), [charging layer](../manuscripts/optical-depth/) and [contact](../manuscripts/optical-controls/) | Analytical methods and aggregate results using attributed CC BY 4.0 measurements. Phase differences are conditional predictions |
 
 Public disclosure can affect filing options, which vary by jurisdiction. See [EPO guidance on absolute novelty](https://www.epo.org/en/legal/guidelines-epc/2025/g_vi_1.html) and [USPTO guidance on exceptions](https://www.uspto.gov/web/offices/pac/mpep/s2153.html). Do not assume a grace period applies. A scientific result, an inventive contribution and a patent claim require separate assessments.

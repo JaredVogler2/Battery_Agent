@@ -1,0 +1,9 @@
+phase,amplitude_factor,lower_degrees,upper_degrees,trial_factor,active_amplitudes,active_phases
+fixed,1.1175,3.25016,3.25039,1.117499866,2,1
+fixed,1.12,2.72685,2.72686,1.117830086,0,2
+fixed,1.13,2.72685,2.72686,1.117830086,0,2
+fixed,1.15,2.72685,2.72686,1.117830086,0,2
+offset_delay,1.1175,2.92896,2.92905,1.117499866,2,3
+offset_delay,1.12,2.30593,2.30595,1.119999866,3,4
+offset_delay,1.13,2.26163,2.26164,1.129999865,2,4
+offset_delay,1.15,2.21428,2.21429,1.141218307,0,5

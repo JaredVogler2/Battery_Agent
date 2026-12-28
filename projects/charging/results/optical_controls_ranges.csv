@@ -1,0 +1,17 @@
+pair,allowance,K,shape_shift_union,circuit_ratio_infimum
+S18_-25_-40,shape_best,1.202544238,"[0.781461536,2.7900765]",1
+S18_-25_-40,fixed,1.05,empty,infeasible
+S18_-25_-40,fixed,1.1,empty,infeasible
+S18_-25_-40,fixed,1.2,empty,1
+S18_-25_-10,shape_best,1.128085917,"[0.757097185,1.51129722]",1
+S18_-25_-10,fixed,1.05,empty,infeasible
+S18_-25_-10,fixed,1.1,empty,1
+S18_-25_-10,fixed,1.2,"[0.591282951,1.94412593] | [2.05747988,2.32511346]",1
+S18_-40_-10,shape_best,1.202544238,"[0.518024986,1.34289349]",1
+S18_-40_-10,fixed,1.05,empty,infeasible
+S18_-40_-10,fixed,1.1,empty,infeasible
+S18_-40_-10,fixed,1.2,empty,1
+S19_enhanced_weak,shape_best,1.361023566,"[0.01,0.037736199] | [4.00522775,100]",infeasible
+S19_enhanced_weak,fixed,1.05,empty,infeasible
+S19_enhanced_weak,fixed,1.1,empty,infeasible
+S19_enhanced_weak,fixed,1.2,empty,infeasible

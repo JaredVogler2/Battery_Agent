@@ -1,0 +1,2 @@
+particles,calibrators,mismatches,min_shift_nm,max_shift_nm,max_cube_shift_pct,within_calibration,likely_matches,min_fraction_pct,max_fraction_pct,qt_over_I_min,qt_over_I_max,origin_qt_mae_iu,origin_qt_peak_iu,affine_qt_mae_iu,affine_qt_peak_iu,constant_qt_mae_iu,constant_qt_peak_iu,printed_thin_cells,cuboid_thin_cells,cuboid_exact_cells
+29,12,4,4.000000000,8.000000000,22.911733967,22,11,4.850000000,14.360000000,0.018079044,0.064003481,15.275446149,29.641814697,13.705942430,30.098800648,21.924588670,79.041500000,2.408963585,2.467718795,2.529395165

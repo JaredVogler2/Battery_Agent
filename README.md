@@ -6,6 +6,8 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [Can one timing measurement distinguish two explanations?](manuscripts/optical-controls/phase.md) A calculation using one grain's optical signal predicts a gap of more than 17.5° at 0.4 Hz under a 5% amplitude allowance. The actual phase comparison is still missing.
+- [When a second response speed helps](manuscripts/optical-relaxation/) gives a mathematical test on seven spectra. [How deep does charging reach?](manuscripts/optical-depth/) checks the size calibration for 29 particles.
 - [Why the scale matters](manuscripts/rate-scaling/) A weighing error cannot explain the two powders across six discharge rates under the tested laws. A separate speed adjustment can match all twelve averages. That fit is fragile.
 - [Sixteen individual particles](manuscripts/particle-kinetics/) test how much of the measured variation one effective length can explain.
 - [Sodium voltage losses](manuscripts/sodium-polarization/) show why a changing loss can alter the conclusion about how much sodium remains.
@@ -143,6 +145,7 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-28 · [Charge and sodium accounting](manuscripts/sodium-inventory/) — The first extra charge exceeds the nominal additive allowance by 24.70 mAh/g NVP. All 97 matched profiles challenge a joint explanation based on irreversible losses and redistribution alone.
 - 2026-12-28 · [Unknown histories and blends](manuscripts/channel-design/) — Five readings beat every four-time schedule at 0.656% error in a normalized diffusion model, including uncertain diameters and rounded shares.
 - 2026-12-28 · [Six-rate test](manuscripts/rate-scaling/) — Added exact witnesses, joint size bounds and cell sensitivity. [Individual particles](manuscripts/particle-kinetics/) need about 3.155-fold tolerance under a family of size laws. [Sodium polarization](manuscripts/sodium-polarization/) reduces the inventory exclusions from 97 to 43 under the broadest selected loss and registration assumptions.
+- 2026-12-28 · [Optical relaxation](manuscripts/optical-relaxation/) — Added amplitude and phase bounds, [charging geometry](manuscripts/optical-depth/), [contact controls](manuscripts/optical-controls/) and a [paired phase prediction](manuscripts/optical-controls/phase.md).
 
 ## Research decisions
 
