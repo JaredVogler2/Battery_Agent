@@ -1,5 +1,7 @@
 # What can missing charge tell us about a known battery bypass?
 
+[Test complete histories against 65 CALCE workbooks and programmed bypasses](extension/)
+
 **F16 · 28 December 2026 · Retrospective validation with external resistors**
 
 [Before scoring](PLAN.md) · [Secondary plan](EXTENSION_PLAN.md) · [Methods and proofs](METHODS.md) · [Sources, prior claims and replay](SOURCES.md) · [Anonymous readout](readout.py) · [Tests](test_validation.py)

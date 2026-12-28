@@ -1,5 +1,7 @@
 # F18 · When magnesium and charge agree for different reasons
 
+[Diffraction timing test](extension/) · [Second measurement and offline monitor](monitor/)
+
 **A chloride measurement improved the estimate of first charge in a published Mg battery. Even perfect agreement could still leave the identity of the moving ion unresolved.** We found feasible explanations in which MgCl⁺ carries anywhere from **0 to 84.9%** of the charge, given the central numbers and the chemical model below. An isotope measurement at just the discharged endpoint could narrow that range. The [proposed instrument](hardware.md) has yet to be built.
 
 Think of saltwater on a sponge. Weighing the salt tells you how much was left behind. It takes an extra test to tell what actually moved into the material as the battery ran.

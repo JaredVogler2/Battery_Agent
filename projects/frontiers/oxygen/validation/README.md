@@ -1,5 +1,7 @@
 # How much surface can half a percent of phosphate protect?
 
+[Full-cell energy below the device voltage limit](extension/) · [Working C meter](instrument/) · [Measured converter benchmarks](converter/)
+
 F19 · Oxygen storage · Independent reanalysis of published experiments
 
 **Reject a 10 nm dense coating on every submicrometre grain at the proposed dose. Keep a thinner treatment and an aggregate-only treatment as distinct experiments.** A 0.50 wt% AlPO₄ inventory on smooth 0.50 µm zirconate-bearing particles supplies just **0.69 nm**. A 10 nm shell on those spheres needs **7.49 wt%**. The same 0.50 wt% could coat the exterior of a smooth 9.6 µm aggregate to 13.3 nm.
