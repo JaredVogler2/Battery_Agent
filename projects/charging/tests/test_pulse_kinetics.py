@@ -167,6 +167,30 @@ class SuffixChecks(unittest.TestCase):
                         state = integrate(min(mag[k],mag[k+1]),a,charge,duration,state)
                 self.assertGreaterEqual(state+1e-9,integrate(floor,a,charge,tau))
 
+    def test_voltage_threshold(self):
+        # Exact error boundary checked by perturbing the two voltage
+        # differences in opposite directions, with distinct normalizations.
+        rng = np.random.default_rng(901)
+        for _ in range(150):
+            tau,last = rng.uniform(55,105,2)
+            i,j = rng.uniform(.1,.2),rng.uniform(.9,1.3)
+            low = dict(sample_z=rng.uniform(80,240),
+                       shape=dict(norm=.121,hi=i,latest=last))
+            high = dict(sample_z=rng.uniform(30,120),
+                        shape=dict(norm=1.17,lo={0:.01,'suffix':j},earliest=tau))
+            threshold = bv.voltage_threshold(low,high)
+            def gap(e):
+                s = (low['sample_z']-e/.121)*.121/i*min(1,tau/last)
+                h = (high['sample_z']+e/1.17)*1.17/j
+                return s-h
+            self.assertLessEqual(gap(threshold),1e-10)
+            if threshold>0:
+                self.assertAlmostEqual(gap(threshold),0,places=10)
+                self.assertGreater(gap(threshold*.999),0)
+        high['shape']['lo']['suffix'] = .001
+        with self.assertRaises(ValueError):
+            bv.voltage_threshold(low,high)
+
     def test_five_reading_envelope(self):
         # Zero-state steps with a synthetic reset. The first five milliseconds
         # of the large pulse undershoot the smaller current.

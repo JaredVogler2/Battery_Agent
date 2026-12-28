@@ -92,8 +92,8 @@ def envelope(low,high,delay,e,temp):
     tau = b['earliest']-(0 if delay=='suffix' else delay)
     if not (b['lo'][0]>=0 and tau>0 and 0<I<J):
         return None
-    # Increasing concave small-step voltage. The large current is at least
-    # J over the final tau milliseconds before any reading used in the median.
+    # For the suffix rule, every backward average through a target sample
+    # is at least J over windows no longer than tau.
     S = (low['sample_z']-e)*a['norm']/I*min(1,tau/a['latest'])
     H = (high['sample_z']+e)*b['norm']/J
     if S<=0:
@@ -124,9 +124,33 @@ def waveform(rows):
                     median_share=median(positive) if positive else '')
 
 
+def voltage_threshold(low,high):
+    '''Common error in mV per measured dip that erases strict suffix separation.'''
+    a,b = low['shape'],high['shape']
+    I,J,tau = a['hi'],b['lo']['suffix'],b['earliest']
+    if not (b['lo'][0]>=0 and tau>0 and 0<I<J and a['latest']>0):
+        raise ValueError('invalid suffix comparison')
+    f = min(1,tau/a['latest'])/I
+    g = 1/J
+    vs = low['sample_z']*a['norm']
+    vh = high['sample_z']*b['norm']
+    return max(0.,(f*vs-g*vh)/(f+g))
+
+
+def voltage_sensitivity(rows):
+    small = {(r['model'],r['cell'],r['T'],r['soc']):r for r in rows
+             if r['ms']==100 and r['kind']=='small'}
+    pairs = [r for r in rows if r['T']>0 and r['ms']==100 and r['kind']=='large']
+    for (model,T,cell),block in groups(pairs,'model','T','cell'):
+        limits = [voltage_threshold(small[model,cell,T,r['soc']],r) for r in block]
+        yield dict(model=model,T=T,cell=cell,n=len(block),min_mV=min(limits),
+                   median_mV=median(limits),max_mV=max(limits),
+                   **{f'above_{e}_mV':sum(v>e for v in limits) for e in (0,.5,1,2,3,5)})
+
+
 def compute(rows):
     values = list(cases(rows))
-    result = dict(envelope=list(waveform(rows)))
+    result = dict(envelope=list(waveform(rows)),voltage=list(voltage_sensitivity(rows)))
     for name,keys in [('temperature',('model','T','timing','error')),
                       ('serial',('model','cell','T','timing','error')),
                       ('gap',('model','T','timing','error','gap'))]:

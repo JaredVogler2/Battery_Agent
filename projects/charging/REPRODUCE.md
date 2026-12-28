@@ -463,7 +463,7 @@ python3 -B tests/test_pulse_kinetics.py -v
 python3 -B tests/test_impedance_extrapolation.py -v
 ~~~
 
-These tests reproduce all 16 tables, with a shared source pass for pulse and kinetic estimates. Unset REHM_GEIS for the offline checks. For targeted replay use
+These tests reproduce all 17 tables, with a shared source pass for pulse and kinetic estimates. Unset REHM_GEIS for the offline checks. For targeted replay use
 
 ~~~sh
 python3 -B scripts/impedance_pulses.py "$REHM_GEIS"

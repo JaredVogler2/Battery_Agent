@@ -61,7 +61,7 @@ Apply this extension to a linear background consisting of a nonnegative series r
 
 For a dynamic reaction branch the voltage difference $w$ satisfies $C\dot w+k(s)w=i(s)-J_*$ with $k\ge0$ the divided difference of the reaction current. The initial difference is nonnegative. In the integrating-factor solution the input weight $\exp(-\int_s^\tau k(u)\,du/C)$ increases with $s$. Integration by parts against $\int_s^\tau(i(u)-J_*)\,du\ge0$ gives the assertion. It holds also for a linear RC branch, blocking storage and an instantaneous increasing voltage law if endpoint current is at least $J_*$. For piecewise constant current the minimum backward average occurs at a boundary or its one-sided limit, since adding an interval of constant current changes the average monotonically.
 
-**How the records enter.** Use the small discharge repeat nearest its median resistance and the retained large discharge. For each adjacent pair in the latter assume current is at least the smaller recorded discharge magnitude in between. Compute the least backward average across all suffixes for each of the five target samples, and take the minimum across samples including instantaneous endpoints. Use $\tau$ equal to the time from the first recorded large-current sample to the earliest target sample. This allows earlier onset without treating the whole preceding gap as energized.
+**How the records enter.** Use the small discharge repeat nearest its median resistance and the retained large discharge. Measure discharge current relative to the median of the five preceding resting samples. For each adjacent pair in the larger pulse assume current is at least the smaller recorded discharge magnitude in between. Compute the least backward average across all suffixes for each of the five target samples, and take the minimum across samples including instantaneous endpoints. Use $\tau$ equal to the time from the first recorded large-current sample to the earliest target sample. This allows earlier onset without treating the whole preceding gap as energized.
 
 For the small step, assume the current never exceeds its recorded maximum $I_*$ through the window, including any onset gap. Let $t_+$ be the interval from the last resting sample to the last target sample. Let $i_s,i_h$ be the magnitudes of the local measured current changes used for the voltage ratios. At the ideal common duration $\tau$, with $J_*>I_*$,
 
@@ -88,7 +88,26 @@ The median large-minus-small resistance difference at 10 °C was **−29.35 mΩ 
 
 Eight of 15 HAIDI pairs have an increase incompatible with the exact idealization. At ±5 mΩ all 15 allow zero. Every nominal sodium comparison at 10 °C still requires at least 29.17% for CY or 31.85% for HAKADI under that allowance. Neither the available small-step 10 ms resistance nor the near-1 kHz real impedance exceeds the maximum linear contribution for those cold sodium comparisons. This absence of contradiction does not identify the background.
 
-**What changed in the waveform test.** A first, more conservative approach used the minimum current from 2 ms onward, reducing the duration by 2 ms. With ±5 mΩ this produced a positive bound for 21 HAKADI comparisons and none for CY. The suffix construction was developed after seeing that failure. At the same allowance it gives a minimum 19.08% for CY. One HAKADI record still permits zero. Some HAKADI common durations are as short as 56.4 ms. All retained comparisons from 20 through 45 °C permit zero in this waveform test. That does not establish linearity. These five temperatures provide an internal contrast, with varying coverage.
+**What changed in the waveform test.** A first, more conservative approach used the minimum current from 2 ms onward, reducing the duration by 2 ms. With ±5 mΩ this produced a positive bound for 21 HAKADI comparisons and none for CY. The suffix construction was developed after seeing that failure. At the same allowance the minimum lower bound for CY is 19.09% to rounding. The bound is zero for one HAKADI record. Some HAKADI common durations are as short as 56.4 ms. The waveform bound is zero for every retained comparison from 20 through 45 °C at this allowance. A zero bound is inconclusive. These five temperatures provide an internal contrast, with varying coverage.
+
+## How accurate must the voltage changes be?
+
+The same error in mΩ allows a larger voltage error at higher current. Consider instead a common allowance $\epsilon$ in **mV per voltage change**. Keep currents, times and the selected repeats fixed. Write $V_s=s i_s$, $V_h=h i_h$, $f=\min(1,\tau/t_+)/I_*$ and $g=1/J_*$. Strict separation of the reference bounds survives all such errors exactly when $f(V_s-\epsilon)>g(V_h+\epsilon)$. The smallest nonnegative allowance that removes this strict separation is therefore
+
+$$
+\epsilon_*=\max\left(0,\frac{fV_s-gV_h}{f+g}\right).
+$$
+
+The endpoints come from decreasing the small dip and increasing the large dip independently. This threshold is exact for the **one-sided comparison**, which can rule out the stated linear background alone without using a particular reaction law. Failure to separate does not exhibit a circuit matching the traces. For an error bound $\delta$ on each voltage sample, including the baseline, the median changes by at most $\delta$, giving a conservative $2\delta$ per voltage change. A shared constant offset cancels. Neither allowance has been calibrated here.
+
+| Per change, mV | 0 | 0.5 | 1 | 2 | 3 | 5 |
+|---|---:|---:|---:|---:|---:|---:|
+| CY at 10 °C, of 22 | 22 | 22 | 22 | 15 | 0 | 0 |
+| HAKADI at 10 °C, of 22 | 21 | 21 | 21 | 21 | 20 | 0 |
+| HAIDI at 10 °C, of 15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| All at 20–45 °C, of 288 | 32 | 0 | 0 | 0 | 0 | 0 |
+
+[Thresholds by cell and temperature](../../projects/charging/results/pulse_kinetics_voltage.csv). At 10 °C the 43 strictly positive sodium thresholds range from 1.552 to 4.986 mV. The smallest is on CY cell PJ002. All 43 remain separated at 1 mV per dip, 36 remain at 2 mV, and none at 5 mV. All 32 positive thresholds at warmer temperatures occur at 20 or 25 °C and fall below 0.5 mV. These counts measure the sensitivity of a test, conditional on the current envelopes. They do not measure the proportion of batteries with a particular chemical process.
 
 ## Interpretation and checks
 

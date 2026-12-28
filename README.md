@@ -6,7 +6,7 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
-- [What changes when a cold battery works harder?](manuscripts/pulse-kinetics/) In 43 of 44 comparisons at 10 °C on five sodium-ion cells, a reaction model needs a current-dependent contribution even after allowing for the shape of the pulse and measurement error.
+- [What changes when a cold battery works harder?](manuscripts/pulse-kinetics/) On five sodium-ion cells at 10 °C, the linear model alone falls short in 43 of 44 comparisons when we allow 1 mV of error per voltage dip. At 5 mV the test is inconclusive for all 44.
 - [Predicting a voltage drop](manuscripts/impedance-pulses/) Six readings reduced error by 35% against a fixed rule at 100 milliseconds. A single reading chosen using a separate cell did better. [Frequency checks](manuscripts/impedance-extrapolation/) flag limits at high frequencies.
 - [Can the same light signal mean two different things?](manuscripts/contact-identification/) Yes. A fivefold and a twentyfold resistance change can predict identical brightness and timing at both proposed test frequencies. A separate electrical measurement could challenge the larger change.
 - [How the particle stores charge matters](manuscripts/contact-diffusion/) compares two diffusion shapes. [Reading the original graph](manuscripts/contact-provenance/) distinguishes a change in response time from a change in resistance.
