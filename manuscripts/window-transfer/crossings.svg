@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 790" width="1100" height="790">
+<title>Energy and capacity threshold timing in six Samsung cases and voltage reversals in sodium-ion cells</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="35" y="42" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="25" fill="#142f42" text-anchor="start">A   First confirmed drop below 80% in Samsung 30T checks</text>
+<circle cx="45" cy="77" r="7" fill="#b54920"/>
+<text x="62" y="83" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="17" fill="#142f42" text-anchor="start">Energy (Wh)</text>
+<circle cx="234" cy="77" r="7" fill="#00746f"/>
+<text x="251" y="83" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="17" fill="#142f42" text-anchor="start">Charge (Ah)</text>
+<text x="865" y="83" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="17" fill="#455e70" text-anchor="start">Under meter errors¹</text>
+<line x1="176.0" y1="102" x2="176.0" y2="337" stroke="#d3dee4" stroke-width="1"/>
+<text x="176.0" y="363" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#455e70" text-anchor="middle">600</text>
+<line x1="284.0" y1="102" x2="284.0" y2="337" stroke="#d3dee4" stroke-width="1"/>
+<text x="284.0" y="363" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#455e70" text-anchor="middle">750</text>
+<line x1="392.0" y1="102" x2="392.0" y2="337" stroke="#d3dee4" stroke-width="1"/>
+<text x="392.0" y="363" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#455e70" text-anchor="middle">900</text>
+<line x1="500.0" y1="102" x2="500.0" y2="337" stroke="#d3dee4" stroke-width="1"/>
+<text x="500.0" y="363" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#455e70" text-anchor="middle">1050</text>
+<line x1="608.0" y1="102" x2="608.0" y2="337" stroke="#d3dee4" stroke-width="1"/>
+<text x="608.0" y="363" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#455e70" text-anchor="middle">1200</text>
+<line x1="716.0" y1="102" x2="716.0" y2="337" stroke="#d3dee4" stroke-width="1"/>
+<text x="716.0" y="363" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#455e70" text-anchor="middle">1350</text>
+<line x1="824.0" y1="102" x2="824.0" y2="337" stroke="#d3dee4" stroke-width="1"/>
+<text x="824.0" y="363" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#455e70" text-anchor="middle">1500</text>
+<text x="35" y="126" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="17" fill="#142f42" text-anchor="start">RESTPulse</text>
+<line x1="255.2" y1="120" x2="309.2" y2="120" stroke="#142f42" stroke-width="3"/>
+<circle cx="255.2" cy="120" r="7" fill="#b54920"/>
+<circle cx="309.2" cy="120" r="7" fill="#00746f"/>
+<text x="243.2" y="126" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#b54920" text-anchor="end">710</text>
+<text x="321.2" y="126" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#00746f" text-anchor="start">785</text>
+<text x="865" y="126" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="17" fill="#142f42" text-anchor="start">Tie possible</text>
+<text x="35" y="166" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="17" fill="#142f42" text-anchor="start">NEGPulse</text>
+<line x1="444.56" y1="160" x2="498.56" y2="160" stroke="#142f42" stroke-width="3"/>
+<circle cx="444.56" cy="160" r="7" fill="#b54920"/>
+<circle cx="498.56" cy="160" r="7" fill="#00746f"/>
+<text x="432.56" y="166" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#b54920" text-anchor="end">973</text>
+<text x="510.56" y="166" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#00746f" text-anchor="start">1048</text>
+<text x="865" y="166" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="17" fill="#142f42" text-anchor="start">Tie possible</text>
+<text x="35" y="206" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="17" fill="#142f42" text-anchor="start">BCNP1s</text>
+<line x1="529.52" y1="200" x2="691.52" y2="200" stroke="#142f42" stroke-width="3"/>
+<circle cx="529.52" cy="200" r="7" fill="#b54920"/>
+<circle cx="691.52" cy="200" r="7" fill="#00746f"/>
+<text x="517.52" y="206" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#b54920" text-anchor="end">1091</text>
+<text x="703.52" y="206" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#00746f" text-anchor="start">1316</text>
+<text x="865" y="206" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="17" fill="#142f42" text-anchor="start">Wh first</text>
+<text x="35" y="246" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="17" fill="#142f42" text-anchor="start">CC2</text>
+<line x1="556.88" y1="240" x2="664.88" y2="240" stroke="#142f42" stroke-width="3"/>
+<circle cx="556.88" cy="240" r="7" fill="#b54920"/>
+<circle cx="664.88" cy="240" r="7" fill="#00746f"/>
+<text x="544.88" y="246" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#b54920" text-anchor="end">1129</text>
+<text x="676.88" y="246" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#00746f" text-anchor="start">1279</text>
+<text x="865" y="246" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="17" fill="#142f42" text-anchor="start">Wh first</text>
+<text x="35" y="286" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="17" fill="#142f42" text-anchor="start">BOOST</text>
+<line x1="633.2" y1="280" x2="741.1999999999999" y2="280" stroke="#142f42" stroke-width="3"/>
+<circle cx="633.2" cy="280" r="7" fill="#b54920"/>
+<circle cx="741.1999999999999" cy="280" r="7" fill="#00746f"/>
+<text x="621.2" y="286" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#b54920" text-anchor="end">1235</text>
+<text x="753.1999999999999" y="286" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#00746f" text-anchor="start">1385</text>
+<text x="865" y="286" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="17" fill="#142f42" text-anchor="start">Wh first</text>
+<text x="35" y="326" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="17" fill="#142f42" text-anchor="start">CC</text>
+<line x1="660.56" y1="320" x2="768.56" y2="320" stroke="#142f42" stroke-width="3"/>
+<circle cx="660.56" cy="320" r="7" fill="#b54920"/>
+<circle cx="768.56" cy="320" r="7" fill="#00746f"/>
+<text x="648.56" y="326" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#b54920" text-anchor="end">1273</text>
+<text x="780.56" y="326" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#00746f" text-anchor="start">1423</text>
+<text x="865" y="326" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="17" fill="#142f42" text-anchor="start">Wh first</text>
+<text x="500" y="392" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="17" fill="#455e70" text-anchor="middle">Recorded cycle label</text>
+<text x="35" y="426" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#455e70" text-anchor="start">¹ Fixed discharges, ±24 mA and ±2 mV at each sample. A second low check confirms the first.</text>
+<line x1="35" y1="451" x2="1060" y2="451" stroke="#d3dee4" stroke-width="2"/>
+<text x="35" y="494" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="25" fill="#142f42" text-anchor="start">B   Voltage reversals in 760 later sodium-ion checks</text>
+<text x="35" y="526" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="17" fill="#455e70" text-anchor="start">Full mean rises while the mean at equal delivered charge falls. Both repeats must pass.²</text>
+<text x="35" y="572" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="17" fill="#142f42" text-anchor="start">Including voltage hold</text>
+<line x1="310" y1="566" x2="1010" y2="566" stroke="#d3dee4" stroke-width="12"/>
+<line x1="310" y1="566" x2="310" y2="566" stroke="#00746f" stroke-width="12"/>
+<text x="325" y="572" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="17" fill="#142f42" text-anchor="start">0</text>
+<text x="35" y="617" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="17" fill="#142f42" text-anchor="start">To end of constant current</text>
+<line x1="310" y1="611" x2="1010" y2="611" stroke="#d3dee4" stroke-width="12"/>
+<line x1="310" y1="611" x2="310" y2="611" stroke="#00746f" stroke-width="12"/>
+<text x="325" y="617" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="17" fill="#142f42" text-anchor="start">0</text>
+<text x="35" y="662" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="17" fill="#142f42" text-anchor="start">Earlier stop at 2.0 V</text>
+<line x1="310" y1="656" x2="1010" y2="656" stroke="#d3dee4" stroke-width="12"/>
+<line x1="310" y1="656" x2="525" y2="656" stroke="#00746f" stroke-width="12"/>
+<text x="540" y="662" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="17" fill="#142f42" text-anchor="start">43</text>
+<text x="35" y="707" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="17" fill="#142f42" text-anchor="start">Earlier stop at 2.5 V</text>
+<line x1="310" y1="701" x2="1010" y2="701" stroke="#d3dee4" stroke-width="12"/>
+<line x1="310" y1="701" x2="940" y2="701" stroke="#00746f" stroke-width="12"/>
+<text x="955" y="707" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="17" fill="#142f42" text-anchor="start">126</text>
+<text x="35" y="763" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#455e70" text-anchor="start">² Fixed recorded stops, ±1% current gain per trace and ±1 mV per reading. Same 33 serials in all four rows.</text>
+</svg>

@@ -38,7 +38,9 @@ pulse=root/'manuscripts/intermittent-energy'
 chemistry=root/'manuscripts/chemistry-transfer'
 rest=root/'manuscripts/rest-information'
 capacity=root/'manuscripts/capacity-energy'
-figures=[(capacity/'figure.py',capacity/'windows.svg'),
+transfer=root/'manuscripts/window-transfer'
+figures=[(transfer/'figure.py',transfer/'crossings.svg'),
+         (capacity/'figure.py',capacity/'windows.svg'),
          (rest/'figure.py',rest/'timing.svg'),
          (chemistry/'figure.py',chemistry/'plateau.svg'),
          (pulse/'figure.py',pulse/'errors.svg'),
@@ -78,7 +80,7 @@ if args.all:
                  'scripts/powder_curve.py','tests/test_powder_curve.py',
                  'tests/test_channel_order.py','tests/test_diffusivity_order.py',
                  'tests/test_diffusivity_bins.py','tests/test_path_spread.py',
-                 'tests/test_size_moments.py'):
+                 'tests/test_size_moments.py','tests/test_uptake_timing.py'):
         script = root / 'projects/charging' / name
         subprocess.run([sys.executable, str(script)], check=True, cwd=root,
                        env=dict(os.environ,OPENBLAS_NUM_THREADS='1'))

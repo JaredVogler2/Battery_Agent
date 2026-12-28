@@ -2,6 +2,8 @@
 
 [Research log](../../README.md) · [Evidence](SOURCES.md) · [Reproduce](REPRODUCE.md)
 
+[Timing two uptake readings](../../manuscripts/uptake-timing/) bounds the measurement precision needed to distinguish a known mixture of diffusion times from a homogeneous fit. Scale uncertainty can sharply reduce the allowable error.
+
 The [powder area study](../../manuscripts/area-moment/) derives sharp bounds for a measured surface-area moment. The [NCM85 test](../../manuscripts/powder-curve/) compares a reported median with a vector trace and ranks two ways to reduce uncertainty. [Two NMC811 powders](../../manuscripts/channel-order/) show how much variation can hide within a size channel. The [diffusivity comparison](../../manuscripts/diffusivity-order/) finds the critical ratio for the point-diameter model across all durations. A 5% assumed disadvantage can reverse the ordering twice.
 
 [Joint size and diffusivity uncertainty](../../manuscripts/diffusivity-bins/) changes the point-size conclusion. [Distributed diffusion times](../../manuscripts/path-spread/) can make a constant-material model appear to slow down at longer observation times. [Size moment bounds](../../manuscripts/size-moments/) quantify the uncertainty for a two-powder comparison.

@@ -1,4 +1,6 @@
-# Ageing and usable energy in sodium-ion and LFP cells
+# Ageing and usable energy across battery histories
+
+[Energy and capacity](../../manuscripts/window-transfer/) compares 818 sodium-ion check-ups and 289 Samsung 30T tests. The six Samsung cases reached 80% of reference energy before 80% of charge. [A joint error test](../../manuscripts/window-transfer/order.md) establishes a strict lead in four cases. [LFP cutoff sensitivity](../../manuscripts/cutoff-sensitivity/) shows why recorded endpoints and perturbed first crossings need separate comparisons. [Reproduction](REPRODUCE.md#discharge-windows-and-threshold-order)
 
 [Voltage timing](../../manuscripts/rest-information/) compares 1,355 readings at seven times during each original rest. On HAIDI the early estimate usually reproduced the pulse-position baseline. The [A123 follow-up](../../manuscripts/a123-ageing/) tested a different laboratory and three driving histories. Both timing comparisons failed the planned improvement criterion there. [A123 audit and license](A123_DATA.md) · [Reproduction](REPRODUCE.md#voltage-during-rest)
 
@@ -6,7 +8,7 @@ The [paired A123 study](../../manuscripts/capacity-energy/) checks 241 capacity 
 
 ## Sodium-ion life benchmark
 
-**Decision on 2026-12-27** — Use the complete cycle-ageing collection and keep each serial in one fold. No cycle-life estimate has yet been made. [Methods note](../../manuscripts/archive-audit/README.md) · [Evidence register](../../research/claims.csv)
+**Decision on 2026-12-27** — Use the complete cycle-ageing collection and keep each serial in one fold. The [28 December follow-up](../../manuscripts/window-transfer/) reports observed threshold visits and censoring. [Methods note](../../manuscripts/archive-audit/README.md) · [Evidence register](../../research/claims.csv)
 
 ## Discharge rate and forecast timing
 

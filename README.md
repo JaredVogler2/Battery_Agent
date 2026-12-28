@@ -6,6 +6,8 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [Does capacity track usable energy?](manuscripts/window-transfer/) Six Samsung 30T histories lost 20% of measured 1C energy before losing 20% of capacity. [Meter error bounds](manuscripts/window-transfer/order.md) preserve a strict lead in four cases.
+- [Where a discharge ends](manuscripts/cutoff-sensitivity/) tests whether uncertain cutoff readings change the sign of a voltage comparison. [Timing two diffusion readings](manuscripts/uptake-timing/) examines a separate measurement limit.
 - [What a shorter discharge can hide](manuscripts/capacity-energy/) checks 115 paired LFP visits. In 117 of 220 later unflagged discharges the full mean voltage rose while the mean over equal delivered charge fell.
 - [Diffusion over different times](manuscripts/path-spread/) explains how a static mixture can give a declining fitted diffusivity. [Powder uncertainty](manuscripts/diffusivity-bins/) and [size moment bounds](manuscripts/size-moments/) test what the reported NMC811 histograms can establish.
 - [When to read LFP voltage](manuscripts/rest-information/) shows a large advantage at 10 seconds on one model. [Three other LFP histories](manuscripts/a123-ageing/) challenge the result with 106 later tests.
@@ -100,11 +102,15 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-27 · [Energy, capacity and voltage](manuscripts/capacity-energy/) — All three A123 cells crossed 80% energy and capacity at matching checks. Changing the averaging window reversed the apparent voltage trend on 117 discharges. All 114 matching pulse tests followed the capacity tests, ruling out the planned forecast direction.
 - 2026-12-27 · [NMC811 size uncertainty](manuscripts/diffusivity-bins/) — At equal diffusivity, the spherical uptake comparison survives a 14.8163% allowance for different distributions within each size channel. Near the threshold the physical effect can be negligible.
 - 2026-12-27 · [Distributed diffusion times](manuscripts/path-spread/) and [powder measurements](manuscripts/size-moments/) — A static mixture produces different fitted times at different durations. The two measured size histograms permit overlapping ranges for the predicted spread.
+- 2026-12-28 · [Energy versus capacity](manuscripts/window-transfer/) — The 80% energy event led capacity by 75–225 recorded cycle labels in six Samsung histories. [Shared current errors](manuscripts/window-transfer/order.md) permit two ties. In ten uncensored sodium histories, energy led in three at constant current and five with the hold included.
+- 2026-12-28 · [Cutoff sensitivity](manuscripts/cutoff-sensitivity/) — With ±1 mV and ±1% gain, 88 LFP reversals survived at 2.51 V and 18 at 3 V. A 2.50 V crossing was outside guaranteed support.
+- 2026-12-28 · [Two diffusion readings](manuscripts/uptake-timing/) — In a synthetic mixture an eightfold uncertainty in diffusion time reduced the best allowable reading error from 0.991% to 0.289% of the full step.
 
 ## Research decisions
 
 | Question | Current decision | Evidence still needed |
 |---|---|---|
+| Can capacity stand in for energy? | [Keep both thresholds](manuscripts/window-transfer/) for a specified load and cutoff | Matched current rates, paired metering and more cells |
 | Does rising mean voltage indicate improvement? | [Compare equal delivered charge](manuscripts/capacity-energy/) | Repeat at matched temperatures and controlled starting states |
 | Is an early voltage enough? | [Keep position and history controls](manuscripts/a123-ageing/) | Separate measurement time from physical rest duration on new lots |
 | Can powder size decide the ranking? | [Keep diffusivity uncertainty explicit](manuscripts/diffusivity-order/) | Independent effective path length and diffusivity measurements |

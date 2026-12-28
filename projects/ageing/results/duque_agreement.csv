@@ -1,0 +1,7 @@
+endpoint,arm,other_endpoint,other_arm,flag,both,left_only,right_only,neither
+right,1C,trapezoid,1C,full_up,13,0,0,270
+right,1C,trapezoid,1C,matched_down,283,0,0,0
+right,1C,trapezoid,1C,reversal,13,0,0,270
+right,1C,trapezoid,1C,robust_1,0,0,0,283
+right,1C,trapezoid,1C,robust_2,0,0,0,283
+right,1C,trapezoid,1C,robust_5,0,0,0,283

@@ -245,3 +245,28 @@ python3 projects/ageing/scripts/capacity_extract.py --raw /tmp/borealis-capacity
 ~~~
 
 The downloader compares ZIP directories and verifies each member against [a123_capacity.tsv](a123_capacity.tsv). Pass --offline to verify cached files without requests. Only use its --write option when deliberately replacing the source manifest after review. To regenerate the derived tables add --write to capacity_extract.py, capacity_pairs.py and capacity_window.py in order, then redraw the figure. The audit and alignment tables are recomputed on raw replay. The tests cover chronology, prevention of future-value leakage, crossing confirmation, prefix extrema at knots and sign changes.
+
+## Discharge windows and threshold order
+
+[A39–43 and A45](../../manuscripts/window-transfer/) · [A44](../../manuscripts/cutoff-sensitivity/) · [Sodium plan](SODIUM_WINDOW_PLAN.md) · [Endpoint plan](ENDPOINT_PLAN.md) · [Joint error plan](ORDER_PLAN.md). Use Python 3.11+ from the repository root. Offline commands work from the included tables.
+
+~~~sh
+python3 projects/ageing/scripts/voltage_windows.py
+python3 projects/ageing/scripts/cutoff.py
+python3 projects/ageing/scripts/order.py
+python3 projects/ageing/scripts/test_windows.py
+python3 manuscripts/window-transfer/figure.py
+~~~
+
+For full source replay use separate folders outside the checkout. Reuse the 818 files from the three checkups.py commands under [forecast timing](#forecast-timing-and-pulse-tests) and the 241 files from [paired capacity tests](#paired-capacity-tests). The Samsung importer uses NumPy and SciPy with MATLAB support. This run used Python 3.12, NumPy 2.3.5 and SciPy 1.17.0.
+
+~~~sh
+python3 projects/ageing/scripts/duque_source.py /tmp/duque-1c
+python3 projects/ageing/scripts/duque_extract.py --raw /tmp/duque-1c
+python3 projects/ageing/scripts/sodium_extract.py --raw /tmp/energy-transfer
+python3 projects/ageing/scripts/cutoff.py --raw /tmp/borealis-capacity
+~~~
+
+The Samsung downloader checks the [v2.0 catalog](https://doi.org/10.5683/SP3/UYPYDJ), ZIP directories and [289-member inventory](duque.tsv) across nine archives. It uses HTTP range requests and checks member lengths, CRC and SHA-256 locally. Whole ZIP checksums are catalog identifiers only. Use --offline on duque_source.py to verify existing members without network access. The sodium importer uses the A16 inventory and SHA3-512. The cutoff script checks the A34 audit and selects A38 pairs. See [Samsung and sodium licenses](../../manuscripts/window-transfer/#data-changes-and-reuse) and [A123 terms](A123_DATA.md).
+
+Analysis commands compare generated CSVs by default. Add --write to regenerate, first the raw analyses then the offline analyses. The figure generator rewrites its SVG. Inspect git diff. Audits describe original exports. Comparison rows keep the reference for each retained visit and exact endpoint choice. The frequency table gives pooled counts and equal-serial percentages. Agreement rows show matched decisions. Life tables give start and end observations, first low reading, prior check before a confirmed pair, pair start and confirmation. Empty crossing fields indicate censoring. The order table gives one row per possible Ah pair. See the [inequalities and explicit tie checks](../../manuscripts/window-transfer/order.md). Threshold order is evaluated on the fixed right-endpoint spans only.

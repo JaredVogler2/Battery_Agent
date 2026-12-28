@@ -8,6 +8,8 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 
 | Track | Best next step | Why |
 |---|---|---|
+| A39–A45 · Discharge endpoints | [Compare rates within the same histories](../manuscripts/window-transfer/) and [check crossing support](../manuscripts/cutoff-sensitivity/) | The same 80% rule gives different results for Wh and Ah |
+| C43 · Timing diffusion measurements | [Include amplitude and timing uncertainty](../manuscripts/uptake-timing/) | Two readings can separate ideal models but require increasingly precise measurements |
 | A34–A38 · Energy and capacity | [Replicate the two voltage comparisons](../manuscripts/capacity-energy/) | Losing the end of a discharge can reverse the apparent voltage trend |
 | C40–C42 · Powder and time distributions | [Measure step uptake](../manuscripts/path-spread/) with [verified size uncertainty](../manuscripts/size-moments/) | Unknown paths and channels can change fitted diffusivity and rankings |
 | A31–A32 · A123 histories | [Test changed schedules and partial records](../manuscripts/a123-ageing/) | Within-file separation improved but predictive gains failed in a different laboratory |

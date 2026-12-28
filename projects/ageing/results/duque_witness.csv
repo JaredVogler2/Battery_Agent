@@ -1,0 +1,7 @@
+cohort,cell,base_cycle,base_delta_A,minus_start,minus_end,Ah_first_pair,Wh_first_pair,min_abs_Ah,min_abs_Wh
+complete,NEGPulse,3,-0.003419278,1010,1048,1010,1010,7.9e-06,0.062365461
+complete,RESTPulse,3,0.023411277,710,748,710,710,7.9e-06,0.13460371
+second_base,NEGPulse,38,0.000352441,1048,1085,1048,1048,7.9e-06,0.024525898
+second_base,RESTPulse,38,0.018741406,748,785,748,748,7.9e-06,0.124759247
+temp,NEGPulse,3,-0.003419278,1010,1048,1010,1010,7.9e-06,0.062365461
+temp,RESTPulse,3,0.023411277,710,748,710,710,7.9e-06,0.13460371

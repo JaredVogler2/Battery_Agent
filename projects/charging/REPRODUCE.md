@@ -321,3 +321,14 @@ python3 projects/charging/scripts/size_moments.py --workbook /path/to/41467_2025
 ~~~
 
 Use --write on either analysis to replace the aggregate CSV. The synthetic CSV is reproduced by `python3 projects/charging/scripts/path_spread.py`, with the same option to regenerate it.
+
+## Two uptake readings
+
+Use standard Python from the repository root. The [C43 study](../../manuscripts/uptake-timing/) reuses the synthetic C41 mixtures. The proof and replay need no measured powder properties.
+
+~~~sh
+python3 projects/charging/scripts/uptake_timing.py
+python3 projects/charging/tests/test_uptake_timing.py
+~~~
+
+Add --write to the first command to regenerate results/uptake_timing.csv. The rational time proposals use dimensionless z. The reported tolerances are fractions of the normalized step. The tests include independent series checks and certificate replay.
