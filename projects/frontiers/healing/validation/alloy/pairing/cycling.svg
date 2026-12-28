@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="522" viewBox="0 0 1080 522" role="img">
+<rect width="1080" height="522" fill="#f8fafb"/>
+<path d="M525.00 29.00L525.00 446.00" stroke="#cfdae1" stroke-width="1"/>
+<path d="M32.00 464.00L1046.00 464.00" stroke="#cfdae1" stroke-width="1"/>
+<text x="35.00" y="46.00" fill="#173146" font-weight="700" font-size="23" font-family="DejaVu Sans, sans-serif" text-anchor="start">01   Published full cells</text>
+<text x="35.00" y="78.00" fill="#496075" font-weight="400" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="start">Delivered charge per discharge  •  mAh/cm²</text>
+<text x="553.00" y="46.00" fill="#173146" font-weight="700" font-size="23" font-family="DejaVu Sans, sans-serif" text-anchor="start">02   Can energy still be worse?</text>
+<text x="553.00" y="78.00" fill="#496075" font-weight="400" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="start">Lowest possible cumulative Wh/kg ratio</text>
+<text x="80.00" y="397.00" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">0</text>
+<text x="161.00" y="397.00" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">10</text>
+<text x="242.00" y="397.00" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">20</text>
+<text x="323.00" y="397.00" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">30</text>
+<text x="404.00" y="397.00" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">40</text>
+<text x="485.00" y="397.00" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">50</text>
+<text x="282.50" y="428.00" fill="#496075" font-weight="400" font-size="15" font-family="DejaVu Sans, sans-serif" text-anchor="middle">Cycle</text>
+<path d="M80.00 371.00L485.00 371.00" stroke="#cfdae1" stroke-width="1"/>
+<text x="68.00" y="376.00" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="end">0</text>
+<path d="M80.00 291.00L485.00 291.00" stroke="#cfdae1" stroke-width="1"/>
+<text x="68.00" y="296.00" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="end">1</text>
+<path d="M80.00 211.00L485.00 211.00" stroke="#cfdae1" stroke-width="1"/>
+<text x="68.00" y="216.00" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="end">2</text>
+<path d="M80.00 131.00L485.00 131.00" stroke="#cfdae1" stroke-width="1"/>
+<text x="68.00" y="136.00" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="end">3</text>
+<polyline points="88.10,127.59 96.20,125.65 104.30,195.75 112.40,198.99 120.50,195.75 128.60,196.40 136.70,202.24 144.80,202.24 152.90,209.38 161.00,206.13 169.10,220.41 177.20,212.62 185.30,211.32 193.40,213.27 201.50,221.06 209.60,223.66 217.70,224.96 225.80,228.20 233.90,229.50 242.00,231.45 250.10,234.69 258.20,233.39 266.30,234.04 274.40,237.94 282.50,243.13 290.60,245.73 298.70,247.67 306.80,250.92 314.90,255.46 323.00,258.06 331.10,260.01 339.20,261.95 347.30,263.90 355.40,266.50 363.50,270.39 371.60,274.29 379.70,278.18 387.80,280.78 395.90,282.72 404.00,284.02 412.10,286.62 420.20,286.62 428.30,288.57 436.40,290.51 444.50,292.46 452.60,295.06 460.70,293.76 468.80,295.06 476.90,298.30 485.00,300.90" stroke="#006b71" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<circle cx="485.00" cy="300.90" r="5" stroke="white" stroke-width="1" fill="#006b71"/>
+<text x="347.30" y="192.60" fill="#006b71" font-weight="700" font-size="15" font-family="DejaVu Sans, sans-serif" text-anchor="start">With FG</text>
+<polyline points="88.10,178.87 96.20,188.61 104.30,249.62 112.40,254.81 120.50,255.46 128.60,261.95 136.70,266.50 144.80,267.15 152.90,271.04 161.00,276.23 169.10,278.83 177.20,280.13 185.30,280.78 193.40,285.97 201.50,285.32 209.60,288.57 217.70,289.22 225.80,291.16 233.90,292.46 242.00,293.76 250.10,295.06 258.20,296.35 266.30,296.35 274.40,295.71 282.50,298.95 290.60,300.25 298.70,303.49 306.80,304.14 314.90,304.14 323.00,304.14 331.10,304.79 339.20,309.34 347.30,310.63 355.40,311.28 363.50,312.58 371.60,311.93 379.70,311.93 387.80,312.58 395.90,312.58 404.00,316.48 412.10,318.42 420.20,321.02 428.30,320.37 436.40,319.72 444.50,319.72 452.60,317.77 460.70,320.37 468.80,322.97 476.90,324.91 485.00,327.51" stroke="#5e76af" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<circle cx="485.00" cy="327.51" r="5" stroke="white" stroke-width="1" fill="#5e76af"/>
+<text x="201.50" y="255.00" fill="#5e76af" font-weight="700" font-size="15" font-family="DejaVu Sans, sans-serif" text-anchor="start">Plain Si</text>
+<polyline points="88.10,165.24 96.20,172.38 104.30,218.46 112.40,219.76 120.50,228.20 128.60,234.04 136.70,234.69 144.80,246.38 152.90,250.27 161.00,251.57 169.10,258.06 177.20,269.74 185.30,274.94 193.40,282.08 201.50,284.67 209.60,291.81 217.70,297.00 225.80,304.79 233.90,306.09 242.00,310.63 250.10,311.28 258.20,315.83 266.30,315.83 274.40,320.37 282.50,327.51 290.60,330.76 298.70,326.86 306.80,330.76 314.90,332.05 323.00,332.70 331.10,332.70 339.20,334.65 347.30,335.30 355.40,335.95 363.50,337.90 371.60,339.19 379.70,341.14 387.80,342.44 395.90,342.44 404.00,344.39 412.10,346.98 420.20,347.63 428.30,332.05 436.40,346.98 444.50,348.28 452.60,350.88 460.70,354.12 468.80,355.42 476.90,355.42 485.00,357.37" stroke="#b64c21" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<circle cx="485.00" cy="357.37" r="5" stroke="white" stroke-width="1" fill="#b64c21"/>
+<text x="161.00" y="342.20" fill="#b64c21" font-weight="700" font-size="15" font-family="DejaVu Sans, sans-serif" text-anchor="start">With sulfide</text>
+<text x="597.00" y="397.00" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">0</text>
+<text x="678.00" y="397.00" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">10</text>
+<text x="759.00" y="397.00" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">20</text>
+<text x="840.00" y="397.00" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">30</text>
+<text x="921.00" y="397.00" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">40</text>
+<text x="1002.00" y="397.00" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">50</text>
+<text x="799.50" y="428.00" fill="#496075" font-weight="400" font-size="15" font-family="DejaVu Sans, sans-serif" text-anchor="middle">Cycle</text>
+<path d="M597.00 371.00L1002.00 371.00" stroke="#cfdae1" stroke-width="1"/>
+<text x="589.00" y="376.00" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.5</text>
+<path d="M597.00 329.50L1002.00 329.50" stroke="#cfdae1" stroke-width="1"/>
+<text x="589.00" y="334.50" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.6</text>
+<path d="M597.00 288.00L1002.00 288.00" stroke="#cfdae1" stroke-width="1"/>
+<text x="589.00" y="293.00" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.7</text>
+<path d="M597.00 246.50L1002.00 246.50" stroke="#cfdae1" stroke-width="1"/>
+<text x="589.00" y="251.50" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.8</text>
+<path d="M597.00 205.00L1002.00 205.00" stroke="#cfdae1" stroke-width="1"/>
+<text x="589.00" y="210.00" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.9</text>
+<path d="M597.00 163.50L1002.00 163.50" stroke="#173146" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="589.00" y="168.50" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="end">1.0</text>
+<path d="M597.00 122.00L1002.00 122.00" stroke="#cfdae1" stroke-width="1"/>
+<text x="589.00" y="127.00" fill="#496075" font-weight="400" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="end">1.1</text>
+<polyline points="605.10,306.85 613.20,301.00 621.30,305.37 629.40,308.43 637.50,306.91 645.60,304.39 653.70,303.53 661.80,300.33 669.90,298.12 678.00,295.53 686.10,294.25 694.20,290.16 702.30,285.54 710.40,280.52 718.50,276.48 726.60,272.04 734.70,267.32 742.80,262.17 750.90,257.28 759.00,252.23 767.10,247.67 775.20,242.60 783.30,237.83 791.40,233.01 799.50,227.90 807.60,222.77 815.70,218.48 823.80,214.10 831.90,210.05 840.00,206.26 848.10,202.73 856.20,199.20 864.30,195.83 872.40,192.67 880.50,189.64 888.60,186.81 896.70,184.09 904.80,181.45 912.90,179.01 921.00,176.47 929.10,173.84 937.20,171.17 945.30,170.61 953.40,168.38 961.50,166.15 969.60,163.83 977.70,161.04 985.80,158.22 993.90,155.65 1002.00,153.04" stroke="#b64c21" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<circle cx="1002.00" cy="153.04" r="5" stroke="white" stroke-width="1" fill="#b64c21"/>
+<polyline points="605.10,299.82 613.20,291.52 621.30,284.91 629.40,279.61 637.50,274.75 645.60,269.06 653.70,264.57 661.80,260.80 669.90,258.01 678.00,253.77 686.10,251.88 694.20,248.73 702.30,245.64 710.40,242.10 718.50,240.06 726.60,237.94 734.70,236.04 742.80,234.34 750.90,232.69 759.00,231.17 767.10,229.88 775.20,228.36 783.30,226.99 791.40,226.16 799.50,225.40 807.60,224.73 815.70,223.82 823.80,223.15 831.90,222.88 840.00,222.82 848.10,222.83 856.20,222.46 864.30,222.09 872.40,221.85 880.50,221.74 888.60,221.99 896.70,222.49 904.80,223.07 912.90,223.76 921.00,224.12 929.10,224.44 937.20,224.49 945.30,224.72 953.40,225.13 961.50,225.64 969.60,226.47 977.70,226.96 985.80,227.29 993.90,227.61 1002.00,227.85" stroke="#5e76af" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<circle cx="1002.00" cy="227.85" r="5" stroke="white" stroke-width="1" fill="#5e76af"/>
+<text x="605.10" y="148.98" fill="#173146" font-weight="700" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="start">Above 1 guarantees a lead</text>
+<text x="637.50" y="209.15" fill="#b64c21" font-weight="700" font-size="15" font-family="DejaVu Sans, sans-serif" text-anchor="start">FG / sulfide</text>
+<text x="840.00" y="310.82" fill="#5e76af" font-weight="700" font-size="15" font-family="DejaVu Sans, sans-serif" text-anchor="start">FG / plain Si</text>
+<text x="1002.00" y="138.60" fill="#b64c21" font-weight="700" font-size="15" font-family="DejaVu Sans, sans-serif" text-anchor="end">1.025</text>
+<text x="1002.00" y="254.80" fill="#5e76af" font-weight="700" font-size="15" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.845</text>
+<text x="35.00" y="496.00" fill="#496075" font-weight="400" font-size="15" font-family="DejaVu Sans, sans-serif" text-anchor="start">Kitaba et al., Fig. S21 (CC BY 4.0)  •  Bound uses both coatings, ±4 pixels, 2.4 V for FG and 4.2 V for controls.</text>
+</svg>

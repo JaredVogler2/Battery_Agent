@@ -1,0 +1,13 @@
+name,bytes,sha256,url
+w.pdf,3483286,dd7bfcec1abf45eef8f106bdc450c740fe5dcd70eca47b4bc0d4fdcc1cb97310,https://pmc-oa-opendata.s3.amazonaws.com/PMC13715697.1/PMC13715697.1.pdf
+wsi.pdf,8176218,a15f8e746ab9a78e9e6ce0d617bbf9977439c017e248409e3a5625e0ae58ac77,https://pmc-oa-opendata.s3.amazonaws.com/PMC13715697.1/sciadv.aei9538_sm.pdf
+hu.xlsx,19197179,4a8c289eadb74409da4a807fc274197ec181ad54fb02e981348cf5f61fbb7fd5,https://pmc-oa-opendata.s3.amazonaws.com/PMC12886765.1/41467_2025_68210_MOESM3_ESM.xlsx
+lco3.jpg,86463,101f85529f1578624451d4076519c258a2e53d7f2eb10437754d292da8614229,https://pmc-oa-opendata.s3.amazonaws.com/PMC12236154.1/nwaf217fig3.jpg
+lcosi.pdf,854988,59a85a5fdec86ea5f64bdb2a5b27fbe6a270cc3a2ef15ca0f02ea3fb81d87a1c,https://pmc-oa-opendata.s3.amazonaws.com/PMC12236154.1/nwaf217_supplemental_file.pdf
+acs1.pdf,2524171,026deef9b3ea125e425a71be48fae9d80e193edf5f80c035abd3ae4be5f42196,https://ndownloader.figshare.com/files/49509035
+acs0.pdf,2794474,3c4370e383aa48c5396b39425d7cd3549cb357ce04d121382c6f36c0deaba252,https://ndownloader.figshare.com/files/61311468
+det0.json,9315,a68a2a62a279dd86d37fbd8b5c53565a7f6a40e1441065b8f962cff4b18631ad,https://api.figshare.com/v2/articles/31144401
+13715697.xml,167076,7098471870c305ce6fe314853be9050c363169034eb32d0f8792c1a84b6da9b2,https://pmc-oa-opendata.s3.amazonaws.com/PMC13715697.1/PMC13715697.1.xml
+12886765.xml,228506,389c0f9c354ef9219db29f3b50196059407a5073179d6116f5fc656c4981bdd4,https://pmc-oa-opendata.s3.amazonaws.com/PMC12886765.1/PMC12886765.1.xml
+12236154.xml,93783,5ebcc2c71276d188f3aa25e34021cfac321f8de0c18bbbf876862db81e4d2a78,https://pmc-oa-opendata.s3.amazonaws.com/PMC12236154.1/PMC12236154.1.xml
+13194812.xml,145962,8a7e37404b901e418a301154339ed54c400053476932033afdf4a5f91073e85f,https://pmc-oa-opendata.s3.amazonaws.com/PMC13194812.1/PMC13194812.1.xml

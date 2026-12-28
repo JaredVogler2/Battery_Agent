@@ -1,0 +1,13 @@
+start,competitor,mass_basis,prefix_first_above_1_at_4px,suffix_above_1_from_4px,end_ratio_at_4px,max_extra_mass_FG_mg_cm2,symmetric_mass_error_relative,max_total_vertical_error_px
+1,sulfide,no_separator_or_metal,47,47,1.02520160,0.86676001,0.01244400,5.71223028
+1,sulfide,test_pellet,45,45,1.03243746,5.24568947,0.01595988,6.19823445
+1,sulfide,thin_projection,46,46,1.02661413,1.14733309,0.01313231,5.80729863
+1,Si,no_separator_or_metal,,,0.84493494,-5.33316079,-0.08404907,-8.44140765
+1,Si,test_pellet,,,0.87976713,-19.44369920,-0.06396157,-5.50875230
+1,Si,thin_projection,,,0.85173458,-6.39171194,-0.08006840,-7.86225453
+3,sulfide,no_separator_or_metal,39,39,1.07316969,2.51652899,0.03529363,8.56429385
+3,sulfide,test_pellet,38,38,1.08074411,13.05769585,0.03880540,9.02396182
+3,sulfide,thin_projection,38,38,1.07464830,3.21808324,0.03598119,8.65421052
+3,Si,no_separator_or_metal,,,0.86094817,-4.78241690,-0.07472096,-6.52315603
+3,Si,test_pellet,,,0.89644051,-16.74733139,-0.05460730,-3.72509786
+3,Si,thin_projection,,,0.86787668,-5.69582721,-0.07073450,-5.97058372

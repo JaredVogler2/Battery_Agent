@@ -1,0 +1,3 @@
+trace,source_load_mg_cm2,curve_return_mAh_cm2,source_input_mAh_cm2,load_at_Wang_input_mg_cm2,return_at_Wang_input_mAh_cm2,cathode_E_mWh_cm2,min_fraction_zero_neg,max_Wh_kg_zero_neg,shortfall_mWh_cm2
+LCO,28.1700000,4.2244662,4.3385000,24.7693220,3.7144893,14.4050516,0.7941559,287.7721861,0.6120894
+scNCM92,25.7500000,4.3520240,5.1171200,19.2020426,3.2453495,11.9227511,0.8087593,285.1697285,0.6200435
