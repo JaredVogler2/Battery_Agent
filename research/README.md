@@ -10,6 +10,9 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 
 | Track | Best next step | Why |
 |---|---|---|
+| C89–C90 · Cold pulses | [Test the two-current reaction bound](../manuscripts/pulse-kinetics/) | A current-dependent contribution remains necessary in 43 of 44 cold sodium comparisons under stated assumptions |
+| C81–C84, C87–C88 · Step prediction | [Check waveform and timing](../manuscripts/impedance-pulses/) | A six-reading rule beats an angular-frequency estimate but loses to a trained frequency at 100 ms |
+| C85–C86 · Frequency transfer | [Calibrate high frequencies](../manuscripts/impedance-extrapolation/) | A real-only limit can fail before the measured real part reaches zero |
 | C73–C76 · Passive response | [Measure reactive impedance](../manuscripts/contact-identification/) | Two networks can match both proposed phase readings exactly. Dispersion is constrained |
 | C77–C78 · Finite diffusion | [Test geometry and amplitude uncertainty](../manuscripts/contact-diffusion/) | The minimum error for a twentyfold change depends on shape |
 | C79–C80 · Source audit | [Recover calibration and original fits](../manuscripts/contact-provenance/) | The plotted time ratio need not equal the resistance ratio |

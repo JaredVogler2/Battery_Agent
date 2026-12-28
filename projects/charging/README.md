@@ -91,3 +91,5 @@ Run the screen in parallel with full cycling, with no production rejects. Measur
 ## Identifying resistance changes
 
 [C73–76](../../manuscripts/contact-identification/) prove that timing alone can leave two resistance changes tied and derive a separate constraint on electrical dispersion. [C77–78](../../manuscripts/contact-diffusion/) compare homogeneous diffusion in two geometries. [C79–80](../../manuscripts/contact-provenance/) check the workbook against two published presentations of the same control.
+
+[Pulse prediction](../../manuscripts/impedance-pulses/) connects six complex readings to the voltage drop of a current step. Compare its [frequency assumptions](../../manuscripts/impedance-extrapolation/) with the [two-current bound](../../manuscripts/pulse-kinetics/) for cold sodium-ion cells.

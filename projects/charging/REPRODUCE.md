@@ -448,3 +448,27 @@ python3 tests/test_contact_provenance.py
 ~~~
 
 Unset the three variables for offline tests. The [passive circuit](../../manuscripts/contact-identification/bounds.md), [diffusion](../../manuscripts/contact-diffusion/) and [source](../../manuscripts/contact-provenance/) studies give the individual script commands and checks. The four programs reproduce 16 aggregate files.
+
+## C81–90 · Commercial impedance and pulses
+
+Use the [TUM archive](https://doi.org/10.14459/2024mp1762675) by Rehm et al. ([paper](https://doi.org/10.1016/j.jpowsour.2025.236290), CC BY 4.0). Save all three GEIS_RDC MATLAB files (3.26 GB total) in one directory outside Git. The [reader](scripts/rehm_impedance.py) checks SHA-256 and the table layout. No MATLAB installation is needed. Python 3.12, NumPy, SciPy 1.17.0 and h5py 3.16.0 were used. Different numerical solver versions may choose slightly different weights. The stored rational certificates can be checked offline.
+
+From projects/charging run
+
+~~~sh
+export REHM_GEIS=/path/to/GEIS_RDC
+export OPENBLAS_NUM_THREADS=1
+python3 -B tests/test_impedance_pulses.py -v
+python3 -B tests/test_pulse_kinetics.py -v
+python3 -B tests/test_impedance_extrapolation.py -v
+~~~
+
+These tests reproduce all 16 tables, with a shared source pass for pulse and kinetic estimates. Unset REHM_GEIS for the offline checks. For targeted replay use
+
+~~~sh
+python3 -B scripts/impedance_pulses.py "$REHM_GEIS"
+python3 -B scripts/pulse_kinetics.py "$REHM_GEIS"
+python3 -B scripts/impedance_extrapolation.py --root "$REHM_GEIS"
+~~~
+
+Only use the write flag to regenerate. The [pulse](../../manuscripts/impedance-pulses/), [frequency](../../manuscripts/impedance-extrapolation/) and [kinetic](../../manuscripts/pulse-kinetics/) studies document the selections and error assumptions.

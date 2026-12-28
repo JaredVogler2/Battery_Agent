@@ -114,3 +114,5 @@ The full suite includes offline checks of [cross-rate scaling](../manuscripts/ra
 [Optical measurement tests](../projects/charging/REPRODUCE.md#c6572--optical-measurements) run in the full suite. Set NIU_WORKBOOK for source checks with xlrd, SymPy and mpmath.
 
 [Particle resistance tests](../projects/charging/REPRODUCE.md#c7380--particle-resistance) run in the full suite. For source checks use NIU_WORKBOOK and, for the plot comparison, NIU_SUPPLEMENT and NIU_REVIEW with xlrd and PyMuPDF.
+
+[Impedance and pulse tests](../projects/charging/REPRODUCE.md#c8190--commercial-impedance-and-pulses) use the full suite. For source replay, set REHM_GEIS to the folder containing the three original MATLAB files and install h5py.

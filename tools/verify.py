@@ -100,7 +100,9 @@ if args.all:
                  'tests/test_optical_relaxation.py','tests/test_optical_depth.py',
                  'tests/test_optical_controls.py','tests/test_contact_phase.py',
                  'tests/test_contact_matching.py','tests/test_contact_storage.py',
-                 'tests/test_contact_diffusion.py','tests/test_contact_provenance.py'):
+                 'tests/test_contact_diffusion.py','tests/test_contact_provenance.py',
+                 'tests/test_impedance_pulses.py','tests/test_impedance_extrapolation.py',
+                 'tests/test_pulse_kinetics.py'):
         script = root / 'projects/charging' / name
         subprocess.run([sys.executable, str(script)], check=True, cwd=root,
                        env=dict(os.environ,OPENBLAS_NUM_THREADS='1'))

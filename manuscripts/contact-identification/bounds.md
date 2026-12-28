@@ -121,3 +121,25 @@ python3 projects/charging/tests/test_contact_storage.py
 ~~~
 
 The scripts check eight tables. Add the write flag to regenerate them. The [interpolation tests](../../projects/charging/tests/test_contact_matching.py) and [certificate tests](../../projects/charging/tests/test_contact_storage.py) also run without the workbook, skipping the raw replay.
+
+## Relation to a classical derivative inequality
+
+**Priority update · 28 December 2026.** The extremal polynomial coefficient in C74 follows from the Borwein–Erdélyi inequality. See [Borwein and Erdélyi, Mathematika 43, 413–423](https://doi.org/10.1112/S0025579300011876). We checked the statement in [Kalmykov, Nagy and Totik, Acta Mathematica 219, Proposition 3.4, p. 31](https://www.intlpress.com/site/pub/files/_fulltext/journals/acta/2017/0219/0001/ACTA-2017-0219-0001-a003.pdf) ([open manuscript](https://arxiv.org/pdf/1610.06706), §3.3).
+
+For any polynomial in the coefficient identity with $0\le P/Q\le1$ on $[a,\infty)$ put
+
+$$
+D(x)=\prod_j(1+(a-if_j)x^2),\qquad
+|p(x)|^2=x^{4n}P(a+x^{-2}),\quad x\in\mathbb R.
+$$
+
+The latter is a nonnegative real polynomial of degree at most $4n$. Factor it by splitting real roots of even multiplicity equally and assigning one of each conjugate pair to $p$. The zero polynomial is trivial. Then $p(0)=0$, $|p/D|\le1$ and $|(p/D)'(0)|^2=[t^{2n-1}]P(t)$.
+
+Map the real axis to the circle by $v=(x-i)/(x+i)$. The numerator degree is at most the denominator degree $2n$ after clearing factors, and each root $z$ of $D$ maps to $\beta=(z-i)/(z+i)$. There is no root at $-i$ for positive frequencies. At $x=0$ the map has derivative of magnitude two and $v=-1$. The circle inequality bounds the real-line derivative by the larger of the upper and lower half-plane pole sums. Each pole contributes
+
+$$
+2\frac{\left|1-|\beta|^2\right|}{|\beta+1|^2}
+=\frac{2|\mathrm{Im}\,z|}{|z|^2}.
+$$
+
+Each quadratic gives opposite roots. One in each half-plane contributes exactly $\sqrt{2(a+\sqrt{a^2+f_j^2})}$. Squaring the resulting bound gives the coefficient in C74 and the construction above attains it. Thus we credit the classical inequality for this extremal constant. The reduction to positive spectral mass, noisy comparisons and application to the optical data require their own prior-work checks.

@@ -6,6 +6,8 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- [What changes when a cold battery works harder?](manuscripts/pulse-kinetics/) In 43 of 44 comparisons at 10 °C on five sodium-ion cells, a reaction model needs a current-dependent contribution even after allowing for the shape of the pulse and measurement error.
+- [Predicting a voltage drop](manuscripts/impedance-pulses/) Six readings reduced error by 35% against a fixed rule at 100 milliseconds. A single reading chosen using a separate cell did better. [Frequency checks](manuscripts/impedance-extrapolation/) flag limits at high frequencies.
 - [Can the same light signal mean two different things?](manuscripts/contact-identification/) Yes. A fivefold and a twentyfold resistance change can predict identical brightness and timing at both proposed test frequencies. A separate electrical measurement could challenge the larger change.
 - [How the particle stores charge matters](manuscripts/contact-diffusion/) compares two diffusion shapes. [Reading the original graph](manuscripts/contact-provenance/) distinguishes a change in response time from a change in resistance.
 - [When a second response speed helps](manuscripts/optical-relaxation/) gives a mathematical test on seven spectra. [How deep does charging reach?](manuscripts/optical-depth/) checks the size calibration for 29 particles.
@@ -148,6 +150,7 @@ The studies use mathematical models and published measurements. We have not buil
 - 2026-12-28 · [Six-rate test](manuscripts/rate-scaling/) — Added exact witnesses, joint size bounds and cell sensitivity. [Individual particles](manuscripts/particle-kinetics/) need about 3.155-fold tolerance under a family of size laws. [Sodium polarization](manuscripts/sodium-polarization/) reduces the inventory exclusions from 97 to 43 under the broadest selected loss and registration assumptions.
 - 2026-12-28 · [Optical relaxation](manuscripts/optical-relaxation/) — Added amplitude and phase bounds, [charging geometry](manuscripts/optical-depth/), [contact controls](manuscripts/optical-controls/) and a [paired phase prediction](manuscripts/optical-controls/phase.md).
 - 2026-12-28 · [Particle resistance](manuscripts/contact-identification/) — Restricted the earlier timing prediction, derived [spectral bounds](manuscripts/contact-identification/bounds.md), compared [diffusion geometries](manuscripts/contact-diffusion/) and [checked the displayed curves](manuscripts/contact-provenance/).
+- 2026-12-28 · [Cold discharge](manuscripts/pulse-kinetics/) — Derived a finite-time reaction bound, checked [step predictions and timing](manuscripts/impedance-pulses/) and [frequency limits](manuscripts/impedance-extrapolation/) on the Rehm archive. Credited the classical derivative inequality behind the [C74 coefficient](manuscripts/contact-identification/bounds.md).
 
 ## Research decisions
 
