@@ -1,0 +1,3 @@
+sample,Mn_relative_after,W_per_initial,Li_removed_naive_per_W,apparent_Li_removed_per_W,NiCo_ratio_shift_pct,Li_normalized_expected,Li_normalized_reported,Li_residual_per_initial,Ni_normalized_expected,Ni_normalized_reported,Ni_residual_per_initial,Co_normalized_expected,Co_normalized_reported,Co_residual_per_initial,Li_only_mixed_Mn_fraction_min,Li_only_mixed_Mn_fraction_max
+coated,0.96930533,0.01657512,0.46783626,2.69746589,6.78475936,1.20792667,1.19600000,-0.01156058,0.13618000,0.14200000,0.00564136,0.13927500,0.13600000,-0.00317447,0.78404153,0.83510001
+washed,0.97737557,0.01221719,2.32000000,4.54962963,6.06060606,1.20687037,1.17500000,-0.03114932,0.13505556,0.14000000,0.00483258,0.13812500,0.13500000,-0.00305430,0.21055046,0.39719790

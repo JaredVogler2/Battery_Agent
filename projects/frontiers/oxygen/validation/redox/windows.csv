@@ -1,0 +1,4 @@
+metric,lower_stop_vsLi_V,upper_stop_vsLi_V,lower_stop_vsLiIn_V,upper_stop_vsLiIn_V
+capacity,3.30270000,4.13510000,2.68270000,3.51510000
+energy_vsLi,3.26209502,4.12606982,2.64209502,3.50606982
+energy_vsLiIn,3.25210129,4.12318696,2.63210129,3.50318696
