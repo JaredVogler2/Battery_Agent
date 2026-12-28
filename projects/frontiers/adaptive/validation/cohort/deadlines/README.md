@@ -2,7 +2,7 @@
 
 F20 · 28 December 2026 · [Assumptions](../plan.md) · [Prior data](../../variation/evidence.md) · [Proof checks](certify.py)
 
-For the hypothetical Zhang-scale experiment, any five-assay guarantee of a 100 mAh reference diameter requires at least **166.4178 minutes** from first to last recovery origin. This lower bound allows adaptive placement within that span, ideal nominal start resolution and exact end observations after a 60 s lag. A sufficient plan has four groups separated by 95 minutes for a **285 minute** span, with integer-second commands and ±30 s end stamps. The remaining interval is open. These times describe the spread of recovery origins. Elapsed time to the final report is longer.
+For the hypothetical Zhang-scale experiment, any five-assay guarantee of a 100 mAh reference diameter requires at least **166.4178 minutes** from first to last recovery origin. This lower bound allows adaptive placement within that span, ideal nominal start resolution and exact end observations after a 60 s lag. A sufficient plan has four groups separated by 95 minutes for a **285 minute** span, with integer-second commands and ±30 s end stamps. The [follow-up](../span/) tightens these bounds to 196.828034 through 266⅓ minutes. These times describe the spread of recovery origins. Elapsed time to the final report is longer.
 
 ## Physical model
 
