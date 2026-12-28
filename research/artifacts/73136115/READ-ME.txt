@@ -1,0 +1,41 @@
+Battery Agent   /   28 December 2026   /   73136115
+
+Begin with output/pdf/battery-discoveries.pdf for a one-page explanation.
+The technical studies in output/pdf/battery-materials.pdf cover
+  pp. 1–4    C73–C76   Passive circuits and an electrical check
+  pp. 5–7    C73–C76   Interpolation proof and dispersion certificates
+  pp. 8–11   C77–C78   Diffusion in a slab and a sphere
+  pp. 12–15  C79–C80   Comparison with published plots and fit lines
+
+These are working papers on published data and idealized models. No new
+physical tests were performed. The collection does not establish novelty
+or patentability. The data sources and assumptions are given in each paper.
+
+The 5% amplitude allowance is a hypothetical sensitivity setting. No paired
+phases were observed for this comparison. Figures 1 and 2 are predictions.
+The two displays behind Figure 4 show the same particle in one study.
+The labeled fits in Figure 3 are numerical examples. A separate interval
+certificate provides the exclusion bounds. This packet contains AI-assisted
+analysis for expert review. It has not been submitted to a journal.
+
+Run sha256sum --check SHA256SUMS in this directory. Unzip the inner archive
+to a clean directory. It is a git archive of the revision in revision.txt.
+Follow tools/README.md for installation and offline checks. verification.txt
+records python3 tools/verify.py --all from that revision.
+
+raw-verification.txt records source replays of all 16 new aggregate outputs
+and optional source tests, including earlier Li and Roehrich data checks.
+Obtain the Niu workbook, supplement and review file linked in the studies.
+See projects/charging/REPRODUCE.md for NIU_WORKBOOK, NIU_SUPPLEMENT and
+NIU_REVIEW. The log shows the versions used. The
+authors' original workbooks and papers are excluded from this package.
+
+To reproduce the four technical PDF illustrations, install Matplotlib and run
+python3 render-figures.py /path/to/unpacked/repository
+It writes lag.pdf, window.pdf, diffusion.pdf and pixels.pdf to the current directory.
+
+REVIEW-NOTES.md summarizes the closest mathematical precedents located in
+the abstract screen and the questions for independent technical reviewers.
+The offline run covered 359 Python tests, including 17 skipped source checks.
+The source run passed 86 tests in those 11 suites, including all 17 skipped
+checks. The runs overlap. There were 359 distinct Python tests overall.

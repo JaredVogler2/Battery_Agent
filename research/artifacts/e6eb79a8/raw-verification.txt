@@ -1,0 +1,297 @@
++ python3 --version
+Python 3.12.14
++ python3 -c 'import numpy,scipy; print(numpy.__version__,scipy.__version__)'
+2.3.5 1.17.0
++ node --version
+v24.22.3
++ python3 -c 'import pypdf; print(pypdf.__version__)'
+6.21.4
++ python3 -c 'import openpyxl; print(openpyxl.__version__)'
+3.1.5
++ export LI_FACET_WORKBOOK=/workspace/scratch/li_source.xlsx
++ LI_FACET_WORKBOOK=/workspace/scratch/li_source.xlsx
++ export PB_TABLE_S1=/workspace/scratch/kinetic-audit/pbsi.pdf
++ PB_TABLE_S1=/workspace/scratch/kinetic-audit/pbsi.pdf
++ python3 -c 'import pymupdf; print(pymupdf.__version__)'
+1.26.6
++ python3 projects/charging/tests/test_facet_capacity.py
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.943s
+
+OK
++ python3 projects/charging/tests/test_rate_scaling.py
+.........
+----------------------------------------------------------------------
+Ran 9 tests in 2.165s
+
+OK
++ python3 projects/charging/tests/test_particle_kinetics.py
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.784s
+
+OK
++ export NIU_WORKBOOK=/workspace/scratch/kinetic-audit/niu.xls
++ NIU_WORKBOOK=/workspace/scratch/kinetic-audit/niu.xls
++ sha256sum /workspace/scratch/kinetic-audit/niu.xls /workspace/scratch/kinetic-audit/niu.xml /workspace/scratch/kinetic-audit/niusi.pdf
+65f06b9412c54ffc7e993bdbff192d108916930e77ce82456a140f11ca445e6b  /workspace/scratch/kinetic-audit/niu.xls
+04581aaeb90abf4b0a7eec4ab1ab3eea7e0201dbeea755f511653b96e4c21c6b  /workspace/scratch/kinetic-audit/niu.xml
+3e7e2d6f43422fc21c422223a7dfa51451eeca46771835ef411a354e5db5a968  /workspace/scratch/kinetic-audit/niusi.pdf
++ python3 -c 'import xlrd,mpmath,sympy; print(xlrd.__version__,mpmath.__version__,sympy.__version__)'
+2.0.1 1.3.0 1.14.0
++ python3 projects/charging/scripts/optical_relaxation.py /workspace/scratch/kinetic-audit/niu.xls
+optical_relaxation_absolute.csv 7 rows
+optical_relaxation_amplitudes.csv 28 rows
+optical_relaxation_deletions.csv 7 rows
++ python3 projects/charging/scripts/optical_phase.py /workspace/scratch/kinetic-audit/niu.xls
+optical_phase_pinned.csv 1 rows
+optical_phase_joint.csv 8 rows
++ python3 projects/charging/scripts/optical_depth.py --workbook /workspace/scratch/kinetic-audit/niu.xls
+optical_depth_audit.csv 1 rows
+optical_depth_parametric.csv 10 rows
+optical_depth_nonparametric.csv 30 rows
+optical_depth_intensity.csv 9 rows
++ python3 projects/charging/scripts/optical_controls.py --workbook /workspace/scratch/kinetic-audit/niu.xls
+optical_controls_costs.csv: 45 rows
+optical_controls_ranges.csv: 16 rows
+optical_controls_floors.csv: 4 rows
++ python3 projects/charging/scripts/contact_phase.py /workspace/scratch/kinetic-audit/niu.xls
+contact_phase_fixed.csv 4 rows
+contact_phase_windows.csv 64 rows
+contact_phase_deletions.csv 30 rows
+contact_phase_loss.csv 144 rows
++ python3 projects/charging/tests/test_optical_relaxation.py -v
+test_additive_bracket (__main__.AmplitudeChecks.test_additive_bracket) ... ok
+test_aggregate_certificates (__main__.AmplitudeChecks.test_aggregate_certificates) ... ok
+test_complex_square_to_positive_poles (__main__.AmplitudeChecks.test_complex_square_to_positive_poles) ... ok
+test_endpoint_and_single_laws (__main__.AmplitudeChecks.test_endpoint_and_single_laws) ... ok
+test_known_alternating_certificate (__main__.AmplitudeChecks.test_known_alternating_certificate) ... ok
+test_nontrivial_mixture_solve (__main__.AmplitudeChecks.test_nontrivial_mixture_solve) ... ok
+test_power_rounding (__main__.AmplitudeChecks.test_power_rounding) ... ok
+test_random_interval_and_ratio_lps (__main__.AmplitudeChecks.test_random_interval_and_ratio_lps) ... ok
+test_offsets (__main__.PhaseChecks.test_offsets) ... ok
+test_reject_direct_feedthrough (__main__.PhaseChecks.test_reject_direct_feedthrough) ... ok
+test_trials_against_partial_fractions (__main__.PhaseChecks.test_trials_against_partial_fractions) ... ok
+test_additive_by_gain_elimination (__main__.SourceChecks.test_additive_by_gain_elimination) ... ok
+test_exact_log_response (__main__.SourceChecks.test_exact_log_response) ... ok
+test_full_and_all_one_frequency_deletions (__main__.SourceChecks.test_full_and_all_one_frequency_deletions) ... ok
+test_phase_support_and_residues (__main__.SourceChecks.test_phase_support_and_residues) ... ok
+test_pinned_affine_phase_lp (__main__.SourceChecks.test_pinned_affine_phase_lp) ... ok
+test_verify_aggregates (__main__.SourceChecks.test_verify_aggregates) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 6.040s
+
+OK
+optical_relaxation_absolute.csv 7 rows
+optical_relaxation_amplitudes.csv 28 rows
+optical_relaxation_deletions.csv 7 rows
+optical_phase_pinned.csv 1 rows
+optical_phase_joint.csv 8 rows
++ python3 projects/charging/tests/test_optical_depth.py -v
+test_aggregate_controls (__main__.TestDepth.test_aggregate_controls) ... ok
+test_extrema_against_independent_insertion (__main__.TestDepth.test_extrema_against_independent_insertion) ... ok
+test_geometries (__main__.TestDepth.test_geometries) ... ok
+test_horizontal_permutation_baseline (__main__.TestDepth.test_horizontal_permutation_baseline) ... ok
+test_horizontal_touching (__main__.TestDepth.test_horizontal_touching) ... ok
+test_replay (__main__.TestDepth.test_replay) ... ok
+test_ties_and_order (__main__.TestDepth.test_ties_and_order) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.727s
+
+OK
+optical_depth_audit.csv 1 rows
+optical_depth_parametric.csv 10 rows
+optical_depth_nonparametric.csv 30 rows
+optical_depth_intensity.csv 9 rows
++ python3 projects/charging/tests/test_optical_controls.py -v
+test_absolute_peak_and_scale_invariance (__main__.ControlChecks.test_absolute_peak_and_scale_invariance) ... ok
+test_continuous_search_vs_fixed (__main__.ControlChecks.test_continuous_search_vs_fixed) ... ok
+test_exact_circuit_and_nonidentifiability (__main__.ControlChecks.test_exact_circuit_and_nonidentifiability) ... ok
+test_known_shift_and_forbidden_slope (__main__.ControlChecks.test_known_shift_and_forbidden_slope) ... ok
+test_saved_results (__main__.ControlChecks.test_saved_results) ... ok
+test_wrong_source (__main__.ControlChecks.test_wrong_source) ... ok
+test_independent_lp (__main__.RawChecks.test_independent_lp) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 4.352s
+
+OK
+optical_controls_costs.csv: 45 rows
+optical_controls_ranges.csv: 16 rows
+optical_controls_floors.csv: 4 rows
++ python3 projects/charging/tests/test_contact_phase.py -v
+test_angles (__main__.TestContact.test_angles) ... ok
+test_contact_data (__main__.TestContact.test_contact_data) ... ok
+test_fixed (__main__.TestContact.test_fixed) ... ok
+test_projection (__main__.TestContact.test_projection) ... ok
+test_saved (__main__.TestContact.test_saved) ... ok
+test_synthetic_dissipation (__main__.TestContact.test_synthetic_dissipation) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.992s
+
+OK
++ export NIU_SUPPLEMENT=/workspace/scratch/kinetic-audit/niusi.pdf
++ NIU_SUPPLEMENT=/workspace/scratch/kinetic-audit/niusi.pdf
++ export NIU_REVIEW=/tmp/niu-public-review.pdf
++ NIU_REVIEW=/tmp/niu-public-review.pdf
++ sha256sum /tmp/niu-public-review.pdf
+ad2f4cc38e83c0442e23a0d38c0aa10482b0398dde37abf9eb5846e626871090  /tmp/niu-public-review.pdf
++ python3 -B projects/charging/scripts/contact_matching.py /workspace/scratch/kinetic-audit/niu.xls
+contact_matching_noise.csv 8 rows
+contact_matching_fits.csv 3 rows
+contact_matching_phase.csv 19 rows
+contact_matching_limits.csv 15 rows
++ python3 -B projects/charging/scripts/contact_storage.py /workspace/scratch/kinetic-audit/niu.xls
+contact_storage_cost.csv 4 rows
+contact_storage_lags.csv 64 rows
+contact_storage_proof.csv 8 rows
+contact_storage_window.csv 60 rows
++ python3 -B projects/charging/scripts/contact_diffusion.py --workbook /workspace/scratch/kinetic-audit/niu.xls
+contact_diffusion_fits.csv 37 rows
+contact_diffusion_witnesses.csv 10 rows
+contact_diffusion_certificates.csv 11 rows
+contact_diffusion_sensitivity.csv 6 rows
++ python3 -B projects/charging/scripts/contact_provenance.py /workspace/scratch/kinetic-audit/niu.xls /workspace/scratch/kinetic-audit/niusi.pdf /tmp/niu-public-review.pdf
+contact_provenance_alignment.csv: 16 rows
+contact_provenance_bounds.csv: 32 rows
+contact_provenance_fits.csv: 12 rows
+contact_provenance_retention.csv: 4 rows
++ python3 -B projects/charging/tests/test_contact_matching.py -v
+test_cost_attainment_and_limit (__main__.MatchingTests.test_cost_attainment_and_limit) ... ok
+test_noise_exact_cases (__main__.MatchingTests.test_noise_exact_cases) ... ok
+test_noise_subsets_and_fast_mode (__main__.MatchingTests.test_noise_subsets_and_fast_mode) ... ok
+test_positive_networks_and_exact_identity (__main__.MatchingTests.test_positive_networks_and_exact_identity) ... ok
+test_raw_replay (__main__.MatchingTests.test_raw_replay) ... ok
+test_reject_degenerate_inputs (__main__.MatchingTests.test_reject_degenerate_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.466s
+
+OK
+contact_matching_noise.csv 8 rows
+contact_matching_fits.csv 3 rows
+contact_matching_phase.csv 19 rows
+contact_matching_limits.csv 15 rows
++ python3 -B projects/charging/tests/test_contact_storage.py -v
+test_endpoints_and_curvature (__main__.StorageChecks.test_endpoints_and_curvature) ... ok
+test_exact_band_and_contrast (__main__.StorageChecks.test_exact_band_and_contrast) ... ok
+test_raw_sign_certificates (__main__.StorageChecks.test_raw_sign_certificates) ... ok
+test_saved_networks_and_window (__main__.StorageChecks.test_saved_networks_and_window) ... ok
+test_subdivision_and_sign (__main__.StorageChecks.test_subdivision_and_sign) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.985s
+
+OK
+contact_storage_cost.csv 4 rows
+contact_storage_lags.csv 64 rows
+contact_storage_proof.csv 8 rows
+contact_storage_window.csv 60 rows
++ python3 -B projects/charging/tests/test_contact_diffusion.py -v
+test_derivative_bounds (__main__.Checks.test_derivative_bounds) ... ok
+test_fixed_time_search (__main__.Checks.test_fixed_time_search) ... ok
+test_gain_lp (__main__.Checks.test_gain_lp) ... ok
+test_independent_impedances (__main__.Checks.test_independent_impedances) ... ok
+test_phase_direction (__main__.Checks.test_phase_direction) ... ok
+test_saved_brackets (__main__.Checks.test_saved_brackets) ... ok
+test_strict_quadratics (__main__.Checks.test_strict_quadratics) ... ok
+test_published_witnesses (__main__.SourceChecks.test_published_witnesses) ... ok
+test_raw_replay (__main__.SourceChecks.test_raw_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 12.177s
+
+OK
+contact_diffusion_fits.csv 37 rows
+contact_diffusion_witnesses.csv 10 rows
+contact_diffusion_certificates.csv 11 rows
+contact_diffusion_sensitivity.csv 6 rows
++ python3 -B projects/charging/tests/test_contact_provenance.py -v
+test_replay_and_independent_checks (__main__.RawChecks.test_replay_and_independent_checks) ... ok
+test_axes_and_ink (__main__.SourceChecks.test_axes_and_ink) ... ok
+test_equal_curve_construction (__main__.SourceChecks.test_equal_curve_construction) ... ok
+test_estimator (__main__.SourceChecks.test_estimator) ... ok
+test_summaries (__main__.SourceChecks.test_summaries) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.687s
+
+OK
+contact_provenance_alignment.csv: 16 rows
+contact_provenance_bounds.csv: 32 rows
+contact_provenance_fits.csv: 12 rows
+contact_provenance_retention.csv: 4 rows
++ export REHM_GEIS=/workspace/scratch/pulse15
++ REHM_GEIS=/workspace/scratch/pulse15
++ export PYTHONPATH=/workspace/scratch/pulse15/lib
++ PYTHONPATH=/workspace/scratch/pulse15/lib
++ python3 -B -c 'import h5py;print(h5py.__version__)'
+3.16.0
++ sha256sum /workspace/scratch/pulse15/HAKADI_Sh_Zh_18650E-1500.mat /workspace/scratch/pulse15/HAIDI_LFP18650-1800.mat /workspace/scratch/pulse15/CY_18650-12P-Na.mat
+2a66aaa23474deb8c9c1f91e57d7a1eaf6ad9e9c885b6ad977a25e5a4c0eb95a  /workspace/scratch/pulse15/HAKADI_Sh_Zh_18650E-1500.mat
+fc00c8c5fecb6922bafd3deffc87467be772659d7a23812402e147b1db6b09ce  /workspace/scratch/pulse15/HAIDI_LFP18650-1800.mat
+56387196967f430ea34a4f1be415bd8cd0c300938951846e538beae9503b3fd0  /workspace/scratch/pulse15/CY_18650-12P-Na.mat
++ python3 -B projects/charging/tests/test_impedance_pulses.py -v
+test_challenged_kernel (__main__.Extraction.test_challenged_kernel) ... ok
+test_current_and_counter_rejections (__main__.Extraction.test_current_and_counter_rejections) ... ok
+test_labels_and_offset (__main__.Extraction.test_labels_and_offset) ... ok
+test_mixture_and_inductance (__main__.Extraction.test_mixture_and_inductance) ... ok
+test_no_training_leakage (__main__.Extraction.test_no_training_leakage) ... ok
+test_public_replay (__main__.Extraction.test_public_replay) ... ok
+test_published_certificates (__main__.Extraction.test_published_certificates) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 50.101s
+
+OK
+impedance_pulses_coverage.csv 20 rows
+impedance_pulses_rules.csv 12 rows
+impedance_pulses_cells.csv 66 rows
+impedance_pulses_errors.csv 62 rows
+impedance_pulses_extra.csv 17 rows
+impedance_pulses_sensitivity.csv 138 rows
+impedance_pulses_clock.csv 18 rows
+impedance_pulses_matched.csv 360 rows
+pulse_kinetics_envelope.csv 270 rows
+pulse_kinetics_temperature.csv 108 rows
+pulse_kinetics_serial.csv 282 rows
+pulse_kinetics_gap.csv 174 rows
++ python3 -B projects/charging/tests/test_pulse_kinetics.py -v
+test_equilibrium_limit_and_zero_background (__main__.Kinetics.test_equilibrium_limit_and_zero_background) ... ok
+test_ordered_image_and_scaling (__main__.Kinetics.test_ordered_image_and_scaling) ... ok
+test_parallel_capacitors_in_series_branches (__main__.Kinetics.test_parallel_capacitors_in_series_branches) ... ok
+test_uniform_errors_against_independent_grid (__main__.Kinetics.test_uniform_errors_against_independent_grid) ... ok
+test_delayed_current_and_terminal_sag (__main__.SuffixChecks.test_delayed_current_and_terminal_sag) ... ok
+test_five_reading_envelope (__main__.SuffixChecks.test_five_reading_envelope) ... ok
+test_irregular_and_clipped_windows (__main__.SuffixChecks.test_irregular_and_clipped_windows) ... ok
+test_suffix_comparison_by_nonlinear_integration (__main__.SuffixChecks.test_suffix_comparison_by_nonlinear_integration) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.958s
+
+OK
++ python3 -B projects/charging/tests/test_impedance_extrapolation.py -v
+test_all_extremizers (__main__.Exact.test_all_extremizers) ... ok
+test_constant_and_infeasible_inputs (__main__.Exact.test_constant_and_infeasible_inputs) ... ok
+test_grid_free_lower_endpoint (__main__.Exact.test_grid_free_lower_endpoint) ... ok
+test_joint_norm_and_no_target_imaginary (__main__.Exact.test_joint_norm_and_no_target_imaginary) ... ok
+test_moment_and_inductance_conventions (__main__.Exact.test_moment_and_inductance_conventions) ... ok
+test_random_observations_and_box_radii (__main__.Exact.test_random_observations_and_box_radii) ... ok
+test_original_spectral_lp (__main__.Replay.test_original_spectral_lp) ... ok
+test_raw_replay (__main__.Replay.test_raw_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 19.713s
+
+OK
+impedance_extrapolation_exact.csv 36 rows
+impedance_extrapolation_robust.csv 108 rows
+impedance_extrapolation_transition.csv 208 rows
+impedance_extrapolation_onset.csv 64 rows
++ git diff --exit-code
++ echo 'Replayed 16 new tables from Rehm et al. and ran the optional source tests.'
+Replayed 16 new tables from Rehm et al. and ran the optional source tests.

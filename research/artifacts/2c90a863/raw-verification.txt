@@ -1,0 +1,7 @@
+Checked 1355 matched pauses in 72 1C series.
+Checked 118 exports, 114 unique tables and 1066 pauses.
+951_HPPC.csv  CSV rows 51910  MATLAB rows 51895  CSV final WhAccu -6.7750 Wh  MATLAB Wh all zero
+948_HPPC.csv  CSV rows 55808  MATLAB rows 55793  CSV final WhAccu -6.7075 Wh  MATLAB Wh all zero
+950_HPPC.csv  CSV rows 55679  MATLAB rows 55664  CSV final WhAccu -6.7775 Wh  MATLAB Wh all zero
+All four measured columns agree after omitting the first 15 CSV data rows.
+Checked C39 thresholds and signs on 1981 grid lengths.

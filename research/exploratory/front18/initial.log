@@ -1,0 +1,82 @@
+Checking diagnosis/test_diagnosis.py
+test_enclosures (__main__.Diagnosis.test_enclosures) ... ok
+test_free_offset_and_rejections (__main__.Diagnosis.test_free_offset_and_rejections) ... ok
+test_full_replay_and_independent_zero_drift (__main__.Diagnosis.test_full_replay_and_independent_zero_drift) ... ok
+test_pure_line_optimum (__main__.Diagnosis.test_pure_line_optimum) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 4.944s
+
+OK
+Checking healing/test_healing.py
+test_breakpoint (__main__.Tests.test_breakpoint) ... ok
+test_fading_only (__main__.Tests.test_fading_only) ... ok
+test_mass_balance_lp (__main__.Tests.test_mass_balance_lp) ... ok
+test_source (__main__.Tests.test_source) ... ok
+test_tables (__main__.Tests.test_tables) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.415s
+
+OK
+Checked ten SHC10 and SHC25 comparisons.
+Checked ten SHC10 and SHC25 comparisons.
+Checking multivalent/test_spinel.py
+test_controls (__main__.Spinel.test_controls) ... ok
+test_hop_rankings (__main__.Spinel.test_hop_rankings) ... ok
+test_independent_sparse_lp (__main__.Spinel.test_independent_sparse_lp) ... ok
+test_negative_cycle (__main__.Spinel.test_negative_cycle) ... ok
+test_pairwise_equality_and_sharpness (__main__.Spinel.test_pairwise_equality_and_sharpness) ... ok
+test_pairwise_offsets_cancel (__main__.Spinel.test_pairwise_offsets_cancel) ... ok
+test_sources (__main__.Spinel.test_sources) ... ok
+test_stored_tables (__main__.Spinel.test_stored_tables) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.052s
+
+OK
+Verified migration data extraction and the xlsx join
+contrasts 3 rows
+sensitivity 24 rows
+rankings 108 rows
+completion 3 rows
+contrasts 3 rows
+sensitivity 24 rows
+rankings 108 rows
+completion 3 rows
+Checking oxygen/test_balance.py
+test_central_balances (__main__.Oxygen.test_central_balances) ... ok
+test_design (__main__.Oxygen.test_design) ... ok
+test_gain_and_baseline (__main__.Oxygen.test_gain_and_baseline) ... ok
+test_perturbed_coordinates (__main__.Oxygen.test_perturbed_coordinates) ... ok
+test_primary_source (__main__.Oxygen.test_primary_source) ... ok
+test_replay (__main__.Oxygen.test_replay) ... ok
+test_witness_and_independent_program (__main__.Oxygen.test_witness_and_independent_program) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.332s
+
+OK
+Verified ten discharge points against Marie et al., Fig. 2.
+Checked 8 intervals rows
+Checked 24 bounds rows
+Checked 4 sensitivity rows
+Checked 38 precision rows
+Checking adaptive/test_adaptive.py
+test_clock_origin (__main__.Checks.test_clock_origin) ... ok
+test_grid_against_proof (__main__.Checks.test_grid_against_proof) ... ok
+test_latest_onset (__main__.Checks.test_latest_onset) ... ok
+test_original (__main__.Checks.test_original) ... ok
+test_reference (__main__.Checks.test_reference) ... ok
+test_screen (__main__.Checks.test_screen) ... ok
+test_stored (__main__.Checks.test_stored) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.777s
+
+OK
+Verified four continuous-rate bounds, alternative curve and reference intervals.
+Verified four continuous-rate bounds, alternative curve and reference intervals.
+At 1 point tolerance and a 100% cap, the minimum latest onset exceeds 50 min and is at most 51 min.
+Four-stage lower bound 1.730279, five-stage upper bound 0.923835 points.
+Checked all five battery studies.

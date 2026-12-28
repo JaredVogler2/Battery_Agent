@@ -1,0 +1,48 @@
++ python3 --version
+Python 3.12.14
++ python3 -c 'import numpy,scipy; print(numpy.__version__,scipy.__version__)'
+2.3.5 1.17.0
++ export REHM_GEIS=/workspace/scratch/pulse15
++ REHM_GEIS=/workspace/scratch/pulse15
++ export PYTHONPATH=/workspace/scratch/pulse15/lib
++ PYTHONPATH=/workspace/scratch/pulse15/lib
++ python3 -B -c 'import h5py;print(h5py.__version__)'
+3.16.0
++ export A123_ROOT=/workspace/scratch/a123 MONIKES_ROOT=/workspace/scratch/rest17/monikes
++ A123_ROOT=/workspace/scratch/a123
++ MONIKES_ROOT=/workspace/scratch/rest17/monikes
++ python3 -B projects/charging/tests/test_rest_forecast.py -v
+test_certificates (__main__.RestBounds.test_certificates) ... ok
+test_design_table (__main__.RestBounds.test_design_table) ... ok
+test_envelope_and_cutoff (__main__.RestBounds.test_envelope_and_cutoff) ... ok
+test_fixed_against_grid_lp (__main__.RestBounds.test_fixed_against_grid_lp) ... ok
+test_four_versus_three (__main__.RestBounds.test_four_versus_three) ... ok
+test_outside_three_reading_window (__main__.RestBounds.test_outside_three_reading_window) ... ok
+test_time_scaling (__main__.RestBounds.test_time_scaling) ... ok
+test_archives (__main__.RestRecords.test_archives) ... ok
+test_coverage (__main__.RestRecords.test_coverage) ... ok
+test_eligibility (__main__.RestRecords.test_eligibility) ... ok
+test_empty_target (__main__.RestRecords.test_empty_target) ... ok
+test_finite_pulse (__main__.RestRecords.test_finite_pulse) ... ok
+test_no_target_as_input (__main__.RestRecords.test_no_target_as_input) ... ok
+test_weighted_fit (__main__.RestRecords.test_weighted_fit) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 120.926s
+
+OK
+rest_forecast_design.csv 60 rows
+rest_forecast_times.csv 36 rows
+rest_forecast_noise.csv 25 rows
+rest_forecast_pulses.csv 8 rows
+rest_forecast_files.csv 124 rows
+rest_forecast_coverage.csv 60 rows
+rest_forecast_sensitivity.csv 3 rows
+rest_forecast_transfer.csv 4 rows
+rest_forecast_diffusion_external.csv 16 rows
+rest_forecast_diffusion_commercial.csv 12 rows
+rest_forecast_diffusion_temperatures.csv 72 rows
+rest_forecast_diffusion_cells.csv 68 rows
++ git diff --exit-code
++ echo 'Replayed 11 new archive tables and 60 design rows at the final revision.'
+Replayed 11 new archive tables and 60 design rows at the final revision.

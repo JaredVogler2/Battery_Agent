@@ -1,0 +1,438 @@
+BATTERY AGENT      /   REST AND RECOVERY                                                  28 DEC 2026
+
+
+
+
+Can earlier activity explain a smaller voltage dip per ampere?
+
+C91-94 · 28 December 2026 · Exploratory methods study
+Analysis sequence · Proof · Code · Tests
+
+Abstract
+
+We compare two current histories without fitting a battery’s relaxation spectrum. Backward charge
+integrals give a response inequality for passive linear circuits. A separate term bounds residual
+polarization from before the observed rest. One earlier voltage change yields a minimax correction
+of that free response. Applying the test to data from Rehm et al., we observe smaller voltage loss
+per ampere at the larger of two nominal currents in 20 of 20 comparisons on five sodium-ion cells
+at 10 °C. After excluding one interrupted record, 17 of 19 violate the passive model even allowing
+5 mV per dip, 5 mA per current reading and 5 V of summed absolute mode voltages at each rest
+start. The result is sensitive to waveform assumptions and cannot identify a particular reaction. A
+different comparison after short rests is markedly more sensitive to history and current error.
+
+C92 · Two long discharges
+
+Take a CY cell at 30% charge and 10 °C, serial PJ002. After roughly 100 ms a 0.571 A load produced
+a 115.8 mV dip. The 1.714 A load produced a 292.7 mV dip. The larger current drew about three
+times as much, but the voltage dip grew by a factor of 2.53. Using the measured current envelopes
+gives a lower multiplier of 2.964 under the linear model. This yields a signed error margin of 12.72
+mV. Allowing the larger current and history uncertainties below leaves 10.84 mV.
+The same result in a group does not make the settings independent observations. CY contributes two
+cells with four charge levels each. HAKADI contributes three cells with four levels each. Absolute
+dips grew in all 20 sodium comparisons. For description we divide each dip by that pulse’s median
+discharge current. The median relative reduction in this ratio was 17.6% for CY and 20.3% for
+HAKADI. The test uses current over time, including the starting gap.
+
+At 10 °C,
+nominal 100                                           Median change,   Excluded at 1   Excluded under
+ms                           Cells         Settings             mΩ              mV              stress
+CY                              2                8            -35.84              8                 8
+sodium-ion
+HAKADI                          3               12            -45.70             10                10
+sodium-ion
+HAIDI                           3               12             -0.64              0                 0
+lithium iron
+phosphate
+
+
+Reading the counts. Unless specified, allow 1 mV per voltage change, a 1000 mV absolute
+initial mode voltage budget per pulse, and the recorded current envelopes without added error.
+Stress means 5 mV, 5000 mV and an extra 5 mA per current reading together. The budgets
+are hypothetical. A failure concerns the joint circuit and measurement assumptions. A pass is
+inconclusive. The two HAKADI cases that did not separate had gaps of about 43 and 36 ms before
+the smaller load. No reverse exclusion occurred at the main allowance.
+
+
+
+
+Working papers   C91–C94   5708e90d                                                                 1
+BATTERY AGENT       /   REST AND RECOVERY                                                       28 DEC 2026
+
+
+
+
+Coverage and the temperature comparison
+
+All settings · Individual comparisons · Temperature matches
+At the five planned charge labels, 184 of 270 records have three long discharges. The other 86 have
+one. Triples occur only at 30, 45, 60 and 75%. CY PJ005 has no triple and neither do the other CY
+cells at 25 °C. Six pairs have no accepted primary time, leaving 178. In PJ008, 60% and 10 °C, one
+7762 s timestamp gap interrupts the rest. We keep the original count above and report a second
+analysis below that excludes rest sampling gaps above 61 s. The remaining 177 settings have no
+such gap. Sparse rest sampling cannot establish continuous inactivity.
+
+Screened long                                                            Excluded under HAIDI excluded at 1
+rests, 100 ms               Sodium settings   Excluded at 1 mV                    stress               mV
+10 °C                                    19                   17                      17            0 of 12
+20 °C                                    19                   14                       0            0 of 11
+25 °C                                    12                    2                       0            0 of 11
+30 °C                                    19                    0                       0            0 of 12
+35 °C                                    20                    0                       0            0 of 11
+45 °C                                    19                    0                       0            0 of 12
+
+
+
+  Same cell, same charge level, two temperatures
+   10 °C    ·    16 above the line                    20 °C   ·    0 above the line
+
+      20 mV
+
+           10
+            5
+            0
+
+        −10
+
+        −20
+                         PJ002            PJ008           MRe032           MRe047          MRe057
+                                           Shared charge settings, grouped by cell
+
+
+
+Figure 1. Signed margins with a 5 V history budget and 5 mA per current sample. Each line joins
+the same cell and charge label. Above 5 mV the model fails even allowing 5 mV per dip.
+At 10 and 20 °C, 18 screened sodium settings share a cell and charge label. Under stress the
+corresponding counts are 16 versus zero. The matched table retains the interrupted case to show
+the original comparison, with 19 shared sodium settings and 17 versus zero at 5 mV under the default
+current and history assumptions. The 20 °C result at 1 mV differs from the earlier small-pulse test.
+The new comparison uses larger absolute current changes and different rests.
+All clocks, current pairs and durations. The timing check using an earlier small reading and later
+large reading separates 15 of 15 eligible cold sodium comparisons at 100 ms before the interruption
+screen, losing five. In the primary clock at 1 s, 17 of 17 eligible cold sodium settings separate at 1
+mV and zero of 11 HAIDI settings do. At 5 s, 19 of 19 sodium settings and 9 of 9 HAIDI settings
+separate. The contrast with HAIDI at 100 ms does not hold throughout the pulse.
+
+
+
+
+Working papers    C91–C94     5708e90d                                                                    2
+BATTERY AGENT      /   REST AND RECOVERY                                                             28 DEC 2026
+
+
+
+
+C94 · What changes after a short rest?
+
+The earlier analysis compared discharges differing by roughly a factor of ten and assumed relaxed
+starts. Small discharges followed short charge pulses by about 5 s. The large discharges followed
+far longer pauses. We revisit the same 44 cold sodium settings with the small repeat closest to the
+earlier median. This test uses individual baseline and target samples, a new current comparison and
+a rest window of about 4.05 s before the small pulse. The readout differs from the earlier five-sample
+medians.
+Correction tests. In the new calculation, removing all unknown initial polarization gives 44 ex-
+clusions at 1 mV. Allowing 1 V of summed absolute mode voltages costs up to 8.21 mV in the
+comparison, and none remain. That loss of information motivated a further measurement. Use the
+baseline and voltage about 250 ms earlier to estimate the free drift of the small pulse, with a coef-
+ficient determined solely by time. Account for the current during that interval and the additional
+voltage uncertainty.
+
+Short-rest test at 1
+mV, 1 V initial
+budget                       No added current error                   1 mA extra                     5 mA extra
+No drift correction                               0                               0                           0
+Extend the previous                              38                              25                           0
+slope
+Minimize worst                                   42                              29                           0
+free-decay error
+
+
+
+  The short-rest result depends on current accuracy
+   Earlier slope                                       Minimax correction
+
+
+                                   42
+      40               38
+
+      30                                                      29
+                                                      25
+      20
+
+      10
+                                                                                      0          0
+        0
+                            0 mA                         1 mA                             5 mA
+                                        Extra current error allowed per sample
+
+
+
+Figure 2. Counts out of 44, using the same baseline 250 ms earlier. The uncorrected result was
+zero at all three settings.
+With the minimax correction the corresponding first-column counts for earlier readings at 100, 500
+and 1000 ms were 37, 43 and 41. The planned additional check used 250 ms. The timing choice
+followed inspection of the uncorrected failure. This comparison is less robust than the long-rest
+finding.
+
+
+
+
+Working papers   C91–C94     5708e90d                                                                          3
+BATTERY AGENT      /   REST AND RECOVERY                                                   28 DEC 2026
+
+
+
+
+Extraction and error model
+
+Mathias Rehm, Marco Fischer, Manuel Rubio Gomez, Moritz Schütte, Dirk Uwe Sauer and Andreas
+Jossen, Comparing the electrical performance of commercial sodium-ion and lithium-iron-phosphate
+batteries, 2025, TUM archive, CC BY 4.0. We transformed the GEIS_RDC current and voltage
+series into the five tables linked here. The published 0.5, 1 and 1.5 C labels refer to rates scaled by
+measured capacity. Their actual currents differ by product and temperature. Our table labels 1, 2
+and 3 refer to positions in the sequence.
+Select contiguous discharges above 0.3 A lasting 8-12 s. Require exactly three at the planned labels
+and medians within 2% of 1:2:3 relative to the middle current. Use the last recorded resting sample
+as baseline. Take the shortest recorded pre-window spanning at least 3000 s before it for long rests
+or 4 s for short rests. Require absolute resting samples at most 0.03 A. Time is measured from the
+first active sample. Take the nearest sample within 10 ms of the target. For the alternate clock,
+take the last smaller-pulse sample by the target time after baseline and the first larger-pulse sample
+at or beyond the target time after its first active sample, each within 10 ms on its own clock. The
+tolerance includes a 10 ns rounding guard.
+Assume rest current remains inside the recorded range including zero. Assume active current be-
+tween samples stays between adjacent readings. In the onset gap allow current from the lesser of
+zero and the last resting current up to the largest discharge observed through readout, including the
+baseline. Widen these bounds by the stated current error. The instantaneous resistor uses endpoint
+differences. We treat timestamps as accurate. Each voltage change gets a separate error allowance.
+A uniform bound of half that size per voltage reading would suﬀice.
+
+Interpretation and next test
+
+The original paper describes the ascending amplitudes in section 2.2. Its resistance figures compare
+positive and negative 1 C pulses over duration. Ludwig et al. already observed smaller resistance at
+higher current at 1 s in lithium-ion cells. The candidate contribution is the quantitative comparison
+under uncertain prior polarization, including an optimal recovery calculation for one free-decay
+observation. Prior work and scope · Replay.
+Ascending current order is confounded with elapsed time. Temperature, state of charge, open-circuit
+voltage, hysteresis, instrument behavior and the relaxation spectrum can change between pulses.
+Rejecting one fixed passive model does not establish a chemical mechanism. Repeat on new serials
+with randomized order, synchronized channels, matched charge and temperature, an independent
+current monitor, a passive reference and calibrated error bounds. Test both rest durations. The
+present study reuses a single public archive.
+
+
+
+
+Working papers   C91–C94   5708e90d                                                                  4
+BATTERY AGENT          /       REST AND RECOVERY                                                           28 DEC 2026
+
+
+
+
+Bounds on a voltage change after partial rest
+
+C91 and C93 · Mathematical appendix
+Study · Implementation · Independent checks
+
+C91 · How much memory can survive a rest?
+
+Take discharge current as positive and let a voltage loss be positive. The observed dip is terminal
+voltage immediately before the pulse minus terminal voltage at readout. Assume a fixed linear
+circuit with nonnegative series resistance, independent parallel RC elements in series, optional ideal
+blocking storage and no inductive or unrelated voltage changes. Treat constant open-circuit voltage
+as an offset, or a linear local charge effect as part of blocking storage. Allow different starting
+voltages. The arguments extend to positive mixtures with finite response and summable absolute
+initial voltage.
+An RC element of resistance 𝑅 and rate 𝑘 > 0 satisfies 𝑣 ̇ = 𝑘(𝑅𝑖 − 𝑣). Suppose its voltage is 𝑣0 at
+time −𝐿, with baseline at zero and readout at 𝑇 > 0. Its contribution to the dip is
+
+
+         𝑇                                                             0
+  𝑅 ∫ 𝑘𝑒−𝑘𝑥 {𝑖(𝑇 − 𝑥) − 𝑏𝑘 } 𝑑𝑥 − 𝑣0 𝐹 (𝑘),                    𝑏𝑘 = ∫ 𝑘𝑒𝑘𝑢 𝑖(𝑢) 𝑑𝑢,         𝐹 (𝑘) = 𝑒−𝑘𝐿 (1 − 𝑒−𝑘𝑇 ).
+     0                                                               −𝐿
+
+
+The unknown voltage can have either sign. If ∑ |𝑣0 | ≤ 𝑀 , the absolute free response is at most
+𝑀 𝐴(𝐿, 𝑇 ), where
+
+                                                            𝑇
+                                              𝐴(𝐿, 𝑇 ) =       (1 + 𝑇 /𝐿)−𝐿/𝑇 .
+                                                           𝐿+𝑇
+
+Differentiating gives the unique maximum at 𝑘 = log(1 + 𝑇 /𝐿)/𝑇 . One mode attains it. This is a
+bound on hidden absolute mode voltages, which can cancel at the terminals. A terminal reading
+of 1 V would not establish 𝑀 = 1 V.
+
+  How much of an old voltage can affect a 100 ms dip?
+   Largest possible contribution from 1 V of initial polarization
+
+
+
+             10 mV                            9.08 mV
+
+                 1
+
+               0.1
+                                                                                      0.0123 mV
+              0.01
+                           1             4              20               100          500               3000
+                                                             Rest time (seconds)
+
+
+
+Figure 3. Maximizing over all decay rates gives a 9.08 mV allowance after 4 s and about 0.0123
+mV after 3000 s. Current during the rest is accounted for separately.
+
+
+
+
+Working papers       C91–C94       5708e90d                                                                             5
+BATTERY AGENT      /   REST AND RECOVERY                                                     28 DEC 2026
+
+
+
+
+Comparing two measured currents
+
+Write 𝑙 ≤ 0 ≤ ℎ for bounds including zero and all rest currents. Then 𝑙 ≤ 𝑏𝑘 ≤ ℎ. Use the upper
+active current minus 𝑙 for the smaller pulse, and the lower active current minus ℎ for the larger.
+These bounds also include the ideal blocking term, whose kernel is constant and whose starting
+value cancels. Treat the instantaneous resistance separately using the change from the measured
+baseline current.
+In backward time let 𝑢 be this upper profile for pulse 1 and 𝑣 the lower profile for pulse 2. Extend
+each by zero after its own duration. Use corresponding upper and lower bounds 𝑢𝑒 , 𝑣𝑒 for the
+instantaneous current changes. Assume 𝑢𝑒 > 0, 𝑢 > 0 on its duration and a positive multiplier
+
+                                                           𝑥
+                                                𝑣        ∫ 𝑣(𝑧) 𝑑𝑧
+                                       𝑞 = min ( 𝑒 , inf 0𝑥        ).
+                                                𝑢𝑒 𝑥>0 ∫ 𝑢(𝑧) 𝑑𝑧
+                                                          0
+
+
+For every nonnegative nonincreasing memory kernel 𝑤, ∫ 𝑤(𝑣 − 𝑞𝑢) ≥ 0 because each prefix integral
+is nonnegative. Integrate by parts or express 𝑤 as a positive mixture of indicators of initial intervals.
+Thus it holds for all RC modes and blocking storage. The ratio is sharp over the larger class of
+nonincreasing kernels with the specified envelopes because an interval indicator can test any prefix.
+It can be conservative for exponential modes. For piecewise constant profiles the ratio is fractional
+linear between successive breakpoints, so scanning both sets of endpoints, including the last, suﬀices.
+This comparison allows different lengths, gaps and rise shapes. It does not use a fitted spectrum.
+Let 𝑑𝑗 denote the measured dips and 𝐴𝑗 = 𝐴(𝐿𝑗 , 𝑇𝑗 ). For a common allowance 𝑒 on each dip, a
+necessary condition is
+
+
+                                      𝑞(𝑑1 − 𝑒 − 𝑀 𝐴1 ) ≤ 𝑑2 + 𝑒 + 𝑀 𝐴2 .
+
+The reported signed margin is [𝑞𝑑1 − 𝑑2 − 𝑀 (𝑞𝐴1 + 𝐴2 )]/(1 + 𝑞). A margin above the allowance
+excludes the model in the downward direction. Swap pulses and recompute all envelopes to test
+the other direction. A nonpositive margin is inconclusive. Satisfying both inequalities does not
+establish that one common circuit fits.
+
+
+
+
+Working papers   C91–C94   5708e90d                                                                    6
+BATTERY AGENT      /   REST AND RECOVERY                                                  28 DEC 2026
+
+
+
+
+C93 · One earlier voltage reading
+
+Take a further sample at time −𝑠, with 0 < 𝑠 < 𝐿, and form the earlier dip 𝑦 from −𝑠 to zero. Its
+free term is −𝑣0 𝐺(𝑘), where
+
+
+                                           𝐺(𝑘) = 𝑒−𝑘(𝐿−𝑠) − 𝑒−𝑘𝐿 .
+
+Correct 𝑑 by subtracting 𝑐𝑦. The worst initial-state error becomes 𝑀 ‖𝐹 − 𝑐𝐺‖∞ . We first solve
+the ideal estimation problem with an exact observation of the earlier free change. We then account
+separately for current during rest and measurement error.
+Result. For 𝑀 > 0, a unique 0 < 𝑐 < 𝑇 /𝑠 equalizes the positive and negative peaks of 𝐹 − 𝑐𝐺. Its
+worst error is optimal over all estimators of this one free increment, including nonlinear functions
+of that increment.
+Proof. The ratio 𝐹 /𝐺 = (1 − 𝑒−𝑘𝑇 )/(𝑒𝑘𝑠 − 1) strictly decreases from 𝑇 /𝑠 to zero. This follows by
+dividing numerator and denominator by 𝑘 and integrating their respective decaying and growing
+exponentials. In the interior range of 𝑐, both signs occur. The positive peak decreases strictly and
+the magnitude of the negative peak increases strictly by positivity of 𝐺 at their interior maximizers.
+The peaks vary continuously and the dominant sign switches between the endpoints. Outside this
+range a multiplier cannot improve the maximum.
+To compute both peaks without a rate grid, multiply the derivative of 𝐹 − 𝑐𝐺 by 𝑒𝑘(𝐿−𝑠) . Its sign
+is that of
+
+
+                               𝑐(𝐿 − 𝑠) − (1 + 𝑐)𝐿𝑒−𝑘𝑠 + (𝐿 + 𝑇 )𝑒−𝑘(𝑠+𝑇 ) .
+
+This expression starts positive and tends to a positive limit. It has a unique minimum at log((𝐿 +
+𝑇 )(𝑠 + 𝑇 )/((1 + 𝑐)𝐿𝑠))/𝑇 and its value there is negative because the residual changes from positive
+to negative. Bracket the two roots on either side and solve for equal absolute peaks. For the slope
+choice 𝑐 = 𝑇 /𝑠 only the later root is needed.
+Let 𝑎, 𝑏 be the positive and negative peak locations at the optimum, with absolute height 𝐸. Assign
+signed initial amplitudes 𝑀 𝑝 and −𝑀 (1 − 𝑝) at the two rates, with 𝑝 = 𝐺(𝑏)/(𝐺(𝑎) + 𝐺(𝑏)). Their
+earlier free changes cancel exactly. Their future free change has magnitude 𝑀 𝐸. Reversing the
+signs leaves the input unchanged and reverses the target. No estimate based on this observation
+alone can have smaller worst error. The multiplier attains it. This construction uses independent
+signs, which particular histories might restrict.
+
+
+
+
+Working papers   C91–C94   5708e90d                                                                 7
+BATTERY AGENT      /   REST AND RECOVERY                                                         28 DEC 2026
+
+
+
+
+Returning to measured data
+
+  The optimal correction balances two opposite errors
+   Slope    ·    0.608 mV worst error                 Minimax     ·   0.275 mV worst error
+
+      0.3 mV
+
+
+            0
+
+
+         −0.3
+
+
+         −0.6
+                           0.01        0.03          0.1          0.3           1            3
+                                              Relaxation rate (per second)
+
+
+
+Figure 4. Signed residual for a 1 V starting mode with a 4 s rest, 100 ms pulse and 250 ms earlier
+reading. Reversing the initial sign reverses the error.
+For the earlier dip the forced RC contribution is bounded in magnitude by (ℎ − 𝑙)𝑅(1 − 𝑒−𝑘𝑠 ). The
+same reasoning applies to blocking storage. Since 1 − 𝑒−𝑘𝑡 is concave in 𝑡, enlarge the main current
+envelopes by
+
+
+                                              𝑐 max(1, 𝑠/𝑇 )(ℎ − 𝑙)
+
+on the corrected side only. For the resistor use 𝑖(𝑇 ) − (1 + 𝑐)𝑖(0) + 𝑐𝑖(−𝑠) with a worst-case current
+error of 2(1 + 𝑐) times the sample allowance. The corrected voltage-difference error is at most
+(1 + 𝑐)𝑒. This does not require independent random noise. For pulse 1 corrected and pulse 2
+unchanged, replace 𝑑1 by 𝑑1 − 𝑐𝑦, 𝐴1 by 𝐸, and the denominator 1 + 𝑞 by 1 + 𝑞(1 + 𝑐). Use the
+appropriate side for the reverse inequality.
+For 𝐿 = 4 s, 𝑇 = 0.1 s, 𝑠 = 0.25 s and 𝑀 = 1000 mV, uncorrected free decay can change the
+dip by 9.08 mV to rounding. Slope extrapolation uses 𝑐 = 0.4 and leaves 0.608 mV. The minimax
+coeﬀicient is 0.377086 and leaves 0.275 mV. This optimality concerns the free term only. The best
+total test with noise, known currents or additional samples is a different problem.
+
+Independent arithmetic check
+
+For this example set 𝑥 = exp(−𝑘/20). The residual is (1 + 𝑐)𝑥80 − 𝑥82 − 𝑐𝑥75 . With 𝑐 =
+0.3770861046006758 its derivative after dividing by 𝑥74 has at most two positive roots by Descartes’
+rule. Both can be isolated by rational bisection. Bounding both peaks from above and using the
+two signed amplitudes on page 7 for a lower bound gives
+$ 0.2750250108 < optimal worst error in mV < 0.2750250109 . $
+The review bundle includes the standalone Python check. These digits quantify the mathematical
+example only.
+
+
+
+
+Working papers   C91–C94    5708e90d                                                                       8
+

@@ -1,0 +1,26 @@
+Battery Agent   /   28 December 2026   /   11044d12
+
+Begin with output/pdf/battery-discoveries.pdf for a one-page explanation.
+The technical studies in output/pdf/battery-materials.pdf cover
+  pp. 1–4     C56–C57   NMC811 agglomerate size, rate and mass sensitivity
+  pp. 5–8     C58–C59   Single-turn laws and minimum required variation
+  pp. 9–13    M11–M12   Sodium inventory and voltage profile shape
+  pp. 14–17   C54–C55   Five observations under uncertain histories
+
+These are working papers on published data and idealized models. No new
+physical tests were performed. The collection does not establish novelty
+or patentability. See the source audit on page 1 before using the 10 C data.
+
+Run sha256sum --check SHA256SUMS in this directory. Unzip the inner archive
+to a clean directory. It is a git archive of the revision in revision.txt.
+Follow tools/README.md for installation and offline checks. verification.txt
+records python3 tools/verify.py --all from that revision.
+
+raw-verification.txt records separate source replays of 17 aggregate outputs
+and the optional linear program test. Obtain the two original workbooks using
+the papers or their manuscripts/ directories. Replace the local paths in the
+log. No original workbooks or measured cell traces are in this update.
+
+To reproduce the two technical PDF illustrations, install Matplotlib and run
+python3 render-figures.py /path/to/unpacked/repository
+It writes variation.pdf and sodium.pdf to the current directory.

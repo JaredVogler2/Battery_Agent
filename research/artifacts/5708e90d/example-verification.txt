@@ -1,0 +1,3 @@
+Exact rational bounds: 0.2750250108 < minimax error in mV < 0.2750250109
+Only for 4 s rest, 100 ms readout, 250 ms prior window and 1 V total absolute initial voltage.
+The prior reading here measures the exact free change. No assertion about instrument errors.

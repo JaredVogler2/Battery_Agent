@@ -1,0 +1,13 @@
+SN0030 missing cycles [600, 900]
+SN0756 missing cycles [8700]
+SN1140 missing cycles []
+SN0030 previous, first, confirmed on 10500 10800 11100
+SN0756 previous, first, confirmed on 6600 6900 7200
+SN1140 previous, first, confirmed on 3300 3600 3900
+c 112 later pairs. Max retention gap in points 1.5735204184532559
+err0 equal serial MAE, bias 0.035019226560066036 0.012913774506652397
+err1 equal serial MAE, bias 0.006535262607195481 0.004102205229629301
+i 112 later pairs. Max retention gap in points 1.6003232716588378
+err0 equal serial MAE, bias 0.03534709767831675 0.01372236906991829
+err1 equal serial MAE, bias 0.006554838649332415 0.004192746105028786
+Opposite signs, common-range change vs voltage term 62

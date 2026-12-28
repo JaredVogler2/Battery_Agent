@@ -1,0 +1,861 @@
+BATTERY AGENT      /   COLD DISCHARGE                                                               28 DEC 2026
+
+
+
+
+A lower bound on current-dependent voltage loss during a cold discharge
+
+C89-90 · 28 December 2026 · Exploratory methods paper
+Analysis sequence · Source and pulse detection · Code · Tests
+
+What changed with current?
+At 10 °C, in 44 of 44 retained comparisons on two commercial sodium-ion models, a larger discharge gave a
+smaller voltage drop per ampere at 100 ms. Each difference exceeded the 10th-90th percentile range across
+the smaller repeats. A larger current can still cause a much larger absolute voltage drop. The comparisons
+comprise five serials, with multiple charge states per cell.
+We derive a lower bound on the fraction of apparent resistance contributed by electrode reactions in a specified
+circuit family. It permits any number of independent symmetric reaction branches and includes charging of
+the electrical double layer. We then relax the ideal current-step assumption. Under a recorded-current
+envelope and an illustrative ±5 mΩ allowance per pulse resistance, 43 of 44 comparisons still force some
+contribution from these branches. These results quantify what that explanation would require. They cannot
+establish that the mechanism is present.
+
+   Change in apparent resistance when current rises
+    CY · sodium                         HAKADI · sodium                    HAIDI · lithium
+
+
+    0 mΩ
+
+      −10
+
+      −20
+
+      −30
+
+      −40
+
+                 10                     20         25         30            35                       45
+                                                  Temperature (°C)
+
+
+Figure 1. Median apparent resistance at the larger current minus the smaller, compared at nominal 100 ms.
+Lines connect the observed temperature groups. The cells contributing data can differ with temperature.
+
+
+
+
+Working papers   C81–C90   b8c32439                                                                           1
+BATTERY AGENT      /   COLD DISCHARGE                                                                 28 DEC 2026
+
+
+
+
+C89 · A comparison at any finite time
+Assume the voltage loss after a discharge step is a sum of a current-proportional background 𝐼𝐵(𝑡), 𝐵(𝑡) ≥ 0,
+and independent reaction voltages in series. Each reaction obeys a symmetric, one-electron Butler-Volmer
+relation in parallel with a constant double-layer capacitance,
+
+
+                              𝐶 𝑣 ̇ = 𝐼 − 𝑎 sinh(𝑣/𝑉𝑇 ),     𝑉𝑇 = 2𝑅𝑇 /𝐹 ,     𝑣(0) = 0.
+
+Here 𝑎 > 0 is twice the exchange current, 𝑇 is absolute temperature, 𝑅 is the gas constant and 𝐹 is Faraday’s
+constant. Keep the parameters and the initially relaxed state fixed between experiments. Allow different
+parameters by branch. When 𝐶 = 0 use the algebraic solution from step onset. Take 𝐽 = 𝛼𝐼 > 𝐼 > 0 and
+compare at the same time. Write
+
+
+                                            𝐺(𝑣) = 𝑉𝑇 asinh(𝛼 sinh(𝑣/𝑉𝑇 )).
+
+This function is increasing and concave for 𝑣 ≥ 0.              Indeed with 𝑥 = 𝑣/𝑉𝑇 , its derivative is
+                      2
+𝛼 cosh 𝑥/√1 + 𝛼2 sinh 𝑥, decreasing from 𝛼 to 1. For a finite positive 𝐶 the smaller step voltage
+grows monotonically. At 𝐺(𝑣𝐼 ) the right side for the larger step is exactly 𝛼𝐶 𝑣𝐼̇ , hence at least 𝐶 𝑑𝐺(𝑣𝐼 )/𝑑𝑡.
+At 𝛼𝑣𝐼 it is at most 𝛼𝐶 𝑣𝐼̇ by convexity of the hyperbolic sine. Scalar comparison gives
+
+
+                                               𝐺(𝑣𝐼 (𝑡)) ≤ 𝑣𝐽 (𝑡) ≤ 𝛼𝑣𝐼 (𝑡).
+
+Equivalently the normalized loss difference 𝑣𝐼 /𝐼 − 𝑣𝐽 /𝐽 is nonnegative and nondecreasing in time. Its time
+derivative has the sign of sinh(𝑣𝐽 /𝑉𝑇 ) − 𝛼 sinh(𝑣𝐼 /𝑉𝑇 ). The same bounds include the algebraic branch where
+the lower voltage inequality is an equality.
+
+Combining branches
+
+Let 𝑆 and 𝐻 be the total voltage drops divided by 𝐼 and 𝐽 respectively, and 𝑈 = ∑ 𝑣𝐼 /𝐼. Since 𝐺(0) = 0,
+concavity gives ∑ 𝐺(𝑣𝐼 ) ≥ 𝐺(∑ 𝑣𝐼 ). Thus
+
+                                                                    𝐺(𝐼𝑈 )
+                           0 ≤ 𝑆 − 𝐻 ≤ 𝑑(𝑈 ),         𝑑(𝑈 ) = 𝑈 −          ,   0 ≤ 𝑈 ≤ 𝑆.
+                                                                      𝐽
+
+For positive 𝑈 , 𝑑′ (𝑈 ) > 0 and 𝑑′ (𝑈 ) < 1. A negative difference or one above 𝑑(𝑆) excludes the family.
+Otherwise
+
+
+                                      𝑈 ≥ 𝑑−1 (𝑆 − 𝐻),      𝐵(𝑡) ≤ 𝑆 − 𝑑−1 (𝑆 − 𝐻).
+
+The endpoints are sharp at one time. Take a single algebraic branch with 𝑎 = 𝐼/ sinh(𝐼𝑈 /𝑉𝑇 ) at the minimum
+and the rest as linear resistance. For zero difference use only the background. If all capacitances must be
+strictly positive the equilibrium extremum generally becomes a limit as 𝐶 tends to zero. No equilibrium
+assumption was needed for the inequality. This is a bound on a branch contribution at the smaller step.
+It is neither the observed difference itself nor a measure of heat production.
+
+Allowing measurement error
+
+If each reported resistance may move by 𝑒, intersect the two intervals first. Overlap permits 𝑈 = 0. If the
+strong-current interval lies entirely above the small-current interval, reject. Otherwise use 𝑆 = 𝑠 − 𝑒 and
+𝐻 = ℎ + 𝑒 to obtain the smallest 𝑈 , smallest share 𝑈 /𝑆 and largest admissible 𝐵 for recorded 𝑠, ℎ. At
+fixed 𝐻 the derivative of the minimum 𝑈 with respect to 𝑆 exceeds one. Increasing 𝐻 reduces it. This also
+establishes the stated extrema for the fraction and background. The script inverts the increasing function
+numerically in mΩ with 𝑉𝑇 in mV.
+
+
+
+
+Working papers   C81–C90   b8c32439                                                                             2
+BATTERY AGENT      /   COLD DISCHARGE                                                                 28 DEC 2026
+
+
+
+
+C90 · What if the current rises slowly?
+Apply this extension to a linear background consisting of a nonnegative series resistor, positive parallel RC
+elements in series and optional blocking storage. Its step voltage is nondecreasing and concave in time, as is
+each reaction voltage because 𝑣 ̈ ≤ 0 during a constant positive step. Exclude inductive pickup at the readout.
+Require nonnegative input, no unobserved excursion beyond the assumed envelope and no initial polarization.
+The result is conditional on those restrictions.
+Backward averages. At each target sample, consider the last 𝜏 milliseconds. Compare actual current 𝑖(𝑠)
+on that interval with a constant 𝐽∗ starting from zero. If the average current over every suﬀix of that
+interval is at least 𝐽∗ , the measured branch voltage at the end is at least its ideal response to 𝐽∗ for duration
+𝜏.
+For a dynamic reaction branch the voltage difference 𝑤 satisfies 𝐶 𝑤+𝑘(𝑠)𝑤
+                                                                     ̇        = 𝑖(𝑠)−𝐽∗ with 𝑘 ≥ 0 the divided
+difference of the reaction current. The initial difference is nonnegative. In the integrating-factor solution
+                          𝜏                                                               𝜏
+the input weight exp(− ∫𝑠 𝑘(𝑢) 𝑑𝑢/𝐶) increases with 𝑠. Integration by parts against ∫𝑠 (𝑖(𝑢) − 𝐽∗ ) 𝑑𝑢 ≥ 0
+gives the assertion. It holds also for a linear RC branch, blocking storage and an instantaneous increasing
+voltage law if endpoint current is at least 𝐽∗ . For piecewise constant current the minimum backward average
+occurs at a boundary or its one-sided limit, since adding an interval of constant current changes the average
+monotonically.
+How the records enter. Use the small discharge repeat nearest its median resistance and the retained
+large discharge. Measure discharge current relative to the median of the five preceding resting samples. For
+each adjacent pair in the larger pulse assume current is at least the smaller recorded discharge magnitude
+in between. Compute the least backward average across all suﬀixes for each of the five target samples, and
+take the minimum across samples including instantaneous endpoints. Use 𝜏 equal to the time from the first
+recorded large-current sample to the earliest target sample. This allows earlier onset without treating the
+whole preceding gap as energized.
+For the small step, assume the current never exceeds its recorded maximum 𝐼∗ through the window, including
+any onset gap. Let 𝑡+ be the interval from the last resting sample to the last target sample. Let 𝑖𝑠 , 𝑖ℎ be the
+magnitudes of the local measured current changes used for the voltage ratios. At the ideal common duration
+𝜏 , with 𝐽∗ > 𝐼∗ ,
+
+                                              𝑖                                𝑖
+                                  𝑆∗ ≥ (𝑠 − 𝑒) 𝑠 min(1, 𝜏 /𝑡+ ),   𝐻∗ ≤ (ℎ + 𝑒) ℎ .
+                                              𝐼∗                               𝐽∗
+
+The first relation uses comparison and time concavity. The second follows from the backward-average inequal-
+ity. Both survive the voltage median because the corresponding bounds hold at every contributing sample.
+Use these favorable endpoints in C89. The result concerns the smaller reference step 𝐼∗ over the common
+interval. It need not equal the measured waveform’s branch fraction.
+
+Application to commercial cells
+Mathias Rehm, Marco Fischer, Manuel Rubio-Gomez, Moritz Schütte, Dirk Uwe Sauer and Andreas Jossen,
+Comparing the electrical performance of commercial sodium-ion and lithium-iron-phosphate batteries, 2025,
+TUM archive, CC BY 4.0. We transformed GEIS_RDC current and voltage traces into comparisons at
+nominal 100 ms. See selection and timing for all 347 matched comparisons and the pulse eligibility rules.
+Temperature is the label, without a measured uncertainty. Only two CY serials and three HAKADI serials
+contribute at 10 °C.
+The median large-minus-small resistance difference at 10 °C was -29.35 mΩ for CY, -42.08 mΩ for
+HAKADI and +0.076 mΩ for HAIDI. For the nominal step analysis we represent each pulse type by
+its median resistance and plateau current magnitude. The smaller sodium-ion steps were 0.123-0.126 A, the
+larger 1.143-1.260 A to rounding. Differences at 20 °C were substantially smaller in both sodium models.
+
+
+
+
+Working papers   C81–C90   b8c32439                                                                             3
+BATTERY AGENT         /   COLD DISCHARGE                                                                       28 DEC 2026
+
+
+
+
+                                                                                         Median lower
+                                                  Median lower          Median lower   share, waveform       Positive under
+10 °C model                           Pairs   share, exact steps       share, ±5 mΩ        and ±5 mΩ         waveform test
+CY                                      22               42.8%                34.6%             26.6%                   22
+sodium-ion
+HAKADI                                  22               45.0%                39.2%             36.7%                   21
+sodium-ion
+HAIDI LFP                               15           22.6% of 7                  0%                0%                    0
+                                                    compatible
+
+
+
+Temperature · Serials · Clock sensitivity · Waveform checks
+
+   Minimum share assigned to reaction branches at 10°C
+   Rectangular current steps                                       Recorded current envelopes
+
+
+                                                                                              34.6%
+                 CY                                                            26.6%
+
+                                                                                                     39.2%
+         HAKADI                                                                                  36.7%
+
+                          0.0%
+           HAIDI          0.0%
+
+                      0                     10%              20%               30%                    40%
+                                               Median lower bound across the retained pairs
+
+
+Figure 2. Median lower bounds under a 5 mΩ error allowance per apparent resistance. A zero leaves this
+test inconclusive.
+Eight of 15 HAIDI pairs have an increase incompatible with the exact idealization. At ±5 mΩ all 15 allow
+zero. Every nominal sodium comparison at 10 °C still requires at least 29.17% for CY or 31.85% for HAKADI
+under that allowance. Neither the available small-step 10 ms resistance nor the near-1 kHz real impedance
+exceeds the maximum linear contribution for those cold sodium comparisons. This absence of contradiction
+does not identify the background.
+What changed in the waveform test. A first, more conservative approach used the minimum current
+from 2 ms onward, reducing the duration by 2 ms. With ±5 mΩ this produced a positive bound for 21
+HAKADI comparisons and none for CY. The suﬀix construction was developed after seeing that failure. At
+the same allowance the minimum lower bound for CY is 19.09% to rounding. The bound is zero for one
+HAKADI record. Some HAKADI common durations are as short as 56.4 ms. The waveform bound is zero
+for every retained comparison from 20 through 45 °C at this allowance. A zero bound is inconclusive. These
+five temperatures provide an internal contrast, with varying coverage.
+
+
+
+
+Working papers   C81–C90         b8c32439                                                                                4
+BATTERY AGENT      /   COLD DISCHARGE                                                                           28 DEC 2026
+
+
+
+
+How accurate must the voltage changes be?
+
+   Cold comparisons that still exclude the linear model
+   CY · 22 comparisons                                          HAKADI · 22 comparisons
+
+                  22       21          22    21          22   21              21               20
+       20
+                                                                         15
+       15
+
+       10
+
+        5
+                                                                                       0            0       0
+        0
+                       0                   0.5               1              2              3            5
+                                                 Error allowance per voltage change (mV)
+
+
+Figure 3. The amount of voltage error allowed changes which comparisons exclude a linear response. The
+bars show the two sodium-ion models at 10 °C.
+The same error in mΩ allows a larger voltage error at higher current. Consider instead a common allowance 𝜖
+in mV per voltage change. Keep currents, times and the selected repeats fixed. Write 𝑉𝑠 = 𝑠𝑖𝑠 , 𝑉ℎ = ℎ𝑖ℎ ,
+𝑓 = min(1, 𝜏 /𝑡+ )/𝐼∗ and 𝑔 = 1/𝐽∗ . Strict separation of the reference bounds survives all such errors exactly
+when 𝑓(𝑉𝑠 −𝜖) > 𝑔(𝑉ℎ +𝜖). The smallest nonnegative allowance that removes this strict separation is therefore
+
+                                                                    𝑓𝑉𝑠 − 𝑔𝑉ℎ
+                                                     𝜖∗ = max (0,             ).
+                                                                      𝑓 +𝑔
+
+The endpoints come from decreasing the small dip and increasing the large dip independently. This threshold
+is exact for the one-sided comparison, which can rule out the stated linear background alone without using
+a particular reaction law. Failure to separate does not exhibit a circuit matching the traces. For an error
+bound 𝛿 on each voltage sample, including the baseline, the median changes by at most 𝛿, giving a conservative
+2𝛿 per voltage change. A shared constant offset cancels. Neither allowance has been calibrated here.
+
+                                                   Per change, mV 0 0.5 1 2 3 5
+                                           CY at 10 °C, of 22      22 22 22 15 0 0
+                                           HAKADI at 10 °C, of 22 21 21 21 21 20 0
+                                           HAIDI at 10 °C, of 15    0 0 0 0 0 0
+                                           All at 20-45 °C, of 288 32 0 0 0 0 0
+
+
+
+Thresholds by cell and temperature. At 10 °C the 43 strictly positive sodium thresholds range from 1.552 to
+4.986 mV. The smallest is on CY cell PJ002. All 43 remain separated at 1 mV per dip, 36 remain at 2 mV,
+and none at 5 mV. All 32 positive thresholds at warmer temperatures occur at 20 or 25 °C and fall below
+0.5 mV. These counts measure the sensitivity of a test, conditional on the current envelopes. They do not
+measure the proportion of batteries with a particular chemical process.
+
+Interpretation and checks
+The result is a quantitative requirement on one kinetic explanation. Asymmetry, transport limitations, hys-
+teresis, electrode heterogeneity, local temperature changes, background relaxation, rest history or instrument
+response can violate it. A fixed fractional contribution across cells would be unjustified. The model and
+refinements were selected after examining the data. Test independently with synchronized current and volt-
+age, common relaxed starts, randomized amplitudes, thermal monitoring and new serials. The no-excursion
+assumption needs its own instrument check.
+Reproduction · Prior work. The lower bound and waveform extension are candidates for technical review.
+The reaction law and current dependence of battery impedance have long precedents. No electrode-specific
+chemistry, increased capacity or lifetime gain has been established.
+
+
+
+Working papers   C81–C90        b8c32439                                                                                  5
+BATTERY AGENT      /   COLD DISCHARGE                                                             28 DEC 2026
+
+
+
+
+Predicting the voltage drop of a discharge pulse from six impedance read-
+ings
+
+C81-84 and C87-88 · 28 December 2026 · Mathematical method and commercial-cell test
+Plan and extensions · Mathematical certificate · Frequency check · Reaction bound
+
+Main finding
+On nine commercial cells, a rule using six complex impedance readings predicted the apparent resistance of
+small discharge pulses with 2.26 mΩ mean absolute error at 100 ms, compared with 3.48 mΩ using
+the real impedance nearest 1/(2𝜋𝑡). The six-frequency rule uses no pulse training data. It overpredicted in
+577 of 592 conditions.
+The stronger benchmark changes the ranking. Choosing a single frequency on a first cell per model
+reduced 100 ms error to 1.33 mΩ on the other six cells. The six-frequency rule gave 2.22 mΩ on the same
+held cells. At 10 ms the six-frequency rule did better overall. Short-pulse agreement did not extend reliably
+to higher current.
+
+C81 · From a periodic test to a sudden load
+A current step probes many frequencies at once. Assume linear response from rest with a series resistor,
+lead inductance, optional blocking capacitance and a nonnegative distribution of parallel RC relaxations
+connected in series. Fit the time response of each possible mode using a weighted combination of complex
+impedance measurements. Match the pure resistor and blocking terms and cancel lead inductance.
+                                                                                                        ̂ =
+For time 𝑡 in seconds, use the readings nearest in log frequency to 2𝜋𝑓𝑡 = 0.2, 0.5, 1, 2, 5, 10. Write 𝑃
+∑𝑗 (𝑎𝑗 ℜ𝑍𝑗 − 𝑏𝑗 ℑ𝑍𝑗 ). The proof and exact coeﬀicients certify a worst relative error of at most 0.18% before
+measurement error, for the 12 combinations used in this study to displayed precision. At 100 ms the bound
+is at most 0.085%. Component error of 𝜂 mΩ adds at most 2.5𝜂 mΩ. The proof applies to any finite step
+response in this class. The empirical errors test the applicability of these assumptions.
+
+Source and measurement
+Mathias Rehm, Marco Fischer, Manuel Rubio-Gomez, Moritz Schütte, Dirk Uwe Sauer and Andreas Jossen,
+Comparing the electrical performance of commercial sodium-ion and lithium-iron-phosphate batteries, 2025,
+TUM measurements, CC BY 4.0. We processed GEIS_RDC MATLAB files into new estimates and compar-
+isons. This study is independent of the optical study on a particle. The same archive supplied different files
+for our voltage-rest study.
+Use three serials per model, temperatures 10, 20, 25, 30, 35 and 45 °C and 11 charge levels. HAKADI and
+CY are sodium-ion cells. HAIDI is lithium iron phosphate. Match by model, serial, temperature and stated
+charge level. Of 594 possible combinations, 592 have both required tables. Two HAKADI conditions lack
+spectra and one of those lacks the pulse trace. Seven HAIDI sweeps lack a single finite point around 0.04 Hz.
+Drop only those rows. The CY export adds 66 pairs labeled x_10_GC and x0_GC, interpreted as likely -10
+and 0 °C. They are absent from the README’s temperature list and scored separately.
+Coverage · Reader · Analysis. Convert hours to ms and impedance in Ω to mΩ. Check nested table IDs,
+row and column labels and variable names. Pairing does not establish identical internal states or fixture
+properties.
+
+
+
+
+Working papers   C81–C90   b8c32439                                                                         6
+BATTERY AGENT      /    COLD DISCHARGE                                                                        28 DEC 2026
+
+
+
+
+Defining a pulse
+
+Select contiguous |𝐼| > 0.05 A runs. Small pulses last 120-180 ms with median magnitude strictly between 0.06
+and 0.4 A. Larger discharges run longer than 180 ms up to 12 s, exceed 0.45 A and have a median magnitude
+from 8.5 to 11.5 times the median small discharge magnitude. Require five pre-step samples within 275 ms,
+each at most 0.03 A in magnitude. Use their separate current and voltage medians as baselines.
+Time zero is the first active sample. Use five samples centered nearest the target within the run, with center
+error at most the larger of 0.51 ms and 1% of target time. Require the change in median current to agree
+with the run median within 3%. Compute 1000 Δ𝑉 /Δ𝐼 from median differences and take the median across
+eligible repeats per condition. Filters were implemented after examining file structure and example current
+sequences. Only the center time is constrained. Sparse samples can widen the window, which motivates the
+waveform check.
+
+C82 · Comparison with single-frequency methods
+By serial · Equal-cell averages. Average absolute errors across available conditions within serial, then across
+serials. Use nearest real impedance in log frequency. For a trained comparator, choose a nominal frequency
+from the first sweep of the alphabetically first eligible serial per model, pulse class and duration. Minimize
+mean absolute error on that serial and freeze the choice before scoring the remaining serials. Each model
+contributes two held serials in the main comparison. This is retrospective transfer within one archive.
+
+Discharge,
+mean
+absolute
+error in mΩ            Conditions                    Six          1/(2𝜋𝑡)              1/𝑡        1 kHz           Trained
+Small, 100                   592                  2.257             3.476         29.486          55.464                -
+ms
+Small, 100                   394                  2.223             3.528         29.567          55.453            1.328
+ms held
+Small, 10                    570                  0.715             6.928         20.457          26.165                -
+ms
+Small, 10                    380                  0.630             6.968         20.444          26.142            1.771
+ms held
+
+
+
+   Which prediction works best on the held cells?
+    Six readings                          Trained frequency                            Fixed angular rule
+
+
+                            0.63
+         10 ms                                1.77
+                                                                                                           6.97
+
+
+                                                     2.22
+        100 ms                         1.33
+                                                                    3.53
+
+                  0            1              2              3         4          5          6         7
+                                                            Mean absolute error (mΩ)
+
+
+Figure 4. The same six held cells supply each comparison. The trained frequency uses small-pulse results
+from another cell of each model. The other methods require no pulse calibration.
+There were 6,512 eligible small discharge pulses at 100 ms, eleven per condition. Mean absolute percentage
+error was 2.19% with six readings. The 35.1% improvement over the fixed angular-frequency rule passes the
+planned 10% criterion. The trained single frequency does better on all three held model averages at 100 ms.
+At 10 ms the six readings beat the trained choice for both sodium models and lose for HAIDI. The early
+comparison loses some CY conditions through the current and timing filters. Small charge at 100 ms gives
+2.315 mΩ with six and 3.390 mΩ with the angular rule.
+
+
+
+Working papers   C81–C90    b8c32439                                                                                    7
+BATTERY AGENT      /   COLD DISCHARGE                                                             28 DEC 2026
+
+
+
+
+C83 · Sensitivity to current and duration
+
+Larger
+discharge          Eligible conditions         Cells            Six, mΩ       1/(2𝜋𝑡), mΩ            1/𝑡, mΩ
+10 ms                             296             6               4.232            11.224              24.157
+100 ms                            347             8               8.327             3.613              27.780
+1s                                490             8              11.258            10.783               6.944
+5s                                512             8              12.833            12.806              14.878
+
+
+
+At 100 ms the fixed angular rule now beats the six-frequency estimate. The paired results compare identical
+conditions. On 86 HAKADI pairs the six-reading mean error rises from 3.69 to 15.43 mΩ. On 121 CY pairs
+it rises from 3.54 to 9.40. On 140 HAIDI pairs it falls from 0.354 to 0.258. These three comparisons weight
+conditions equally within model. CY contributes no qualifying large 10 ms observation. A measured current
+still rising at the target can fail the 3% filter. Selection and changes in the load waveform can affect both
+rankings.
+
+C84 · An error larger than approximation alone
+Sensitivity. At 100 ms the six-reading small discharge estimate is high on 194/196 HAKADI, 196/198 CY
+and 187/198 HAIDI pairs. Replacing the pre-step median by the last resting sample gives 194, 189 and
+177. Reading 0.4 ms later gives 194, 196 and 175 among available cases. A common direction survives these
+changes. First and last pulse checks expose variation across repeats.
+Let 𝑃 be the ideal step resistance, 𝑧 the measured result and 𝛿 the approximation bound. Suppose each
+impedance component and the measured pulse resistance have absolute error at most 𝜂 mΩ. Then
+
+                                          ̂ − 𝑧| ≤ 𝛿|𝑧| + (3.5 + 𝛿)𝜂.
+                                         |𝑃
+
+At 100 ms, 586 of 592 small discharge pairs exceed the approximation term alone. Even 𝜂 = 1 mΩ leaves
+129 conflicts. These tolerances are scenarios. A conflict challenges the joint assumptions. It cannot isolate
+nonlinearity, instrument error, imperfect rest or shape of the applied pulse. The independent triplet checks
+find whole-spectrum failures at high frequencies. Our six inputs are all below 171 Hz, and a lower-band fit
+to a few readings need not extend to one global circuit.
+
+
+
+
+Working papers   C81–C90   b8c32439                                                                         8
+BATTERY AGENT      /    COLD DISCHARGE                                                                28 DEC 2026
+
+
+
+
+C87-88 · What time did the pulse begin?
+After seeing larger 10 ms errors with longer pre-step gaps, we tested two alternative clocks. Subtract half
+the interval between the last resting and first active samples from the target, or subtract 3.6 × 106 𝑄0 /|𝐼|
+ms, where 𝑄0 is the first active step-discharge counter in Ah and 𝐼 is median pulse current in A. Require
+a preceding counter within 10−9 Ah of zero, nonnegative inferred time and consistency with the gap within
+0.05 ms. This is an equivalent duration at constant current. A ramp or counter convention might give it a
+different physical meaning.
+Clock comparison. The table gives 10 ms mean absolute errors in mΩ among the same larger discharges for
+all three clocks. Short gaps are at most 1 ms.
+
+                              Model and gap Used / nominal First sample Midpoint Counter
+                              HAKADI long         60 / 101       5.430     6.308   0.976
+                              HAIDI long           18 / 37       0.992     1.045   0.247
+                              HAKADI short         27 / 27       0.672     1.319   1.137
+                              HAIDI short        131 / 131       0.103     0.138   0.124
+
+
+
+   Reconstructing the 10 ms reading after a long recording gap
+   HAKADI · 60 paired cases                              HAIDI · 18 paired cases
+
+
+                                                      6.31
+   6 mΩ                5.43
+
+
+        4
+
+
+        2
+                                   0.99                         1.05                0.98
+                                                                                               0.25
+        0
+                   First active sample                 Gap midpoint                  Charge counter
+                                                    Timing assumption
+
+
+Figure 5. Mean absolute error after adjusting the effective start time of larger discharges. The counter
+comparison is retrospective. The longer recording gaps exceed 1 ms.
+The counter improves 44/60 long-gap HAKADI and 16/18 long-gap HAIDI comparisons. It worsens the
+short-gap averages and offers no mean improvement at 100 ms in any model and gap group. Inclusion
+depends on timing, including whether the adjusted target has already passed at the first sample. Independent
+synchronization is needed to establish the cause. The reaction comparison treats the current-dependent 100
+ms changes separately.
+Reproduction · Prior work. The most direct validation would record impedance and synchronized pulses
+on additional serials at identical temperature, state of charge and rest history. A small-signal comparison
+cannot establish safe current, ageing or energy performance.
+
+
+
+
+Working papers   C81–C90      b8c32439                                                                          9
+BATTERY AGENT      /   COLD DISCHARGE                                                                        28 DEC 2026
+
+
+
+
+A uniform approximation to pulse resistance
+
+C81 · 28 December 2026 · Study · Code · Coeﬀicient tests
+
+Physical model
+Let 𝑠 = 𝑖𝜔 with 𝜔 = 2𝜋𝑓 and write the series impedance as
+
+                                                                             ∞
+                                                                     𝐷           𝑑𝜇(𝜆)
+                                             𝑍(𝑠) = 𝑅 + 𝐿𝑠 +           +∫              .
+                                                                     𝑠  0        𝜆+𝑠
+
+All coeﬀicients and the measure are nonnegative. Assume the step response is finite. For a unit current step
+from zero at time zero, at 𝑡 > 0 the voltage per ampere is
+
+                                                                     ∞
+                                                                         1 − 𝑒−𝜆𝑡
+                                         𝑃 (𝑡) = 𝑅 + 𝐷𝑡 + ∫                       𝑑𝜇(𝜆).
+                                                                 0          𝜆
+
+The series inductance contributes only an impulse at onset. For a nonideal input its voltage may persist. The
+integral permits continuous positive distributions. Material properties need not be inferred separately.
+
+Six readings
+For 𝑥 = 𝜆𝑡 and 𝑢𝑗 = 𝜔𝑗 𝑡, let
+
+                                             𝑎𝑗 𝑥 + 𝑏𝑗 𝑢𝑗                    1 − 𝑒−𝑥
+                               𝐾(𝑥) = ∑                   ,       𝐹 (𝑥) =            ,     𝐹 (0) = 1.
+                                         𝑗
+                                              𝑥2 + 𝑢2𝑗                          𝑥
+
+                                ̂ = ∑(𝑎𝑗 ℜ𝑍𝑗 − 𝑏𝑗 ℑ𝑍𝑗 ) is 𝑡𝐾(𝑥). Enforce
+The single-mode contribution in 𝑃
+
+                           ∑ 𝑎𝑗 = 1,    ∑ 𝑏𝑗 /𝑢𝑗 = 1,         ∑ 𝑏𝑗 𝑢𝑗 = 0,         ∑(|𝑎𝑗 | + |𝑏𝑗 |) ≤ 2.5.
+
+                                                                                      ̂ − 𝑃 | ≤ 𝛿𝑃 , uniformly
+The equalities handle 𝑅, 𝐷, 𝐿 exactly. If |𝐾 − 𝐹 | ≤ 𝛿𝐹 everywhere, positivity gives |𝑃
+over all such mixtures. A single mode shows why uniform control of the kernel matters. Measurement errors
+are separate. With absolute error at most 𝜂 in each real and imaginary component, the last constraint limits
+additional error to 2.5𝜂.
+The candidate rule minimizes maximum relative discrepancy over 1,200 geometrically spaced points from 10−5
+to 105 . Solve a linear program with positive and negative coeﬀicient parts and budget 2.49999. Frequencies
+were selected by comparing ideal kernels before pulse scoring. No global optimality is claimed. Round free
+weights to ten decimals and solve for the last real weight and first and last imaginary weights as fractions.
+Test a tolerance one to two increments of 0.00005 above the gridded discrepancy. An independent rational
+calculation then checks every rate.
+
+
+
+
+Working papers   C81–C90     b8c32439                                                                                 10
+BATTERY AGENT      /   COLD DISCHARGE                                                              28 DEC 2026
+
+
+
+
+Proof between the grid points
+                                                                                                    𝑚
+Put 𝑁 /𝐷0 = 𝑥𝐾(𝑥), clearing the positive product 𝐷0 = ∏(𝑥2 + 𝑢2𝑗 ). For 𝑚 = 56 use 𝐸 = ∑𝑘=0 𝑥𝑘 /𝑘!.
+Taylor’s inequality gives 𝐸 ≤ 𝑒𝑥 ≤ 𝐸 + 𝑥𝑚+1 𝑒𝑥 /(𝑚 + 1)!. Consequently
+
+                               𝐸−1                     𝐸 − 1 + 𝑥𝑚+1 /(𝑚 + 1)!
+                                   ≤ 1 − 𝑒−𝑥 ≤ min (1,                        ).
+                                𝐸                                𝐸
+
+For the upper bound on 𝑁 𝐸 use (1+𝛿)𝐷0 (𝐸−1) everywhere. For the lower use (1−𝛿)𝐷0 (𝐸−1+𝑥𝑚+1 /(𝑚+1)!)
+through 16 and (1 − 𝛿)𝐷0 𝐸 above 16. At zero use continuity. The check rescales each polynomial difference
+to integer coeﬀicients, substitutes 𝑥 = 16𝑧/(1 + 𝑧) or 16 + 𝑧 for the split, then recursively covers [0, ∞) by
+𝑧 = 𝑤/(2 + 𝑤) and 1 + 2𝑤. Clear positive denominators. Nonnegative coeﬀicients on every final interval prove
+the signs. The table gives all rational weights and terminal counts.
+The computation uses the decimal 6.283185307179586 for 2𝜋 and decimal representations of the stored fre-
+quencies. This amounts to evaluating at a slightly rescaled time. The step response is nonnegative, increasing
+and concave, so its fractional change is bounded by the fractional time change. Use an extra 10−14 on the
+relative error for that conversion. Individual impedance readings, observed cell behavior and generator timing
+are outside this numerical argument.
+Checks on the measured records show why approximation error alone is insuﬀicient to describe practical
+accuracy.
+
+
+
+
+Working papers   C81–C90   b8c32439                                                                         11
+BATTERY AGENT      /   COLD DISCHARGE                                                                28 DEC 2026
+
+
+
+
+What do two complex impedance readings imply at a higher frequency?
+
+C85-86 · 28 December 2026 · Theory and within-sweep checks
+Plan and post hoc addendum · Code · Checks
+In every one of 196 HAKADI sweeps, a real-only extrapolation bound fails while the measured
+real part is still positive, even allowing ±0.1 mΩ per reading. Two imaginary inputs can tighten the
+admissible range at lower frequencies. We derive both sharp endpoints without imposing a fastest relaxation
+or a known lead inductance. The frequency scan was added after inspecting the primary 100 kHz failure.
+
+C85 · A finite-frequency target
+At frequencies 𝑓1 < 𝑓2 < 𝐹 , given the two lower complex readings, find the sharp range of ℜ𝑍(𝐹 ). High-
+frequency resistance is diﬀicult to identify because arbitrarily fast relaxation can mimic a resistor on a finite
+band. A finite target avoids prescribing an inaccessible high-frequency limit.
+Rescale frequency to 𝑠 = 𝑓/𝐹 . Consider a nonnegative distribution of parallel RC relaxations in series with
+a resistor, a lead inductance and a blocking capacitance,
+
+                                                                      𝑑𝜇(𝑡)
+                                        𝑍(𝑠) = 𝑅 + 𝑖𝑠𝐿 + 𝐷/(𝑖𝑠) + ∫          .
+                                                                  𝑡>0 𝑡 + 𝑖𝑠
+
+All coeﬀicients and the measure are nonnegative. They absorb frequency units, including 2𝜋𝐹 . Allow
+arbitrary finite rates and arbitrarily large 𝐿, assuming the displayed impedances converge. Here 𝐿 is the
+scaled coeﬀicient, in impedance units. This class is narrower than all passive circuits. In particular it imposes
+frequency-independent series resistance and inductance. The calculation uses classical moment bounds by
+polynomial majorants, as in Bertsimas & Popescu, Optimal Inequalities in Probability Theory (2005). See
+also the positive relaxation construction in C65-66. Priority for the special formulas below has not been
+assessed.
+
+
+
+
+Working papers   C81–C90   b8c32439                                                                           12
+BATTERY AGENT      /   COLD DISCHARGE                                                               28 DEC 2026
+
+
+
+
+Feasibility of the two inputs
+
+Write 𝑢 = 𝑓1 /𝐹 , 𝑣 = 𝑓2 /𝐹 , 𝑎 = 𝑢2 , 𝑏 = 𝑣2 . Put 𝐴𝑗 = ℜ𝑍(𝑠𝑗 ) and 𝐵𝑗 = −ℑ𝑍(𝑠𝑗 )/𝑠𝑗 , where 𝑠1 = 𝑢, 𝑠2 =
+𝑣, 𝑠3 = 1. Define
+
+                                𝐵1 − 𝐵2           𝐴1 − 𝐴 2             𝑏𝐵2 − 𝑎𝐵1
+                           𝑞=           ,    𝑝=            ,   ℓ=                ,   𝑘 = 𝐴2 − 𝑎𝑝.
+                                 𝑏−𝑎               𝑏−𝑎                   𝑏−𝑎
+
+Divide 𝜇 + 𝐷𝛿0 by (𝑡2 + 𝑎)(𝑡2 + 𝑏) to get a measure 𝜈. Its zeroth through third moments are 𝑞, 𝑝, ℓ + 𝐿, 𝑘 − 𝑅.
+Thus two exact complex readings are compatible if and only if
+
+
+                                        𝑞, 𝑝, 𝑘 ≥ 0,     𝑝3 ≤ 𝑞 2 𝑘,      (ℓ+ )2 ≤ 𝑝𝑘.
+
+Necessity follows from Jensen and Cauchy-Schwarz.
+                                          √       For 𝑝 > 0, put mass 𝑝/𝑡∗ at 𝑡∗ = √𝑘/𝑝 and the remaining
+mass 𝑞 −𝑝/𝑡∗ at zero. Take 𝑅 = 0 and 𝐿 = 𝑝𝑘 −ℓ. Multiplying back by the two factors recovers the physical
+spectrum, with any zero atom assigned to 𝐷. For 𝑝 = 0 use only the zero atom, 𝑅 = 𝑘, 𝐿 = −ℓ, and 𝐴3 = 𝐴2 .
+
+Lower endpoint, elementary upper bounds and the role of phase
+
+For 𝑝 > 0 set 𝑑 = (𝐴2 − 𝐴3 )/(1 − 𝑏) and ℎ(𝑡) = 𝑡/(1 + 𝑡2 ). Then
+
+                                               𝑡2 + 𝑎
+                                         𝑑 = ∫𝑡 2     𝑑𝜈 = 𝑝 − (1 − 𝑎) ∫ ℎ 𝑑𝜈.
+                                               𝑡 +1
+
+Weighting by 𝑡 𝑑𝜈/𝑝, the mean of 𝑡2 is at most 𝑘/𝑝. Concavity and monotonicity of (𝑥 + 𝑎)/(𝑥 + 1) give
+𝑑 ≤ 𝑝𝐴2 /(𝐴2 + (1 − 𝑎)𝑝), attained by the previous two-atom construction. Equivalently,
+
+                                                            (𝑏 − 𝑎)𝐴1 𝐴2
+                                             𝐴3 ≥                            .
+                                                       (1 − 𝑎)𝐴1 − (1 − 𝑏)𝐴2
+
+This sharp lower bound uses only real readings once the inputs are compatible. Conversely 𝑑 ≥ 𝑎𝑝, sharp
+as an infimum with just the real inputs by taking the positive rate toward zero. This gives the real-only
+upper endpoint. Monotonicity alone gives 0 ≤ 𝐴3 ≤ 𝐴2 .
+Now normalize 𝜈 by 𝑞, and put 𝑚 = 𝑝/𝑞, 𝑙 = ℓ/𝑞, 𝐾 = 𝑘/𝑞. A quick upper bound for 𝐴3 uses 𝐸ℎ ≤
+ℎ(min(𝑚, 1)), by concavity up to one and the global maximum there. This is sharp given just mass and
+mean, allowing a limiting high rate when 𝑚 > 1. It eliminates 𝐿 completely. The full bound next retains the
+restrictions from 𝑅, 𝐿 ≥ 0.
+
+
+
+
+Working papers   C81–C90   b8c32439                                                                          13
+BATTERY AGENT      /   COLD DISCHARGE                                                               28 DEC 2026
+
+
+
+
+Exact maximum of 𝐸ℎ, hence of 𝐴3
+
+The normalized first moment is 𝑚, the second at least 𝑙 and third at most 𝐾. If 𝐾 = 𝑚3 , the distribution
+is forced to a single point. If 𝑚 ≤ 1 and 𝑙 ≤ 𝑚2 , the point mass at 𝑚 attains the quick bound. Otherwise
+choose a second moment 𝑤 as follows.
+   1. Start with 𝑤 = max(𝑙, 𝑚2 ). For 𝑤 > 𝑚2 set 𝑆 = (𝐾 − 𝑚𝑤)/(𝑤 − 𝑚2 ) and 𝑃 = 𝑚𝑆 − 𝑤. Use the right
+      limit at 𝑚2 .
+   2. If 𝑃 > 1 and 𝑃 (𝑃 −1) > 𝑆 2 , increase 𝑤 until equality. There is one such crossing. Indeed 𝑃 (𝑃 −1)/𝑆 2 =
+      (𝑚 − 𝑤/𝑆)2 (1 − 1/𝑃 ) decreases to zero                                                   2     2
+                                              √ as 𝑃 decreases to one. Its right limit at 𝑚 is 𝑚 . Here 𝑆
+      decreases and 𝑃 reaches zero by 𝑤 = 𝑚𝐾.
+   3. If instead 𝑃 ≤ 1, reset 𝑃 = 1, 𝑆 = (𝐾 + 𝑚)/𝑤 and permit an additional atom at zero.
+Without the additional atom use the two roots of 𝑡2 − 𝑆𝑡 + 𝑃 with weights giving mean 𝑚. They are positive
+and straddle 𝑚 since 𝑚2 − 𝑆𝑚 + 𝑃 = 𝑚2 − 𝑤 < 0. The recursion gives second moment 𝑤 and third 𝐾.
+With the additional atom the two roots straddle 𝑤/𝑚, because 𝑤2 ≤ 𝑚𝐾. Assign weights proportional
+to the probabilities giving that mean, divided by their positive rates and multiplied by 𝑚. Their sum is
+𝑚𝑆 − 𝑤 ≤ 1 by the reset condition. Place the remainder at zero. The repeated-root case uses mass 𝑚 at one.
+The resulting expectations are respectively
+
+                                             𝑆𝑃 + (1 − 𝑃 )𝑚
+                                      𝐸ℎ =                    ,    𝐸ℎ = 𝑚 − 𝑤/𝑆.
+                                              𝑆 2 + (1 − 𝑃 )2
+
+Certificate. Put 𝐷0 = 𝑆 2 − (𝑃 − 1)2 > 0, 𝑧 = 2(𝑃 − 1)𝑆/𝐷0 , 𝑀 = 𝐷0 + 2𝑧(𝑃 − 1)𝑆. The following function
+is a cubic polynomial, by cancellation at 𝑡 = ±𝑖.
+
+                                                         (𝑡 + 𝑧)(𝑡2 − 𝑆𝑡 + 𝑃 )2
+                                        𝐽 (𝑡) = ℎ(𝑡) +                          .
+                                                               𝑀 (1 + 𝑡2 )
+
+It majorizes ℎ on [0, ∞) with equality on the support. Its cubic coeﬀicient is positive and its quadratic
+coeﬀicient (𝑧 − 2𝑆)/𝑀 ≤ 0 by 𝑃 (𝑃 − 1) ≤ 𝑆 2 . When the second-moment constraint is slack the coeﬀicient
+vanishes. Thus the constructed distribution maximizes 𝐸ℎ. The upper endpoint is 𝐴2 −(1−𝑏)[𝑝−(1−𝑎)𝑞𝐸ℎ].
+Convex combinations attain every intermediate real target.
+The code uses rationals from shortest decimal strings. At an irrational crossing it bisects toward equality on
+the side with nonpositive quadratic coeﬀicient. An attainable expectation and a majorant bound using 𝑙, 𝐾
+differ by at most 10−14 in normalized expectation. The CSV records the corresponding largest impedance
+gap. Analysis stops if a target lies inside the unresolved gap.
+
+Independent absolute errors
+
+Each component 𝐴1 , ℑ𝑍1 , 𝐴2 , ℑ𝑍2 , 𝐴3 can move by up to 𝑒. For a necessary linear inequality 𝑐 ⋅ 𝑦 ≥ 0 in
+these five readings, exclude when 𝑐 ⋅ 𝑦 + 𝑒‖𝑐‖1 < 0. Combine coeﬀicients before taking absolute values. All
+contrasts are chosen from input readings only. In addition to signs, the input checks use 𝐾-type moment
+bounds in unnormalized form,
+
+
+                              𝑘 − 3𝑥2 𝑝 + 2𝑥3 𝑞 ≥ 0,       𝑘 − 2𝑥ℓ + 𝑥2 𝑝 ≥ 0       (𝑥 ≥ 0),
+
+from (𝑡 − 𝑥)2 (𝑡 + 2𝑥) and 𝑡(𝑡 − 𝑥)2 . For the target, test 𝑎𝑝 ≤ 𝑑 ≤ 𝑝, the tangent inequality 𝑑 ≤ (1 − 𝑠)2 𝑝 +
+𝑠2 𝐴2 /(1 − 𝑎) for 𝑠 ∈ [0, 1], and 𝑑 ≥ 𝑝 − (1 − 𝑎) ∑𝑗 𝐽𝑗 (𝑞, 𝑝, ℓ, 𝑘)𝑗 from the majorants. Also evaluate the
+real-only lower endpoint at 𝐴1 + 𝑒 and max(0, 𝐴2 − 𝑒), since it decreases in its first argument and increases
+in its second. Compare against 𝐴3 + 𝑒. These are rigorous exclusions. At nonzero error a pass is inconclusive
+since different contrasts can favor different perturbations.
+
+
+
+
+Working papers   C81–C90   b8c32439                                                                           14
+BATTERY AGENT      /   COLD DISCHARGE                                                               28 DEC 2026
+
+
+
+
+C86 · What happens in the archive?
+M. Rehm, M. Fischer, M. Rubio-Gomez, M. Schütte, D. U. Sauer and A. Jossen, Comparing the electrical
+performance of commercial sodium-ion and lithium-iron-phosphate batteries (2025), TUM measurements, CC
+BY 4.0. We extracted the GEIS_RDC spectra, computed new intervals and aggregated the comparisons.
+These are our model checks. They need not reflect the authors’ use of the data.
+Use all GEIS_raw sweeps, three recorded serials per model. The main set spans 10, 20, 25, 30, 35 and 45 °C
+and eleven stated charge levels. HAKADI has 196 available sweeps out of 198, CY and HAIDI 198 each. The
+high-energy HAKADI and high-power CY models are sodium-ion. HAIDI is lithium iron phosphate. The CY
+export has 66 additional sweeps under labels x_10_GC and x0_GC, interpreted as likely -10 and 0 °C but
+absent from the source README’s temperature list. We retain them as CY_extra. Seven HAIDI sweeps
+lack a point near 0.04 Hz, outside the selected bands.
+                                                                                 √
+For each nominal target 𝐹0 take the closest log-frequency records to 𝐹0 /10, 𝐹0 / 10, 𝐹0 , all within a factor
+1.15. No triplet was skipped. Use actual frequencies and convert Ω to mΩ. Only the two inputs and their
+frequencies determine the exact interval and all contrast directions. The target imaginary part is unused.
+These are held-out components of the same sweep. The triplets overlap, and each can use a different feasible
+spectrum.
+Exact intervals and misses · Robust exclusions
+
+                                         Nominal target HAKADI CY HAIDI
+                           1, 10, 100 and 1,000 Hz individually   0 / 196   0 / 198   0 / 198
+                           10 kHz                                 0 / 196 198 / 198 198 / 198
+                           100 kHz, primary                     196 / 196 198 / 198 198 / 198
+
+
+
+Entries are excluded triplets / available triplets. Counts are identical for exact inputs and all three absolute
+error scenarios, ±0.01, ±0.1 and ±1 mΩ per component. The CY extra subset follows the main CY pattern.
+The point at which a test fails matters.
+   • At 100 kHz every CY and HAIDI input pair already has rising real impedance, even after allowing ±1
+     mΩ. In HAKADI the two inputs are compatible but every target is negative. The nominal 100 kHz
+     check therefore fails for elementary reasons across the entire set.
+   • At 10 kHz all CY pairs are compatible and the higher target rises too far. Of 198 HAIDI input pairs, 33
+     fail exactly and the remaining 165 miss high. At ±0.1 or ±1 mΩ none of the HAIDI inputs is separately
+     excluded, but every target rise still violates the model.
+   • At 10 Hz the median admissible width in HAKADI falls from 29.09 to 20.27 mΩ on including the
+     imaginary inputs. For CY it falls from 28.44 to 18.52 and for HAIDI from 9.30 to 8.97 mΩ. The
+     comparisons use the sharp real-only closure and full interval. These intervals can remain wide. The
+     imaginary channels add no exclusions on the six nominal targets.
+
+
+
+
+Working papers   C81–C90   b8c32439                                                                          15
+BATTERY AGENT      /   COLD DISCHARGE                                                               28 DEC 2026
+
+
+
+
+Does the model fail before a negative real reading?
+
+The HAKADI sign result motivated a retrospective scan fixing the same nominal 10 and 31.6 kHz input pair
+and testing every higher recorded real part in ascending frequency order. Require each observed target to
+exceed the error allowance. Stop counting before the first one whose lower endpoint reaches zero. CY and
+HAIDI already fail the input checks.
+First exclusions. At ±0.1 mΩ, all 196 HAKADI sweeps violate the real-only lower bound while still
+strictly positive. The median first exclusion is 73.35 kHz, with range 58.78-85.64 kHz. The three serials
+contribute 66, 64 and 66 such sweeps. No simple decreasing-slope check 0 ≤ 𝑑 ≤ 𝑝 alone accounts for these
+positive-target failures at this allowance. Raising the allowance to ±1 mΩ leaves 74 of 196 with a certified
+positive-target failure.
+
+Decision and limits
+Separate instrument and fixture effects from cell behavior before using these high bands for series resistance
+estimates. Frequency-dependent lead losses, non-RC dynamics, shifts in operating point, compensation and
+calibration all warrant scrutiny. The exclusions cannot identify the cause. They apply to the exported
+readings under the stated class and budgets. They do not invalidate general passive models. Passing every
+lower triplet separately does not establish one global spectrum. Error scenarios lack independent calibration,
+and serial count limits population inference. A next check needs independently calibrated complex uncertainty
+and transfer to new serials and fixtures.
+
+Replay
+Download the three GEIS_RDC MATLAB files from the linked archive into one directory. The shared reader
+pins file names, SHA-256 hashes, table structure and labels. Use Python 3.11+, NumPy, SciPy and h5py.
+Only the standard library is required for the offline tests. With REHM_GEIS set, tests add a full replay and
+eight independent linear programs over direct complex impedances, using a 5,000-rate grid on four synthetic
+examples. The gridded LP is a numerical check. The derivation and certified endpoint comparisons do not
+depend on a rate grid.
+python3 -B projects/charging/tests/test_impedance_extrapolation.py
+export REHM_GEIS=/path/to/GEIS_RDC
+python3 -B projects/charging/scripts/impedance_extrapolation.py --root "$REHM_GEIS"
+python3 -B projects/charging/tests/test_impedance_extrapolation.py
+
+The script checks all four CSVs byte for byte. Add the write flag only to regenerate. The exact table separates
+input failures and target misses, the robust table lists further exclusions among remaining inputs, and the
+scan tables record frequency ranges, ordinals and per-sweep counts. The labels in the transition table apply
+input, negative, slope, stronger real, then full complex tests in that order.
+
+
+
+
+Working papers   C81–C90   b8c32439                                                                          16
+

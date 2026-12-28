@@ -1,0 +1,5 @@
+Exact rational bounds reproduced for two, three and four voltage readings.
+Two readings   11.3306114667 to 11.3306114668 mV
+Three readings   5.9695947178 to 5.9695947179 mV for H from 2 to 2.3 s
+Four readings and full history   5.9695946718 to 5.9695946719 mV for H = 2.069 s
+Four readings and full history   5.6117642180 to 5.6117642181 mV for H = 2.3 s

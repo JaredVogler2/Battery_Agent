@@ -93,7 +93,7 @@ SciSpace indexed abstracts, targeted search only. The [paper](../manuscripts/upt
 - How do optimal discrimination designs for single versus multiple exponential decay curves choose sampling times with unknown time origin or delay?
 - How does uncertainty of the time origin or finite instrument response affect the early transient in potentiostatic intermittent titration determination of lithium diffusion coefficients in battery electrode particles?
 
-For any proposed invention, keep detailed searches private pending review. Log database, search date, exact queries, classification codes, families, earliest priority, jurisdiction, claims, differences and contrary evidence. Check backward and forward citations, nonpatent literature and expired filings. Record who reviewed the search and what remains unresolved.
+For an invention review, document search dates, sources, queries, classification codes, patent families, earliest priority, jurisdiction, claim scope and contrary evidence. Check backward and forward citations, nonpatent literature and expired filings. Record unresolved questions and the review status.
 
 ## 28 December · Gradual inputs and stored energy
 

@@ -1,0 +1,15 @@
+Raw verification, 27 December 2026
+Checked forecast-time and retrospective rules across 503 remaining and 818 pooled files.
+Checked 1471 rested discharge forecasts in 24 OCV exports.
+Checked A20 on 496 1C targets in 24 files.
+X = 43.457686 log10(d) + 218.844333, Y = -4.043074 v + 351.627099
+Maximum spread in log-grid midpoint floor, 256–4096 points: 7.37814e-06
+Verified C37, 24 conditional cases and 16 stroke checks.
+All raw comparisons passed.
+Checked 1471 rested discharge forecasts in 24 OCV exports.
+Checked A20 on 496 1C targets in 24 files.
+Smallest and largest cumulative volume differences B minus A
+reported 0.0 0.02022848715128487
+rounded_positive 0.0 0.01955
+rounded_all -0.0012 0.01895
+Checked C38 across eight lengths, three weight and three size assumptions.

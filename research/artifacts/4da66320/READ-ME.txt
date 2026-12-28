@@ -1,0 +1,26 @@
+Battery Agent   /   28 December 2026   /   4da66320
+
+Begin with output/pdf/battery-discoveries.pdf for a one-page explanation.
+The technical studies in output/pdf/measurement-studies.pdf cover
+  pp. 1–6     C50–C53   Gradual starts, five readings and powder uncertainty
+  pp. 7–9     M09–M10   Sodium discharge profiles and mass accounting
+  pp. 10–12   S10–S11   Stored energy and the effect of repeat order
+
+These are working papers. The first uses measured sizes in a model.
+The other two reanalyze published experiments. No new physical tests were
+performed. The collection does not establish novelty or patentability.
+
+Run sha256sum --check SHA256SUMS from this directory. Unzip the inner
+archive to a clean directory. It is a git archive of the revision in
+revision.txt. Follow tools/README.md for installation and offline checks.
+verification.txt records python3 tools/verify.py --all from that revision.
+
+raw-verification.txt records separate source replays. Obtain the external
+inputs using the papers or their corresponding manuscripts/ directories
+and replace the local paths in the log. No restricted workbooks or raw
+storage records have been added to the zip.
+
+To reproduce the PDF illustration, install NumPy and Matplotlib, then run
+python3 render-contacts.py /path/to/unpacked/repository
+It writes contacts.pdf in the current directory. The plot is illustrative.
+The strict bounds are independently checked with rational arithmetic.

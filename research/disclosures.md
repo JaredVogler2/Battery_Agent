@@ -1,4 +1,4 @@
-# Public disclosure inventory · 2026-12-27
+# Public disclosure inventory · updated 28 December 2026
 
 GitHub reported public visibility for JaredVogler2/Battery_Agent on the review date. These are repository milestones. Commit dates are not independently verified first-publication dates, conception dates or proof of priority. Check hosting history, earlier presentations, prior repositories and third-party sources with counsel before relying on dates.
 
@@ -72,6 +72,7 @@ GitHub reported public visibility for JaredVogler2/Battery_Agent on the review d
 | C81–C90 | [Commercial pulses](../manuscripts/impedance-pulses/), [frequency limits](../manuscripts/impedance-extrapolation/) and [kinetic comparison](../manuscripts/pulse-kinetics/) | Analysis of attributed CC BY 4.0 records and theoretical model checks. The source MATLAB files are excluded |
 | C91–C94 | [Pulse history and partial relaxation](../manuscripts/pulse-history/) | Passive model bounds and derived measurements from Rehm et al. Original traces remain with the authors |
 | C95–C102 | [Three versus four readings](../manuscripts/rest-forecast/four.md), [forecasting](../manuscripts/rest-forecast/) and [pulse duration](../manuscripts/rest-diffusion/) | Mathematical results and data adaptations with A123 CC BY-SA 4.0, Rehm CC BY 4.0 and Mönikes CC0 notices. Raw files excluded |
-| F01–F05 | [Five battery questions](../projects/frontiers/) | Mathematical tests and reanalysis of voltage records, two published graphs, a calculated barrier dataset and oxygen spectroscopy. Each study credits its sources. The original files and any restricted implementation notes are excluded |
+| F01–F05 | [Five battery questions](../projects/frontiers/) | The original analytical milestone excluded engineering notes. See the subsequent release below. |
+| 28 December 2026 · BA-F-01 and archive | [Technical proposals](artifacts/8eb7f62c/PRIVATE-REVIEW.md), [A33](artifacts/A33/), [A33b](artifacts/A33b/) and [all reviews](artifacts/) | Owner requested public release of all research outputs on GitHub, including prior restricted reviews and implementation concepts. Original caution labels are historical. The research-snapshots branch preserves historical packages and exploratory work. No filing or novelty assessment is implied. |
 
 Public disclosure can affect filing options, which vary by jurisdiction. See [EPO guidance on absolute novelty](https://www.epo.org/en/legal/guidelines-epc/2025/g_vi_1.html) and [USPTO guidance on exceptions](https://www.uspto.gov/web/offices/pac/mpep/s2153.html). Do not assume a grace period applies. A scientific result, an inventive contribution and a patent claim require separate assessments.

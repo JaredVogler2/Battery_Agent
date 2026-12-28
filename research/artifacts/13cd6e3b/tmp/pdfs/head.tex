@@ -1,0 +1,24 @@
+\usepackage{graphicx,fancyhdr,titlesec}
+\definecolor{ink}{HTML}{152E44}
+\definecolor{sea}{HTML}{086563}
+\titleformat{\section}{\sffamily\Large\bfseries\color{ink}}{}{0pt}{}
+\titleformat{\subsection}{\sffamily\large\bfseries\color{sea}}{}{0pt}{}
+\titleformat{\subsubsection}{\sffamily\normalsize\bfseries\color{ink}}{}{0pt}{}
+\pagestyle{fancy}
+\fancyhf{}
+\setlength{\headheight}{15pt}
+\fancyhead[L]{\sffamily\small\color{sea}BATTERY AGENT \hspace{6pt} / \hspace{6pt} MATERIALS AND MEASUREMENTS}
+\fancyhead[R]{\sffamily\small\color{ink}28 DEC 2026}
+\fancyfoot[L]{\sffamily\footnotesize\color{ink}Working papers \quad C60–C64, M13–M14 \qquad 13cd6e3b}
+\fancyfoot[R]{\sffamily\footnotesize\color{ink}\thepage}
+\setlength{\emergencystretch}{3em}
+\setcounter{page}{1}
+\widowpenalty=9000
+\clubpenalty=9000
+\renewcommand{\arraystretch}{1.14}
+\raggedbottom
+\usepackage{etoolbox}
+\BeforeBeginEnvironment{longtable}{\begingroup\small\setlength{\tabcolsep}{3pt}\setlength{\hfuzz}{0.25pt}}
+\AfterEndEnvironment{longtable}{\endgroup}
+\setlength{\emergencystretch}{3em}
+

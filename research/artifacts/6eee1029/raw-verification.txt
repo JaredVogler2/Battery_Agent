@@ -1,0 +1,32 @@
++ python3 --version
+Python 3.12.14
++ python3 -c 'import numpy,scipy; print(numpy.__version__,scipy.__version__)'
+2.3.5 1.17.0
++ node --version
+v24.22.3
++ python3 -c 'import pypdf; print(pypdf.__version__)'
+6.21.4
++ python3 projects/ageing/scripts/sodium_rate_extract.py --raw /workspace/scratch/ageing-transfer
+Checked 3272 trace slots and 39156 windows.
++ python3 projects/ageing/scripts/sodium_rate.py
+Checked 2175 visits rows.
+Checked 1584 final rows.
+Checked 792 screen rows.
+Checked 318 summary rows.
++ python3 projects/ageing/scripts/sodium_registration.py --raw /workspace/scratch/ageing-transfer
+Checked 24 registration comparisons and 268 raw paths.
++ python3 projects/ageing/scripts/check_registration.py --raw /workspace/scratch/ageing-transfer
+Checked 268 paths. Minimum voltage margins [0.60519989 0.03013132] V.
+Verified 42 registration endpoints. Maximum error 1.5581030396016188e-09 mV.
++ python3 projects/charging/scripts/uptake_delay.py
+Verified 176 delayed uptake bounds including infinite horizons.
++ python3 projects/stationary/scripts/storage_control.py
+Checked 40 mode comparisons over continuous discharge duration.
++ python3 projects/materials/scripts/sodium_comparison.py --source /workspace/scratch/sodium-comparison/sciadv.aed4045_data_s1.zip
+Verified Data S1, four profiles, 200 paired cycles and CE sensitivity.
++ python3 projects/materials/scripts/sodium_core.py --pdf /workspace/scratch/sodium-comparison/nz3c02075_si_001.pdf
+Verified Zhang et al. supplement, scales and bar locations.
+Checked core-energy scenarios and residual-sodium chart readings.
++ git diff --exit-code
++ echo 'Matched sodium rate traces, registration bounds, delayed diffusion, storage controls and sodium additive calculations.'
+Matched sodium rate traces, registration bounds, delayed diffusion, storage controls and sodium additive calculations.

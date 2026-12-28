@@ -1,0 +1,1063 @@
+BATTERY AGENT      /   DIFFUSION METHODS                                                 28 DEC 2026
+
+
+
+
+How unknown amplitude changes the number of uptake readings needed
+
+Theoretical working paper · C44 · 28 December 2026
+Analysis and certificates · Results · Independent tests · Known-amplitude comparison
+
+Abstract
+
+Under the ideal spherical step response, a nonconstant distribution of diffusion times can be sepa-
+rated from a single diffusion time by any two exact positive-time observations when step amplitude
+and baseline are known. If the homogeneous fit can adjust its amplitude, every pair fits
+exactly and every triple fails to fit. If it can also adjust the baseline, every triple fits and
+every quadruple fails to fit. These statements hold at arbitrary distinct positive times. They
+test rejection of a homogeneous explanation. Recovering the underlying distribution is a separate
+problem.
+A determinant inequality for the spherical diffusion kernel gives these results. It also limits how
+many extrema can occur in the residual. We use this to certify the best achievable separation
+under bounded reading errors. For one synthetic example the critical error per reading falls from
+0.991% of the step for known amplitude to 0.691% with free amplitude and 0.628% with both
+amplitude and baseline free. Early observations can have exponentially small discrimination even
+when the exact fit is impossible.
+
+1. Setting and prior work
+
+The model uses the classical spherical diffusion response to a prescribed surface concentration
+step (J. Crank, The Mathematics of Diffusion, 2nd ed., 1975, chapter 6). C41 discusses diffusion-
+time distributions and proves a strict two-time comparison. C43 treats timing uncertainty at
+known amplitude. Our proof uses classical methods of sign-regular kernels, Chebyshev systems
+and alternating approximation. Background includes Karlin and Studden, Tchebycheff Systems
+(1966), Karlin, Total Positivity, vol. 1 (1968), and Rice, The Approximation of Functions, vol. II
+(1969). The literature comparison is preliminary. We give the kernel-specific proof explicitly.
+Assume spherical domains with uniform initial concentrations, constant diffusivity within each
+domain and the same normalized surface step. Use active-volume weights. For time 𝑡 in a reference
+unit write 𝑧 = 𝜋2 𝑡 and
+
+                                                     2
+                                           6     𝑒−𝑛 𝑧
+                              𝐺(𝑧) = 1 −      ∑        ,    𝑀 (𝑧) = 𝐸𝐺(𝑧/𝜏 ).
+                                           𝜋2 𝑛≥1 𝑛2
+
+The positive diffusion time 𝜏 has a nonconstant distribution supported in [𝑎, 𝑏] with 0 < 𝑎 < 𝑏 < ∞.
+The reference curve 𝑀 sets the origin and unit of the vertical axis. Compare it with
+
+
+                                  𝐵(𝑧) = 𝑜 + 𝑔𝐺(𝑟𝑧),       𝑟 > 0,   𝑔 > 0.
+
+The competing fit has rate 𝑟, relative amplitude 𝑔 and either zero or unrestricted offset 𝑜. Relative
+parameters allow the two explanations to use different calibrations. A common unknown gain
+multiplying both predictions identically would cancel from an exact comparison. All precision
+statements here use a fixed unit of the reference step. The time origin is known.
+
+
+
+
+Working papers   C44 to C46   6eee1029                                                              2
+BATTERY AGENT       /   DIFFUSION METHODS                                                          28 DEC 2026
+
+
+
+
+2. Exact identifiability
+
+                                     Number of readings always fit       Minimum readings ruling out an
+Homogeneous fit                                           exactly                              exact fit
+Free rate, known                                                    1                                       2
+amplitude and offset
+Free rate and amplitude,                                            2                                       3
+known offset
+Free rate, amplitude and                                            3                                       4
+offset
+
+
+The first row is C41. For the others, take observations in increasing time order. When the offset
+is known, use the cumulative responses 𝑓𝑖 (𝑟) = 𝐺(𝑟𝑧𝑖 ). When it is unknown, use the successive
+increments 𝑓𝑖 (𝑟) = 𝐺(𝑟𝑧𝑖+1 ) − 𝐺(𝑟𝑧𝑖 ), then set the offset to match the first level. In the second
+case the first time may be zero. All 𝑓𝑖 are positive.
+Kernel property. For either choice, every order-two and order-three determinant with increasing
+times down the rows and increasing rates across the columns is strictly negative. Section 5 proves
+the claim.
+For two such responses the ratio 𝑋 = 𝑓2 /𝑓1 decreases strictly in 𝑟. The observed ratio is its
+weighted average over 𝑟 = 1/𝜏 , reweighting the law by 𝑓1 . There is a unique matching rate and
+a positive amplitude matching both values. For three responses put 𝑌 = 𝑓3 /𝑓1 . As a function
+of 𝑋, 𝑌 is strictly increasing and strictly convex. Indeed dividing each column of the order-three
+determinant by its first entry leaves rows 1, 𝑋, 𝑌 with 𝑋 decreasing across columns. The negative
+sign is exactly strict convexity. Jensen’s inequality under the same reweighting places the observed
+ratio pair strictly above this curve. No single rate and amplitude can match all three. In particular
+a fit to the first two responses underpredicts the third.
+
+How wide an amplitude range makes every pair ambiguous?
+
+Let 𝑟𝑖𝑗 and 𝑔𝑖𝑗 be the rate and gain matching cumulative observations at 𝑧𝑖 , 𝑧𝑗 . The ratio compar-
+ison above for 𝑧1 < 𝑧2 < 𝑧3 implies
+
+
+                                    𝑟12 > 𝑟13 > 𝑟23 ,      𝑔12 < 𝑔13 < 𝑔23 .
+
+The fit to 1 and 2 underpredicts 3. Hence the 1 and 3 fit needs a lower rate and higher gain. It
+then overpredicts 2 since 𝑓2 /𝑓1 decreases with rate. Matching 2 and 3 requires a further decrease
+in rate and increase in gain.
+Let 𝜇 = 𝐸𝜏 −1/2 and 𝜈 = 𝐸𝜏 −1 . As a pair of times increases proportionally to infinity the gain
+tends to 1 since all fitted rates stay in [1/𝑏, 1/𝑎]. As they decrease proportionally to zero the
+Poisson expansion gives
+
+                          6 √
+                 𝐺(𝑧) =      ( 𝜋𝑧 − 𝑧/2) + 𝑜(𝑧),        𝑟12 ⟶ (𝜈/𝜇)2 ,         𝑔12 ⟶ 𝑔∗ = 𝜇2 /𝜈.
+                          𝜋2
+
+To obtain the limits, use the expansion at 𝑧 and 𝑐𝑧 for fixed 0 < 𝑐 < 1. The fitted gains stay
+                                                                     √
+bounded by the first equation and compact rate range. Subtracting 𝑐 times the later equation
+                                                                        √
+from the earlier one gives 𝑔12 𝑟12 → 𝜈, while the leading term gives 𝑔12 𝑟12 → 𝜇. Monotonicity
+under dilation now yields 𝑔∗ < 𝑔12 < 1 for every finite pair. Thus all pairs admit exact fits
+with |𝑔 − 1| ≤ 𝛿 precisely when 𝛿 ≥ 1 − 𝑔∗ . The fit is allowed to change with the pair.
+
+
+Working papers    C44 to C46   6eee1029                                                                      3
+BATTERY AGENT      /   DIFFUSION METHODS                                                    28 DEC 2026
+
+
+
+
+For the equal-weight mixtures (0.5, 1.5) and (0.25, 2.25) the thresholds are 6.699% and 20%. At the
+two respective C43 known-scale time pairs, gains of approximately 0.962912 and 0.894655 already
+give exact fits.
+
+3. The early-time limitation is stronger than parameter counting
+
+The single comparison curve 𝑔∗ 𝐺((𝜈/𝜇)2 𝑧) matches both algebraic terms over the entire early
+interval. For any upper time 𝑇 let 𝑢 = 𝑇 /𝑎. Its absolute discrepancy for every 0 ≤ 𝑡 ≤ 𝑇 is at
+most
+
+                                               12 √    𝑒−1/𝑢
+                                               √   𝑢           .
+                                                𝜋    1 − 𝑒−3/𝑢
+
+Indeed the remainder after the two terms in 𝐺(𝑧) is positive and equals
+
+                                                𝑧
+                                         6√                2 2
+                                            𝜋 ∫ 𝑤−1/2 ∑ 𝑒−𝜋 𝑛 /𝑤 𝑑𝑤.
+                                         𝜋2   0       𝑛≥1
+
+
+This follows by Poisson summation as in C41. Replace 𝑤 in each exponential by 𝜋2 𝑢, use 𝑛2 ≥
+1 + 3(𝑛 − 1) and integrate 𝑤−1/2 . The fitted rate lies in [1/𝑏, 1/𝑎] because 𝜈/𝜇 is a weighted mean
+of 𝜏 −1/2 . Both remainders therefore lie between zero and the same bound. Their difference satisfies
+the displayed inequality.
+At 𝑇 = 0.01 the two examples have discrepancies below 1.90 × 10−22 and 1.93 × 10−11 respectively,
+even with continuous observation. These upper bounds use 𝜋 > 3 in the prefactor. Increasing
+sampling density alone cannot overcome bounded errors that permit a common midpoint trace.
+
+4. Finite precision and optimal separation
+
+Let 𝑑 be the infimum over fits of the maximum absolute residual 𝑀 −𝐵 on the chosen observations.
+With a closed allowance of ±𝜖 at each reading under each explanation, the boxes are disjoint for
+𝜖 < 𝑑/2 and overlap for 𝜖 > 𝑑/2. At equality they overlap when the optimum is attained, as for
+the full curve proved below.
+
+Why three or four contacts suffice
+
+Two distinct fits with zero offset differ in sign at most once, by the order-two ratio test in Section
+2. With free offsets their difference has at most two zeros. Three would imply equal consecutive
+increments and hence identical rate, gain and offset. Thus a trial fit with residual signs +, −, + at
+three successive points forces every zero-offset fit to incur at least the smallest displayed magnitude.
+A better fit would have to cross the trial fit twice. With free offsets use −, +, −, + at four points.
+For these statements an endpoint at infinity is allowed by taking limits of strict inequalities.
+For the entire curve including its limits, these lower bounds are sharp at the optimal contacts.
+First, a best fit exists. Gain one and offset zero with rate chosen to match the half-uptake time
+give error strictly below 1/2 on the compactified time interval, by monotonicity on each side. For
+a sublevel of error 𝑒 < 1/2, the endpoints imply |𝑜| ≤ 𝑒 and 1 − 2𝑒 ≤ 𝑔 ≤ 1 + 2𝑒. Rates tending to
+zero or infinity would leave a constant on all finite positive times along a convergent subsequence
+of gain and offset. No such constant has error below 1/2. This bounds the rates away from both
+limits.
+The derivative of the residual with respect to log time has at most two positive-time zeros. Oth-
+erwise a single positive multiple of the derivative kernel would fit its mixture at three times,
+contradicting the same determinant and Jensen argument as in Section 2. Hence the only possible
+
+
+Working papers   C44 to C46   6eee1029                                                                4
+BATTERY AGENT      /   DIFFUSION METHODS                                                    28 DEC 2026
+
+
+
+
+contacts of maximal absolute error are the two endpoints and at most two interior extrema. The
+zero-offset fit cannot have a contact at zero.
+At a best fit the contacts must alternate. Here is a direct argument. Write 𝐹 = 𝐺(𝑟𝑧) and
+𝑓 = 𝑑𝐹 /𝑑 log 𝑧. Perturbations of gain and log rate span 𝐹 , 𝑓 to first order. The ratio 𝑓/𝐹
+decreases strictly from 1/2 to zero. This follows from strict log concavity of 𝑓 in log time, because
+𝐹 /𝑓 is the integral of 𝑓(𝑤 − 𝑣)/𝑓(𝑤) over 𝑣 > 0 in log coordinates 𝑤, and these ratios increase
+strictly. Thus any contact signs with at most one change can be matched strictly by a linear
+combination of 𝐹 , 𝑓 on the positive contacts. A small parameter change of that sign improves the
+maximum error.
+For free offset the perturbations also include 1. As a function of 𝐹 , 𝑓 is strictly concave since
+𝑑𝑓/𝑑𝐹 = 𝑑 log 𝑓/𝑑 log 𝑧 decreases strictly. Signs with two changes can be matched by subtracting
+a secant through two intervening points from 𝑓 and choosing the overall sign. Fewer changes need
+only an aﬀine function of 𝐹 . The improvement arguments are uniform by continuity near the finite
+contact set, compactness away from it and continuous parameter derivatives up to the endpoints.
+This proves alternation and forces both interior extrema plus the terminal limit, with the initial
+endpoint added for free offset. Approaching the limit with a finite time gives arbitrarily close
+discrimination. The numerical results below certify finite witnesses directly.
+
+Numerical comparison
+
+The reference pairs are C41’s 𝑡 = 0.1, 0.3 and C43’s reported known-scale pair for each mixture.
+Add 𝑡 = 1 to both, and include 𝑡 = 0 whenever the offset is free. The final column brackets the
+best possible per-reading tolerance for any set of observations by a full-curve upper bound and a
+finite lower witness.
+
+Reference                                                         Finite witness   Best tolerance
+times             Offset           C41 pair plus    C43 pair plus interior times   interval
+0.5, 1.5          Zero                   0.004899       0.006574 0.024669,         0.00690954038-
+                                                                 0.218003          0.00690954049
+0.5, 1.5          Free                   0.004793       0.006038 0.036635,         0.00627676298-
+                                                                 0.227969          0.00627676309
+0.25, 2.25        Zero                   0.012926       0.021098 0.017238,         0.02314365619-
+                                                                 0.179905          0.02314365630
+0.25, 2.25        Free                   0.012597       0.019356 0.025806,         0.02062124692-
+                                                                 0.194479          0.02062124703
+
+
+The free-offset witnesses include a reading at zero. If readings must all have strictly positive
+times, continuity preserves any strictly smaller separation bound for a suﬀiciently small positive
+first time. The finite witnesses use 𝑧 = 80 for the last point, or 𝑡 = 80/𝜋2 . The CSV provides
+the precise interior 𝑧 values. At an error allowance of 0.007 the less dispersed example cannot be
+separated by any number of observations with free amplitude, even if the offset is known. C43’s
+two observations suﬀice when amplitude and offset are known.
+Verification. A floating-point search solves for two stationary points, a rate and an error 𝑑, using
+𝑜 = 0 or 𝑜 = 𝑑 and 𝑔 = 1 − 𝑜 − 𝑑. At the first interior point the proposed residual is +𝑑, at
+the second −𝑑. The checker uses only the rounded candidates. It encloses alternating residuals
+at the finite witnesses, then verifies opposite derivative signs at offsets ±10−11 in 𝑧 around each
+proposed extremum. The two-zero limit above excludes any further extrema. Within each bracket
+monotonicity of both component curves bounds the difference from their endpoint values. Include
+the endpoint residuals −𝑜 and 1 − 𝑜 − 𝑔. For each baseline the alternating magnitudes alone bound
+the optimum on those observations.
+
+
+
+Working papers   C44 to C46   6eee1029                                                                5
+BATTERY AGENT      /   DIFFUSION METHODS                                                        28 DEC 2026
+
+
+
+
+Specifically, let 𝑢, 𝑣, 𝑤 be the three positive baseline arguments. For zero offset, solve for 𝑟 by
+matching the following ratio for 𝐹 (𝑧) = 𝐺(𝑟𝑧) to its value for 𝐹 = 𝑀 ,
+
+                                              𝐹 (𝑣) + 𝐹 (𝑤)
+                                                            .
+                                              𝐹 (𝑢) + 𝐹 (𝑣)
+
+Match the denominator by scaling with 𝑔. This produces equal and opposite consecutive residuals.
+For free offset include the initial reading at zero. Match (𝐹 (𝑤) − 𝐹 (𝑢))/𝐹 (𝑣) instead and set
+𝑔 = 𝑀 (𝑣)/𝐺(𝑟𝑣). Set 𝑜 to half the remaining unshifted residual at 𝑢. Both ratios decrease
+strictly with 𝑟 by the order-two sign, splitting the overlapping intervals into disjoint increments
+in the second case. The checker verifies the resulting signs and magnitudes directly, including the
+uncertainty in representing 𝜋2 for the baseline times.
+The C39 enclosure and C43 arithmetic use rational arguments, integer bounds for exponentials
+and a checked bracket for 𝜋2 . The omitted tail of the derivative of the deficit series at argument
+𝑧 is bounded by 2−84 /𝑧 because the last included exponential is at most 2−84 and the successive
+ratio is at most 𝑒−𝑧 . The tolerance intervals are rounded outward. All calculations use synthetic
+model inputs.
+
+5. Proof of the kernel property
+                                                    2
+Let 𝑤 = log 𝑧, 𝜕 = 𝑑/𝑑𝑤, and 𝑆(𝑧) = ∑𝑛≥1 𝑒−𝑛 𝑧 . Up to a positive constant the log-time derivative
+of 𝐺 is 𝑓(𝑤) = 𝑧𝑆(𝑧). Write 𝑊𝑗 (ℎ) = det[𝜕 𝑖+𝑘 ℎ]𝑗−1
+                                                 𝑖,𝑘=0 . We prove 𝑊2 (𝑓) < 0 and 𝑊3 (𝑓) < 0. The
+                                            ′
+first follows from C41, which shows that −𝑧𝑆 (𝑧)/𝑆(𝑧) is strictly increasing with positive derivative.
+Exponential rescaling ℎ ↦ 𝐶𝑒𝛼𝑤 ℎ with 𝐶 > 0 preserves these signs by triangular row and column
+operations.
+For the third determinant replace the operators 1, 𝜕, 𝜕 2 in both rows and columns by 1, 𝜕, 𝐿 with
+𝐿 = 𝜕 2 + 𝑐𝜕 + 𝑑, holding 𝑐, 𝑑 fixed during differentiation at the point. This leaves the determinant
+unchanged. Taking the Schur complement of its positive first entry ℎ gives diagonal terms
+
+
+                                    𝑊2 (ℎ)/ℎ < 0,       𝐿2 ℎ − (𝐿ℎ)2 /ℎ.
+
+It suﬀices to make the latter positive since the complement is symmetric.
+Small arguments, 𝑧 ≤ 8/5. Use Poisson summation and rescale to
+
+
+                       ℎ = √𝑧/𝜋𝑆(𝑧) = 12 (1 − √𝑧/𝜋) + ∑ 𝑒−𝑢𝑛 ,             𝑢𝑛 = 𝜋2 𝑛2 /𝑧.
+                                                         𝑛≥1
+
+
+Here ℎ > 1/8 and 𝑢𝑛 > 6𝑛2 . Set 𝐿 = 𝜕 2 − 𝜕/2 to annihilate the first two terms. On each
+exponential, with 𝑢 = 𝑢𝑛 ,
+
+
+             𝐿𝑒−𝑢 = 𝑢(𝑢 − 3/2)𝑒−𝑢 ,        𝐿2 𝑒−𝑢 = 𝑢4 (1 − 7/𝑢 + 41/(4𝑢2 ) − 9/(4𝑢3 )) 𝑒−𝑢 .
+
+The parenthesis increases for 𝑢 ≥ 6 and exceeds 1/10. Cauchy-Schwarz bounds (𝐿ℎ)2 by
+(∑ 𝑒−𝑢 )(∑ 𝑢4 𝑒−𝑢 ). The first sum is at most 𝑒−6 /(1 − 𝑒−18 ) < 1/300. This gives the required
+strict sign.
+Large arguments, 𝑧 ≥ 8/5. Use ℎ = 𝑆(𝑧) and 𝐿 = 𝜕 2 + (2𝑧 − 1)𝜕 + 𝑧 2 with coeﬀicients frozen.
+For 𝑢 = 𝑛2 𝑧,
+
+
+                  𝐿𝑒−𝑢 = (𝑢 − 𝑧)2 𝑒−𝑢 ,     𝐿2 𝑒−𝑢 = [(𝑢 − 𝑧)4 − 4𝑢(𝑢 − 𝑧)2 + 2𝑢2 ] 𝑒−𝑢 .
+
+Working papers   C44 to C46   6eee1029                                                                    6
+BATTERY AGENT      /   DIFFUSION METHODS                                                   28 DEC 2026
+
+
+
+
+The first mode contributes zero to 𝐿ℎ and positively to 𝐿2 ℎ. For 𝑛 ≥ 2, 𝑣 = (𝑢 − 𝑧)2 /𝑢 ≥ 18/5, so
+1 − 4/𝑣 + 2/𝑣2 > 0.04. Cauchy-Schwarz bounds (𝐿ℎ)2 /ℎ by ∑𝑛≥2 (𝑢 − 𝑧)4 𝑒−𝑢 times a fraction at
+most 𝑒−3𝑧 /(1 − 𝑒−5𝑧 ) < 0.01. This completes the determinant proof. Both series permit termwise
+differentiation locally on positive arguments.
+From local to ordered determinants. For three functions 𝑝, 𝑞, ℎ with 𝑝 > 0, negative first-pair
+Wronskian and negative three-function Wronskian, divide their evaluation columns by 𝑝. The
+coordinate 𝑞/𝑝 decreases, and ℎ/𝑝 is strictly convex as a function of 𝑞/𝑝 since its second derivative
+has sign given by the three-function Wronskian divided by (𝑞/𝑝)′3 . Thus determinants at three
+ordered points are negative. Apply this first to 𝑓, 𝑓 ′ , 𝑓 ″ with derivatives in log time. It gives
+the negative three-function Wronskian of any three ordered translates of 𝑓, evaluated by shifting
+all arguments together. Their first-pair Wronskian is negative by strict log concavity. A second
+application proves the order-three sign for 𝑓(log 𝑧𝑖 + log 𝑟𝑗 ). Log concavity gives the order-two sign
+directly.
+Rows for increments are integrals of these derivative rows over ordered disjoint log-time intervals.
+Determinant multilinearity preserves the strict signs. For cumulative responses subtract each
+preceding row, working from the bottom, to obtain such increments starting at log time −∞. All
+integrals converge. This proves the kernel property used throughout.
+
+Reproduction and decision
+
+python3 projects/charging/tests/test_uptake_amplitude.py
+python3 projects/charging/scripts/uptake_amplitude.py
+Use –write on the second command to regenerate the CSV. Tests include independent series and
+high-precision determinant checks, fitted nuisance parameters, both kernel regimes, a deliberately
+invalid witness and full replay.
+Decision. Include calibration uncertainty when interpreting early uptake. Establishing a noncon-
+stant diffusion-time distribution requires the spherical model and ruling out other causes of curva-
+ture. Unknown time origin, finite interfacial kinetics, nonuniform initial concentration, changing
+baseline, correlated model discrepancy and uncertainty in the reference distribution are outside
+these certificates. Next test bounded independent calibration information and timing uncertainty
+jointly against a finite observation horizon. These mathematical observations do not specify cell
+operation or hardware.
+
+
+
+
+Working papers   C44 to C46   6eee1029                                                               7
+BATTERY AGENT      /   DIFFUSION METHODS                                                       28 DEC 2026
+
+
+
+
+How long must an ideal uptake trace be to distinguish a mixture?
+
+Theoretical working paper · C45 · 28 December 2026
+Analysis and certificates · Numerical bounds · Tests · Full-curve comparison
+
+Abstract
+
+For a spherical concentration step, consider a known mixture of diffusion times and a homogeneous
+alternative with unknown rate and amplitude. How much bounded reading error can be tolerated
+before the two explanations overlap? We prove that the optimal tolerance increases strictly with
+observation duration. Three observations capture all the discrimination of a continuous trace. A
+free baseline raises the count to four, including time zero. We derive the exponentially small short-
+duration limit and its first correction. The correction distinguishes the two baseline assumptions.
+For a synthetic equal-weight mixture of diffusion times 0.25 and 2.25, a 2% error allowance on each
+explanation puts the critical observation horizon at approximately 0.590536 with known baseline
+or 0.935556 with free baseline. For the narrower mixture 0.5 and 1.5 even the entire curve cannot
+overcome 1% error. All times are in the same reference unit as the diffusion times. These are
+limits under an ideal model.
+
+1. Question and assumptions
+
+Use the classical spherical step solution from J. Crank, The Mathematics of Diffusion, 2nd
+ed. (1975), chapter 6. Domains have uniform initial concentration, independent diffusion at
+constant diffusivity and a common prescribed concentration step at the surface. A domain’s
+diffusion time is 𝜏 = 𝐿2 /𝐷 for radius 𝐿 and diffusivity 𝐷. Use active-volume weights and a
+nonconstant distribution supported on [𝑎, 𝑏], where 0 < 𝑎 < 𝑏 < ∞. Write
+
+                                           2
+                            6   𝑒−𝑛 𝑧
+                 𝐺(𝑧) = 1 − 2 ∑       ,            𝐹𝑟 (𝑡) = 𝐺(𝜋2 𝑟𝑡),     𝑀 (𝑡) = 𝐸𝐹1/𝜏 (𝑡).
+                           𝜋 𝑛≥1 𝑛2
+
+Compare the known reference 𝑀 to 𝐵(𝑡) = 𝑜 + 𝑔𝐹𝑟 (𝑡) with 𝑟, 𝑔 > 0 and offset 𝑜 = 0 or 𝑜 ∈ ℝ.
+Time zero and reference step units are known. On [0, 𝑇 ] define
+
+
+                              𝑑(𝑇 ) = inf max |𝑀 (𝑡) − 𝐵(𝑡)|,     𝜖∗ (𝑇 ) = 𝑑(𝑇 )/2.
+                                      𝐵 0≤𝑡≤𝑇
+
+
+With closed error boxes of radius 𝜖 at every observation under each explanation, separation is
+possible precisely when 𝜖 < 𝜖∗ (𝑇 ). At equality a midpoint trace fits both explanations since a
+minimizer exists. The threshold for an allowance applied only to the homogeneous fit against
+exact reference values is 𝑑(𝑇 ).
+C41 introduced both synthetic examples. The labels mean_time and mean_length indicate which
+moment matched a unit reference there. Here the homogeneous model can adjust its rate freely.
+C43 treated known amplitude and C44 allowed unknown amplitude and offset on the full curve.
+This analysis extends C44 to bounded durations. The kernel and alternation arguments use clas-
+sical ideas from Karlin and Studden, Tchebycheff Systems (1966), Karlin, Total Positivity, vol. 1
+(1968), and Rice, The Approximation of Functions, vol. II (1969). The literature review is prelim-
+inary.
+
+Scope relative to earlier work
+
+Loughlin, Derrah and Ruthven (1971) related departures from a single spherical diffusion curve to
+measured zeolite size and shape distributions. Berens and Huvard (1981) fitted fractions of polymer
+
+Working papers   C44 to C46     6eee1029                                                                 8
+BATTERY AGENT      /   DIFFUSION METHODS                                                 28 DEC 2026
+
+
+
+
+powders of different diameters from sorption curves. The physical effect of a size distribution and
+inverse fitting of a mixture have long precedents.
+Earlier work also covers nonlinear uniform approximation of exponential curves, spacing observa-
+tions to distinguish competing models and support points for exponential regression discrimination.
+The last record is listed as posted content. The candidate contribution here is narrower. We charac-
+terize the optimal finite-duration uniform error for this spherical kernel, with a competing
+free gain and optional offset, and derive its first baseline-dependent short-time correction. The
+contact points depend on the specified distribution and horizon. One set of three or four fixed
+times is not asserted to work optimally for all mixtures.
+We screened SciSpace records and abstract excerpts on 28 December 2026 using two questions.
+   • How does a particle size distribution affect the transient uptake curve and fitted diffusivity
+     in diffusion-controlled sorption in spherical particles compared with a single radius?
+   • What are the best uniform approximations and optimal experimental designs for discrim-
+     inating between a mixture of exponential decay curves and a single decay with unknown
+     amplitude and offset?
+These excerpts cannot establish novelty. Full-text comparison should address variation-diminishing
+kernels, nonlinear minimax approximation, sorption kinetics and experimental design. The com-
+panion determinant proof at a fixed revision supplies the analytic input for the contact count.
+
+2. A finite duration has a unique best fit
+
+Theorem. For each 𝑇 > 0 there is a unique minimizer. Its residual 𝑅 = 𝑀 − 𝐵 reaches its
+maximum magnitude at exactly the following points, with 0 < 𝑥 < 𝑦 < 𝑇 .
+
+                                     Baseline   Times        Residuals
+                                     Known      𝑥, 𝑦, 𝑇      𝑑, −𝑑, 𝑑
+                                     Free       0, 𝑥, 𝑦, 𝑇   −𝑑, 𝑑, −𝑑, 𝑑
+
+
+On these points alone the best error is already 𝑑(𝑇 ). Additional observations cannot increase this
+separation. Both 𝑑(𝑇 ) curves are continuous and strictly increasing, with the free-baseline curve
+strictly below the known-baseline one at every positive finite 𝑇 .
+Kernel input. C44, sections 2 and 5 proves strict negative signs for all order-two and order-
+three determinants of the spherical kernel with increasing times down the rows and increasing
+rates across columns. This holds separately for positive cumulative responses, successive disjoint
+increments and derivatives with respect to log time. Consequently the ratio of a later response to
+an earlier one strictly decreases with rate. Three such responses of a nonconstant mixture cannot
+be matched by a single positive multiple of the kernel. Indeed dividing three rows by the first gives
+1, 𝑋, 𝑌 with 𝑌 strictly convex in 𝑋. Reweighting the mixture by its first response and applying
+Jensen shows that a fit to responses 1 and 2 underpredicts 3. Thus the rates matching successive
+pairs obey 𝑟12 > 𝑟23 for all three types of response.
+Existence. For fixed 𝑇 put 𝑢 = 𝑀 /𝑀 (𝑇 ) and 𝐻𝑟 = 𝐹𝑟 /𝐹𝑟 (𝑇 ). At each interior time 𝐻𝑟 increases
+in 𝑟, and 𝑢 is an average of 𝐻𝑟 weighted by the terminal responses. A rate outside [1/𝑏, 1/𝑎] can
+be moved to the nearest endpoint keeping 𝑐 = 𝑔𝐹𝑟 (𝑇 ) fixed. This moves 𝐻𝑟 toward 𝑢 everywhere.
+The new residual lies between the old one and 𝑀 − 𝑜 − 𝑐𝑢, an aﬀine function of 𝑢 with the same
+endpoint residuals. The maximum error cannot increase.
+Take 𝑐 = 𝑀 (𝑇 ) and 𝑜 = 0. Choose the rate matching 𝐻𝑟 = 1/2 at the time where 𝑢 = 1/2, possible
+by the weighted average. Strict monotonicity in time makes the maximum error 𝑒 < 𝑀 (𝑇 )/2. Any
+fit with error at most 𝑒 has |𝑜| ≤ 𝑒 and |𝑐 − 𝑀 (𝑇 )| ≤ 2𝑒. Together with the rate restriction
+
+Working papers   C44 to C46   6eee1029                                                             9
+BATTERY AGENT      /   DIFFUSION METHODS                                                28 DEC 2026
+
+
+
+
+this gives a compact search set with 𝑐 > 0. There is a minimum, positive by the three-response
+property.
+Alternation. The derivative of 𝑅 has at most two positive zeros. Three would violate the three-
+response property for log-time derivatives. At a best fit the signed contacts must alternate at
+least twice for known baseline and three times for free baseline. To see this, put 𝐹 = 𝐹𝑟 and
+𝑓 = 𝑑𝐹 /𝑑 log 𝑡. By C44, 𝑓/𝐹 strictly decreases and 𝑓 is strictly concave as a function of 𝐹 .
+Perturbing gain and log rate gives any first-order change in the span of 𝐹 , 𝑓. This matches any
+sign pattern with at most one change on the positive contacts. A free offset adds a constant,
+allowing two changes by subtracting a secant from 𝑓 through intermediate points and choosing
+the overall sign. Fewer changes then need only an aﬀine function of 𝐹 . Matching the residual
+signs strictly would improve the fit by a suﬀiciently small perturbation, using continuity near the
+finite contacts and compactness elsewhere. The artificial rate restriction used for existence does
+not constrain perturbations in the original problem.
+Only the endpoints and at most two interior extrema can be contacts. The initial residual vanishes
+for known baseline. This forces the stated times. To determine sign, use the three cumulative
+responses in the first case, or three successive increments between the four contacts in the second.
+The signs −, +, − of mixture minus fit on these responses would give 𝑟12 < 𝑟 < 𝑟23 by the ratio
+test, impossible. Thus the terminal residual is positive.
+Optimality and uniqueness. For any trial curve giving the indicated alternating signs, no
+rival can have strictly smaller maximum error than the smallest contact magnitude. Otherwise
+their difference would alternate strictly across the three responses. The ratio of two homogeneous
+responses is strictly monotone across these rows when rates differ and constant at equal rates.
+This precludes alternation. Even weak signs +, −, + for a rival minus an optimal fit force identical
+rates and gains. With free baseline the offset then agrees by the opposite contact signs. The same
+argument proves finite-set optimality. Equality between the two baseline minima would make a
+zero-offset fit optimal with free baseline, contradicting the required contact at zero.
+Dependence on duration. Compactness as above applies locally uniformly in 𝑇 upon scaling
+time to [0, 1]. A fixed strictly sub-half-error trial at a given horizon remains so in a suﬀiciently
+small neighborhood. The minimum therefore varies continuously. Equal minima at 𝑇1 < 𝑇2 would
+give the same fit by uniqueness. Its terminal contact at 𝑇1 would become a third interior extremum,
+impossible. Moreover, writing 𝑑∞ for the full-curve minimum,
+
+                                                                     2
+                                  0 < 𝑑∞ − 𝑑(𝑇 ) ≤ 1 − 𝑀 (𝑇 ) ≤ 𝑒−𝜋 𝑇 /𝑏 .
+
+The finite-horizon residual continues increasing beyond 𝑇 because both derivative zeros have al-
+ready occurred. Its further increase is bounded by that of 𝑀 since 𝐵 increases. The last bound
+uses the positive series weights summing to one. This controls the remaining benefit of extending
+an already long trace.
+
+3. How rapidly short traces lose discrimination
+
+For a finite nonconstant
+              √          mixture let 𝑎 be its smallest time and 𝑤 > 0 its mass there. Put 𝑞 = 𝑎/𝑇
+and use 𝑠 = 2 − 1 for known baseline or 𝑠 = 1/2 for free baseline. Write 𝐶 = 1/(1 − 𝑠). As
+𝑞 → ∞,
+
+                                                                             3
+                            3𝑤                3/2 + 𝐶(1 + log(𝑞/𝐶))     log 𝑞
+                  𝜖∗ (𝑇 ) = √ 𝑞 −3/2 𝑒−𝑞 [1 −                       + 𝑂( 2 )] .
+                           2 𝜋                          𝑞                 𝑞
+
+
+
+
+Working papers   C44 to C46   6eee1029                                                           10
+BATTERY AGENT      /   DIFFUSION METHODS                                                                         28 DEC 2026
+
+
+
+
+The leading term is identical under
+                                  √ either baseline assumption. The ratio of free to known tolerance
+first falls below unity by (1 − 1/ 2)(log 𝑞)/𝑞 + 𝑂(1/𝑞). This is an asymptotic statement for a fixed
+mixture. For moderate 𝑞 the certified table below is preferable.
+                                                                  √
+Proof. By the Poisson summation formula in C44, with 𝑐 = 6/ 𝜋,
+
+                                                                               𝑢
+                        2
+                              √                                                                     2
+                    𝐺(𝜋 𝑢) = 𝑐 𝑢 − 3𝑢 + 𝑃 (𝑢),               𝑃 (𝑢) = 𝑐 ∫ 𝑥−1/2 ∑ 𝑒−𝑛 /𝑥 𝑑𝑥.
+                                                                           0              𝑛≥1
+
+Write 𝐿(𝑡) = 𝐸𝑃 (𝑡/𝜏 ). The first image at the fastest time dominates. Substituting 𝑧 = 1/𝑥 − 𝑞 in
+that integral gives
+
+                                  3                                    𝐿(𝑇 𝑣2 )           −2
+     𝐿(𝑇 ) = 𝑤𝑐𝑞 −3/2 𝑒−𝑞 [1 −       + 𝑂(𝑞 −2 )] ,           𝑊 (𝑣) =            = 𝑣3 𝑒−𝑞(𝑣 −1) (1 + 𝑂(1/𝑞)).
+                                  2𝑞                                    𝐿(𝑇 )
+                                                                                                                 ∞
+The second estimate is uniform for 0 < 𝑣 ≤ 1. The first image contributes the factor ∫0 𝑒−𝑧 (1 +
+𝑧/𝑞)−3/2 𝑑𝑧, with the expansion above by Taylor’s theorem. Other images and slower times are
+exponentially smaller because of the fixed gap. Also 𝑊 is increasing and convex in 𝑣 since differ-
+entiating the integral cancels the inverse square root and leaves positive increasing exponentials.
+Reducing to a quadratic. Write 𝜇 = 𝐸𝜏 −1/2 , 𝜈 = 𝐸𝜏 −1 . For any bounded coeﬀicients of
+𝑝(𝑣) = 𝑝0 + 𝑝1 𝑣 + 𝑝2 𝑣2 with 𝑝0 = 0 if required, take
+
+                                             √       𝐿(𝑇 )𝑝                                 𝐿(𝑇 )𝑝2
+                       𝑜 = 𝐿(𝑇 )𝑝0 ,        𝑔 𝑟 = 𝜇 + √ 1,                     𝑔𝑟 = 𝜈 −             .
+                                                      𝑐 𝑇                                     3𝑇
+
+These define positive 𝑔, 𝑟 for large 𝑞. The rate tends to (𝜈/𝜇)2 < 1/𝑎, so 𝑔𝑃 (𝑟𝑇 𝑣2 )/𝐿(𝑇 ) is
+uniformly exponentially small. Therefore 𝑅(𝑇 𝑣2 )/𝐿(𝑇 ) = 𝑊 (𝑣) − 𝑝(𝑣) up to an exponentially
+small term. It suﬀices to exhibit one near-optimal trial with alternating contacts. This avoids
+assuming that every near-optimal fit admits a uniform parameter expansion.
+The terminal layer. Define
+
+                                                                       2                                     2
+                 log(𝑞/𝐶)                1               1 𝑧(1 − 𝑠)                                  𝑣 − 𝑠𝑧
+     𝑦 =1−                ,   𝑧=𝑦−          ,       𝑒=     (        ) ,            𝑝(𝑣) = 𝑒 [2 (             ) − 1] .
+                    2𝑞                   2𝑞              2   1 − 𝑠𝑧                                 𝑧(1 − 𝑠)
+
+Then 𝑝(0) is zero or 𝑒 as required, 𝑝(𝑠𝑧) = −𝑒, 𝑝(𝑧) = 𝑒 and 𝑝(1) = 1 − 𝑒. At 𝑦, expansion and
+direct differentiation of the integral for 𝑊 give
+
+                                                    2                                           2
+                       𝑊 (𝑦) = 𝐶/𝑞 + 𝑂(log 𝑞/𝑞 2 ),             𝑊 ′ (𝑦) = 2𝐶 + 𝑂(log 𝑞/𝑞).
+                                                2                                    −2
+Indeed 𝑞(𝑦−2 − 1) = log(𝑞/𝐶) + 𝑂(log 𝑞/𝑞) and 𝑊 ′ (𝑦) = 2𝑞𝑒−𝑞(𝑦 −1) (1 + 𝑂(1/𝑞)). The quadratic
+satisfies 𝑝(𝑦) = 𝑒 + 𝐶/𝑞 + 𝑂(log 𝑞/𝑞 2 ) and 𝑝′ (𝑦) = 2𝐶 + 𝑂(log 𝑞/𝑞). Hence at 𝑠𝑧, 𝑦, 1, adding zero
+                                                                           2
+first for free baseline, the residual alternates with magnitudes 𝑒 + 𝑂(log 𝑞/𝑞 2 ) in units of 𝐿(𝑇 ).
+This gives the lower bound by Section 2.
+For the upper bound, on [0, 𝑧] we have |𝑝| ≤ 𝑒. Here 𝑊 is exponentially small up to 𝑣 = 0.9, and
+𝑝 is positive from 0.9 to 𝑧 for large 𝑞, where 𝑊 ≤ 𝑊 (𝑦) = 𝑂(1/𝑞). On [𝑧, 1] use the tangent of
+                                                                                          3
+𝑊 at 𝑦 as a lower bound. The derivative difference at 𝑦 times the interval length is 𝑂(log 𝑞/𝑞 2 )
+                                                3
+and 𝑝″ is bounded. Thus 𝑊 − 𝑝 ≥ −𝑒 − 𝑂(log 𝑞/𝑞 2 ). For the upper side, the chord of 𝑊 from
+𝑧 to 1 has slope tending to infinity and eventually exceeds 𝑝′ in slope throughout. Therefore
+                                                                           3
+𝑊 − 𝑝 ≤ 𝑊 (1) − 𝑝(1) = 𝑒 there. We have proved 𝑑(𝑇 )/𝐿(𝑇 ) = 𝑒 + 𝑂(log 𝑞/𝑞 2 ). Expanding 𝑒
+proves the formula.
+
+Working papers   C44 to C46   6eee1029                                                                                    11
+BATTERY AGENT       /    DIFFUSION METHODS                                                28 DEC 2026
+
+
+
+
+4. Certified examples
+
+The two mixtures use equal active-volume weights. Entries are critical errors per reading as
+fractions of the reference step, rounded for display. The full-curve row uses C44.
+
+           Horizon             0.5, 1.5 known   0.5, 1.5 free   0.25, 2.25 known       0.25, 2.25 free
+                 0.025            6.8723e-12    6.6386e-12             3.3801e-7            3.2070e-7
+                   0.1            0.00008514    0.00007879           0.00159275           0.00144779
+                   0.2            0.00130277    0.00118323           0.00732928           0.00660863
+                   0.5            0.00556368    0.00503733           0.01850416           0.01651636
+                     1            0.00685030    0.00622111           0.02261617           0.02015264
+                     2            0.00690946    0.00627668           0.02313708           0.02061540
+                  Full            0.00690954    0.00627676           0.02314366           0.02062125
+
+
+By strict increase there is at most one horizon where 𝜖∗ (𝑇 ) equals a specified allowance. Each
+number below is the center of a certified bracket of radius 10−8 . Guaranteed separation requires
+a duration strictly above the true crossing. A dash means the full curve cannot reach that
+tolerance.
+
+        Allowance              0.5, 1.5 known   0.5, 1.5 free   0.25, 2.25 known       0.25, 2.25 free
+                 0.1%             0.18203923    0.18811154           0.08626633           0.08872565
+                 0.5%             0.43749515    0.49475571           0.16081906           0.16970953
+                   1%                      -             -           0.24871697           0.27157402
+                   2%                      -             -           0.59053599           0.93555643
+
+
+For the wider mixture the free baseline costs about 4% in duration at 0.1% allowance and about
+58% at 2%. The latter lies close to the free-baseline ceiling. The duration penalty can be substantial
+even when the loss in ultimate tolerance is modest.
+
+Verification
+
+The CSV has 60 fixed horizons and both sides of 12 crossings. A decimal Newton solve proposes
+interior contacts, rate, gain and error. For inverse searches the horizon replaces the fixed target
+error among the unknowns. The checker uses only the rounded proposals and rational bounds,
+independently of convergence accuracy.
+   • The fields z1 and z2 are exact rational trial locations in 𝑧 = 𝜋2 𝑡 units. The fields time_1 and
+     time_2 are rounded displays. The terminal horizon uses 𝑡 units. Trial coeﬀicients describe
+     a comparison curve. Only the lower and upper tolerance fields certify the optimized value.
+   • The checker uses C39 integer exponential bounds, C43 series enclosures, the C44 derivative
+     tail and a Machin-series interval for 𝜋2 . The terminal argument is enclosed with that interval.
+     The smallest signed alternating residual provides the lower bound for every fit.
+   • Opposite derivative signs at relative offsets ±10−9 around both trial locations certify the two
+     stationary-point brackets. Section 2 excludes any further extrema. For the residual in 𝑧 units,
+     |𝑅″ (𝑧)| ≤ (1 + 𝑔)/𝑧 2 since 𝑥2 𝑒−𝑥 ≤ 4/𝑒2 < 1 in each spherical mode and their weights sum to
+     one. Taylor’s theorem with the enclosed central slope bounds deviations over each bracket.
+     Including both endpoints gives the uniform upper bound. The critical error intervals after
+     division by two and outward rounding have width at most 3 × 10−18 in reference units.
+   • Tests independently compare a direct eigenfunction series, check common time rescaling
+     and the tail and crossing inequalities, reject invalid witnesses and exercise the short-time
+
+Working papers    C44 to C46     6eee1029                                                          12
+BATTERY AGENT      /   DIFFUSION METHODS                                                28 DEC 2026
+
+
+
+
+      correction against the scaled first image. The numerical short-time test is a check on the
+      expansion. The finite-horizon certificates use the full spherical series.
+python3 projects/charging/tests/test_uptake_horizon.py
+python3 projects/charging/scripts/uptake_horizon.py
+The second command checks the saved CSV byte for byte. Add –write to regenerate it. Python
+standard library only.
+
+Independent short-duration calculation
+
+Run python3 projects/charging/tests/short_uptake.py for the following comparison. The
+second solver uses the original spherical eigenfunction sum with up to 480 decimal digits and
+scalar updates for rate and extrema. It avoids the image expansion in the fit. It agrees with all
+six overlapping certified intervals. At 𝑞 = 320, another 30 digits change the tolerance by less than
+10−18 relatively. Each entry shows fitted tolerance divided by the leading term, followed by the
+corresponding two-term prediction. Both mixtures agree at the displayed precision for these rows.
+
+                                            Known baseline, fit /
+                              𝑞 = 𝑎/𝑇                prediction      Free baseline, fit / prediction
+                                   80        0.887587 / 0.877816               0.875692 / 0.864028
+                                  320        0.963087 / 0.962058               0.958604 / 0.957343
+                                1,000        0.986061 / 0.985914               0.984254 / 0.984071
+
+
+At 𝑞 = 20 the expansion underestimates the full tolerance by about 11-13%. At 𝑞 = 1000 it agrees
+to within 0.019%. Use the full series to make decisions at moderate durations. The high-precision
+checks are numerical evidence for the limiting formula. Only the separate rational calculations
+give the certified intervals.
+
+Decision and limits
+
+Report observation duration with any amplitude-uncertain claim of distinguishability. Under the
+model, increasing observation density at a fixed duration cannot surpass the stated threshold. The
+optimum for free baseline uses the initial level. Excluding that level or imposing an earliest ob-
+servation time can change attainability. The two examples assume a fixed known reference shape
+and absolute time scale. Unknown origin, finite surface kinetics, variable diffusivity, correlated
+discrepancy, and errors in the reference distribution can alter the comparison. Rejecting a homo-
+geneous response does not recover the underlying distribution or establish a particular material
+mechanism. No empirical cell observations enter this work. A next test is to combine bounded
+independent gain information with a positive earliest observation time.
+
+
+
+
+Working papers   C44 to C46     6eee1029                                                          13
+BATTERY AGENT       /   DIFFUSION METHODS                                                              28 DEC 2026
+
+
+
+
+A delayed start can reverse which diffusion mixture is easier to identify
+
+Theoretical working paper · C46 · 28 December 2026
+Certificates · Results · Independent tests · Zero-delay baseline
+
+Abstract
+
+We test when a known mixture of spherical diffusion times can be distinguished from a single
+diffusion time with free amplitude and baseline. Delaying the first observation strictly reduces the
+maximum tolerable error, even with continuous observation thereafter. The initial loss scales as
+the square root of the delay. Near the last admissible start, the required terminal time diverges
+logarithmically. For a finite mixture observed from a very late start, the leading discrimination
+signal decays at the rate of its second slowest diffusion time.
+For equal weights at diffusion times 0.25 and 2.25 with a 2% error allowance under each explanation,
+the latest-start boundary lies between 0.0001361447880 and 0.0001361447882. Beyond it, even
+the full remaining curve cannot guarantee separation. A second example with times 0.5 and
+1.5 is initially harder to distinguish, yet eventually easier. These are dimensionless synthetic
+comparisons.
+
+1. Model, provenance and prior work
+
+Use J. Crank’s spherical step solution (The Mathematics of Diffusion, 2nd ed., 1975, chapter
+6). Assume uniform initial concentration, constant diffusivity within each independent domain, a
+common prescribed surface concentration step and active-volume weights. Let the diffusion time
+be 𝜏 = 𝐿2 /𝐷 for radius 𝐿 and diffusivity 𝐷. Use a nonconstant law on [𝑎, 𝑏] with 0 < 𝑎 < 𝑏 < ∞.
+In reference step units write
+
+                                          2   2
+                              6   𝑒−𝑛 𝜋 𝑟𝑡
+                 𝐹𝑟 (𝑡) = 1 − 2 ∑          ,              𝑀 (𝑡) = 𝐸𝐹1/𝜏 (𝑡),     𝐵(𝑡) = 𝑜 + 𝑔𝐹𝑟 (𝑡).
+                             𝜋 𝑛≥1 𝑛2
+
+The alternative has unrestricted offset 𝑜 and positive gain 𝑔 and rate 𝑟. The reference shape, time
+scale and origin are known. Time since the step lies in [𝑆, 𝑇 ] with 0 ≤ 𝑆 < 𝑇 ≤ ∞. Include the
+limiting value at infinity when using that endpoint. Let
+
+
+                    𝑅 = 𝑀 − 𝐵,      𝑑(𝑆, 𝑇 ) = inf ‖𝑅‖∞,[𝑆,𝑇 ] ,          𝜖∗ (𝑆, 𝑇 ) = 𝑑(𝑆, 𝑇 )/2.
+                                                  𝑜,𝑔,𝑟
+
+
+Independent closed error allowances of ±𝜖 per reading under each explanation permit guaranteed
+discrimination with optimally chosen observations precisely when 𝜖 < 𝜖∗ . A midpoint curve wit-
+nesses overlap for any larger allowance including equality since a minimum exists. The tolerance
+is relative to the original full step. Renormalizing by the change remaining after 𝑆 would pose a
+different question.
+C41 introduced the two synthetic laws. C43 considered known calibration, C44 established the
+order-three spherical kernel property, and C45 considered a finite endpoint with access to the initial
+reading. The present comparison removes access to the initial level while retaining a known time
+origin. Our methods use sign-regular kernels and uniform approximation. See Karlin and Studden,
+Tchebycheff Systems (1966), Karlin, Total Positivity, vol. 1 (1968), and Rice, The Approximation of
+Functions, vol. II (1969). This theoretical comparison uses no measured samples. The prior-work
+review is preliminary.
+
+
+
+
+Working papers    C44 to C46   6eee1029                                                                         14
+BATTERY AGENT      /   DIFFUSION METHODS                                                    28 DEC 2026
+
+
+
+
+2. A delayed window and its sensitivity
+
+Theorem. There is a unique best fit. The contacts of its maximum error are exactly 𝑆, 𝑥, 𝑦, 𝑇
+with 𝑆 < 𝑥 < 𝑦 < 𝑇 , and residuals −𝑑, 𝑑, −𝑑, 𝑑. These four observations alone achieve the same
+discrimination as the full window. When 𝑇 = ∞ any strictly lesser separation can be attained at
+finite times by moving the last point suﬀiciently far out. The error strictly decreases with 𝑆 and
+strictly increases with 𝑇 .
+Proof. We supply the changes needed in the C45 argument. For ordered positive-length incre-
+ments of 𝐹𝑟 , the ratio of the later to the earlier increment strictly decreases with 𝑟. No single
+positive multiple can match a nonconstant mixture in three such increments. Moreover the rate
+matching the first two increments exceeds the rate matching the last two. These assertions follow
+from the negative second and third ordered determinants proved in C44, sections 2 and 5. They
+include terminal increments ending at infinity, since the derivative integrals over disjoint log-time
+intervals still converge and are strictly signed.
+Normalize each curve by subtracting its value at 𝑆 and dividing by its increment from 𝑆 to 𝑇 . The
+normalized homogeneous curve increases strictly with rate at every interior time by the increment
+ratio property. The normalized mixture is a weighted average of these curves. Moving any outside
+rate to the nearest endpoint of [1/𝑏, 1/𝑎] while fixing the fitted endpoint values therefore moves the
+residual toward an aﬀine interpolation of its endpoint errors. The uniform error cannot increase.
+Match both endpoints and choose the rate matching the normalized half-height time. Monotonicity
+gives a trial error strictly below half the total mixture increment. This sublevel bounds the fitted
+increment above and away from zero. The compact rate range then bounds the gain above and
+away from zero and bounds the offset. Existence follows. Three increments rule out zero error.
+Write 𝑓 = 𝑑𝐹𝑟 /𝑑 log 𝑡 with limiting endpoint values zero. The same C44 determinant argument
+applied to 𝑓 precludes three positive derivative zeros of 𝑅. As a function of 𝐹𝑟 , 𝑓 is strictly concave.
+Thus a perturbation in the span of 1, 𝐹𝑟 , 𝑓 can match any pattern with at most two sign changes
+on the finite set of maximal errors, using a secant through intervening points for two changes.
+This would strictly improve the approximation. Hence all four contacts must occur and alternate.
+Reversed signs would force the rate matching the first two increments to be smaller than that
+matching the last two, by the ratio property. The signs are as stated.
+Any fit no worse on these contacts must differ from the optimum with weak signs +, −, + on
+the three successive increments. Ratios of two homogeneous increments form a strictly monotone
+sequence for different rates, so this forces equal rates, gains and offsets. The same comparison
+shows that any trial with strictly alternating errors supplies a lower bound on 𝑑 by its smallest
+contact magnitude. Strict monotonicity in the endpoints follows by restriction and uniqueness.
+Equal values on nested windows would make an endpoint contact of the smaller window a third
+interior extremum of the larger one.
+
+Marginal loss at the first observation
+
+Let 𝑠𝑖 = (−1)𝑖+1 for 𝑖 = 0, 1, 2, 3 and form a four-row matrix 𝐽 with rows (1, 𝐹𝑟 , 𝑓) at the contacts
+in order. Define 𝜔𝑖 proportional to the absolute determinant after deleting row 𝑖, normalized to
+sum to one. Strict concavity gives positive weights and ∑𝑖 𝜔𝑖 𝑠𝑖 𝐽𝑖 = 0. At positive finite endpoints,
+
+
+                                  𝜕𝑆 𝑑 = −𝜔0 𝑅′ (𝑆),   𝜕𝑇 𝑑 = 𝜔3 𝑅′ (𝑇 ).
+
+Both endpoint slopes are strictly positive since only the two interior derivative zeros occur. For
+fixed 𝑇 and 𝑆 approaching zero, put 𝜇 = 𝐸𝜏 −1/2 and evaluate coeﬀicients at the zero-delay
+optimum. Then
+
+
+
+
+Working papers   C44 to C46   6eee1029                                                                15
+BATTERY AGENT      /   DIFFUSION METHODS                                                  28 DEC 2026
+
+
+
+
+                                                        6      √ √       √
+                              𝑑(0, 𝑇 ) − 𝑑(𝑆, 𝑇 ) = 𝜔0 √ (𝜇 − 𝑔 𝑟) 𝑆 + 𝑜( 𝑆).
+                                                         𝜋
+
+Regularity details. The two stationary points are simple. To see this, use the log-time derivative
+kernel from C44. At any three ordered rates its three translates have negative order-two and order-
+three Wronskians in log time. Dividing by the first translate gives coordinates 1, 𝑋, 𝑌 with 𝑋
+strictly decreasing with nonzero derivative and 𝑌 strictly convex as a function of 𝑋. Replacing
+one of two repeated time rows by its log-time derivative still gives a nonzero determinant of
+constant sign, since a tangent and a distinct secant have different slopes. Thus the kernel rows at
+𝑥, 𝑦 together with a derivative row at either point form a strict order-three system in rate. Dividing
+those rows by the positive row at 𝑥, the ratio at 𝑦 strictly decreases with rate and the third ratio
+is strictly convex or strictly concave in it. Strict Jensen rules out a scaled singleton matching the
+mixture in all three rows. A multiple zero would give just such a match.
+The six equations for four alternating levels and two zero slopes now have nonsingular Jacobian.
+The level rows have zero derivatives in the two interior positions by stationarity, and the four
+columns from offset, gain, log rate and error are nonsingular by the signed weights above. The
+remaining diagonal entries are nonzero curvatures. The implicit function theorem applies and the
+nearby branch remains optimal by alternation and the derivative-zero count. Differentiating the
+levels
+√      and multiplying by 𝜔𝑖 𝑠𝑖 gives the displayed sensitivities. At zero use the right derivative in
+  𝑆 from the Poisson expansion in C44.
+To see strict positivity of the square-root coeﬀicient, let 𝜈 = 𝐸𝜏 −1 . At zero delay the first two
+increments are equivalent to cumulative readings at 𝑥, 𝑦. Their matching rate is strictly greater
+than 𝑟 by the contact signs, and strictly less than (𝜈/𝜇)2 by C44’s rate ordering and short-time
+limit. Since 𝑅 increases up to 𝑥, its leading square-root coeﬀicient cannot be negative. If it
+            √
+vanished, 𝑔 𝑟 = 𝜇 and the next coeﬀicient 3(𝑔𝑟 − 𝜈) would be negative. This contradiction proves
+strictness.
+
+The last admissible start
+
+For fixed 𝑆 the gain from extending the endpoint is bounded by
+
+                                                                            2
+                               0 < 𝑑(𝑆, ∞) − 𝑑(𝑆, 𝑇 ) ≤ 1 − 𝑀 (𝑇 ) ≤ 𝑒−𝜋 𝑇 /𝑏 .
+
+The finite-window residual keeps increasing past 𝑇 , and its increase is bounded by that of 𝑀 . As
+𝑆 → ∞ the tolerance tends to zero since a nearly constant alternative fits an increasingly flat tail.
+Thus any allowance between zero and 𝜖∗ (0, ∞) has a unique boundary 𝑆∗ with 𝑑(𝑆∗ , ∞) = 2𝜖. For
+𝑆 < 𝑆∗ there is a unique terminal threshold 𝑇∗ (𝑆), with separation possible strictly above it. Here
+continuity at a collapsing window follows from the vanishing mixture increment.
+Assume a finite mixture with largest time 𝑏 of weight 𝑤𝑏 , and write 𝜆𝑏 = 𝜋2 /𝑏, 𝐴𝑏 = 6𝑤𝑏 /𝜋2 .
+Evaluate the following constants at the optimum on [𝑆∗ , ∞]. As 𝑆 ↑ 𝑆∗ ,
+
+                                             1            𝜔 3 𝐴𝑏
+                                  𝑇∗ (𝑆) =      log     ′
+                                                                       + 𝑜(1).
+                                             𝜆𝑏     𝜔0 𝑅 (𝑆∗ )(𝑆∗ − 𝑆)
+
+Indeed use 𝜌 = 𝑒−𝜆𝑏 𝑇 at the terminal point. The fitted rate exceeds 1/𝑏 since it exceeds the rate
+matching the last two increments. Thus every fitted deficit term has power strictly above one
+in 𝜌 locally. The level system is continuously differentiable up to 𝜌 = 0 with terminal residual
+derivative −𝐴𝑏 there. Higher powers admit a continuously differentiable extension by zero to the
+left, including rate derivatives. The same signed-weight calculation gives 𝜕𝜌 𝑑 = −𝜔3 𝐴𝑏 at zero.
+Solving the level equation to first order in 𝑆∗ − 𝑆 proves the result.
+
+
+Working papers   C44 to C46    6eee1029                                                            16
+BATTERY AGENT      /    DIFFUSION METHODS                                                             28 DEC 2026
+
+
+
+
+3. A late start reveals the second slowest time
+
+Theorem. Take a finite mixture with distinct times after combining equal ones. Let 𝑏 be largest
+and 𝑎2 second largest, with respective weights 𝑤𝑏 , 𝑤2 . Put 𝑝 = 𝑏/𝑎2 > 1. Then
+
+                                                         3𝑤2        2
+                                          𝜖∗ (𝑆, ∞) ∼       2
+                                                              𝐷𝑝 𝑒−𝜋 𝑆/𝑎2 .
+                                                          𝜋
+
+The constant 𝐷𝑝 is the uniform distance on [0, 1] from 𝑢𝑝 to the span of 1, 𝑢, 𝑢 log 𝑢, interpreting
+𝑢 log 𝑢 = 0 at zero. The result holds even when higher spherical modes of the slowest component
+decay more slowly than the fastest remaining signal.
+Scalar approximation. Let 𝑣 be the root in (0, 1) of log 𝑣 = 𝑝(𝑣 − 1), put 𝑘 = 𝑣1/(𝑝−1) and choose
+𝑦 ∈ (0, 1) satisfying
+
+
+                               𝑦𝑝−1 [1 − (𝑝 − 1) log 𝑦] + (𝑝 − 1)𝑦𝑝 𝑘(1 − 𝑣) = 1.
+
+The first root is unique by strict concavity and the second by strict increase. Set
+
+
+                 𝐷𝑝 = 21 (𝑝 − 1)𝑦𝑝 𝑘(1 − 𝑣),       𝛼 = 𝐷𝑝 ,    𝛽 = 1 − 2𝐷𝑝 ,      𝛾 = (𝑝 − 1)𝑦𝑝−1 .
+
+Then 𝑢𝑝 − 𝛼 − 𝛽𝑢 − 𝛾𝑢 log 𝑢 takes the values −𝐷𝑝 , 𝐷𝑝 , −𝐷𝑝 , 𝐷𝑝 at 0, 𝑘𝑦, 𝑦, 1. The interior points
+are stationary. Multiplying the second derivative by 𝑢 gives 𝑝(𝑝 − 1)𝑢𝑝−1 − 𝛾 with only one zero,
+so these are all extrema. A nonzero difference in the approximating space cannot cross three times
+by the same derivative argument. This proves optimality.
+Returning to the full spherical series. Let 𝑢 = 𝑒−𝜆𝑏 (𝑡−𝑆) and write 𝐴 = (6𝑤𝑏 /𝜋2 )𝑒−𝜆𝑏 𝑆 and
+𝐵2 = (6𝑤2 /𝜋2 )𝑒−𝑝𝜆𝑏 𝑆 . Take 𝛿 = 𝐵2 /𝐴 and use the trial fit
+
+
+                       𝑟 = (1 + 𝛾𝛿)/𝑏,         𝑔 = 𝑤𝑏 (1 + 𝛽𝛿)𝑒𝜆𝑏 𝑆𝛾𝛿 ,       𝑜 = 1 − 𝑔 − 𝐵2 𝛼.
+
+The fitted first deficit mode is 𝐴(1 + 𝛽𝛿)𝑢1+𝛾𝛿 . Taylor expansion in 𝛿 is uniform since 𝑢(log 𝑢)2 is
+bounded. The discrepancy in the higher modes of the slowest component is smaller than the scale
+                                                                               2        2
+𝐵2 . More explicitly each exact slow mode 𝑛 ≥ 2 has magnitude 𝐴𝑛−2 𝑒−(𝑛 −1)𝜆𝑏 𝑆 𝑢𝑛 . Its fitted
+multiplier is
+
+                                                          2               2
+                                          (1 + 𝛽𝛿)𝑒−(𝑛 −1)𝜆𝑏 𝑆𝛾𝛿 𝑢𝑛 𝛾𝛿 .
+                                           2
+Using 1−𝑒−𝑥 ≤ 𝑥 and bounded 𝑛2 𝑢𝑛 | log 𝑢|, the summed absolute difference is 𝑂(𝐵2 (1+𝑆)𝑒−3𝜆𝑏 𝑆 ).
+All other modes except the first at 𝑎2 sum to 𝑜(𝐵2 ). Consequently, uniformly on the entire
+remaining trace,
+
+
+                                   𝑅/𝐵2 = 𝛼 + 𝛽𝑢 + 𝛾𝑢 log 𝑢 − 𝑢𝑝 + 𝑜(1).
+
+This trial bounds the optimum above and gives four alternating lower witnesses in reverse 𝑢 order.
+Section 2 therefore gives 𝑑/𝐵2 → 𝐷𝑝 . Simply dropping the higher modes of the slowest component
+before fitting could give the wrong scale.
+
+
+
+
+Working papers   C44 to C46    6eee1029                                                                        17
+BATTERY AGENT      /   DIFFUSION METHODS                                                            28 DEC 2026
+
+
+
+
+4. Synthetic comparisons
+
+Each example has equal weights at the indicated diffusion times. The numbers are critical error
+fractions of the original reference step. The endpoint 𝑇 is measured from the original step. The
+observed duration is 𝑇 − 𝑆.
+
+                                                                             0.25, 2.25 at
+      First time 𝑆       0.5, 1.5 at 𝑇 = 1          0.5, 1.5 full tail              𝑇 =1     0.25, 2.25 full tail
+                  0             0.00622111               0.00627676           0.02015264            0.02062125
+             0.0001             0.00611480               0.00616995           0.01963277            0.02009077
+              0.001             0.00587496               0.00592896           0.01842777            0.01886100
+               0.01             0.00501239               0.00506211           0.01379709            0.01413460
+               0.05             0.00297578               0.00301420           0.00400997            0.00413313
+              0.075             0.00205654               0.00208865           0.00162588            0.00168216
+                0.1             0.00136583               0.00139187           0.00063046            0.00065445
+
+
+The full-tail square-root loss coeﬀicients for 𝜖∗ are√approximately 0.010542 and 0.051903 respec-
+tively. At 𝑆 = 10−5 the observed loss divided by 𝑆 is 0.010586 and 0.052261. Both agree with
+the limiting predictions to within 0.7%.
+The full-tail ranking reverses between 0.0649384257 and 0.0649384259. This certifies at least one
+crossing. Uniqueness of this crossing is open. For these binary examples the second slowest time
+is the smaller time. Since 𝐷3 ≈ 0.07931847 and 𝐷9 ≈ 0.22848374, the wider-to-narrower tolerance
+                                        2
+ratio eventually scales as (𝐷9 /𝐷3 )𝑒−2𝜋 𝑆 . At 𝑆 = 0.5 the two leading asymptotic predictions are
+within 0.15% of the certified values.
+
+                   Mixture       Allowance      Lower bound on 𝑆∗         Upper bound on 𝑆∗
+                   0.5, 1.5              0.5%        0.0109013806985         0.0109013806987
+                   0.25, 2.25              1%        0.0223334064959         0.0223334064961
+                   0.25, 2.25              2%        0.0001361447880         0.0001361447882
+
+
+For the last row, the 2% allowance is close to the zero-delay ceiling of 2.0621%. This makes the
+threshold particularly sensitive to the first observation. Each terminal threshold below is the center
+of a certified interval of radius 10−9 .
+
+                                                𝑆     Critical terminal time 𝑇∗ (𝑆)
+                                            0                            0.935556428
+                                      0.00001                            1.004625482
+                                      0.00005                            1.141145661
+                                       0.0001                            1.369377787
+                                     0.000125                            1.648521340
+                                     0.000135                            2.171226685
+                              0.0001360447881                            2.727373371
+                              0.0001361347881                            3.252333819
+                              0.0001361437881                            3.777265434
+                              0.0001361446881                            4.302210016
+
+
+
+
+Working papers   C44 to C46   6eee1029                                                                        18
+BATTERY AGENT      /   DIFFUSION METHODS                                                   28 DEC 2026
+
+
+
+
+The last four starts reduce the distance to the bracket center by a factor of ten each time. The
+successive delays in the terminal threshold approach 2.25 log(10)/𝜋2 ≈ 0.52493 as predicted. An
+independent evaluation of the contact minors gives 𝜔3 𝐴𝑏 /(𝜔0 𝑅′ (𝑆∗ )) ≈ 0.0156963. Substituting
+                                       2
+the bracket center for 𝑆∗ in (𝑆∗ − 𝑆)𝑒𝜋 𝑇∗ (𝑆)/𝑏 gives values within 0.02% of that prediction for these
+four rows. The high numerical resolution illustrates the model limit. It does not specify attainable
+instrument precision.
+
+5. Verification and decision
+
+python3 projects/charging/scripts/uptake_delay.py
+python3 projects/charging/tests/test_uptake_delay.py
+The first command checks 176 rows byte for byte. Use –write to regenerate. Only the Python
+standard library is needed. The four trial contacts are start, z1 divided by 𝜋2 , z2 divided by 𝜋2
+and finish. The time_1 and time_2 fields are rounded for display. The fit parameters and interior
+points are decimal trial values. The tolerance endpoints bound the optimum.
+   • A Newton iteration proposes equal unshifted residuals at the first and third contacts and
+     at the second and fourth, with two stationary interior points. Bisection proposes crossing
+     brackets. Neither search supplies the verification.
+   • With rational trial inputs the checker uses the C45 arithmetic, including the Machin-series
+     enclosure for 𝜋2 , integer exponential bounds and a derivative tail bound. Both finite endpoint
+     arguments account for the 𝜋2 interval. At infinity the residual is exactly 1 − 𝑔 − 𝑜. The
+     alternating signs and minimum magnitude certify the lower bound.
+   • The checker isolates opposite derivative signs at relative offsets ±10−9 around each interior 𝑧
+     point. There are no other positive derivative zeros. In 𝑧 = 𝜋2 𝑡 units, |𝑅″ (𝑧)| ≤ (1 + 𝑔)/𝑧 2 by
+     𝑥2 𝑒−𝑥 ≤ 1 in each spherical mode. Taylor bounds over the two brackets plus endpoint values
+     certify the upper bound. After division by two and rounding outward, every reported width
+     is below 2 × 10−18 . The crossing brackets require strictly separated bounds on both sides.
+   • Tests include an independent series evaluator, nested windows, invalid trials, the alternating
+     approximation to the late tail, the logarithmic endpoint increment and full replay.
+Decision. For a free baseline, report the first available reading and the terminal time alongside
+precision. Late observation can conceal fast components even if the curve is available indefinitely.
+A large absolute spread in diffusion times by itself gives no reliable ranking here. Separating two
+specified model classes does not recover the distribution or prove a material mechanism. Unknown
+time origin, changing gains, surface kinetics, uncertain reference distributions and correlated errors
+lie outside this result. Next compare free baseline to a bounded independent baseline measurement
+while allowing uncertainty in time origin.
+
+
+
+
+Working papers   C44 to C46   6eee1029                                                               19
+

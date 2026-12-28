@@ -1,0 +1,10 @@
+import pandas as pd
+r=pd.read_csv('local-result.csv')
+s=pd.read_csv('/workspace/Battery_Agent/projects/ageing/results/shared_models.csv').query('mode=="grid"')
+j=r.merge(s,on=['cohort','cell','sign'],validate='one_to_one')
+print('checked',len(j),'max threshold deviation',(j.t-j.required_C).abs().max(),'visits delta',(j.n-j.visits).abs().max())
+print(j.query('cohort!="compact"')[['cohort','cell','sign','n','t','active','single','failed','omit','without']].round(8).to_string(index=False))
+print('compact exclusions')
+print(j[(j.cohort=='compact') & (j.failed>0)][['cell','sign','failed','omit']].to_string(index=False))
+i=pd.read_csv('local-intervals.csv')
+print(i.query('cohort=="primary" and ((cell=="BOOST" and visit==1085) or (cell=="CC" and visit==1123))').to_string(index=False))

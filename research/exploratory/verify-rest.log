@@ -1,0 +1,98 @@
+...................................................................
+----------------------------------------------------------------------
+Ran 67 tests in 20.401s
+
+OK
+Checked 1003 1C readings on 48 OCV histories across two cell models.
+Checked 2304 worst-error bounds for 48 pulse sequences.
+Checked 1499 forecasts using energy delivered before the target pulse.
+Checked forecast-time and retrospective rules across 503 remaining and 818 pooled files.
+Checked 1471 rested discharge forecasts in 24 OCV exports.
+Checked A20 on 496 1C targets in 24 files.
+Checked 23 minimax certificates and 248 held-cell forecasts.
+Checked 5184 rest_history bounds.
+Checked 2880 rest_timing bounds.
+Checked 1792 matched target rows including the repaired-file sensitivity.
+Checked initial, chronological and sensitivity results for three A123 serials.
+Checked 132 sampled cycling exports and 46 calendar inputs.
+Checked separate histories from 132 and 183 cycling records.
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.014s
+
+OK
+.............
+----------------------------------------------------------------------
+Ran 13 tests in 0.007s
+
+OK
+Verified A07 calibration sensitivity and A11, including 6 outputs.
+Verified 9 files. 95 profile groups, 224 policies, 7 lower bounds.
+Use --source to check the raw inputs, lifetime ranks and group 3 minus 2 contrast.
+Verified 8 outputs for 69 rests, 34 shared conditions.
+Use --source to fit the models and check timing against the original records.
+Verified 9 outputs. 180 rests, 78 changed labels with references, 107 forecasts.
+Use --source to repeat raw charge integration, voltage extraction and model fitting.
+Verified 6 outputs from two April channels.
+Proved minimax error ratio between 0.100598372745 and 0.100598372746.
+Checked 1806 curves on 248 rests and four error budgets.
+Use --solve for the full search, or --source to also rebuild centered observations.
+Verified 100 fixed-schedule brackets and 25 continuous-time lower bounds.
+Minute 46 interpolation cross-check in mV 1.107302631017
+Checked 247 complete and 248 total rests. Zero of seven files passed both forecast criteria.
+Verified 992 model comparisons across 248 rests. Four exclusions persist at 100 microvolts with no amplitude cap.
+Verified 175 schedule bounds and three incompatibility results for common model parameters.
+Checked 248 current histories and 7438 temperature observations. All four C14 exceptions have nonnegative forced response.
+Verified four unbounded-slope tests and 48 temperature sensitivity checks.
+Checked 12 slope-ratio brackets and 244 linear controls.
+Verified both coefficient signs and all retention factors in eight model checks.
+Checked 224 profiles and 256 equal-multiset pairs with 4 exact ties.
+Checked 4 diffusion and resistance certificates.
+Numerical residual 0.00127670
+Numerical residual 0.00117275
+Numerical residual 0.00452833
+Numerical residual 0.01723769
+Verified 54 ceiling comparisons and 2016 finite-sphere peaks.
+Verified 838 + 795 intervals and the near-limit loss floor.
+Checked twelve radial PDE discretizations and six separate refinements.
+Checked 54 size cases and 48 common-surface solves.
+Checked 30 linear interface cases at two resolutions.
+Checked 27 diffusivity cases, 3 with wider bounds, and a terminal-value counterexample.
+Checked 72 nonlinear cases at two resolutions and the C31 linear limit.
+Checked 544 continuous comparisons and 96 fixed durations.
+Checked 68 shape envelopes and 16 inserted points.
+Checked three loads, eight pairs of completions and 900 interval bounds.
+Checked two mass conventions, ten throughput cases and eight core scenarios.
+Verified 32 discrete linear programs and dual residuals.
+Checked 54 spectral solutions. Largest FV difference 0.00040367328583723605 and largest spectral refinement 0.0013401159334378576
+Constant-current witness, upper 2.6393425454052304 versus linear lower 2.865329512893983
+Verified C35, 7 rows at 8 diffusion lengths.
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.377s
+
+OK
+Verified C36, 168 hypothetical D32 cases.
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.547s
+
+OK
+Verified C37, 24 conditional cases and 16 stroke checks.
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.631s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.012s
+
+OK
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.077s
+
+OK
+Checked 75 claim records, relative Markdown paths and 8 figures.
+Checked 26 Node.js analyses.

@@ -1,6 +1,6 @@
 __pycache__/
 
-# Keep unpublished work outside this checkout. These are backup exclusions.
+# Exclude credentials and unrelated confidential material from public history.
 /private/
 /confidential/
 *.pem

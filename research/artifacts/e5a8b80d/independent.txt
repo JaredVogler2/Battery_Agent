@@ -1,0 +1,2 @@
+Verified all Wh and Ah means in 115 pairs and both voltage changes in 220 traces.
+Confirmed all 15 gain/voltage scenarios including both repeats.

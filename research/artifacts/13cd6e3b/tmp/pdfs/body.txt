@@ -1,0 +1,829 @@
+BATTERY AGENT      /   MATERIALS AND MEASUREMENTS                                                  28 DEC 2026
+
+
+
+
+Can one discharge law explain two powders across six rates?
+
+C60-62 · 28 December 2026 · Exploratory secondary analysis and a mathematical test
+Analysis plan · Shift comparisons · Mass bounds · Robustness · Tests
+
+Main finding
+Differences in particle sizes and a common weighing error per powder cannot reproduce the twelve NMC811
+block averages under a broad class of monotone discharge laws. At least one average must miss by more
+than 4.36 mAh/g, even with arbitrary positions inside the assumed size channels, rounded powder shares
+and a generous allowance for mass error. The same test excludes exact agreement for all 25 ways to compare
+individual cells across the powders.
+A separate multiplier on the effective discharge rate has a different signature. With a factor of 0.685 for
+powder B and no change in reported capacity, one common law fits all twelve means exactly. This
+construction needs flexible diameter locations and a response with sharp changes. Its twelve chosen steps
+cannot even be refitted to any of the 25 paired deletions. It demonstrates how much a fit can hide. It does
+not measure an intrinsic speed, a facet effect or a new material property.
+
+Data and prior observation
+Li et al., Nature Communications (2025) studied crystal facets, kinetics and transport. In the source workbook
+we use Supplementary Fig. 17 for agglomerate size and volume and Supplementary Fig. 23 for half-cell
+capacities, with panel assignments from the supplement, pp. 18 and 24. A denotes isotropic, B anisotropic
+core-shell. See the source audit for the conflicts in the separate Figure 4g and 4h export. Those two panels
+supply no primary outcome here. Confirmation of the mapping and current schedule is still needed.
+Within each cell, average the ten consecutive discharges at each of 0.1, 0.5, 1, 3, 5 and 10 C, then give the
+five cells equal weight. The repeated 0.1 C block tests history. On the outbound sequence, the B minus A
+contrast grows from 1.28 to 62.60 mAh/g. C57 found that opposite mass errors just over 0.50% per arm
+could admit a fit to the last rate by itself in a permissive model. That earlier test allowed an abrupt rate
+effect independent of diameter scaling. Here we require one law across rates. The data and prior contrasts
+were known at planning. The contrasts, placements and shift values below were selected after inspection.
+Treat volume as active mass within each powder, a constant-density assumption. Set boundaries at geometric
+midpoints between reported diameters in micrometres and extrapolate the end half-channels using adjacent
+log spacing. Each group may distribute its mass differently inside the same channel. Nominal fits normalize
+each reported histogram separately. The rounding stress allows each entry, including reported zeros, to move
+by 0.005 percentage points subject to nonnegativity and a 100% total. It covers reporting precision only. The
+true interval convention, accessible mass and relative densities are unknown.
+
+C60 · An adjustable effective rate
+First fix both mass scales. Put ℎ𝐴 = 1, ℎ𝐵 = ℎ > 0. At nominal rate 𝑟, predict the mean as
+
+
+                                𝑞𝑖𝑟̂ = 𝐸𝑖 𝑓(ℎ𝑖 𝑟𝑑𝑝 ),     0 ≤ 𝑓 ≤ 280,   𝑓 nonincreasing.
+
+For similar shapes at fixed material properties, 𝑝 = 1 represents a current per surface area scale and 𝑝 = 2 a
+diffusion time scale. Both simplify electrode transport. They assume additive delivered capacities and omit
+a common dynamic voltage cutoff. We minimize the largest absolute error among the twelve reported means,
+in mAh/g.
+
+                             Diameter information Power Equal rate factors Best shifted fit
+                          Label values                  1 29.399963-29.399964 1.507304-1.507305
+                          Label values                  2 29.288813-29.288814 5.990019-5.990020
+                          Inside channels               1   At least 19.764280         Exactly 0
+                          Inside channels               2   At least 17.864481 0.130578-0.131450
+
+
+
+
+Working papers   C60–C64, M13–M14   13cd6e3b                                                                 1
+BATTERY AGENT      /   MATERIALS AND MEASUREMENTS                                                      28 DEC 2026
+
+
+
+
+These bounds use nominal shares. The squared-diameter limitation already occurs for A alone. Moving B
+along the rate axis cannot repair that discrepancy. The 0.13 lower bound for uncertain positions is small
+compared with the effect of cycling history. The observations cannot choose between surface control and
+diffusion.
+
+Proof and construction
+
+Any bounded nonincreasing response on a finite ordered set of loads is a sum of downward steps with
+nonnegative heights totalling at most the capacity ceiling. At a threshold, the vector 𝑣 of mass fractions
+passing the threshold has one component per observation. Equal loads enter together. For any vector 𝑤 and
+target 𝑦, a lower bound on the uniform error is
+
+                                       𝑤 ⋅ 𝑦 − 280 max(0, sup𝑣 𝑤 ⋅ 𝑣)
+                                                                      ,          𝑤 ≠ 0.
+                                                  ∑𝑗 |𝑤𝑗 |
+
+This follows by applying the contrast to every step, then bounding the effect of the residuals. To cover
+arbitrary ℎ, square the load so all channel edges and rate ratios can be handled with rational arithmetic.
+Over a closed interval of ℎ2 use the low end to maximize B’s passing mass and the high end to minimize it.
+Unknown positions give upper and lower cumulative mass from channel starts and ends. At any threshold
+maximize the contrast over that box, taking the upper bound for positive weights. This may combine
+placements or shifts that cannot coexist, so it only gives an exclusion. The finite sweep includes all upward
+and downward events, with the state just before a tie represented by the preceding interval. A zero lower
+endpoint and an infinite upper endpoint give conservative limiting boxes. The cover spans every positive
+ratio.
+We use linear programming to propose contrasts and step heights. Exact fractions check the proposed lower
+bounds, all constructed errors and the ceiling. At fixed label diameters the step states are attainable. For
+uncertain diameters, the stored trials instead encode model thresholds and relative allocation choices. For
+each channel, split 𝑑2𝑝 at every interior squared threshold divided by (ℎ𝑖 𝑟)2 . Put mass at the midpoints of
+the resulting intervals, with the listed relative weights or all in the first interval by default. A particle keeps
+its position for all six rates. We located candidate thresholds by alternating searches over step heights and
+within-channel allocations. Only the final witnesses are needed for verification.
+For 𝑝 = 1 the resulting twelve threshold vectors form a nonsingular square matrix. Solving for the heights
+with rational elimination gives all positive entries, smallest about 0.106, with sum 216.6513 mAh/g. Direct
+substitution gives zero residual. No sample lies on a jump, so each jump could also be smoothed over a
+suﬀiciently narrow unsampled interval. No slope bound was imposed. For 𝑝 = 2 eight steps suﬀice for the
+stated upper error. Shifting B while relocating its particles to keep the same threshold indicators preserves
+each fit over a nonzero interval. For each occupied piece the preceding squared cut must remain below the
+upper channel limit and the next cut above the lower one. Intersecting these requirements yields, for example,
+0.68496 ≤ ℎ ≤ 0.68504 for the exact construction. This is a suﬀicient range, with no claim of uniqueness.
+We froze the first construction’s positions and twelve step locations and solved again for all heights separately
+for each cell pairing and each deletion of one cell per group. None of the 25 pairings or 25 deletions permits
+this same basis to interpolate the new targets within the constraints. Other locations or more steps may still
+work. This is a sensitivity analysis on previously used data.
+
+C61 · A weighing error changes two quantities
+If the same estimated active mass set the current and normalized the capacity, the ratio 𝑔𝑖 of estimated to
+true mass multiplies both reported quantities to obtain their corrected values. Let 𝑘 = 𝑔𝐵 /𝑔𝐴 , let 𝐶 be the
+physical capacity ceiling and take 𝐻 ≥ 𝐶/𝑔𝐴 . Use any common function 𝐹 in the box [0, 𝐶], nonincreasing
+in each argument, with
+
+
+                                               𝑔𝑖 𝑞𝑖𝑟 = 𝐸𝑖 𝐹 (𝑔𝑖 𝑟𝑑, 𝑔𝑖 𝑟𝑑2 ).
+
+This includes arbitrary monotone interactions and every single power 1 ≤ 𝑝 ≤ 2 by combining arguments
+as 𝑥2−𝑝 𝑦𝑝−1 . It requires neither differentiability nor a known rate curve. It still imposes a common size
+scaling. An independent time scale, powder-dependent slopes, common electrode cutoff, spatial concentration
+gradients or rate history could violate this model.
+
+
+
+Working papers   C60–C64, M13–M14   13cd6e3b                                                                     2
+BATTERY AGENT       /   MATERIALS AND MEASUREMENTS                                                           28 DEC 2026
+
+
+
+
+Two inequalities for all such functions
+
+Write 𝐴𝑟 , 𝐵𝑟 for reported block averages. Suppose the predictions in reported units differ by at most 𝑒 per
+average. For a diameter cut 𝑑, let 𝑈𝑖 (𝑑) maximize the mass of channels whose left boundary is at most 𝑑,
+and let 𝐿𝑖 (𝑑) minimize the mass of channels ending strictly below 𝑑. Use the rounded-share constraints for
+each extreme. Maxima of the following contrasts, including a possible value zero, are bounded by
+
+                                 5          3
+                                                        √              √
+                                 8 𝑈𝐴 (𝑑) + 8 𝑈𝐴 (𝑑/        5) − 𝐿𝐵 (𝑑/ 0.98) ≤ 𝑆 = 0.00129375,
+                                             √
+                            𝑈𝐵 (𝑑) − 0.24𝐿𝐵 ( 10𝑑) − 0.985𝐿𝐴 (0.89𝑑) ≤ 𝑇 = 0.00120000.
+
+Only upward jumps of positive terms need checking. At a tie, count the positive mass and omit the tied
+negative mass. This convention can only enlarge an upper bound.
+To see why these are relevant, fix a capacity level and ask which diameters achieve at least this level. Each
+qualifying set is an initial interval. For 𝑘 ≤ 0.98, denote the supremum
+                                                                       √      of the qualifying A diameters at 0.1
+C by 𝑑. The qualifying A diameters  √     at 0.5 C  cannot  exceed  𝑑/   5. Indeed  a qualifying particle at 0.5 C
+would
+   √   still qualify if enlarged by   5 at 0.1 C, since neither load increases.  B at 0.1 C qualifies up to at least
+𝑑/ 0.98, apart from a possible endpoint. This gives the first contrast.
+                                                                                                             √
+For 𝑘 ≥ 0.89 let 𝑑 instead be the qualifying limit for B at 10 C. B at 1 C qualifies through at least 10𝑑,
+and A at 10 C through at least 0.89𝑑, again allowing open endpoints. This gives the second contrast. Empty
+anchor sets have no positive contribution. Infinite limits follow by monotonicity. Integrate the indicators
+from zero to 𝐶 and divide by 𝑔𝐴 . Every block error costs at most its absolute coeﬀicient times 𝑒.
+Define
+                 𝑃 = 58 𝐴0.1 + 38 𝐴0.5 − 𝐻𝑆,        𝑌 = 𝐵0.1 ,   𝑍 = 𝐵10 − 0.24𝐵1 ,    𝑋 = 0.985𝐴10 + 𝐻𝑇 .
+
+We obtain
+                                    𝑃 − 𝑘𝑌                                𝑘𝑍 − 𝑋
+                            𝑒≥                   (𝑘 ≤ 0.98),      𝑒≥                   (𝑘 ≥ 0.89).
+                                     1+𝑘                               0.985 + 1.24𝑘
+
+The first bound decreases with 𝑘, the second increases. Split all positive ratios at any 𝑘0 in the overlap.
+Use the smaller of the two values at 𝑘0 as a universal lower bound. Rational bisection locates a useful split.
+Validity requires only that the split is in the overlap. The hand-sized contrasts were selected after exploring
+numerical separations on these data. They need not be optimal.
+
+What this rules out
+
+At 𝐻 = 640, the low-rate test demands 𝑘 ≥ 0.97866 in its domain for an exact fit. The high-rate test demands
+𝑘 ≤ 0.83560 in its domain. No positive ratio works. A split near 0.93864 gives 𝑒 > 4.3637 mAh/g. For
+example, this covers 𝐶 ≤ 320, 𝑔𝐴 ≥ 0.5 and any positive 𝑔𝐵 . For 𝑔𝐴 = 𝑔𝐵 = 1 and 𝐶 = 280, the second
+inequality alone gives 𝑒 > 6.9184. With both gains within 1% of unity and 𝐶 = 280, use 𝐻 = 320 and
+𝑘 ≥ 99/101 to get 𝑒 > 6.1548. The gap concerns at least one average. It does not estimate cell variability or
+the likelihood of the model.
+A separate horizontal multiplier ℎ on B changes the second inequality’s domain to 𝑘ℎ ≥ 0.89 while leav-
+ing its capacity coeﬀicients unchanged. Thus for the 1% mass case, fitting within 6 mAh/g requires ℎ <
+0.89(101/99) < 0.908 under these assumptions. This is a necessary condition. The exact example at 0.685
+shows suﬀiciency at one candidate value.
+
+
+
+
+Working papers   C60–C64, M13–M14     13cd6e3b                                                                         3
+BATTERY AGENT      /   MATERIALS AND MEASUREMENTS                                                   28 DEC 2026
+
+
+
+
+C62 · Replication and history sensitivity
+For rounded shares and 𝐻 = 640, we obtained these conservative lower bounds on maximum error, in mAh/g.
+Each test allows its own gains, placements and law. For the two sets of 25 comparisons the table gives the
+smallest bound across the set.
+
+Low-rate comparator                          Group means     All cross-group pairs           Delete one per arm
+Initial 0.1 C                                     4.3637                   1.1089                        3.2749
+Returning 0.1 C                                   4.1992                   0.8318                        3.0818
+
+
+
+The 25 comparisons share cells. They are sensitivity checks, with no independent replication claim. If the
+initial and returning 0.1 C means must both be fitted, even a separate history-free law for A misses by at
+least 1.4716 mAh/g from half its observed change. This is a direct warning against extrapolating the exact
+six-rate construction.
+
+  Error needed to accommodate both powders                                                 mAh/g
+
+
+                  Fixed masses, H = 280                                                             6.92
+
+
+                       Within 1%, H = 320                                                           6.15
+
+
+                        Any ratio, H = 640                                                          4.36
+
+
+
+Figure 1. Minimum guaranteed mismatch for at least one of the twelve means under three mass allowances,
+with uncertainty in shares and diameter locations. These are lower bounds on model error. The independent
+shift in C60 changes a different quantity.
+
+Relation to prior work and testable next step
+Published work on multi-particle intercalation, diffusion-limited rates, characteristic times, electrode loading
+and reaction-limited scaling already motivates these rate variables. We screened indexed abstracts. The
+proposed contribution is a distribution-based incompatibility test separating a shared weighing error from an
+independent shift of the rate axis. Priority remains open, especially for equivalent tests in shape-constrained
+regression and distributional moment bounds.
+Repeat on new powder lots with verified active masses, independently logged currents, measured size fractions
+and matched electrode loading and porosity. Randomize the rate sequence across cells and revisit reference
+rates. Use the contrasts above unchanged and report each exclusion margin against independently estimated
+uncertainty. Test any inferred horizontal shift on held-out rates. Individual-particle measurements, including
+contact resistance and a separate diffusion measure, are needed before a mechanism can be assigned.
+
+Reproduction
+Use Python 3.10+, NumPy, SciPy and openpyxl. The shared reader verifies SHA-256 of the source and
+checks the sheet layout. The article carries CC BY-NC-ND 4.0. The repository supplies original analysis,
+model witnesses and aggregate calculations. Obtain the workbook from the publisher. Add –write to either
+calculation to rebuild its three tables. The error intervals in the shift table round outward. Other tables
+round to nearest for display. Solver versions can change the proposed weights, partition or last digits.
+python3 -B projects/charging/tests/test_rate_scaling.py
+host=https://pmc-oa-opendata.s3.amazonaws.com
+curl -fL $host/PMC12635391.1/41467_2025_65068_MOESM5_ESM.xlsx -o /tmp/li.xlsx
+python3 -B projects/charging/scripts/scaling_bounds.py /tmp/li.xlsx
+python3 -B projects/charging/scripts/rate_collapse.py /tmp/li.xlsx
+export LI_FACET_WORKBOOK=/tmp/li.xlsx
+python3 -B projects/charging/tests/test_rate_scaling.py
+
+
+
+
+Working papers   C60–C64, M13–M14   13cd6e3b                                                                   4
+BATTERY AGENT      /   MATERIALS AND MEASUREMENTS                                                   28 DEC 2026
+
+
+
+
+Can one effective particle length explain both charge transfer and sodium
+transport?
+
+C63-64 · 28 December 2026 · Exploratory analysis of 16 individual Prussian blue particles
+Plan and follow-ups · Analysis · Tests · Joint bounds
+
+Finding
+Even if each particle is given its own freely fitted length, no common choice of the tested geometry
+and transport laws reproduces the 16 reported impedance fits within a factor of three on every
+component. The minimum tolerance is approximately 3.15521 over the broad power-law family below.
+The strongest conflict is already present in the two fitted diffusion-element parameters. Allowing arbitrary
+particle-specific charge-transfer kinetics alone cannot resolve it.
+The conclusion is sensitive to uncertain observations. After removing the most favorable two particles, a factor
+of 1.81463 suﬀices for the broad family. Only one of 120 such deletions allows a twofold fit. A conventional
+self-similar geometry with diffusion length proportional to particle length still needs a factor above three
+after every double deletion. These are discrepancies required of fitted circuit components. They are neither
+measurement precision estimates nor intrinsic kinetic rate ratios.
+
+Independent data and measurement scope
+Brian Roehrich and Lior Sepunaru, Impedimetric Measurement of Exchange Currents and Ionic Diffusion
+Coeﬀicients in Individual Pseudocapacitive Nanoparticles, ACS Measurement Science Au 4, 467-474 (2024).
+Article · Supporting information, Figure S4 and Table S1, pp. 6-7. The article carries CC BY 4.0. This
+analysis extracts fitted parameters, transforms units and computes new aggregate checks. The original
+authors did not endorse it.
+The authors studied individual Prussian blue particles on glassy carbon with an aqueous NaCl electrolyte
+using scanning electrochemical cell microscopy and impedance spectroscopy. Their original result was sub-
+stantial dispersion in estimated exchange current density and sodium diffusivity, with little association with
+particle size. They also report unstable contacts and exclusions, discuss possible series contact resistance and
+note two imprecise diffusivity points. We test how much discrepancy remains even if the true active length
+differs from the measured size. This independent system tests a geometric explanation motivated by C56-57.
+It cannot resolve lithium nickel manganese cobalt oxide facet kinetics. See also Günther et al. (2026) on
+secondary particle size and transport in NMC622.
+We used all 16 Table S1 records. Only published parameter estimates are analyzed. There is no refit of the
+complex spectra, independent replicate batch, fit covariance matrix in the table or separate measurement of
+electrically active footprint. A summary of the original work and the table were known when the plan was
+written. The continuum test and contact stresses are follow-ups.
+Related evidence helps distinguish the relevant length scales. Niu et al. (2022) studied optical impedance
+of Prussian blue particles and reported a surface charging depth of roughly two unit cells across sizes. A
+charging layer and the diffusion length in a circuit model need not coincide. Min et al. (2023) address size-
+independent times in polycrystalline particles and Wei et al. (2020) examine heterogeneous electrical contacts.
+These comparisons motivate the alternative models. None supplies an error budget for the present table.
+
+Reading the fits
+
+Let 𝑢, 𝑣 be the two SEM side estimates, 𝐴 = 𝑢𝑣, 𝑅𝑐𝑡 charge-transfer resistance, 𝐶𝑑 intercalation capacitance
+and 𝑅𝑑 diffusion resistance. Both resistances use GΩ and capacitance uses pF. The paper uses
+
+                                               𝑅𝑇 /𝐹                         ℓ2
+                                      𝑗0 =           ,   𝜏 = 𝑅 𝑑 𝐶𝑑 ,   𝐷=      .
+                                               𝐴𝑅𝑐𝑡                          3𝜏
+
+Use SI units in the equations. The study probes the Prussian white to Prussian blue transition with a 50
+mV peak-to-peak multisine at 18 frequencies spanning 1 Hz to 1 kHz. The numerical product of the two
+diffusion-element columns gives milliseconds. The source uses ℓ = 20 nm throughout. Hence 𝐷 is derived,
+as is 𝑗0 . We do not count either as new evidence. Multiplying side lengths for area is distinct from the
+arithmetic mean side length used on the paper’s figure axes.
+
+
+Working papers   C60–C64, M13–M14   13cd6e3b                                                                   5
+BATTERY AGENT      /   MATERIALS AND MEASUREMENTS                                                              28 DEC 2026
+
+
+
+
+Extraction audit. We read the embedded table image by matching identical rasterized digits, checking all
+seven selected columns visually and pinning a checksum of the recognized text. Half a displayed unit in each
+resistance, capacitance and derived column permits all 16 diffusion estimates. With printed side lengths, the
+common thermal voltage compatible with the reported currents and rounded resistances spans 25.675-25.707
+mV, consistent with 25.693 mV. That check cannot validate the physical contact area.
+
+C63 · What predicts a withheld fit?
+Group particles by identical unordered pairs of measured side lengths, giving 14 groups. Withhold a whole
+group, estimate the median of log(𝑌 /𝑋) on every other particle, then add it to log 𝑋 in the withheld group.
+Use each particle exactly once for scoring. No power is fitted. The typical factor is the exponential of the
+mean absolute natural-log error. The worst factor exponentiates the largest such error.
+
+                                   Target                Multiplier 𝑋 Typical factor Worst factor
+                                   Conductance 1/𝑅𝑐𝑡 Constant                    1.718      8.630
+                                                     Footprint 𝐴                 1.693      6.858
+                                                      2/3
+                                                     𝐶𝑑                          1.539      3.688
+                                                     𝐶𝑑                          1.931      5.398
+                                   Diffusion time 𝜏  Constant                    2.681     26.035
+                                                     Footprint 𝐴                 2.623     11.718
+                                                      2/3
+                                                     𝐶𝑑                          2.305     20.534
+
+
+                                                                           2/3
+Scores · Deletion stresses. If 𝐶𝑑 tracks accessible volume, 𝐶𝑑 could track area or squared length. It has
+the lowest mean absolute log error for both targets, although footprint has the lower worst error for time.
+Repeating the group holdout after each double deletion, the capacitance proxy beats footprint on average
+error in 106 of 120 comparisons for conductance and 118 for time. The deletion subsets overlap and provide
+no independent significance test.
+This is a comparison conditional on other fitted quantities for the withheld particle. Capacitance and transfer
+resistance came from the same spectrum, and the time target explicitly multiplies by capacitance. The time
+comparison in particular can benefit from shared fit errors. It cannot support using a known electrode size
+to forecast transport performance. We therefore test the three underlying fitted components directly.
+
+C64 · A joint test allowing unknown effective sizes
+Let 𝐿𝑖 > 0 be an arbitrary effective size. Each fitted column 𝑋𝑖𝑗 has one common scale 𝑎𝑗 > 0 and one power
+                      𝑝
+𝑝𝑗 in the model 𝑎𝑗 𝐿𝑖 𝑗 . Assume conductance proportional to area. If capacitance tracks volume and the
+diffusion path scales as length at common diffusivity, then 𝑅𝑑 = 𝜏 /𝐶𝑑 scales inversely with length. We also
+test constant diffusion depth with volume capacitance, and a fixed-thickness active layer with area capacitance
+and constant diffusion time.
+
+                   Powers for                                       Best after one                          Length fixed to
+                                                                                                                       √
+Law                𝑅𝑐𝑡 , 𝐶𝑑 , 𝑅𝑑                   Free length            deletion       Best after two                  𝑢𝑣
+Self-similar    -2, 3, -1                               7.198                4.807                  3.030           18.032
+Fixed diffusion -2, 3, -3                               3.155                2.877                  1.874           29.644
+depth
+Area only       -2, 2, -2                               3.155                2.877                  1.906           19.803
+
+
+
+Values are the least factor 𝐾 ≥ 1 allowing each model prediction to fall between the printed lower endpoint
+divided by 𝐾 and the upper endpoint times 𝐾. Before that expansion allow independent rounding of ±0.005
+GΩ for 𝑅𝑐𝑡 , ±0.005 pF for 𝐶𝑑 and ±0.0005 GΩ for 𝑅𝑑 . This is generous about possible error correlations
+but ignores fit uncertainty beyond the stated tolerance. The joint table also reports point estimates and a
+±10% SEM length sensitivity. For the self-similar law, the two-column tests require factors 1.874 for 𝑅𝑐𝑡 , 𝐶𝑑 ,
+5.156 for 𝑅𝑐𝑡 , 𝑅𝑑 and 7.198 for 𝐶𝑑 , 𝑅𝑑 .
+
+
+
+
+Working papers   C60–C64, M13–M14       13cd6e3b                                                                          6
+BATTERY AGENT      /   MATERIALS AND MEASUREMENTS                                                              28 DEC 2026
+
+
+
+
+Why the tolerance is sharp
+
+Set 𝛿 = log 𝐾. Divide the logs of both endpoints of each observation by its power and sort the two results
+into [𝑙𝑖𝑗 , ℎ𝑖𝑗 ]. Write 𝑤𝑗 = 1/|𝑝𝑗 |, 𝑟𝑖 = log 𝐿𝑖 , 𝑧𝑗 = log(𝑎𝑗 )/𝑝𝑗 . Feasibility requires
+
+
+                                               𝑙𝑖𝑗 − 𝑤𝑗 𝛿 ≤ 𝑟𝑖 + 𝑧𝑗 ≤ ℎ𝑖𝑗 + 𝑤𝑗 𝛿.
+
+A measured size constraint is one extra log column with weight zero. Its offset can be fixed to zero by shifting
+all row effects and offsetting all columns. For a row to admit a common value, every lower endpoint for 𝑟𝑖
+must be at most every upper endpoint. Taking the strongest inequalities across particles gives
+
+
+                                𝑧𝑗 − 𝑧𝑘 ≥ 𝐸𝑗𝑘 − (𝑤𝑗 + 𝑤𝑘 )𝛿,          𝐸𝑗𝑘 = max(𝑙𝑖𝑗 − ℎ𝑖𝑘 ).
+                                                                                𝑖
+
+
+Summing around any directed cycle eliminates the column effects. Thus the exact minimum 𝛿 is the larger
+of zero and
+
+                                                             ∑(𝑗,𝑘)∈𝒞 𝐸𝑗𝑘
+                                                      max                   .
+                                                       𝒞      2 ∑𝑗∈𝒞 𝑤𝑗
+
+It suﬀices to enumerate simple cycles on the three or four columns. At this value there is no positive cycle
+in the lower constraints. The longest path distances from a zero source give feasible offsets, and every row
+then has a nonempty interval. The script constructs and verifies them. This uses the standard difference-
+constraints criterion. A cycle and a feasible fit give the lower and upper certificates independently. Pairwise
+tests alone could miss longer cycles.
+
+Can a different size exponent save the explanation?
+
+Allow 𝐶𝑑 ∝ 𝐿𝑞 with 2 ≤ 𝑞 ≤ 3 and 𝑅𝑑 ∝ 𝐶𝑑−𝜃 with 0 ≤ 𝜃 ≤ 1. Hence 𝜏 ∝ 𝐶𝑑1−𝜃 can grow with accessible
+inventory or stay constant. This is a family of common power laws. It permits a wider range than the two
+fixed depth assumptions. A fixed exponent across particles still excludes independent variations in shape,
+wetting, depth and microscopic rate.
+For either resistance 𝑅 ∝ 𝐶𝑑−𝑠 , write 𝑡 = 𝑠/(1 + 𝑠). For 𝑅𝑐𝑡 this gives 𝑠 = 2/𝑞 and 0.4 ≤ 𝑡 ≤ 0.5. For 𝑅𝑑
+it gives 𝑠 = 𝜃 and 0 ≤ 𝑡 ≤ 0.5. With minus and plus denoting printed rounding limits, a common prefactor
+requires for every pair 𝑖, 𝑘
+
+                                                                          −
+                                                1             𝑅−         𝐶𝑑,𝑖
+                                         𝛿≥       [(1 − 𝑡) log 𝑖+ + 𝑡 log + ] .
+                                                2             𝑅𝑘         𝐶𝑑,𝑘
+
+This follows by bounding the ratio of 𝑅𝐶𝑑𝑠 by 𝐾 2(1+𝑠) . Minimize the maximum of these aﬀine functions and
+zero over each allowed interval. The upper envelope’s endpoints and breakpoints suﬀice. The larger of the
+two separate minima is a lower bound for a simultaneous fit. It relaxes the requirement that both pairs use
+the same corrected capacitance.
+Continuum results. For each deletion count the minimum lower bound across subsets matches an explicit
+joint fit to numerical tolerance. An attaining example uses 𝑞 ≈ 2.74596, 𝜃 = 1. Other exponents may tie.
+This is a witness selected on the same data and has no interpretation as an estimated dimension.
+
+Removed                                            Subsets             Smallest joint factor Subsets requiring over twofold
+None                                                     1                          3.15521                              1
+One                                                     16                          2.87680                             16
+Two                                                    120                          1.81463                            119
+
+
+
+The exceptional double deletion removes data rows 2 and 3 of Table S1, counting from one below the header.
+They are the two highest tabulated diffusivity estimates. We make no claim about which fit errors are genuine.
+A selection of two rows because they weaken a result is a stress test only.
+
+
+
+Working papers   C60–C64, M13–M14   13cd6e3b                                                                             7
+BATTERY AGENT      /   MATERIALS AND MEASUREMENTS                                                     28 DEC 2026
+
+
+
+
+Separating contact uncertainties from intrinsic kinetics
+Let ℎ𝑖 be the fraction of the estimated footprint actually in contact and 𝜌𝑖 the fraction of fitted transfer
+resistance attributable to a series contact. Under a common thermal voltage,
+
+                                                                           𝑅𝑇 /𝐹
+                                                     𝑃𝑖 = 𝑅𝑐𝑡,𝑖 𝐴𝑖 =                   .
+                                                                       𝑗𝑖 ℎ𝑖 (1 − 𝜌𝑖 )
+
+For positive interval observations 𝑃𝑖 ∈ [𝑎𝑖 , 𝑏𝑖 ] the least possible largest-to-smallest ratio is 𝑆 =
+max(1, max𝑖 𝑎𝑖 / min𝑖 𝑏𝑖 ). Clipping to the narrowest intersecting range attains it. If ℎ𝑖 ≥ ℎ∗ and
+𝜌𝑖 ≤ 𝜌∗ , the intrinsic density ratio must be at least max(1, 𝑆ℎ∗ (1 − 𝜌∗ )). The bound is sharp if nuisances
+vary independently, since the product of coverage and the noncontact resistance share fills the interval from
+ℎ∗ (1 − 𝜌∗ ) to one.
+Contact and path sensitivities. At printed dimensions and with resistance rounding, 𝑆 = 17.79. With equal
+intrinsic density and full contact area, the series share must reach at least 94.38% somewhere. With no
+series term, at least one contact must use 5.62% or less of its footprint. If coverage is at least half and series
+resistance contributes at most half everywhere, the density ratio must reach 4.45. Combining ±10% length
+uncertainty and favorable removal of two particles leaves no required density variation under that same stress.
+None of these nuisance bounds was measured.
+If instead diffusivity is common, the relative path length ℓ𝑖 /√𝐴𝑖 must vary as √𝑅𝑑,𝑖 𝐶𝑑,𝑖 /𝐴𝑖 . Its minimum
+spread is 8.25-fold, or 4.17-fold allowing ±10% SEM length and the most favorable two removals. The deletion
+sets for different questions may differ. Neither contact nor path variation is identified from the circuit fit
+alone.
+
+ Best attainable tolerance on individual impedance components
+                                          Self-similar geometry        Free exponents
+
+                                                                                           7.20×
+                       All 16 particles
+                                                                                           3.16×
+
+                                                                                           4.81×
+                             Omit one
+                                                                                           2.88×
+
+                                                                                           3.03×
+                             Omit two
+                                                                                           1.81×
+
+
+
+
+Figure 2. Removing two particles can bring the broader family below a factor of two. Each bar shows the
+best subset for that particular test. The two families need not select the same subset.
+
+Decision and replay
+Keep the joint inconsistency as a quantitative challenge to single-length models. A direct test needs repeated
+spectra with parameter covariance, separately measured three-dimensional active volume, contact coverage
+and an independent charge or diffusion measurement on the same particles. Validate the capacitance proxy
+on a new batch before using it to compare materials. No cell-level performance, safety or charging-speed
+improvement follows.
+Run from the repository root. Offline tests use the Python 3.10+ standard library. The calculation adds
+PyMuPDF (tested with 1.26.6) and verifies the pinned supplement with SHA-256
+0a4910fd1f9f72b1bdf534a3224726541e8acec72b5b9e9290a543de92e02455.
+It checks all seven aggregate CSVs. Add --write to regenerate them. The optional last command inde-
+pendently solves nine full-data regressions and the favorable deletion witness with NumPy and SciPy linear
+programming. The tolerance proof is analytic. The numerical implementation uses floating point and checks
+primal agreement in log units to 10−11 .
+python3 -B projects/charging/tests/test_particle_kinetics.py
+host=https://pmc-oa-opendata.s3.amazonaws.com
+curl -fL $host/PMC11342456.1/tg4c00017_si_001.pdf -o /tmp/pbsi.pdf
+python3 -B projects/charging/scripts/particle_kinetics.py --supplement /tmp/pbsi.pdf
+export PB_TABLE_S1=/tmp/pbsi.pdf
+python3 -B projects/charging/tests/test_particle_kinetics.py
+
+
+
+
+Working papers   C60–C64, M13–M14         13cd6e3b                                                              8
+BATTERY AGENT      /   MATERIALS AND MEASUREMENTS                                                   28 DEC 2026
+
+
+
+
+Can polarization explain the sodium inventory discrepancy?
+
+M13-14 · 28 December 2026 · Exploratory secondary analysis of matched full-cell curves
+Plan and extensions · Analysis · Offline tests · Inventory model and derivation
+
+Finding
+In Qin and colleagues’ two full-cell histories, the gap between charge and discharge voltage depends strongly
+on where it is measured. At 5 mAh/g back from the charged endpoint, the gap grew by at least 85.9 mV in
+control and 116.6 mV with oxalate compared with the branch switch. That pattern contradicts a single
+resistance acting on a reversible curve at fixed current under the matching assumptions below.
+Allowing a different constant discharge loss for each cell and cycle, with the losses differing by at most 250
+mV within each pair, still leaves the M12 inventory conflict in 97 of 97 matched discharges. When we
+instead allow the equilibrium voltage to lie anywhere between the two measured branches, the number with a
+certified conflict falls to 45 of 97, or 43 with additional capacity misalignment. These counts allow ±20 mV
+per voltage reading. The broader model leaves every late-cycle comparison unresolved. It does not establish
+a physical fit for those cycles.
+The clearest new prediction concerns the size of any explanation based on polarization. With ±5 mV recording
+error and up to 250 mV difference in midrange loss, the inventory interpretation requires more than 90 mV
+of within-discharge variation in at least one arm of every pair. This is a conditional lower bound, with
+no independent measurement of the equilibrium voltage.
+
+Evidence and scope
+Nan Qin, Yifan Li and colleagues, Integrating dry-processing and pre-sodiation enables high-energy sodium ion
+batteries, Nature Communications 16, 11474 (2025). We inspected the article, supplement and Source Data.
+The authors discuss changes in electrode porosity, polarization and cycling after adding sodium oxalate. We
+test how different accounts of the voltage losses affect the charge accounting.
+Figure 7 and methods, PDF pp. 9-11, describe hard carbon (HC) paired with sodium vanadium phosphate
+(NVP), with or without sodium oxalate, and 0.2 C cycling after precycling. Each plotted history represents a
+single cell. M09 found a numerical alignment between the cycling and profile worksheets. We retain Figure
+7e cycles 𝑛 = 7, … , 103, indexed by 𝑘 = 𝑛 − 3. In Figure 7f take pair number 𝑛 − 5 starting in A for control
+and 𝑛 − 3 starting in GT for treatment. Each pair contains capacity and voltage, with a blank row separating
+charge and discharge. We reverse the charge sequence about its final recorded capacity. All specific capacities
+are in mAh/g NVP. The primary levels, models and subsequent refinements are identified in the plan. All
+voltage and capacity allowances are sensitivity assumptions. The source does not establish them as accuracy
+limits. The earlier work inspected the same cycles.
+Other electrochemical measurements provide context only. In Figure 5h the positive-electrode intermittent
+titration data give median IR drops of 12.40 and 18.45 mV for the increasing and decreasing state-of-charge
+sequences in control, and 12.10 and 13.60 mV with presodiation. Individual drops extend to 177.7 mV. We take
+positive numerical drops from columns C, F, J and M as grouped in that sheet. The Figure 5 measurements
+and symmetric-cell impedances have different test conditions from the full-cell cycling histories. We do not
+use them to set a full-cell resistance or a voltage tolerance.
+
+M13 · A within-cycle check on a constant resistance
+Define the charge coordinate 𝑞 = 𝐶 − 𝑄charge in reverse order and discharge coordinate 𝑞 = 𝑄discharge , with
+both zero at the charged endpoint. If both branches retrace identical states at equal current magnitude and
+all voltage loss is a constant 𝐼𝑅, their voltage difference must be 2𝐼𝑅 at every shared coordinate.
+Let 𝐽 denote last charge voltage minus first discharge voltage. At interior 𝑞 = 1, 5, 10, we compare the lowest
+charge voltage to the highest discharge voltage around the matched point. The charge coordinate has up to
+±0.01 mAh/g uncertainty from two rounded records and discharge up to ±0.005. Include one additional 0.01
+step on each side to capture any interpolating segment, retaining all repetitions. This lower bound requires
+that no hidden excursion leaves the range of adjacent samples. We compute differences from 𝐽 within each
+cycle before taking minima.
+
+
+
+
+Working papers   C60–C64, M13–M14   13cd6e3b                                                                  9
+BATTERY AGENT      /   MATERIALS AND MEASUREMENTS                                                        28 DEC 2026
+
+
+
+
+                       𝐽 minimum / median /
+Arm                           maximum, mV         Minimum growth at 1                  At 5                    At 10
+Control                   69.5 / 90.2 / 122.5                     85.2                 85.9                     61.9
+Oxalate                    66.1 / 76.9 / 85.9                     83.3                116.6                     92.3
+
+
+
+Voltage gaps and apparent resistance. An error of ±𝑒 mV per reading could reduce each growth by at most
+4𝑒 mV. At 𝑒 = 20 both arms retain positive growth at 1 and 5 in all cycles. At 10 the same check remains
+positive in 25 control and all 97 oxalate records.
+Using 1 C = 100 mA/g and the cycle-test NVP masses of 59.49 and 61.43 mg from Supplementary Table
+14 (p. 51) implies 1.1898 and 1.2286 mA. Dividing 𝐽 by twice those currents gives 29.21-51.48 Ω and 26.90-
+34.96 Ω respectively. These are apparent switch values. Each initial discharge voltage is repeated at the
+first positive capacity. The export has no simultaneous timestamps and current readback here. A dwell,
+incomplete current transition, residual charge polarization, interpolated first point, state drift or mismatch
+of capacities could invalidate the switch interpretation. Branch hysteresis and evolving transport losses are
+also candidates.
+
+M14 · What if the two cells have different losses?
+
+The conditional chemical test
+
+From M11-12 let 𝐽prior be the treated-minus-control excess net external charge through the previous discharge,
+distinct from the switch voltage 𝐽 . With direct charge and discharge endpoints from cycle 7 onward, allow
+±0.005 mAh/g on each endpoint. For the first six cycles reconstruct charge from the discharge and coulombic
+eﬀiciency, allowing ±0.005 mAh/g and ±0.1 percentage points. Use the lowest possible excess through each
+previous endpoint. Each tabulated mass may vary independently by ±0.005 mg.
+Let 𝑋(𝑉 ) be the difference in capacity reached at equal corrected voltage and 𝑅 its range over the tested levels.
+If the common equilibrium voltage is continuous, decreases strictly with NVP sodium and increases strictly
+with HC sodium, the two sodium-state differences at equal voltage have the same sign. With nonnegative
+excess exchangeable inventory 𝛿, one-for-one transfer and fixed stocks during each discharge, the NVP state
+difference is between zero and 𝛿 + 𝜂. The term 𝜂 allows the different HC/NVP ratios, giving the control
+access to all three native Na per NVP formula. Starting states add a constant to 𝑋, so 𝑅 ≤ 𝛿 + 𝜂.
+If all the prior excess net charge has been irreversibly lost, and there is no additional relative source of
+accessible sodium, then 𝛿 ≤ 𝑃 − 𝐽prior . Combining these gives a test for a lower bound 𝑅− on the range,
+
+                                                    low
+                                               𝐵 = 𝐽prior + 𝑅− − 𝑃max − 𝜂max .
+
+We use 44.51284 mAh/g for the maximum two-Na oxalate allowance and 3.72811 for the ratio correction,
+with unrounded numbers in code. Positive 𝐵 excludes the joint assumptions. It cannot determine how much
+missing charge is still mobile without the rest of the model.
+
+A continuous check of constant voltage shifts
+
+Write the true discharge signal as common-law voltage minus an arm-specific constant 𝜌𝑗 . A cycle can have
+its own two constants. For the switch bound, assume opposite currents of equal magnitude, identical states
+at reversal and a charge overpotential at least as large as the discharge loss. Then 0 ≤ 𝜌𝑗 ≤ (𝐽𝑗 + 2𝑒)/2.
+Passive losses alone at a common state give only 𝜌𝑗 ≤ 𝐽𝑗 + 2𝑒. The separate differential shift test below does
+not impose symmetry.
+For a control target 𝑢 the common-law level is 𝑢 + 𝜌0 . As discharge proceeds, the common-law voltage
+decreases because sodium shifts from HC into NVP. The corresponding treated target is 𝑢 + 𝜌0 − 𝜌1 . We
+cover the whole interval of differential shifts, partitioned into pieces of width at most 0.5 mV. On each
+piece [𝑙, ℎ] the possible recorded levels lie in [𝑢 − 𝑒, 𝑢 + 𝑒] and [𝑢 + 𝑙 − 𝑒, 𝑢 + ℎ + 𝑒]. As a separate check, drop
+the switch constraint and cover differential shifts from -250 to +250 mV in 2 mV pieces. This wider range is
+a stress test.
+For a target interval, bracket the first passage between the sample before the first voltage at or below the
+higher target and the first at or below the lower target. Expand by the coordinate allowance. For levels in
+
+
+
+Working papers   C60–C64, M13–M14   13cd6e3b                                                                       10
+BATTERY AGENT      /   MATERIALS AND MEASUREMENTS                                                             28 DEC 2026
+
+
+
+
+0.1 V steps from 3.6 through 2.2 V, keep only those bracketed for both arms throughout the piece. Subtract
+opposite capacity endpoints to obtain [𝐿𝑢 , 𝑈𝑢 ] for each difference. Then
+
+
+                                           𝑅− = max(0, max 𝐿𝑢 − min 𝑈𝑢 ).
+                                                                𝑢        𝑢
+
+
+Take the smallest result over the pieces. This procedure includes shifts between grid points. It can underes-
+timate the true minimum because it permits different choices within a piece for different voltages.
+
+A prediction for state-dependent polarization
+
+The wide-offset test also yields a lower bound on how strongly a discharge correction must change with state.
+Write the loss over one discharge as its midrange 𝑐𝑗 plus a residual of absolute value at most half the loss
+range. Suppose the two midranges differ by at most 250 mV and each arm’s recording error is at most 5
+mV. If both losses have range at most 𝑆 mV, use the same interval cover with total allowance 𝑒 = 5 + 𝑆/2.
+Here midrange means half the sum of the minimum and maximum loss. No functional form for the residual
+is required. Monotone equilibrium voltage ensures the true crossing remains bracketed even if the reported
+voltage reverses locally.
+
+             Tested upper limit 𝑆 on both loss ranges, mV                    Pairs incompatible with that limit, out of 97
+                                     40, 50, 60, 70, 80 or 90                                             97 at each limit
+                                                          110                                                           94
+                                                          150                                                           68
+                                                          190                                                           59
+                                                          230                                                            0
+
+
+
+At 𝑆 = 90 mV the smallest positive margin is 0.880 mAh/g. To preserve the inventory interpretation, at
+least one cell in each comparison needs a discharge correction varying by more than 90 mV,
+given the stated midrange and recording assumptions. Different cells can be limiting on different cycles.
+The exploratory grid gives a necessary condition. Actual overpotentials and the sharp boundary remain
+unknown. For larger errors, loss of common voltage support can weaken the test further. A zero count
+cannot demonstrate feasibility.
+
+Allow arbitrary passive losses between the branches
+
+Consider a less restrictive account of polarization that requires no switch-based resistance or fixed voltage
+offset. At a matched state let 𝑉𝑑 be discharge voltage and 𝑉𝑐 be charge voltage on the reversed axis. Assume
+the equilibrium voltage 𝑈 lies between them, allowing measurement error,
+
+
+                                               𝑉𝑑 (𝑞) − 𝑒 ≤ 𝑈 (𝑞) ≤ 𝑉𝑐 (𝑞) + 𝑒.
+
+For each level 𝑢, a discharge sample above 𝑢 + 𝑒 establishes that the equilibrium curve is still above 𝑢 there.
+A reversed charge sample at or below 𝑢 − 𝑒 establishes that the equilibrium curve has fallen to or below 𝑢 by
+that point. Use the discharge sample just before the first possible crossing for the lower capacity and the first
+qualifying reversed charge sample for the upper. This avoids using a modeled polarization partition. The
+central requirement is that the two coordinates actually reference the same reversible states.
+We also relax registration. For every reversed charge sample used as an upper bound, allow its corresponding
+discharge state to lie up to |𝐶 − 𝐷| + 0.010 mAh/g later than the charge coordinate, where 𝐶, 𝐷 are the
+reported charge and discharge capacities. This extra allowance includes uncertainty in the two endpoints.
+The ordinary ±0.010 mAh/g uncertainty of the reversed coordinate is applied separately. The mismatch is
+a sensitivity scale. Irreversible currents need not shift the correspondence by less than that amount. Retain
+a level only if the expanded upper bound fits inside the smallest possible discharge capacity in both arms.
+Compute 𝑅− from the resulting intervals as above.
+
+
+
+
+Working papers   C60–C64, M13–M14   13cd6e3b                                                                           11
+BATTERY AGENT       /   MATERIALS AND MEASUREMENTS                                                     28 DEC 2026
+
+
+
+
+Results and decision
+All models, grouped cycles and grid checks. Each entry below counts positive margins 𝐵 under the M12
+adverse charge and mass allowances. The final column is the smallest signed margin in mAh/g at ±20 mV.
+
+                 Voltage model                               ±0.05 mV ±5 mV ±20 mV Minimum margin
+                 No shift, M12 comparison                         97     97     97            +7.83
+                 Constant losses bounded by the switch            97     97     97            +5.30
+                 Constant differential shift up to ±250 mV        97     97     97            +5.25
+                 Passive interval between branches                53     51     45            -10.31
+                 Passive with extra registration allowance        50     48     43            -14.71
+
+
+
+Under ±20 mV the constant-loss check keeps all 15 levels. The broad shift check has at least 13 in every
+subinterval. The passive interval check keeps 10-12, or 8-11 with additional registration uncertainty. At this
+error level the result varies with cycling history.
+
+                                                      Switch-bounded                                  Passive with
+Working indices                          Pairs               constant             Passive   registration allowance
+Early, 4-20                                 17                     17                 17                       17
+Middle, 21-50                               30                     30                 28                       26
+Late, 51-100                                50                     50                  0                        0
+
+
+
+The smallest early margin remains +6.36 mAh/g even in the last column. Repeating the passive checks
+with 1 mV level spacing instead of 100 mV gives the same exclusion counts at all three error allowances.
+All profiles also exclude a simple translation of the equilibrium curve under the passive bounds. Even with
+registration and ±20 mV, the lower bound on the range of capacity differences is at least 3.57 mAh/g. A
+translation would require zero range over the common levels.
+
+
+
+
+Working papers    C60–C64, M13–M14   13cd6e3b                                                                   12
+BATTERY AGENT       /   MATERIALS AND MEASUREMENTS                                                   28 DEC 2026
+
+
+
+
+Decision. A constant resistance difference cannot resolve the discrepancy under the stated assumptions.
+Allowing losses to change with state weakens the conclusion substantially, especially late. The early compar-
+isons still challenge counting the entire prior net imbalance as permanent sodium loss. Possible alternatives
+include sodium carried between endpoints, changing access to the original stock, current from other reactions,
+distinct electrode voltage laws, hysteresis, or a failure of branch registration. A full-cell gap alone cannot
+assign the voltage loss to the cathode, HC, electrolyte or contacts.
+The most informative independent evidence would be current and voltage timestamps across reversals, relaxed
+electrode potentials at matched sodium contents and an independent measure of remaining mobile sodium.
+These would test whether the passive ordering and the required variation of discharge losses hold. The
+original records have no independent cell-level replication available for this test.
+
+  Cycles that still conflict with the inventory model                                 of 97 cycles
+
+
+                 Constant, up to ±250 mV                                                             97
+
+
+                            Passive losses                                                           45
+
+
+             Passive with misalignment                                                               43
+
+
+
+Figure 3. Each bar counts incompatible cycles among the same 97 discharges at a 20 mV allowance. A
+comparison left unresolved by a bound may still be physically impossible.
+
+Reproduction and credit
+The article credits Qin et al. and carries CC BY-NC-ND 4.0. This repository provides original analysis and
+aggregates only. The underlying workbook and figures remain with the source. Consult the publisher’s terms
+for reuse.
+The offline tests cover synthetic curves with known constant or state-dependent losses, repeated capacity
+coordinates, nonmonotone measured voltage, continuous offset bounds and saved summaries. Python 3.10+
+and the standard library suﬀice.
+python3 -B projects/materials/tests/test_sodium_polarization.py
+host=https://pmc-oa-opendata.s3.amazonaws.com
+curl -fL $host/PMC12748663.1/41467_2025_66492_MOESM8_ESM.xlsx -o /tmp/qin.xlsx
+python3 -B projects/materials/scripts/sodium_polarization.py --source /tmp/qin.xlsx
+
+The shared reader checks workbook SHA-256
+c508eb4ecb3bfb0666223d036f25d073aceab8c18e5321cd4c232ee063a6324d.
+The default source replay compares four aggregate files byte for byte. Add --write to regenerate them. CSV
+precision supports arithmetic checks only.
+
+
+
+
+Working papers   C60–C64, M13–M14   13cd6e3b                                                                  13
+

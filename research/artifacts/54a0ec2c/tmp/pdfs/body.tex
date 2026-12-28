@@ -1,0 +1,1333 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  10pt,
+  a4paper,
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setsansfont[]{DejaVu Sans}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[margin=22mm]{geometry}
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{fancyhdr,titlesec}
+\definecolor{ink}{HTML}{152E44}
+\definecolor{sea}{HTML}{086563}
+\titleformat{\section}{\sffamily\Large\bfseries\color{ink}}{}{0pt}{}
+\titleformat{\subsection}{\sffamily\large\bfseries\color{sea}}{}{0pt}{}
+\titleformat{\subsubsection}{\sffamily\normalsize\bfseries\color{ink}}{}{0pt}{}
+\pagestyle{fancy}
+\fancyhf{}
+\setlength{\headheight}{15pt}
+\fancyhead[L]{\sffamily\small\color{sea}BATTERY AGENT \hspace{6pt} / \hspace{6pt} MEASUREMENT STUDIES}
+\fancyhead[R]{\sffamily\small\color{ink}28 DEC 2026}
+\fancyfoot[L]{\sffamily\footnotesize\color{ink}Working papers \quad C47–C49, S09, M07–M08 \qquad 54a0ec2c}
+\fancyfoot[R]{\sffamily\footnotesize\color{ink}\thepage}
+\setlength{\emergencystretch}{3em}
+\setcounter{page}{2}
+\widowpenalty=9000
+\clubpenalty=9000
+\renewcommand{\arraystretch}{1.14}
+\raggedbottom
+\usepackage{etoolbox}
+\BeforeBeginEnvironment{longtable}{\begingroup\small\setlength{\tabcolsep}{3pt}\setlength{\hfuzz}{0.25pt}}
+\AfterEndEnvironment{longtable}{\endgroup}
+\setlength{\emergencystretch}{3em}
+
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  colorlinks=true,
+  linkcolor={sea},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={sea},
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\section{When can five measurements distinguish diffusion models better
+than any
+four?}\label{when-can-five-measurements-distinguish-diffusion-models-better-than-any-four}
+
+\textbf{C47-C49 · Mathematical working paper · 28 December 2026}
+
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/charging/scripts/uptake_onset.py}{Onset
+calculations} ·
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/charging/scripts/uptake_five.py}{Four
+versus five} ·
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/manuscripts/uptake-delay/README.md}{Known
+start} ·
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/manuscripts/uptake-onset/README.md\#6-verification-and-limits}{Reproduce}
+
+\subsection{Abstract}\label{abstract}
+
+Under an ideal surface concentration step, four observations suffice to
+distinguish a specified mixture of spherical diffusion times from a
+single diffusion time with free gain and offset, when the start time is
+known. We allow each explanation to place the step anywhere in an
+interval of width \(h\) immediately before the instrument clock starts.
+The apparatus observes the same times under both explanations.
+
+For sufficiently small positive \(h\), four fixed readings still attain
+the best possible separation. The first moves away from zero by an
+amount proportional to \(h\). The loss of discrimination scales as
+\(\sqrt h\) with a larger leading coefficient than for a known delay.
+For a larger uncertainty in one example, we bound the optimum over
+\textbf{all} four-time designs and exhibit five readings that strictly
+improve on it. The gain in tolerated error is only about 0.195\%
+relative. The contribution is a limit on the observation count. These
+are normalized mathematical examples. No improved battery or physical
+measurement precision is inferred.
+
+\subsection{1. Question and measurement
+model}\label{question-and-measurement-model}
+
+A step can occur before the first recorded sample. A known delay removes
+information. Uncertainty in that delay can also let competing
+explanations fit different parts of their predicted curves to the same
+data. We quantify both effects for a classical spherical step response
+(J. Crank, \emph{The Mathematics of Diffusion}, 2nd ed., 1975, chapter
+6).
+
+Take uniform initial concentration, constant diffusivity within each
+sphere, an instantaneous prescribed surface step and a known nonconstant
+volume-weighted distribution of diffusion times \(\tau=L^2/D\) in a
+compact subset of \((0,\infty)\). Write
+
+\[
+F(t)=1-\frac6{\pi^2}\sum_{n=1}^\infty\frac{\exp(-\pi^2 n^2 t)}{n^2},\qquad
+M(t)=E F(t/\tau).
+\]
+
+The clock runs from 0 to a fixed finite \(T>0\). The time since the step
+at clock zero is \(s\) under the mixture and \(b\) under the homogeneous
+fit. Both lie in \([0,h]\). For a fixed set of reading times
+\(E_0\subset[0,T]\) define
+
+\[
+R(t)=M(t+s)-o-g F(r(t+b)),\qquad
+d_h(E_0)=\inf_{s,b,o,g,r}\sup_{t\in E_0}|R(t)|,\quad
+\epsilon_h(E_0)=d_h(E_0)/2.
+\]
+
+The gain \(g\) and rate \(r\) are positive, the offset \(o\)
+unrestricted. Each fit selects \textbf{one} age for its whole curve. We
+compare the sets of possible data under the two explanations. The actual
+experiment has one start. Forcing both explanations to use the same
+unknown parameter value would answer a different question. There is no
+separate clock jitter at individual readings.
+
+With absolute errors at most \(\epsilon\) per reading under
+\textbf{each} model, separation is guaranteed below \(\epsilon_h\) and
+impossible above it. For the latter, a common midpoint trace suffices.
+At equality a minimizing fit gives overlap when attained. All examples
+compare strict bounds. Let \(\epsilon_h^*\) denote the full-window
+value. The optimal four-reading tolerance is the supremum over fixed
+designs of size four. Adaptive schedules, probabilities and repeated
+noise averaging are outside this definition.
+
+\subsubsection{Relation to prior work}\label{relation-to-prior-work}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{https://scispace.com/papers/effects-of-particle-shape-and-size-distribution-on-the-5b8x23w28s?utm_source=chatgpt&utm_medium=tool}{Ruthven
+  and Loughlin (1971)} discuss size and shape effects on transient
+  diffusion.
+  \href{https://scispace.com/papers/determination-of-diffusion-coefficients-from-sorption-1mm3e7bv8p?utm_source=chatgpt&utm_medium=tool}{Schumacher
+  et al.~(1999)} account for finite gas expansion in sorption
+  measurements. A distributed rise time changes the boundary condition
+  itself.
+\item
+  \href{https://scispace.com/papers/short-time-transient-analysis-of-intercalation-of-an-ion-3btrwik0pb?utm_source=chatgpt&utm_medium=tool}{Devan
+  and White (2007)} analyze short-time spherical intercalation under
+  sinusoidal forcing.
+  \href{https://scispace.com/papers/the-effect-of-slow-interfacial-kinetics-on-the-5ahhtiub4c?utm_source=chatgpt&utm_medium=tool}{Levi
+  et al.~(2005)} examine current transients in graphite with slow
+  interfacial kinetics. Comparing the integrated uptake here with
+  measured battery current would require a forward model and
+  measurement-specific error analysis.
+\item
+  \href{https://scispace.com/papers/optimal-discrimination-designs-for-exponential-regression-9fn13cc1po?utm_source=chatgpt&utm_medium=tool}{Biedermann
+  et al.~(2005)} consider the number of support points for local
+  exponential discrimination designs.
+  \href{https://scispace.com/papers/a-robust-optimization-approach-to-experimental-design-for-25wugb0ng6?utm_source=chatgpt&utm_medium=tool}{Skanda
+  and Lebiedz (2013)} study robust discrimination of dynamical models.
+  We use worst absolute error, a specified spherical mixture and two
+  admissible onset ranges.
+\end{itemize}
+
+These comparisons use indexed abstracts and constitute a preliminary
+literature screen. Earlier work in this series gives the
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/manuscripts/path-spread/README.md}{kernel
+order},
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/manuscripts/uptake-amplitude/README.md}{calibration
+argument},
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/manuscripts/uptake-horizon/README.md}{finite
+window} and
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/manuscripts/uptake-delay/README.md}{known
+delay}. Scientific priority remains open.
+
+\subsection{2. Comparing two shifted
+fits}\label{comparing-two-shifted-fits}
+
+\textbf{Lemma.} The ratio of the positive derivatives of two homogeneous
+fits has at most one turning point unless constant. If the denominator
+fit has zero age at clock zero, the ratio cannot have an interior
+minimum unless constant.
+
+Write \(m_j(z)=\sum_{n\ge1} n^{2j}e^{-n^2z}\), \(A=m_1/m_0\) and
+\(C=-A'/A^2\). We first show that \(C\) strictly decreases on the
+positive half-line. Direct differentiation gives
+
+\[
+-m_1^3 C'=N=m_1^2 m_2+m_0m_1m_3-2m_0m_2^2 .
+\]
+
+For \(z\ge1\) divide each moment by \(e^{-z}\). The first two modes
+alone give the normalized expression \(27v(1-4v)\) with
+\(v=e^{-3z}<0.05\). Beyond these, the tails of the scaled \(m_0,m_2\),
+divided by \(v\), are bounded respectively by
+
+\[
+\frac{e^{-5}}{1-e^{-7}}<0.007,\qquad
+\frac{81e^{-5}}{1-(4/3)^4e^{-7}}<0.55.
+\]
+
+These follow by bounding successive ratios from the third mode onward.
+The positive terms can only increase. The subtracted term grows by at
+most \(2v[0.007(1+16.55v)^2+0.55(1+v)(2+32.55v)]<4.4v\). The first two
+modes contribute more than \(21.6v\).
+
+For \(0<z\le1\) let \(H=\sqrt\pi/(2\sqrt z)\), \(c=\sqrt{z/\pi}\) and
+\(u_n=\pi^2n^2/z\). Divide \(m_0,\ldots,m_3\) respectively by
+\(H,H/(2z),3H/(4z^2),15H/(8z^3)\). Poisson summation and differentiation
+give
+
+\[
+\begin{aligned}
+(p_0,p_1,p_2,p_3)&=(1-c,1,1,1)+2\sum_{n\ge1}e^{-u_n}P(u_n),\\
+P(u)&=\left(1,1-2u,1-4u+\frac43u^2,
+1-6u+4u^2-\frac8{15}u^3\right).
+\end{aligned}
+\]
+
+All differentiations converge locally uniformly on \(z>0\). For
+\(u\ge\pi^2\) the polynomial signs are \(+,-,+,-\) and magnitudes at
+most \(1,2u,4u^2/3,8u^3/15\). For \(k=0,1,2,3\),
+
+\[
+\sum_{n\ge1}u_n^k e^{-u_n}/c
+\le \frac{\pi^{2k+1/2} e^{-\pi^2}}{1-4^k e^{-3\pi^2}} .
+\]
+
+Each summand is largest at \(z=1\) since \(u^{k+1/2}e^{-u}\) decreases
+there and beyond. Then bound the successive ratios. The four corrections
+are bounded in magnitude by \(c(0.0002,0.004,0.025,0.1)\), using
+\(9.86<\pi^2<9.87\), \(\sqrt\pi<1.773\) and \(e^{-9.86}<0.0000523\).
+Thus
+
+\[
+\begin{aligned}
+16z^4N/H^3&=3p_1^2p_2+15p_0p_1p_3-18p_0p_2^2\\
+&\ge c[3-0.024-1.56-18(0.025\cdot2.025+0.0002\cdot1.025^2)]>0 .
+\end{aligned}
+\]
+
+Now let \(\lambda_i=\pi^2r_i,\ z_i=\lambda_i(t+b_i)\) for fits 0 and 1.
+The logarithmic derivative of the derivative ratio (1 over 0) is
+\(J=\lambda_0 A(z_0)-\lambda_1 A(z_1)\). At a zero with
+\(\lambda_i A(z_i)=w\),
+
+\[
+J'=w^2[C(z_1)-C(z_0)].
+\]
+
+Since \(A'\) equals minus a strictly positive variance,
+\(\lambda_1>\lambda_0\) implies \(z_1>z_0\) at each zero. Every zero is
+then a strict downward crossing. There is at most one, giving a maximum
+of the ratio. Reverse rates give only upward crossings. Equal rates give
+a monotone ratio, constant for equal shifts. If \(b_0=0\) and
+\(\lambda_1\le\lambda_0\), the strict increase of \(zA(z)\) from C41
+together with \(b_1\ge0\) gives \(J\ge0\). This proves the lemma.
+
+\textbf{Two lower bounds.} Fix \(s\) and suppose a trial fit gives
+residuals of magnitude at least \(d>0\) at ordered points.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  At four points with signs \(-,+,-,+\) a trial with \(b=0\) rules out a
+  strictly better fit at any nonnegative age. Otherwise the rival minus
+  the trial would have the same four signs. The mean value theorem on
+  the successive intervals would give derivative ratios above, below and
+  above one, contradicting the lemma.
+\item
+  At five points with alternating signs, a trial of \textbf{any} age
+  rules out improvement. Four successive intervals would force the ratio
+  to cross one at least three times.
+\end{enumerate}
+
+The curves are continuous at zero, which suffices even for unbounded
+first derivatives. To cover uncertain \(s\) we must verify the bounds
+for \textbf{every} admissible \(s\) at the same sampling times. Trial
+parameters can depend on \(s\).
+
+\subsection{3. C47. Small uncertainty changes the first
+observation}\label{c47.-small-uncertainty-changes-the-first-observation}
+
+\textbf{Theorem.} For all sufficiently small \(h>0\) there are four
+fixed times \(p_h,x_h,y_h,T\) attaining \(\epsilon_h^*\). At the least
+separated pair \(s=h,b=0\) the four residuals alternate \(-,+,-,+\) with
+equal absolute value. Use the optimal \(g_0,r_0\) for \(h=0\) and set
+
+\[
+\mu=E\tau^{-1/2},\qquad \nu=g_0\sqrt{r_0},\qquad c_*=6/\sqrt\pi.
+\]
+
+By C46, \(0<\nu<\mu\). With \(\omega_0\) the initial contact weight
+defined below,
+
+\[
+p_h=\frac{\nu^2}{\mu^2-\nu^2}h+o(h),\qquad
+\epsilon_0^*-\epsilon_h^*=
+\frac{c_*\omega_0}{2}\sqrt{\mu^2-\nu^2}\sqrt h+o(\sqrt h).
+\]
+
+A known delay with the same terminal time costs only the coefficient
+obtained by replacing \(\sqrt{\mu^2-\nu^2}\) with \(\mu-\nu\).
+
+\textbf{Local construction.} C45-46 give the zero-age optimum with
+contacts \(0,x_0,y_0,T\), exactly two interior stationary points, both
+simple, and positive endpoint slope at \(T\). For the fit with
+\(s=h,b=0\) put \(q=\sqrt h,\ p=hL\). Solve for the four alternating
+levels and derivative zeros at \(p,x,y\) in the seven variables
+\(o,g,\log r,d,L,x,y\). Multiply the derivative equation at \(p\) by
+\(q\). The Poisson expansion gives, near fixed positive \(L\),
+
+\[
+\begin{aligned}
+R(hL)&=-o+c_*q\left(\mu\sqrt{1+L}-g\sqrt{rL}\right)+O(q^2),\\
+qR'(hL)&=\frac{c_*}2\left(\frac{\mu}{\sqrt{1+L}}-\frac{g\sqrt r}{\sqrt L}\right)+O(q).
+\end{aligned}
+\]
+
+The expansions extend smoothly from \(q\ge0\) at zero, since the terms
+after the algebraic terms and their derivatives vanish exponentially
+fast, uniformly on the given support. The second line at zero has a
+simple root \(L_0=\nu^2/(\mu^2-\nu^2)\). The first four level equations
+have zero derivatives in \(L,x,y\) at \(q=0\). Their other columns are
+independent by C46. In detail, let \(\sigma_i=(-1)^{i+1}\) for
+\(i=0,\ldots,3\). The four rows \((1,F(r_0t),r_0t F'(r_0t))\) at the
+original contacts have strictly positive absolute three-row minors, with
+the third entry interpreted as zero at time zero. Normalize the four
+absolute minors obtained by deleting row \(i\) to sum to one, giving
+\(\omega_i\). The signed weights \(\omega_i\sigma_i\) annihilate the
+three columns and have nonzero product with the sign column. The last
+three equations have nonzero diagonal derivatives in \(L,x,y\). The
+implicit function theorem gives the branch and first-time expansion.
+
+The branch controls the full interval. Away from zero the two simple
+stationary points persist and no others appear by uniform convergence on
+compact sets. Near zero the derivative has leading part
+\((c_*/2)(\mu/\sqrt{t+h}-g\sqrt r/\sqrt t)\) plus a uniformly bounded
+remainder. For \(t/h\) sufficiently small the sign is negative. For
+\(t/h\) sufficiently large and \(t\) small the sign is positive by
+\(\mu>\nu\). In the intervening compact range the scaled derivative
+converges in first derivative as well as value to the simple-root
+expression above. Hence the only new extremum is the minimum at \(p_h\).
+The residual at zero remains negative by continuity and exceeds that
+minimum. Differentiating the level equations in \(q\) and summing with
+the signed weights eliminates the fitted parameters. Only the first row
+contributes an explicit term, giving
+\(d'(0)=-c_*\omega_0\sqrt{\mu^2-\nu^2}\) in the \(q\) coordinate.
+
+\textbf{Uniformity over reference ages.} Keep those four times fixed. At
+each \(s\in[0,h]\), solve only the four alternating level equations for
+\(o,g,\log r,d\) with \(b=0\). Their Jacobian remains invertible.
+Treating the four reference values and four times as inputs gives a
+continuous local solution uniformly for small \(h\) by the same level
+system (the fit is smooth in its parameters at zero). At fixed times,
+
+\[
+\frac{d}{ds}d(s)=\sum_{i=0}^3\omega_i(s)\sigma_i M'(t_i+s).
+\]
+
+Here the weights are computed at the new fit. The first term is negative
+of order \(h^{-1/2}\) uniformly, its weight tending to a positive limit,
+and the others remain bounded. Thus \(s=h\) minimizes the bound. Section
+2 excludes improvement by any \(b\ge0\). The full-interval fit just
+constructed gives the matching upper bound. This proves the theorem.
+
+\subsection{4. C48. Timing budgets for two specified
+mixtures}\label{c48.-timing-budgets-for-two-specified-mixtures}
+
+Set \(T=1\) in model units. Compare the uncertainty width \(h\) above
+with a \textbf{known} delay \(S\) restricting the window to \([S,1]\)
+from the actual step, using C46. We keep the latter experiment's
+absolute endpoint fixed. The uncertain case observes an entire unit of
+clock time, so it can even reach a slightly later physical time. These
+are two distinct measurement problems.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1579}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Equal-weight times
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Allowed error per model
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Known delay boundary
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Unknown age width boundary
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Ratio
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+0.5 and 1.5 & 0.6\% & 0.0004205633 & 0.0000174266 & 24.13 \\
+0.25 and 2.25 & 2\% & 0.0000088885 & 0.0000011451 & 7.76 \\
+\end{longtable}
+
+Values are approximate. The
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/charging/results/uptake_onset.csv}{numerical
+intervals} bracket each loss of guaranteed discrimination within
+\(2.1\cdot10^{-10}\) time units. The tolerated error is nonincreasing in
+\(h\) because feasible parameter sets are nested. Thus a certified
+passing and failing endpoint suffice even without global strict
+monotonicity. The reported precision is numerical. Both target errors
+lie near the respective zero-uncertainty limits (0.62211\% and
+2.01526\%), so these ratios should not be generalized.
+
+For \(h=10^{-8}\) the first reading occurs at \(6.497h\) and \(1.517h\)
+respectively, close to the asymptotic predictions. At \(h=10^{-4}\) the
+ratios have fallen to 5.389 and 1.307. The small-\(h\) optimum is a
+local result. With times 0.5 and 1.5, at \(h=0.0002\) the four-contact
+construction with \(b=0\) \textbf{fails} to control the entire window.
+Its residual at zero is about +0.01971 against the four-contact
+magnitude 0.01108. This failure motivated the next comparison.
+
+\subsection{5. C49. A strict advantage over every four-reading
+schedule}\label{c49.-a-strict-advantage-over-every-four-reading-schedule}
+
+Keep equal weights on 0.5 and 1.5 and set \(h=0.0002,\ T=1\). The
+optimal per-model tolerances satisfy
+
+\begin{longtable}[]{@{}lrr@{}}
+\toprule\noalign{}
+Allowed observations & Lower bound & Upper bound \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Any four fixed times, optimized & 0.00553816757 & 0.00553816759 \\
+Five optimized times & 0.00554898310 & 0.00554898312 \\
+Entire interval & 0.00554898310 & 0.00554898312 \\
+\end{longtable}
+
+For example, at \textbf{0.554\%} absolute error per reading under each
+model, five readings guarantee separation and no four fixed readings do.
+The difference of the optimal tolerances is about 0.001082 percentage
+points of the step, or 0.195\% relative to the smaller tolerance. The
+last two rows agree to the displayed resolution. We do not claim exact
+equality for this example.
+
+\subsubsection{Lower bounds}\label{lower-bounds}
+
+The five clock readings are
+
+\[
+0,\quad 0.00096567508829,\quad 0.04888441442664,\quad 0.23789291164006,\quad 1 .
+\]
+
+At \(s=h\) the first row of the
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/charging/results/uptake_five.csv}{certificate
+table} gives a fit with signs \(+,-,+,-,+\) at these points. Each
+magnitude exceeds 0.01109796620. Continue the parameters \((o,g,r,b)\)
+affinely in \(s\), with slopes \((11.92276,-11.61927,-8.26834,0.4)\)
+until \(b=0\) at \(s_*=0.0001822824011115\). Below that age use the
+continuous continuation with slopes \((16.93631,-16.63279,-8.64923,0)\).
+On the first piece all five signed residuals increase as \(s\)
+decreases. On the second piece the last four increase. The derivative
+checks in Section 6 verify this throughout both pieces. The last four
+signs now suffice by Section 2 because the trial age is zero.
+
+The four-reading lower bound uses
+
+\[
+0.00100426125555,\quad 0.04908087931227,\quad 0.23807615820640,\quad 1 .
+\]
+
+Use the second row of the table with slopes
+\((15.46050,-15.25724,-6.09261,0)\) from \(s=h\) down to zero. All four
+magnitudes exceed 0.01107633514 with signs \(-,+,-,+\).
+
+\subsubsection{Upper bounds}\label{upper-bounds}
+
+The first trial at \(s=h\) stays within 0.01109796624 everywhere,
+bounding even continuous observation. For \textbf{all possible sets of
+four times}, divide the clock into five bins with edges
+
+\[
+0,\quad 0.0003,\quad 0.015,\quad 0.12,\quad 0.5,\quad 1 .
+\]
+
+Include the left edge of each bin and the final right edge of the last.
+Four readings must miss one bin. For each possible missing bin, the
+corresponding ``outside'' row gives one admissible fit with maximum
+absolute error at most 0.01107633518 on the union of the \textbf{other
+four closed intervals}, including shared boundaries. This covers every
+four-point design. Divide by two for the reported tolerances. No
+optimization over a discretized set of schedules is needed.
+
+\subsection{6. Verification and limits}\label{verification-and-limits}
+
+\begin{Shaded}
+\begin{Highlighting}[fontsize=\footnotesize]
+\ExtensionTok{python3}\NormalTok{ projects/charging/scripts/uptake\_onset.py}
+\ExtensionTok{python3}\NormalTok{ projects/charging/scripts/uptake\_five.py}
+\ExtensionTok{python3}\NormalTok{ projects/charging/tests/test\_uptake\_onset.py}
+\ExtensionTok{python3}\NormalTok{ projects/charging/tests/test\_uptake\_five.py}
+\end{Highlighting}
+\end{Shaded}
+
+Run from the repository root with Python 3.11+ and the standard library.
+The scripts check the CSVs byte for byte. Use --write to rebuild. The
+fourth time in the onset CSV is always one. For known delay only, the
+two interior times in that CSV are for display. The proof uses the
+unconverted rational coordinates in C46's checker, regenerated by the
+script.
+
+\textbf{Proposals.} In C48 a decimal Newton solve chooses alternating
+levels and three stationary points, starting from C46 and the small-age
+prediction. The slopes of the affine fits are proposed from three linear
+equations at the last three times. In C49 we added the initial point,
+solved for a fifth alternating level by varying the square root of
+fitted age and retained rounded trials. For each omitted bin after the
+first, fitting signed residuals of magnitude 0.01102 at the remaining
+four five-point contacts gave trial parameters. The first omitted bin
+uses the zero-age four-contact fit. These exploratory choices and the
+bisection proposals do not enter the validity of the bounds.
+
+\textbf{Arithmetic and derivatives.} The checkers use rational
+arithmetic, the Machin-series enclosure of \(\pi^2\) and the outward
+exponential and series bounds from C44-46. For unit-time argument
+\(u\le1/64\) the derivative is
+
+\[
+F'(u)=3(\pi u)^{-1/2}\left(1+2\sum_{n\ge1}e^{-n^2/u}\right)-3 .
+\]
+
+Bound the sum above by \(e^{-64}/(1-e^{-192})<2^{-90}\) and integrate
+from zero for the value. Square roots use integer enclosures. For an
+affine family, differentiate at the fixed clock time,
+
+\[
+\partial_s R=M'(t+s)-o'-g'F(r(t+b))-gF'(r(t+b))[r'(t+b)+rb'] .
+\]
+
+Endpoint enclosures from increasing uptake and decreasing derivatives
+give the required sign by interval arithmetic. At the hinge with
+\(t=0\), the bracket multiplying \(F'\) is positive on the right piece.
+A lower bound on \(F'\) suffices for an upper bound on the derivative.
+Continuity covers the hinge itself.
+
+For the time sweep at fixed parameters and \(l\le t\le u\), an upper
+bound on \(R'\) is \(K=M'(l+s)-grF'(r(u+b))\). If the slope has one sign
+throughout, check endpoints. Otherwise use \(R(t)\le R(l)+K(u-l)\) and
+\(-R(t)\le-R(u)+K(u-l)\) for positive \(K\), bisecting if necessary.
+This upper derivative stays finite at clock zero in the trials. Adaptive
+subdivision checks every interval, including those between the proposed
+contacts.
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/charging/tests/test_uptake_five.py}{Independent
+tests} evaluate the original series on all six trial curves and check
+the changes of sign in the age argument.
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/charging/tests/test_uptake_onset.py}{Onset
+tests} include a direct decimal sum, the small-age limit and the failed
+four-contact upper bound.
+
+\textbf{Decision.} Include the onset condition whenever reporting
+four-reading sufficiency. In the synthetic cases, improving knowledge of
+the start is worth testing before increasing sample count. Appropriate
+next checks are a finite-duration surface step, an independent
+calibration range for gain and offset, and a reference material with
+synchronized step and readout logs. Correlated noise, sampling
+bandwidth, surface kinetics, irregular geometries and uncertainty in the
+reference distribution remain open. Independent proof review and a
+broader prior-work search are needed.
+
+\clearpage
+
+\section{Does the efficiency comparison survive matching delivered
+energy?}\label{does-the-efficiency-comparison-survive-matching-delivered-energy}
+
+\textbf{S09 · 28 December 2026 · Exploratory secondary analysis}
+
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/stationary/scripts/output_match.py}{Calculation}
+·
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/stationary/results/output_match.csv}{Continuous
+bounds} ·
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/stationary/results/output_match_cells.csv}{Cell
+comparisons} ·
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/stationary/results/output_match_witnesses.csv}{Examples}
+·
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/stationary/results/output_match_gaps.csv}{Duration
+gaps} ·
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/stationary/scripts/test_output_match.py}{Tests}
+
+\subsection{Abstract}\label{abstract-1}
+
+For four samples of commercial cells we compare apparent terminal
+efficiency of constant-power (CP) and constant-current (CC) pairs at a
+common discharge energy per cell. Under the specified interpolation
+restrictions, three of four samples admit a target guaranteeing a
+positive CP margin on the second pair. Only HAIDI at 10 °C reaches 0.5
+percentage points. For CY at 10 °C \textbf{each cell has some favorable
+target, yet there is no common output guaranteeing even a positive
+pooled CP margin}.
+
+Repeat selection can reverse the sign. At 3.365 Wh per CY cell at 25 °C,
+every admissible interpolation favors CC on the first pair and CP on the
+second, on all four cells. Matching discharge energy also leaves
+duration differences. This evidence does not isolate a causal effect of
+control mode.
+
+\subsection{Question and provenance}\label{question-and-provenance}
+
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/manuscripts/storage-control/README.md}{S08}
+found a positive guaranteed CP margin somewhere at equal discharge
+duration for each sample. We ask whether any common \textbf{output}
+allows a positive CP margin, a CP margin of at least 0.5 percentage
+points (pp), or a positive reverse margin. These questions, the use of
+the second pair as primary, and first-pair and mean-pair sensitivities
+were set before scoring S09. Earlier results were known. The
+fixed-output examples, individual-cell comparisons and duration-gap
+checks below are exploratory follow-ups.
+
+Rehm, Fischer, Rubio-Gomez, Schütte, Sauer and Jossen published the
+\href{https://doi.org/10.14459/2024mp1762675}{measurements} and
+\href{https://doi.org/10.1016/j.jpowsour.2025.236290}{comparison}. The
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/stationary/results/cold_cycles.csv}{10
+°C} and
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/stationary/results/cycles.csv}{25
+°C} extracts and derived comparisons use
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. See
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/stationary/REPRODUCE.md}{source
+replay and definitions}. Changes here include filtering, pairing,
+interpolation bounds, pooling and sensitivity calculations. The source
+authors have not endorsed this analysis.
+
+HAIDI denotes LFP and CY denotes high-power sodium-ion (Na\_HP). Use
+four cells per model and chamber, the same identifiers for both modes,
+five settings per mode and two consecutive pairs per setting. This gives
+320 selected pairs. The CY identifiers recur across temperatures. HAIDI
+uses different samples across temperatures. Mode describes both charge
+and discharge. The time coordinate is discharge hours. Let \(I,O\) be
+the input and output Wh of the entire pair and \(D=I-O\). The mean
+sensitivity averages discharge time, input and output separately across
+repeats at each setting before fitting.
+
+\subsection{Primary results}\label{primary-results}
+
+All eight curves per comparison must support a single target \(o\)
+without extrapolation. The pooled efficiency in percent is
+\(100o/(o+\bar D)\) for the mean loss per cell. For each direction we
+maximize the guaranteed difference over the entire common output
+interval. Each cell and mode may have its own admissible interpolation.
+Negative maxima mean every target allows a counterexample to the
+proposed advantage. The completions may change with the target.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1579}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Model and chamber
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Common Wh per cell
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Best guaranteed CP minus CC, pp
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Target Wh for that margin
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Best guaranteed CC minus CP, pp
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+HAIDI 10 °C & 4.74625-5.87374 & 0.77885 & 4.90260 & -0.44261 \\
+HAIDI 25 °C & 5.76397-5.96864 & 0.13701 & 5.83363 & -0.26195 \\
+CY 10 °C & 2.94051-3.27732 & -0.00656 & 3.01788 & -0.43766 \\
+CY 25 °C & 3.25762-3.41198 & 0.14853 & 3.29633 & -0.62447 \\
+\end{longtable}
+
+All entries are rounded for display. The
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/stationary/results/output_match.csv}{summary}
+retains the candidate outputs and outward-rounded bounds. The small
+negative CY result at 10 °C excludes a guaranteed sign within this
+model. It cannot establish a practical difference between modes. At
+equal duration S08's best guaranteed CP margin there was about 0.16552
+pp.
+
+\subsubsection{Must the same four cells
+benefit?}\label{must-the-same-four-cells-benefit}
+
+The primary answers also hold if each individual cell has to meet the
+margin at the same output. Among the
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/stationary/results/output_match_cells.csv}{tested
+knots}, HAIDI at 10 °C admits an output near 4.89780 Wh where every cell
+has a CP lower margin above 0.7158 pp.~The corresponding positive
+witnesses at 25 °C are above 0.0952 pp near 5.83363 Wh for HAIDI and
+above 0.0919 pp near 3.36573 Wh for CY. At 10 °C the four CY cells
+individually have lower margins exceeding 0.109, 0.185, 0.243 and 0.150
+pp at separately selected outputs for MJBRe012, MJBRe036, PJ001 and
+PJ003 respectively.
+
+At equal output the pooled efficiency is the harmonic mean of cell
+efficiencies. If all four lower margins exceed a common nonnegative
+threshold, so does the pooled lower margin. Indeed adding \(c\ge0\) to
+each entry raises the harmonic mean by at least \(c\), since its
+derivative along that shift is the mean squared reciprocal divided by
+the squared mean reciprocal, at least one. Thus the pooled impossibility
+results apply also to simultaneous cellwise claims. The separate cell
+witnesses do not require an assumption that the four cells are
+statistically independent.
+
+\subsection{Repeat sensitivity and examples selected after
+scoring}\label{repeat-sensitivity-and-examples-selected-after-scoring}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2727}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3636}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3636}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Model and chamber
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+First pair best CP / best CC, pp
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Mean pair best CP / best CC, pp
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+HAIDI 10 °C & Shape failure & Shape failure \\
+HAIDI 25 °C & Shape failure & 0.09551 / -0.19226 \\
+CY 10 °C & -0.73432 / 1.40389 & -0.44956 / 0.48547 \\
+CY 25 °C & -0.75275 / 0.96548 & -0.39198 / 0.15663 \\
+\end{longtable}
+
+The four cold HAIDI first-pair CC curves fail loss and input ordering
+and loss convexity. Averaging the pairs still fails loss convexity on
+all four. At 25 °C the first-pair HAIDI CC input decreases on cell 064.
+We skip each affected comparison entirely. The summary lists all failed
+checks with one-based segment or triple indices in order of increasing
+duration.
+
+\textbf{CY at 25 °C, 3.365 Wh per cell.} The chord comparator
+interpolates input and output linearly in discharge hours. The bracket
+allows all admissible completions.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2667}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2667}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2667}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Pair
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Chord CP minus CC, pp
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Sharp pooled interval, pp
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+With ±0.001 Wh per cell and mode, pp
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+First & -0.73088 & {[}-0.94179, -0.43987{]} & {[}-0.96303,
+-0.40674{]} \\
+Second & 0.34862 & {[}0.14406, 0.69470{]} & {[}0.12270, 0.73433{]} \\
+Mean & -0.19242 & {[}-0.39953, 0.13137{]} & {[}-0.42174, 0.17232{]} \\
+\end{longtable}
+
+Even with the output allowance, every cell favors CC by at least 0.03343
+pp on the first pair and CP by at least 0.05685 pp on the second. This
+allowance concerns target mismatch. The recorded energy knots remain
+fixed.
+
+\textbf{HAIDI at 10 °C, 5.23 Wh per cell.} On the second pair the pooled
+CP margin is 0.58395-0.84851 pp.~All admissible CP durations lie between
+approximately 2.7211 and 2.8715 h, while CC spans 2.4898-2.7032 h. The
+durations do not overlap, even across different cells. The ±0.001 Wh
+sensitivity preserves both this separation and a lower margin above 0.5
+pp on every cell.
+
+\newpage
+
+\subsubsection{Can output and duration both
+match?}\label{can-output-and-duration-both-match}
+
+For each output, allow every cell and mode to choose any feasible
+duration. First minimize the largest within-cell absolute CP versus CC
+duration mismatch. Separately minimize the range of duration across all
+eight curves. Each column permits the output target to vary and each
+minimum may occur at a different target.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2727}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3636}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3636}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Second pair
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Smallest worst within-cell mismatch, min
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Smallest range across all eight, min
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+HAIDI 10 °C & 0 & 0 \\
+HAIDI 25 °C & 0 & 38.3994 \\
+CY 10 °C & 0 & 35.4761 \\
+CY 25 °C & 0.5325 & 72.2015 \\
+\end{longtable}
+
+A zero indicates compatibility for at least one output and choice of
+interpolants. It says nothing about whether the efficiency-maximizing
+target also allows matching. A positive number excludes exact matching
+under the stated assumptions across the whole common output domain.
+
+\subsection{Derivation}\label{derivation}
+
+Follow
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/stationary/AUXILIARY.md}{S06}.
+Between measured points require nondecreasing \(O,I\), nonincreasing
+\(D,O/t\), positive loss, concave \(O\) and convex \(D\). Check strictly
+increasing output and strictly decreasing loss at the measured knots
+before taking inverse secants. Interpolants obey weak inequalities. The
+conditions are restrictions on possible completions, with no claim that
+physical cells necessarily obey them.
+
+\subsubsection{Inverting the shape
+bounds}\label{inverting-the-shape-bounds}
+
+Take adjacent measured points \(a,b\) bracketing target output \(o\).
+Let \(L_{ij}(X)\) be the affine function of duration through values of
+\(X\) at \(i,j\). Use \(J\) for the two neighboring pairs immediately
+left and right of \(ab\), omitting missing neighbors. The possible times
+form an interval with endpoints
+
+\[
+t_+=L_{ab}(O)^{-1}(o),\qquad
+t_-=\max\left\{\frac{t_a o}{O_a},
+\max_{ij\in J}L_{ij}(O)^{-1}(o),
+\max_{ij\in J}L_{ij}(D)^{-1}(I_b-o)\right\}.
+\]
+
+Concavity forces \(O\) above its chord and below adjacent extended
+secants. Decreasing power supplies the first lower bound. The upper
+bound from power at \(b\) follows from the chord. Convexity puts \(D\)
+above its neighboring secants. These have negative slopes, so
+compatibility with \(D\le I_b-o\) supplies the last lower bounds on
+time. At any such time the allowed losses are bounded by
+
+\[
+\max\{D_b,I_a-o,\max_{ij\in J}L_{ij}(D)(t)\}
+\le D\le \min\{I_b-o,L_{ab}(D)(t)\}.
+\]
+
+These intervals are nonempty. The ordinary chord pair is feasible at
+\(t_+\). At any earlier allowed time, the loss chord increases and still
+dominates the extended neighboring loss lines. All lower terms are
+bounded by \(I_b-o\) by construction. Inserting any allowed point and
+connecting consecutively by straight lines respects every shape
+restriction. The smallest loss is attained at \(t_+\) and the largest at
+\(t_-\). If an output plateau occurs at the terminal knot, the
+nondecreasing input and nonincreasing loss force loss to be constant
+there. The code also handles the first recorded point separately.
+
+Both loss extrema are nonincreasing in output. At independent output
+allowances, the lowest pooled efficiency chooses the lower endpoint on
+every cell and its highest allowed loss. The highest efficiency chooses
+the opposite endpoints. These choices are sharp since the pooled ratio
+increases with total output and decreases with total loss.
+
+\subsubsection{Certifying all outputs}\label{certifying-all-outputs}
+
+Between successive points of the union of measured output knots, minimum
+loss is a maximum of affine functions of output. Maximum loss is a
+minimum of affine functions, since the loss chord has negative slope and
+earliest time is a maximum of affine functions. These formulas agree at
+the measured endpoints. For mode \(A\) against \(B\), let \(P\) be mean
+maximum loss of \(A\), \(Q\) mean minimum loss of \(B\), and \(R=Q-P\).
+The guaranteed margin is
+
+\[
+H(o)=\frac{100\,o R(o)}{(o+P(o))(o+Q(o))}.
+\]
+
+Convexity of \(R\) places its maximum on the knot union. This decides
+the sign question exactly. On each knot interval \([l,h]\), an upper
+bound for the positive part of \(H\) is
+
+\[
+\frac{100h\max(0,R(l),R(h))}{(l+P(h))(l+Q(h))}.
+\]
+
+For a tighter certificate replace \(P,Q\) by the chords through their
+own endpoint values. Concavity lowers \(P\) under this replacement,
+while convexity raises \(Q\). Both changes increase the margin weakly.
+Clearing positive denominators against the largest observed knot margin
+gives a quadratic nonnegativity test. Check its endpoints and any
+interior minimum. All 18 eligible directional maxima pass on the
+original intervals without subdivision. This proves the displayed maxima
+for these data, including the negative ones. Convexity of \(R\) alone
+would not establish the maximizing location for a ratio.
+
+For the duration comparison, the shortest possible range of intervals
+\([l_i,h_i]\) is \(\max(0,\max_i l_i-\min_j h_j)\). Apply this
+separately to each within-cell pair and take the maximum, or apply it
+once across all eight. Over a knot interval each expression is the
+maximum of affine functions of output. Minimize by intersecting
+consecutive lines of the upper envelope. The implementation checks the
+signs of the active slopes at each minimizer and re-evaluates the
+resulting interval gap.
+
+\subsection{Verification and decision}\label{verification-and-decision}
+
+\begin{Shaded}
+\begin{Highlighting}[fontsize=\footnotesize]
+\ExtensionTok{python3}\NormalTok{ projects/stationary/scripts/output\_match.py}
+\ExtensionTok{python3}\NormalTok{ projects/stationary/scripts/test\_output\_match.py}
+\end{Highlighting}
+\end{Shaded}
+
+Python standard library only. Both extract hashes are pinned by S08. The
+first command checks the saved CSV files byte for byte. Use --write to
+regenerate. Calculations use exact fractions of the source decimals with
+outward rounding of reported bounds. The tests include independent
+enumeration of feasible time-loss polygon vertices at 128 segment
+midpoints, a synthetic terminal plateau, shape failures, repeat
+reversals and duration checks. Display precision does not quantify
+instrument accuracy.
+
+\textbf{Decision.} Retain the sign reversal as a reason to examine
+repeat order and starting inventory before attributing a difference to
+control mode. Changes in charge stored between pair boundaries can
+change apparent efficiency. Taking the mean across repeats does not by
+itself account for that mechanism. The pairs are sequential,
+measurements within cells are dependent, chamber labels do not fix cell
+temperatures, and the mode changes both charge and discharge. Results
+concern these samples and assumed interpolants. Pack-level gains and
+population or chemistry rankings remain untested. A useful independent
+comparison would counterbalance mode order and reconcile initial and
+final stored energy while recording both duration and delivered output.
+
+\clearpage
+
+\section{How much discharge energy survives the sodium additive's mass
+penalty?}\label{how-much-discharge-energy-survives-the-sodium-additives-mass-penalty}
+
+\textbf{M07 and M08 · 28 December 2026 · Exploratory reanalysis of three
+hard-carbon full-cell comparisons}
+
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/materials/scripts/sodium_energy.py}{Analysis}
+·
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/materials/tests/test_sodium_energy.py}{Tests}
+·
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/manuscripts/sodium-comparison/README.md}{Earlier
+charge balance}
+
+A sodium donor can raise capacity and add weight. Two comparisons
+published by Wu and colleagues use the same dose of 10 parts per 100
+parts of base cathode. We infer different shares of the combined
+electrode mass, near 6.54\% and 6.46\%. A third comparison uses 15 parts
+and implies about 8.2\%.
+
+Counting this weight, the estimated cumulative discharge energy gain
+over cycles 4-100 ranges from \textbf{10.22-12.87\% for NVP} to
+\textbf{26.48-28.73\% for NFM} under a specified constraint on
+unreported voltages. NVP is especially sensitive. A 5.08\% departure
+beyond neighboring energy-to-capacity ratios, applied adversely to both
+arms, suffices to erase the guaranteed gain. The measurements alone
+leave 93 cycles of energy per arm unresolved.
+
+\subsection{Evidence and baseline}\label{evidence-and-baseline}
+
+Di Wu, Yan Wu and colleagues,
+\href{https://doi.org/10.1126/sciadv.aed4045}{\emph{Discovering
+high-efficiency cathode presodiation additives for Na-ion batteries via
+high-throughput screening}}, \emph{Science Advances} 12, eaed4045
+(2026). We inspected the
+\href{https://pmc.ncbi.nlm.nih.gov/articles/PMC13178537/}{full article},
+\href{https://pmc-oa-opendata.s3.amazonaws.com/PMC13178537.1/sciadv.aed4045_sm.pdf}{supplement}
+and
+\href{https://pmc-oa-opendata.s3.amazonaws.com/PMC13178537.1/sciadv.aed4045_data_s1.zip}{Data
+S1}. Credit for the cells, measurements and two energy normalizations
+belongs to the authors under
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. We
+extracted numerical columns, compared the mass conventions and
+calculated interval bounds.
+
+Figure 4E-H (p.~7) compares hard carbon against O3 nickel iron manganese
+oxide (NFM), sodium vanadium phosphate (NVP) and P2 nickel manganese
+titanium oxide (NMT), each with and without sodium ferrate
+(\(\mathrm{Na_4FeO_4}\), NFO). The untreated cells are the baselines.
+The authors distinguish energy computed using both electrodes with the
+additive from energy omitting its mass. Supplementary Text 4 (p.~55,
+experimental calculation) assigns 85, 10 and 5 parts to cathode active
+material, carbon and binder, then adds \(x\) parts of NFO. The
+theoretical calculations for Figure 5 have a different recipe.
+
+Data S1, sheet \texttt{Fig4}, gives five discharge energy checkpoints in
+rows 4-8. The initial 0.1 C comparison precedes the cycle 4, 20, 50 and
+100 comparisons. We align the first with series index 1 for a capacity
+check only. The
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/materials/results/comparison_energy_anchors.csv}{checkpoint
+audit} preserves discrepancies between the bar and cycling capacities.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2308}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2308}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2308}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.3077}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Host
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Energy columns, control / excluding / including NFO
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Cycle and capacity columns, control / treated
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Max absolute capacity discrepancy, mAh/g
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+NFM & W / Z / AA & AB-AC / AE-AF & 0.0043 \\
+NVP & AJ / AM / AN & AO-AP / AQ-AR & 0.0400 \\
+NMT & AU / AX / AY & AZ-BA / BB-BC & 0.0200 \\
+\end{longtable}
+
+For NVP the prose on p.~8 gives an initial change from 140.7 to 165.5
+Wh/kg. Workbook row 4 gives 149.52 for control and 159.89 counting NFO,
+or 171.07 omitting it. We use the workbook consistently and leave the
+difference unresolved. Neither the common labels nor the capacity
+agreement establishes identical individual cells. The separate Figure 4D
+curves used in M05 are excluded.
+
+\subsection{M07 · Can one fixed additive mass explain all five energy
+pairs?}\label{m07-can-one-fixed-additive-mass-explain-all-five-energy-pairs}
+
+Let \(M\) be the mass of both electrodes excluding additive and \(A\)
+the mass added. If a pair uses the same absolute discharge energy, the
+value \(X\) omitting additive mass and \(Y\) counting it must obey
+\(X/Y=1+r\) with \(r=A/M\). Treat each entry as uncertain by a common
+allowance \(b\) in Wh/kg. For positive lower energies the feasible set
+is the intersection of the five intervals
+
+\[
+\left[\frac{X_i-b}{Y_i+b}-1,\ \frac{X_i+b}{Y_i-b}-1\right] \cap [0,\infty).
+\]
+
+Each lower endpoint must be at most every upper endpoint. Cross
+multiplication cancels the quadratic terms, so the smallest allowance
+here is
+
+\[
+b_*=\max_{i,j}\frac{X_iY_j-X_jY_i}{X_i+Y_i+X_j+Y_j}.
+\]
+
+All three hosts need a positive allowance. Each admits one common ratio
+within half a cent of Wh/kg per entry. This tests compatibility with
+rounding to hundredths. The allowance is a sensitivity assumption and
+gives no instrument accuracy.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1579}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Host
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(x\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Minimum \(b\), Wh/kg
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(100 A/(M+A)\) at \(b=0.005\), \%
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Conditional anode / base cathode mass
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+NFM & 15 & 0.002536 & 8.2022-8.2075 & 0.67761-0.67878 \\
+NVP & 10 & 0.003538 & 6.5344-6.5385 & 0.42940-0.43036 \\
+NMT & 10 & 0.002922 & 6.4560-6.4627 & 0.44734-0.44894 \\
+\end{longtable}
+
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/materials/results/comparison_energy_mass.csv}{Mass
+intervals}. If the counted base cathode mass is precisely the 100 recipe
+parts, the implied anode-to-base-cathode ratio is \((x/100)/r-1\).
+Uncounted components or a different cathode basis change this
+translation. NVP and NMT have disjoint mass-share intervals despite
+their common nominal dose. These are inferred normalization factors.
+Their agreement over cycles cannot establish physical retention of
+reaction products, measured anode weights or a negative-to-positive
+capacity ratio.
+
+\subsection{M08 · What can sparse energy observations tell us about
+total delivered
+energy?}\label{m08-what-can-sparse-energy-observations-tell-us-about-total-delivered-energy}
+
+Use the common 0.33 C cycling comparison from cycle 4 through 100
+inclusive. This avoids startup and the additional 100 NFM cycles. In
+each arm, \(D_i\) is the reported cycling discharge capacity in mAh/g
+and \(E_i\) is discharge energy in Wh/kg of the specified electrode
+pair. With fixed reference masses and aligned traces,
+
+\[
+k_i = E_i/D_i = \bar V_i\,m_{\rm capacity\ basis}/m_{\rm energy\ basis}.
+\]
+
+The numeric equality uses 1 mAh/g = 1 Ah/kg. The factor tracks mean
+discharge voltage within an arm, but comparing its level across mass
+conventions as a terminal voltage would be incorrect. Only four \(E_i\)
+are available per arm in this window.
+
+For each unreported cycle \(n\) between successive energy observations
+\(a,b\), impose an independent bound
+
+\[
+(1-\epsilon)\min(k_a,k_b)\le k_n\le (1+\epsilon)\max(k_a,k_b),\qquad 0\le\epsilon<1.
+\]
+
+At zero excursion this permits any path between the neighboring factors.
+A limited internal check is possible. Hiding cycle 20 or 50 one at a
+time leaves its observed factor inside the neighboring bracket in all 12
+checks for control and NFO-inclusive arms. The four observed factors
+decrease within each arm. This does not verify the missing cycles.
+
+Write \(B\) for the sum of the four observed energies. Let \(L,U\) be
+the sums of the 93 missing capacities multiplied by their respective
+lower and upper neighboring factors at zero excursion. The cumulative
+energy range is \([B+(1-\epsilon)L,B+(1+\epsilon)U]\). The smallest
+treated-minus-control difference equals
+
+\[
+p-\epsilon s,\quad
+p=B_t+L_t-B_c-U_c,\quad s=L_t+U_c .
+\]
+
+The extremes are attainable in this model by choosing every missing
+treated factor at its lower bound and every missing control factor at
+its upper bound. Thus \(p/s\) is the smallest common excursion
+permitting a tie here. Percentage gains use opposite endpoints of the
+two cumulative ranges. The bounds are sharp for the stated independent
+choices. A physical model coupling successive cycles could narrow them.
+
+\newpage
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1304}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1739}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1739}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1739}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1739}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1739}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Host
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Cumulative gain counting NFO
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Gain omitting NFO
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Excursion permitting tie, counting NFO
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Tie with input allowances
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Worst margin at 10\% excursion with allowances, Wh/kg
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+NFM & 26.48-28.73\% & 37.79-40.23\% & 12.203\% & 12.106\% & +578.63 \\
+NVP & 10.22-12.87\% & 17.93-20.76\% & 5.077\% & 4.923\% & -1073.84 \\
+NMT & 22.70-25.15\% & 31.18-33.79\% & 10.648\% & 10.471\% & +90.50 \\
+\end{longtable}
+
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/materials/results/comparison_energy_totals.csv}{All
+cumulative ranges and tie calculations}. The first two gain columns use
+zero excursion and nominal inputs. Omitting the NFO weight raises even
+the lower gain above the upper gain obtained when counting it in every
+comparison. At 10\% excursion the NVP interval permits a reversal as
+well as a gain.
+
+The last two columns stress each capacity by ±0.05 mAh/g and each
+checkpoint energy by ±0.005 Wh/kg independently. The capacity allowance
+covers the observed bar-to-series discrepancies. To minimize a total,
+lower every energy, increase every checkpoint capacity in the
+denominators of \(k\), and lower the other capacities. Reverse all
+choices to maximize it. The same choice optimizes all adjacent intervals
+sharing an endpoint. This sensitivity treats the two mass conventions
+separately, without imposing M07's simultaneous ratio constraint or
+estimating error probabilities.
+
+\subsection{Decision and limits}\label{decision-and-limits}
+
+The mass penalty matters throughout these records. Before treating the
+cumulative gains as empirical totals, obtain same-cell discharge Wh and
+weighed electrode masses, prioritizing NVP. Check the cycle labels and
+initial-energy discrepancy, then test the actual factors against their
+brackets and sum the measured energies directly. Different initial
+balancing, voltage windows and cell selection remain possible
+explanations for differences between arms. These calculations cannot
+isolate sodium compensation, estimate round-trip efficiency or predict
+lifetime energy per finished cell. There are no independent replicate
+statistics here.
+
+\subsection{Reproduction}\label{reproduction}
+
+Python 3.10+ with the standard library. From the repository root, run
+the offline tests and optionally retrieve the primary data for
+byte-for-byte result verification.
+
+\begin{Shaded}
+\begin{Highlighting}[fontsize=\footnotesize]
+\ExtensionTok{python3} \AttributeTok{{-}B} \AttributeTok{{-}m}\NormalTok{ unittest discover }\AttributeTok{{-}s}\NormalTok{ projects/materials/tests }\AttributeTok{{-}p} \StringTok{\textquotesingle{}test\_sodium\_energy.py\textquotesingle{}}
+\VariableTok{host}\OperatorTok{=}\NormalTok{https://pmc{-}oa{-}opendata.s3.amazonaws.com}
+\ExtensionTok{curl} \AttributeTok{{-}fL} \VariableTok{$host}\NormalTok{/PMC13178537.1/sciadv.aed4045\_data\_s1.zip }\AttributeTok{{-}o}\NormalTok{ /tmp/wu{-}data{-}s1.zip}
+\ExtensionTok{python3} \AttributeTok{{-}B}\NormalTok{ projects/materials/scripts/sodium\_energy.py }\AttributeTok{{-}{-}source}\NormalTok{ /tmp/wu{-}data{-}s1.zip}
+\end{Highlighting}
+\end{Shaded}
+
+The
+\href{https://github.com/JaredVogler2/Battery_Agent/blob/54a0ec2c5cb21f70d6f9eb68b9550824e9b18c08/projects/materials/scripts/sodium_comparison.py}{shared
+reader} checks SHA-256 for both the ZIP
+
+
+(\texttt{9e27a643ed50ed4d7b19076c53eef91251c21e61fe2149a8e927ab417f348af4})
+and \texttt{aed4045\_data\_s1.xlsx}
+
+
+(\texttt{ae91ee1829ce442b90b6ed4c02cb1fb922864249b2412f443a0be8cd26d2ffaf}).
+Add \texttt{-\/-write} to regenerate the derived CSVs. Decimal precision
+and output digits support verification only.
+
+\end{document}

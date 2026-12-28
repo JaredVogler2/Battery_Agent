@@ -1,0 +1,7 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.744s
+
+OK
+Checked 103 two-visit extrapolations.
+Reconstructed shifts from A32 and checked 30 cases.

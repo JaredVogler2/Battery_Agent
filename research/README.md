@@ -1,5 +1,7 @@
 # Research and disclosure workflow
 
+[Public reports, reviews and calculations](artifacts/) · [Engineering proposals](artifacts/8eb7f62c/PRIVATE-REVIEW.md)
+
 The program seeks advances that improve batteries in practice. A useful outcome can be a validated design, a publishable measurement method, a reusable benchmark or a result that rules out a costly design choice.
 
 [Publication assessment and draft abstract](publication-review.md) · 28 December 2026
@@ -10,6 +12,7 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 
 | Track | Best next step | Why |
 |---|---|---|
+| A33–A33b · Forecast drift | [Completed tests](artifacts/A33/) and [paired challenge](artifacts/A33b/) | Large underestimates increased despite smaller mean errors |
 | F01–F05 · Future batteries | [Five studies and the experiments that could rule them out](../projects/frontiers/) | Prioritize the recovery proof and a blind multivalent transport benchmark |
 | C95–C102 · Voltage during rest | [Test the sampling limit](../manuscripts/rest-forecast/) and [duration effect](../manuscripts/rest-diffusion/) | Compare a guaranteed worst error with average performance on other cells |
 | C91–C94 · Rest history | [Pulse comparisons with residual voltage](../manuscripts/pulse-history/) | Compare two long discharges and test a drift correction when the battery rests only briefly |
@@ -91,9 +94,9 @@ The [claim register](claims.csv) is the decision record. IDs link to source data
 
 ## Publication and invention review
 
-**This repository is public.** Before posting a new design, screen disclosures including code, figures, issues, commits, conference abstracts and preprints. Do not put unpublished implementations, private claim mappings, inventor interviews or restricted datasets in any branch here. A later deletion cannot reliably withdraw a public disclosure.
+**This repository is public.** The owner requested that all research outputs be pushed to GitHub. Include reports, original analyses, negative findings, verification records and invention reviews in the [research archive](artifacts/). Record public disclosure in the [inventory](disclosures.md). Never add access credentials or third-party files without redistribution rights.
 
-For a potentially protectable idea, keep a dated record outside this repository in access-controlled storage. Use the blank [invention record](templates/invention.md) there. Preserve originals, contribution history and correspondence. Seek qualified patent counsel before release. Record the user's decision and scope. Publishing a public analysis does not authorize publication of an associated unpublished design. No filing, journal submission or external outreach is implied.
+For a potentially protectable idea, distinguish the proposed design from its evidence and record unresolved contributions and prior work. Public disclosure may affect patent rights. The [invention record](templates/invention.md) describes the information relevant to review. A repository push does not establish invention, ownership or priority.
 
 For a paper, map each claim to the relevant figure, source, code and uncertainty. Check originality against the source paper and follow-up literature. Record authorship, funding, conflicts, data permissions and assistance accurately. A draft becomes a submission candidate only after technical reproduction, human review and disclosure clearance.
 

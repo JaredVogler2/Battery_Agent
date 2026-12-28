@@ -1,0 +1,900 @@
+BATTERY AGENT      /   PARTICLE RESISTANCE                                                         28 DEC 2026
+
+
+
+
+When the same optical signal permits two different resistances
+
+C73-76 · 28 December 2026 · Methods study and single-particle case
+Plan · Mathematical proofs · Source audit · Finite diffusion · Earlier prediction
+
+Finding
+Can timing tell whether a particle’s resistance fell fivefold or twentyfold? Two passive circuits give exactly
+the same complex response at 0.2 and 0.4 Hz in both conditions. Each also fits all 32 published
+amplitudes within 5% of the corresponding observed peak. The two circuits use only two additional relaxation
+times each. The earlier predicted phase gap depends on the assumed loss mechanism.
+There is still a constraint on the particle. Under a common finite distribution of passive relaxations, ev-
+ery twentyfold or larger interpretation requires the effective series capacitance in the slow limit to exceed
+7.2169745 times its fast limit. A circuit with one relaxation comes within 0.0000002 of this lower bound.
+Independent electrical measurements could test this prediction.
+These are results about what the measurements can distinguish. No paired phases were reported for the
+comparison, and no particular circuit has been established for the particle.
+
+Experiment and model
+Ben Niu, Wenxuan Jiang, Bo Jiang, Mengqi Lv, Sa Wang and Wei Wang, Determining the depth of surface
+charging layer of single Prussian blue nanoparticles with pseudocapacitive behaviors, Nature Communications
+13, 2316 (2022). See supplement §§11-12 and workbook, Supplementary Figure19, C2:D17 and F2:G17. CC
+BY 4.0. We transform reported amplitudes into circuit examples and inequalities.
+Use all 16 frequencies from 0.01 to 10 Hz for a Prussian blue particle in the potassium study. Let 𝑋 indicate
+enhanced contact after vacuum drying and 𝑌 weak contact before drying. Divide each arm by its observed
+maximum and allow absolute error 𝑒 on each normalized entry. Clip lower bounds at zero. The main allowance
+𝑒 = 0.05 and three stresses are sensitivity choices. There is no measured noise distribution here. The source
+audit distinguishes the fitted time ratio near 3.6 from the authors’ reported resistance ratio near 20.
+Set 𝑠 = 𝑖𝑓 with 𝑓 in Hz. Absorb 2𝜋 into the scale and normalize the coeﬀicient of the blocking capacitor to
+one. Write
+
+                                           1        𝑑𝜇(𝑡)                   𝑔𝑗             𝑅𝑌
+                           𝑍𝑗 (𝑠) = 𝑅𝑗 +     +∫           ,    𝐻𝑗 (𝑠) =           ,   𝑟=      .
+                                           𝑠  (0,∞) 𝑠 + 𝑡                 𝑠𝑍𝑗 (𝑠)          𝑅𝑋
+
+Assume linear response, 𝑅𝑌 ≥ 𝑅𝑋 > 0, constant positive optical gains 𝑔𝑗 , and a common finite nonnegative
+measure 𝜇. Light tracks integrated current. A mass 𝑤 at rate 𝑡 represents a parallel resistor and capacitor in
+series with the other elements, with time constant 1/(2𝜋𝑡). The common term has no constant series resistor.
+The residual resistance 𝑅𝑗 is the high-frequency limit and may include charge transfer. The scale does not
+give ohms without calibration.
+Define 𝑊 = ∫ 𝑑𝜇 and 𝐽 (𝑓) = −𝑓 Im 𝑍𝑗 (𝑖𝑓). The effective series capacitance 𝐶𝑠 is proportional to 1/𝐽 . Then
+
+                                                  𝑓2                𝐶𝑠 (0+ )
+                                  𝐽 (𝑓) = 1 + ∫ 2     𝑑𝜇(𝑡),                 = 1 + 𝑊.
+                                               𝑡 + 𝑓2               𝐶𝑠 (∞)
+
+The limits follow by dominated convergence. 𝑊 measures dispersion of inverse capacitance. It does not
+measure energy delivered by a battery. The two arms share storage within each explanation. The competing
+explanations may have different storage spectra.
+
+
+
+
+Working papers   C73–C80    73136115                                                                         1
+BATTERY AGENT       /    PARTICLE RESISTANCE                                                                        28 DEC 2026
+
+
+
+
+C73 · Exact agreement at the proposed frequencies
+Choose the same gains and the same resistance difference 𝑅𝑌 − 𝑅𝑋 in competing explanations. Lower
+both resistances by Δ to reach ratio 20 from the smaller ratio. Use the alternating residues to offset that
+change with positive relaxations at specified frequencies. Rational arithmetic checks equality of both complex
+denominators and every amplitude interval.
+
+Frequencies                                                                        Largest error, % of     𝑊 at smaller / larger
+matched exactly                             Ratios          Modes per circuit                     peak                     ratio
+0.4 Hz                                      5 vs 20                         1              4.951 or less            3.09 / 11.94
+0.2 and 0.4 Hz                              5 vs 20                         2              4.951 or less            4.38 / 22.19
+All 16                                    3.6 vs 20                        16              4.293 or less        4.53 / 1,296,548
+
+
+
+Examples · Predicted lags
+In the two-frequency example the smaller-ratio circuit has 𝑅𝑋 = 7.21410, 𝑅𝑌 = 36.07050. The larger-ratio
+values are 28.85640/19 and 20 times that. Both use gains 1.044390 and 1.050494. The four rates in ascending
+order are 0.093188, 0.245529, 0.591043 and 2.19771 Hz. The odd positions belong to the smaller ratio. Both
+circuits predict the same weak minus enhanced lag, 19.74° at 0.2 Hz and 18.97° at 0.4 Hz. Even reading
+the individual phases perfectly at these two frequencies would leave this pair tied.
+
+   Two circuits predict the same timing at the proposed frequencies
+   Fivefold resistance change                                      Twentyfold resistance change
+
+     50°
+
+     40°
+
+     30°
+
+     20°
+
+     10°
+
+      0°
+           0.01         0.02          0.05            0.1      0.2       0.4           1          2         4           10
+                                                       Frequency (Hz), logarithmic scale
+
+
+Figure 1. Weak minus enhanced phase lag for the two-frequency example. Dots mark the exact matches.
+Curves are predictions computed from the circuit parameters.
+The last example needs an extreme 100 kHz mode. It proves a possibility in the model class. It provides
+no evidence that such a mode is present. Convex interpolation of the two impedance models in that row
+preserves all complex samples and realizes every intermediate ratio. Other phase data could rule out both
+examples.
+
+
+
+
+Working papers    C73–C80      73136115                                                                                        2
+BATTERY AGENT      /   PARTICLE RESISTANCE                                                          28 DEC 2026
+
+
+
+
+C74 · What does it cost to hide a resistance change?
+At distinct frequencies 𝑓𝑖 , with common gains across explanations and identical blocking coeﬀicients, exact
+agreement requires
+
+                                                                            2
+
+                                         𝑊high ≥ Δ (∑ √2(𝑎 + √𝑎2 + 𝑓𝑖2 ))
+                                                           𝑖
+
+
+if all rates are at least 𝑎 ≥ 0. The coeﬀicient is sharp for interpolation alone. When 𝑎 = 0, strictly positive
+rates approach the infimum. With that endpoint the costs per unit shift are 0.8 at 0.4 Hz, 2.3314 for the
+pair and 550.1081 for all 16. For the last row’s particular shift the required strength is at least 7,122.45
+before imposing any amplitude data. This bound depends on the absolute shift, which a ratio alone does not
+determine.
+Rate dependence · Noise checks. Exact matching is sensitive to noise. Suppose the complex impedance
+difference is at most 1% of the resistance shift at every frequency. Applying a bound to eight well-separated
+readings still forces 𝑊high /Δ ≥ 114.706939. Using all 16 at once in the same inequality gives only zero. This
+is a weakness of that particular inequality. Keeping extra data never enlarges the feasible set. The 1% here
+refers to impedance disagreement between models, distinct from the 5% optical allowance.
+
+C75 · What do the amplitudes alone require?
+Allow every positive finite spectrum and free gains. Minimize 𝑊 subject to 𝑟 ≥ 20 and the measured
+amplitude intervals. The first column of bounds excludes every spectrum up to that value. The next gives
+one feasible spectrum at 𝑟 = 20.
+
+Peak allowance                        Excluded through 𝑊              Feasible 𝑊             Modes in example
+3%                                                   9.4             14.73342381                             2
+5%                                             6.2169745          6.216974677665                             1
+7.5%                                           3.7719943          3.771994411352                             1
+10%                                            1.7807820          1.780782135951                             1
+
+
+
+Bounds · Proof parameters · Example phases
+At 5% the example has 𝑅𝑋 = 2.783720254132, rate 0.628830119021 Hz and gains 0.985767625355 and
+1.256906363871. The 0.4 Hz lag difference is 29.04°. The proof uses only four frequencies for the exclusion
+and all 16 for feasibility. The extra digits quantify the mathematical bracket on the exported decimals. They
+do not represent experimental precision. The wider 3% interval remains unresolved.
+
+
+
+
+Working papers   C73–C80   73136115                                                                           3
+BATTERY AGENT      /   PARTICLE RESISTANCE                                                        28 DEC 2026
+
+
+
+
+C76 · A way to challenge the twentyfold interpretation
+Obtain independent bounds 0 < 𝑎 ≤ 𝑡 ≤ 𝑏 on the relevant rates and measure reactive impedance on that
+particle. At 𝑓𝐿 ≤ 𝑎/𝑘 and 𝑓𝐻 ≥ 𝑘𝑏 with 𝑘 > 1, each kernel in 𝐽 is at most 1/(1 + 𝑘2 ) at the low end and at
+least 𝑘2 /(1 + 𝑘2 ) at the high end. Under relative error at most 𝜂 in each reading,
+
+                                             𝐽̂(𝑓𝐻 )   1 − 𝜂 1 + 𝑊 𝑘2 /(1 + 𝑘2 )
+                                                     ≥                           .
+                                             𝐽̂(𝑓𝐿 )   1 + 𝜂 1 + 𝑊 /(1 + 𝑘2 )
+
+The right side increases with 𝑊 . With 𝑘 = 5, 𝜂 = 0.02 and the 5% optical allowance, a measured ratio
+below 5.41049 would exclude every 𝑟 ≥ 20 under these assumptions. For 𝑘 = 10 the threshold is 6.47617.
+Multiply each negative imaginary impedance by its own frequency before taking the ratio. A larger result
+alone cannot confirm a resistance ratio.
+
+   An electrical check on the twentyfold interpretation
+   At most 2% reading error                                  At most 5% reading error
+
+
+
+      6×                         5.41
+
+
+      4×
+
+      2×
+
+        0
+             1     2              5                     10                                          20
+                                         Frequency extension factor k at each end
+
+
+Figure 2. Lower bounds on the measured high-to-low ratio of 𝐽 , with the 5% amplitude allowance and
+independently bounded rates. Lines connect selected settings.
+Measurement scenarios. Check phase calibration, blocking behavior, background and whether both conditions
+have the same 𝐽 . A common multiplicative instrument scale cancels. A whole cell can include unrelated
+impedances. This test needs a particle-specific measurement or a validated separation. Without independent
+rate limits a very fast mode can mimic a resistor over a finite band. The homogeneous diffusion models have
+infinite total spectral strength and require their own analysis. If drying changes capacity, optical dynamics
+or diffusion, revisit all shared-response assumptions.
+
+Interpreting the measurement
+
+A value below the threshold would leave several possibilities. The change could be smaller than twentyfold.
+The common-storage assumption could fail. The assumed amplitude error, electrical error or rate limits could
+also be too tight. A useful control is a repeat on an unchanged particle with the same phase reference.
+
+Reproduce
+See the proof and verification instructions and prior-work assessment. The sharp constant may have prece-
+dents in rational approximation with prescribed poles. The main applied result pairs exact agreement with a
+separately checkable lower bound on dispersion. These are retrospective model tests. The proposed electrical
+comparison has not been performed.
+
+
+
+
+Working papers   C73–C80   73136115                                                                         4
+BATTERY AGENT      /   PARTICLE RESISTANCE                                                              28 DEC 2026
+
+
+
+
+Proofs for the contact comparison
+
+C73-76 · 28 December 2026 · Study and definitions · Interpolation code · Dispersion certificate
+
+Exact matching with finite positive spectra
+Consider a smaller-ratio model with 𝑅𝑋 = 𝑥, 𝑅𝑌 = 𝑦. To change the ratio to 20 while preserving the
+                 ′
+difference, use 𝑅𝑋 = (𝑦 − 𝑥)/19, 𝑅𝑌′ = 20𝑅𝑋 ′
+                                              and Δ = 𝑥 − 𝑅𝑋  ′
+                                                                 > 0. Let 𝜈 = 𝜇high − 𝜇low . With the same
+gains in both explanations, the two complex responses agree at distinct positive frequencies 𝑓1 , … , 𝑓𝑛 exactly
+when
+
+                                                     𝑑𝜈(𝑡)
+                                                ∫           = Δ,       𝑖 = 1, … , 𝑛.
+                                                    𝑡 + 𝑖𝑓𝑖
+
+Put 𝑄(𝑡) = ∏𝑖 (𝑡2 + 𝑓𝑖2 ). Choose any 2𝑛 distinct positive rates in increasing order and define
+
+                                        Δ𝑄(𝑡𝑗 )                    𝑣𝑗              𝑄(𝑠)
+                               𝑣𝑗 =                   ,     ∑           = Δ (1 −              ).
+                                      ∏𝑘≠𝑗 (𝑡𝑗 − 𝑡𝑘 )        𝑗
+                                                                 𝑠 + 𝑡𝑗          ∏𝑗 (𝑠 + 𝑡𝑗 )
+
+Both sides have the same residues and vanish at infinity. The identity gives the required values at 𝑠 = 𝑖𝑓𝑖
+and ∑𝑗 𝑣𝑗 = Δ ∑𝑗 𝑡𝑗 by expansion at infinity. The signs alternate from negative to positive. Assign −𝑣𝑗 at
+odd positions to the smaller-ratio spectrum and 𝑣𝑗 at even positions to the larger-ratio one. This needs no
+negative physical element.
+If the union of both discrete supports had 𝑚 < 2𝑛 rates, clearing the denominators in the difference from
+Δ would give a degree-𝑚 polynomial with leading coeﬀicient −Δ and 2𝑛 distinct zeros at ±𝑖𝑓𝑖 . Thus 2𝑛 is
+minimal in the union under fixed gains and blocking scale. The count pertains to this form of exact matching.
+
+Sharp spectral cost with a lower rate limit
+Suppose the support is in [𝑎, ∞), 𝑎 ≥ 0. Using the conjugate sample equations, partial fractions of 𝑃 /𝑄 give,
+for every real polynomial of degree at most 2𝑛 − 1,
+
+                                                     𝑃 (𝑡)
+                                                 ∫         𝑑𝜈(𝑡) = Δ [𝑡2𝑛−1 ]𝑃 (𝑡).
+                                                     𝑄(𝑡)
+
+The sum of the residues is the coeﬀicient of 1/𝑡 in the expansion at infinity. The square brackets extract a
+coeﬀicient. Choose 𝑡 = 𝑎 + 𝑧 2 and set
+
+
+                           𝑏𝑖 = √𝑎2 + 𝑓𝑖2 ,       𝑐𝑖 = √2(𝑎 + 𝑏𝑖 ),       𝐵(𝑧) = ∏(𝑧 2 − 𝑏𝑖 + 𝑖𝑐𝑖 𝑧).
+                                                                                       𝑖
+
+
+For real 𝑧, |𝐵(𝑧)|2 = 𝑄(𝑡) by direct multiplication. The imaginary part is an odd polynomial with leading
+coeﬀicient ∑ 𝑐𝑖 . Its square defines 𝑃 (𝑡) of degree 2𝑛 − 1, with leading coeﬀicient (∑ 𝑐𝑖 )2 . Since 0 ≤ 𝑃 /𝑄 ≤ 1,
+
+                                                                                       2
+
+                                              𝑊high ≥ ∫(𝑃 /𝑄) 𝑑𝜈 = Δ (∑ 𝑐𝑖 ) .
+                                                                              𝑖
+
+
+
+
+Working papers   C73–C80     73136115                                                                             5
+BATTERY AGENT      /   PARTICLE RESISTANCE                                                          28 DEC 2026
+
+
+
+
+Sharpness. Follow the continuous argument of 𝐵 for 𝑧 ≥ 0. Each factor’s argument decreases from 𝜋 to
+zero, with derivative
+
+                                                 −𝑐𝑖 (𝑧 2 + 𝑏𝑖 )
+                                                                     < 0.
+                                              (𝑧 2 − 𝑏𝑖 )2 + 𝑐𝑖2 𝑧 2
+
+Take the 2𝑛 nodes where the total argument equals 𝑛𝜋, 𝑛𝜋 − 𝜋/2, … , 𝜋/2. Their 𝑡 values start at 𝑎 and
+increase. The values of 𝑃 /𝑄 alternate between 0 and 1. The residue construction above then gives equality.
+When 𝑎 = 0 a zero-rate mass would change the blocking coeﬀicient. For an open lower endpoint move the
+first rate slightly to the right. The weights converge by continuity. Equality would force all masses to the
+remaining at most 2𝑛 − 1 nodes. A monic polynomial of degree 2𝑛 − 1 vanishing on them contradicts the
+coeﬀicient identity. Hence the bound is a strict infimum in the open case.
+Even imposing equal total masses leaves this infimum unchanged if arbitrarily fast modes are allowed. Append
+𝐿 > 𝑡2𝑛 , put 𝑇 = ∑ 𝑡𝑗 , and replace 𝑣𝑗 by 𝑣𝑗 (1 + 𝑇 /(𝐿 − 𝑡𝑗 )). Use 𝑣𝐿 = −Δ𝑇 𝑄(𝐿)/ ∏𝑗 (𝐿 − 𝑡𝑗 ). The new
+transform is the old one plus
+
+                                              𝑇       𝑣𝑗
+                                                 (∑        − Δ) .
+                                             𝑠+𝐿  𝑗
+                                                    𝑠 + 𝑡𝑗
+
+It has the same samples and zero 1/𝑠 coeﬀicient. Positive mass converges to the old value as 𝐿 grows. This
+extension concerns interpolation alone. It need not preserve a fit whose amplitude errors sit on the boundary.
+
+Allowing complex disagreement
+Take 𝑎 = 0. Let the absolute impedance mismatch be at most 𝜌Δ at each complex sample. For the polynomial
+above the coeﬀicient identity acquires an error at most 2𝜌Δ ∑𝑖 |𝑃 (−𝑖𝑓𝑖 )/𝑄′ (−𝑖𝑓𝑖 )|. For any nonempty subset
+𝐼 rebuild the polynomials on that subset and obtain
+
+                                                     2
+                             𝑊high                                √𝑓𝑖 + √𝑓𝑗 ⎤
+                                   ≥ 2⎡
+                                      ⎢(∑ √𝑓𝑖 ) − 𝜌 ∑ 𝑓𝑖 ∏                    ⎥.
+                              Δ                         𝑗∈𝐼, 𝑗≠𝑖 |√𝑓𝑖 − √𝑓𝑗 | ⎦
+                                      ⎣ 𝑖∈𝐼         𝑖∈𝐼
+
+
+To see the residue magnitude, write 𝑃 = −(𝐵 − 𝐵)̄ 2 /4 where the bar conjugates coeﬀicients only. At
+𝑧 = (1 − 𝑖)√𝑓𝑖 /2, 𝐵 = 0 and the squared modulus of factor 𝑗 of 𝐵̄ is (√𝑓𝑗 + √𝑓𝑖 )2 (𝑓𝑗 + 𝑓𝑖 ). Divide by
+4|𝑄′ (−𝑖𝑓𝑖 )| and cancel. Closely spaced frequencies amplify the error term. The code takes subsets suggested
+by a numerical search, encloses square roots to 10−32 by integer arithmetic and rounds lower bounds down.
+It makes no optimality claim at nonzero tolerance.
+Finite bandwidth. Conversely, if 𝐹 is the highest frequency, add just one mode at 𝑡 = 𝐹 /𝜌 of weight 𝑡Δ
+to the higher-ratio explanation. After decreasing both resistances by Δ, the absolute impedance difference
+is Δ𝑓/√𝑡2 + 𝑓 2 ≤ 𝜌Δ throughout (0, 𝐹 ]. Taking 𝑥 = 15, 𝑦 = 54 with no initial modes, gains 1.012 and 1.135
+and 𝐹 = 10 Hz gives the verified examples. This explains the need for rate limits in C76. Measurements
+approaching infinite frequency can identify the resistance directly for a fixed finite spectrum, even though no
+fixed finite bandwidth suﬀices uniformly over all such spectra.
+
+
+
+
+Working papers   C73–C80   73136115                                                                           6
+BATTERY AGENT      /   PARTICLE RESISTANCE                                                               28 DEC 2026
+
+
+
+
+Certificate from the amplitudes
+Let 𝐷𝑗𝑖 = |𝑖𝑓𝑖 𝑍𝑗 (𝑖𝑓𝑖 )|. Membership in the normalized amplitude intervals [𝑙𝑗𝑖 , ℎ𝑗𝑖 ] requires 𝑙𝑗𝑖 𝐷𝑗𝑖 ≤ 𝑔𝑗 ≤
+ℎ𝑗𝑖 𝐷𝑗𝑖 . Use the 0.02 Hz reference 𝑝, the 0.01 Hz reading 𝑞, and selected higher readings 𝑖. Necessary
+contrasts are
+
+                               2
+                              𝐷𝑋𝑖 − (𝑙𝑋𝑝 /ℎ𝑋𝑖 )2 𝐷𝑋𝑝
+                                                  2
+                                                     ≥ 0,         (ℎ𝑌 𝑞 /𝑙𝑌 𝑝 )2 𝐷𝑌2 𝑞 − 𝐷𝑌2 𝑝 ≥ 0.
+
+Use a positive linear combination 𝑆 = ∑𝑖 𝑑𝑖 𝐷𝑖2 over arm-frequency pairs. At 5% use enhanced frequen-
+cies 0.8 and 1.99566085069691 Hz with weights 0.07367971050745 and 0.02378362836856 and weak weight
+2.291319689643. The certificate table gives the other choices, with zero-based indices. Searches over finite
+spectra and active constraints suggested the choices. The proof uses only the tabulated numbers.
+For fixed 𝑅𝑌 = 𝑅, the quadratic in 𝑅𝑋 is convex because ∑𝑋 𝑑𝑖 𝑓𝑖2 > 0. Its maximum over [0, 𝑅/20] occurs
+at an endpoint. For each endpoint set 𝑣𝑖 = 𝑓𝑖 on the weak arm and 𝑣𝑖 = 0 or 𝑓𝑖 /20 on the enhanced arm.
+Assume 𝑊 ≤ 𝑀 for the proposed excluded value 𝑀 . Make 𝜇/𝑀 a probability by assigning unused mass to
+infinity. Define
+
+                                                            𝑖𝑓𝑖
+                                         𝑈𝑖 (𝑡) = 1 + 𝑀           ,     𝑈𝑖 (∞) = 1.
+                                                          𝑡 + 𝑖𝑓𝑖
+
+Then 𝐷𝑖 = |𝐸𝑈𝑖 + 𝑖𝑣𝑖 𝑅|. For independent draws 𝑡, 𝑢 of that probability, set
+
+
+                       𝐴 = ∑ 𝑑𝑖 𝑣𝑖2 ,   𝑏(𝑡) = ∑ 𝑑𝑖 𝑣𝑖 Im 𝑈𝑖 (𝑡),     𝑐(𝑡, 𝑢) = ∑ 𝑑𝑖 Re(𝑈𝑖 (𝑡)𝑈𝑖 (𝑢)).
+                             𝑖                  𝑖                                 𝑖
+
+
+The script checks 𝐴 < 0. Maximizing over all real 𝑅 gives
+
+
+                             𝑆 = 𝐴𝑅2 + 2𝑅 𝐸𝑏(𝑡) + 𝐸𝑐(𝑡, 𝑢) ≤ 𝐸 [𝑐(𝑡, 𝑢) − 𝑏(𝑡)𝑏(𝑢)/𝐴] .
+
+Clear the positive denominator ∏𝑓 (𝑡2 + 𝑓 2 )(𝑢2 + 𝑓 2 ) over distinct frequencies and scale to integers. To prove
+negativity, recursively apply 𝑡 = 𝑧/(2 + 𝑧) and 𝑡 = 1 + 2𝑧 on the two halves, clearing (2 + 𝑧)𝑑 for degree 𝑑 on
+the first. Do the same in 𝑢. These substitutions cover both nonnegative axes including limiting directions.
+Every terminal rectangle has exclusively negative coeﬀicients. At 5% there are 16 leaves for 𝑅𝑋 = 0 and 76
+for 𝑅𝑋 = 𝑅/20. This contradicts 𝑆 ≥ 0 for any admissible distribution, including continuous ones. Strict
+negativity extends uniformly by compactness. For the opposite direction, square the original amplitude
+inequalities at the stated positive gains and spectra and check them as fractions.
+
+Verification
+Use the workbook and Python 3.11 with xlrd 2.0.1. The shared reader checks its SHA-256. The scripts use
+rational values from the shortest decimal representations of decoded numbers. Angles and displayed errors
+are rounded.
+export NIU_WORKBOOK=/tmp/niu.xls
+python3 projects/charging/scripts/contact_matching.py "$NIU_WORKBOOK"
+python3 projects/charging/scripts/contact_storage.py "$NIU_WORKBOOK"
+python3 projects/charging/tests/test_contact_matching.py
+python3 projects/charging/tests/test_contact_storage.py
+
+The scripts check eight tables. Add the write flag to regenerate them. The interpolation tests and certificate
+tests also run without the workbook, skipping the raw replay.
+
+
+
+
+Working papers   C73–C80    73136115                                                                               7
+BATTERY AGENT      /   PARTICLE RESISTANCE                                                          28 DEC 2026
+
+
+
+
+Can finite diffusion conceal a twentyfold change in particle resistance?
+
+C77-78 · 28 December 2026 · Exploratory single-particle reanalysis
+Plan · Code · Tests
+The answer depends on the geometry and amplitude uncertainty. Under common finite diffusion
+before and after drying, a twentyfold resistance ratio needs just over 5.138% of peak amplitude error in a
+slab and 7.177% in a sphere. The two thresholds are each bracketed to 0.001 percentage point. At 7.5%,
+the slab even allows arbitrarily high ratios while the sphere excludes all ratios from 23 upward. These results
+test models of one particle. The experiment provides no calibrated error budget for choosing between the
+scenarios.
+
+Measurement and comparison
+Ben Niu, Wenxuan Jiang, Bo Jiang, Mengqi Lv, Sa Wang and Wei Wang, Determining the depth of surface
+charging layer of single Prussian blue nanoparticles with pseudocapacitive behaviors, Nature Communications
+13, 2316 (2022). Article, supplement §§11-12 and source data. The article carries CC BY 4.0. This study
+transforms the published amplitudes into new model comparisons and bounds. Only aggregates and model
+parameters appear here.
+Supplementary Figure19, C2:D17 and F2:G17, gives 16 paired frequencies from 0.01 to 10 Hz for the same
+Prussian blue particle in the potassium study. Use all exported frequencies, including 1.99566085069691
+Hz. Enhanced contact 𝑋 follows vacuum drying, weak contact 𝑌 precedes it. The authors report about a
+twentyfold drop in the particle resistor, which can combine contact and charge transfer. The figure labels
+amplitudes normalized despite intensity-unit headers. Divide each condition by its own observed peak and
+allow separate positive gains. The score is the largest absolute residual across both normalized arms. Each
+row can move separately. These are internal fits to a selected comparison.
+C69-70 found that an arbitrary common real capacitance at each frequency admitted any suﬀiciently large
+ratio at 5% error. C71-72 found a maximum of 4.851 under constant capacitance. We impose the amplitude
+and dissipation implied by a common diffusion equation. A real, frequency-dependent capacitance alone
+omits the dissipative part, so that comparison has different constraints.
+
+C77 · Two blocking diffusion models
+Assume linear response, constant diffusivity 𝐷, uniform surface flux, no leakage at the back of a slab or
+the center of a sphere, and optical modulation proportional to integrated current.√Let 𝑇 = 𝐿2 /𝐷 with slab
+thickness or sphere radius 𝐿, chemical capacitance 𝐶, 𝜔 = 2𝜋𝑓, 𝑢 = 𝑖𝜔𝑇 and 𝑧 = 𝑢 with positive real part.
+The diffusion impedance is 𝑍 = 𝐵(𝑢)/(𝑖𝜔𝐶). With 𝐶 absorbed into the gains the charge transfer functions
+become
+
+                                             𝑔𝑗
+                                  𝐻𝑗 =               ,   𝜏𝑗 = 𝑅𝑗 𝐶,       𝑟 = 𝜏𝑌 /𝜏𝑋 .
+                                         𝐵(𝑢) + 𝑖𝜔𝜏𝑗
+
+Here 𝑇 and both 𝜏𝑗 are in seconds. Use a common 𝑇 , 𝐶 and geometry. The ratio equals the resistance
+ratio only under that assumption. A change in 𝐶 invalidates that equality, and changing the diffusion kernel
+violates the shared-response assumption. With dimensionless distance 𝜉 from the blocking plane or center, the
+diffusion solutions are proportional to cosh(𝑧𝜉) and sinh(𝑧𝜉)/(𝑧𝜉) respectively. Dividing surface concentration
+by volume average gives
+
+                                                                       𝑢
+                                       𝐵1 = 𝑧 coth 𝑧,    𝐵3 =                   .
+                                                                3(𝑧 coth 𝑧 − 1)
+
+Both approach 1 at zero frequency. These are classical finite diffusion solutions. See J. Crank, The Math-
+ematics of Diffusion, 2nd ed. (1975), chapters 4 and 6, and Song & Bazant (2013), Effects of Nanoparticle
+Geometry and Size Distribution on Diffusion Impedance of Battery Electrodes. Neither geometry establishes
+the actual access routes of a cuboid crystal.
+
+
+
+
+Working papers   C73–C80   73136115                                                                           8
+BATTERY AGENT          /   PARTICLE RESISTANCE                                                           28 DEC 2026
+
+
+
+
+Search results, in percent of peak. The entries are achievable numerical fits. Optimization over 𝑇 is ex-
+ploratory.
+
+                                  Weak / enhanced ratio Constant capacitance      Slab Sphere
+                                  1                                      14.848 14.051 14.051
+                                  3                                       3.538 3.539 3.538
+                                  5                                       5.247 2.687 2.714
+                                  10                                     10.455 3.513 4.731
+                                  20                                     15.158 5.1383 7.1775
+                                  100                                    20.236 6.783 10.044
+                                  Free                                    2.686 2.680 2.680
+
+
+
+   How much amplitude error lets each model fit?
+   Constant capacitance                                Slab                 Sphere
+
+
+     20%
+
+     15%
+
+     10%
+
+       5%
+
+         0
+                 1               2        3      4    5            10            20                 50       100
+                                                     Weak / enhanced resistance ratio
+
+
+Figure 3. Worst amplitude deviation as a percentage of each observed peak. Lines connect numerical fits
+at selected ratios. The dotted line marks the 5% allowance.
+For amplitudes 𝑎𝑖 and denominator magnitudes 𝑑𝑖 within an arm, a gain exists at allowance 𝑒 iff all (𝑎𝑖 −𝑒)𝑑𝑖 ≤
+(𝑎𝑗 + 𝑒)𝑑𝑗 . Thus the exact cost is max𝑖,𝑗 (𝑎𝑖 𝑑𝑖 − 𝑎𝑗 𝑑𝑗 )/(𝑑𝑖 + 𝑑𝑗 ). Search the resistance time using a crossing of
+opposing ordered-pair costs, then refine the best of 181 log-spaced diffusion times from 10−4 to 104 s. For a
+free ratio search the arms separately at common 𝑇 and check the ordering. The proofs below do not rely on
+the search locating a minimum. For example the slab fit at 20 has 𝑇 = 6.574 s, 𝜏𝑋 = 0.415 s and 𝜏𝑌 = 8.303 s.
+Only their combinations enter the response, so the fit supplies neither an absolute resistance nor a diffusion
+coeﬀicient.
+
+C78 · What is forced and what is attainable?
+Exact exclusion checks · Finite parameter examples
+
+                           Condition                                           Slab             Sphere
+                           Necessary at 5%                         2.50 < 𝑟 < 18.7   2.50 < 𝑟 < 10.8
+                           Verified examples at 5%                    2.52, 5, 18.5     2.52, 5, 10.6
+                           Excluded for every 𝑟 ≥ 20 through               5.138%            7.177%
+                           Verified at 𝑟 = 20 by                           5.139%            7.178%
+                           At 7.5%                           Every 𝑟 ≥ 1000 passes Every 𝑟 ≥ 23 fails
+
+
+
+The examples do not assert connected feasible sets. For the slab’s unbounded family, hold 𝜏𝑌 , 𝑇 and the gains
+fixed. Reducing 𝜏𝑋 from 𝜏𝑌 /1000 toward zero increases every enhanced amplitude monotonically because
+ℑ𝐵 ≥ 0. Both endpoints pass even at 7.3%. Every finite ratio along that path uses strictly positive resistances.
+
+
+
+
+Working papers       C73–C80   73136115                                                                             9
+BATTERY AGENT      /   PARTICLE RESISTANCE                                                               28 DEC 2026
+
+
+
+
+Phase consequence. At 7.5% both geometries admit ratios 5 and 20. For either geometry, on the previously
+studied 0.4 Hz point, the predicted weak minus enhanced lag Δ satisfies
+   • 1 ≤ 𝑟 ≤ 5 implies tan Δ < 0.375, hence Δ < 20.557∘ .
+   • 𝑟 ≥ 20 implies tan Δ > 0.45, hence Δ > 24.227∘ .
+The gap exceeds 3.67°. The 20-fold examples predict about 29.24° and 31.04° for slab and sphere. Common
+clock and phase shifts cancel in the difference. The source supplies no paired S19 phase, and a change in
+delay between acquisitions could overwhelm the gap. These are predictions under diffusion, separate from
+the real-capacitance predictions of C72.
+Frequency sensitivity. Recompute peaks after trimming. Keeping frequencies through 1 Hz still excludes
+𝑟 ≥ 20 at 5% for both models. Through 0.5 Hz the slab reaches 3.67% at 20 while the sphere still excludes
+it. Deleting one frequency pair at a time, the slab search finds 5% fits at 20 in two of 16 cases, removing
+0.01 or 0.8 Hz. None is found for the sphere. Only the indicated exclusions have continuous certificates. The
+particular tighter thresholds, unbounded family and phase separation were investigated after the initial fits.
+
+How to check the continuum bounds
+Put 𝛽 = 2𝜋𝑇 , 𝑡𝑗 = 2𝜋𝜏𝑗 , so 𝑑 = |𝐵(𝑖𝑓𝛽) + 𝑖𝑓𝑡|. For 𝑚 = 1, 3 we use
+
+                                                                2       𝑢
+                                                 𝐵𝑚 (𝑢) = 1 +     ∑          .
+                                                                𝑚 𝑛≥1 𝑢 + 𝑝𝑛
+
+For the slab 𝑝𝑛 = 𝑛2 𝜋2 follows from the product for sinh 𝑧/𝑧. For the sphere 𝑝𝑛 are the squares of the positive
+roots of tan 𝑥 = 𝑥. The normalized entire function 3(𝑧 cosh 𝑧 − sinh 𝑧)/𝑧 3 has the product ∏𝑛 (1 + 𝑢/𝑝𝑛 ).
+Indeed its zeros are the nonzero radial Neumann eigenvalues with reversed sign in 𝑢, by the regular radial
+solution above. The function has order 1/2 in 𝑢 and value one at zero, giving the genus-zero product.
+Logarithmic differentiation gives the stated expansion.
+Consequently ℜ𝐵 ≥ 1, ℑ𝐵 ≥ 0 and for 𝑥 = 𝑓𝛽 > 0,
+
+                                                                            ′
+                           |𝜕log 𝑥 𝐵(𝑖𝑥)| ≤ ℑ𝐵(𝑖𝑥) ≤ 𝑑,       |𝜕𝑥 𝐵(𝑖𝑥)| ≤ 𝐵𝑚 (0) = 1/[𝑚(𝑚 + 2)].
+
+The first follows by taking each derivative’s modulus. The second uses the sum of the zero-frequency derivative
+bounds. On a box [𝑙, ℎ] with midpoint 𝑐 > 0 and 𝑙 > 0, the ratio of 𝑑 at any point to its central value, in
+either direction, is at most
+
+
+                                   𝑞𝑖 = min{max(𝑐/𝑙, ℎ/𝑐), 1 + 𝑓𝑖 (ℎ − 𝑐)/[𝑚(𝑚 + 2)]}.
+
+Use only the second bound on the initial box [0, 2−14 ], centered at zero. Integrating the same bounds on 𝐵
+itself gives |𝐵 − 𝐵𝑐 | ≤ (𝑞𝑖 − 1)|𝐵𝑐 |.
+Rational check. Use 𝐵    ̂𝑖 at the center accurate to 𝜂 = 10−7 in complex modulus. Since 𝑑 ≥ 1, every feasible
+gain requires, for all ordered pairs,
+
+                                                                                      2
+                                        ̂𝑖 + 𝑖𝑓𝑖 𝑡|2 ≤ [(𝑎𝑗 + 𝑒)𝑞𝑖 𝑞𝑗 (1 + 𝜂)/(1 − 𝜂)] |𝐵
+                            (𝑎𝑖 − 𝑒)2+ |𝐵                                               ̂𝑗 + 𝑖𝑓𝑗 𝑡|2 .
+
+The difference is quadratic in 𝑡. Floating point proposes a pair violated on [0, 𝑐∗ ] and another on [𝑐∗ , ∞),
+possibly a single contradiction for all 𝑡. Rational endpoint and vertex tests verify strict positivity. To exclude
+𝑟 ≥ 𝑟0 it also suﬀices to force 𝑡𝑋 > 𝑐∗ and 𝑡𝑌 < 𝑟0 𝑐∗ . Interchange arms and invert 𝑟0 for the low group.
+Otherwise bisect the box. Failure to cover a box stops verification.
+
+
+
+
+Working papers   C73–C80     73136115                                                                             10
+BATTERY AGENT      /   PARTICLE RESISTANCE                                                             28 DEC 2026
+
+
+
+
+For phase, when amplitude alone gives no contradiction, similarly enclose 𝑡𝑌 . At fixed 𝑦 = 0.4𝑡𝑌 , 𝐵 = 𝑈 +𝑖𝑉 ,
+the tangent is
+
+                                                   (1 − 1/𝑟)𝑦𝑈
+                                                                    .
+                                             𝑈 2 + (𝑉 + 𝑦/𝑟)(𝑉 + 𝑦)
+
+It increases with 𝑟 since the enhanced lag decreases. Evaluate the ratio boundary, vary 𝑈 , 𝑉 within (𝑞𝑖 −
+      ̂ + |ℑ𝐵|)
+1)(|ℜ𝐵|      ̂ + 𝑞𝑖 𝜂 of their estimates, retaining nonnegativity. Use favorable endpoints independently in
+numerator and denominator. Cross multiplication leaves a quadratic sign test on the bounded 𝑦 interval.
+Numerical enclosures. For 𝑥 ≤ 400 evaluate 𝐶0 = cosh 𝑧, 𝑆 = sinh 𝑧/𝑧, 𝑉0 = 3(𝐶0 − 𝑆)/𝑢 by 61 terms,
+then use 𝐶0 /𝑆 or 𝑆/𝑉0 . The coeﬀicients relative to the 𝐶0 series are 1/(2𝑛 + 1) and 3/[(2𝑛 + 1)(2𝑛 + 3)].
+The tail is below 6 × 10−45 by the factorial ratio. Each downward step at scale 1044 loses less than 10−44 ,
+propagated through subsequent terms by at most cosh(20) per step. Thus each series error is below 10−30 .
+The script checks denominator modulus at least 0.5 and numerator modulus at most 1010 before rational
+division.
+For 400 < 𝑥 ≤ 655360, use coth 𝑧 = 1 with error bounded by 2/(𝑒2ℜ𝑧 − 1) < 2 × 10−12 . Here 20 < |𝑧| < 810,
+so even after multiplication by 𝑧, or division in the sphere formula with |𝑧 − 1| ≥ |𝑧| − 1, the kernel error stays
+below 𝜂. The real and imaginary parts of 𝑧 use integer square root at the same scale. Rational witnesses
+bound each predicted magnitude between 𝑔(1 ± 𝜂)/|𝐵      ̂ + 𝑖𝑓𝑡|.
+
+For 𝛽 ≥ 65536, even the lowest frequency has |𝑧| > 25. The same hyperbolic cotangent bound and 1/|𝑧| < 0.04
+place either kernel within 5% of 𝑧/𝑚 in relative √  modulus of the complex error. Adding 𝑖𝑓𝑡 preserves that
+bound. The ideal denominator grows by at least 2 between
+                                                       √        the first two frequencies. Thus their predicted
+second-to-first amplitude ratio is at most (1.05/0.95)/ 2, too small for the enhanced data even at 7.5%. This
+closes the infinite tail.
+
+Decision and verification
+Keep the dependence on geometry and the paired phase test. Prioritize measured noise and independent
+phase and contact data on the same particles before interpreting a fitted resistance. Drying could also change
+accessible volume, interfacial kinetics or diffusion. Nothing here distinguishes those changes or establishes a
+battery-level improvement.
+The script reuses the S19 extraction and pins SHA-256
+65f06b9412c54ffc7e993bdbff192d108916930e77ce82456a140f11ca445e6b. Certificates use the shortest decimal
+strings of decoded workbook numbers. Offline tests use Python 3.10+, NumPy and SciPy, including inde-
+pendent modified Bessel functions and gain linear programming. Source replay adds xlrd 2.0.1. Run from
+repository root with the linked workbook stored outside the repository. Add the write flag only to regenerate
+CSVs.
+export NIU_WORKBOOK=/path/to/41467_2022_30058_MOESM3_ESM.xls
+python3 -B projects/charging/scripts/contact_diffusion.py --workbook "$NIU_WORKBOOK"
+python3 -B projects/charging/tests/test_contact_diffusion.py
+
+
+
+
+Working papers   C73–C80   73136115                                                                             11
+BATTERY AGENT      /   PARTICLE RESISTANCE                                                          28 DEC 2026
+
+
+
+
+Which contact ratio can be read from the published curves?
+
+C79-80 · 28 December 2026 · Exploratory audit of an optical impedance control
+Plan and extension · Analysis · Tests · Image alignment · Fit parameters · Pixel sensitivity · Capacitance
+bounds
+
+Decision
+The public measurements reproduce the displayed fits closely. The ratio visible in the fitted lines is about
+3.6 in characteristic times. Niu et al. report about 20 in particle resistance for the same before/after
+comparison. The distinction matters. Equal, frequency-independent capacitances would make those ratios
+equal. Other capacitance assumptions can yield the same plotted magnitudes at a resistance ratio of 20.
+There is a quantitative way to test one such explanation. Allow a common real capacitance to vary freely
+with frequency and permit independent optical gains. At 5% of each observed peak, a resistance ratio of at
+least 20 requires at most 16.3% of the 0.01 Hz capacitance to remain at 1 Hz. Independent evidence of
+at least half remaining would cap the resistance ratio at 9.82. Both limits are sharp within this amplitude
+model. They need no digitization or fitted curves.
+Keep the source estimate as an attributed result. For independent use of a numerical resistance ratio, seek the
+original fit parameters, amplitudes before normalization, calibration and information about storage versus
+frequency. Additional dissipative components can change the inference. No claim about an error by the
+authors or an electrode-scale benefit follows.
+
+Public record
+Ben Niu, Wenxuan Jiang, Bo Jiang, Mengqi Lv, Sa Wang and Wei Wang, Determining the depth of surface
+charging layer of single Prussian blue nanoparticles with pseudocapacitive behaviors, Nature Communications
+(2022). Article, Eqs. 1-4. Article license CC BY 4.0. This audit converts amplitudes and raster positions into
+new aggregate results. No source images, review text or raw data are reproduced. No author endorsement is
+implied.
+   • Supplement section 11, printed p. 16, Figure 19, and peer review file PDF pp. 27-28, response to
+     question 5, Figure R15, describe the same individual Prussian blue particle before and after vacuum
+     drying. Both report an approximately twentyfold decrease in 𝑅NP and label the responses normalized.
+     The review response refers to supplementary section 11. These are two presentations of one comparison.
+     The particle resistance may include interfacial contact and charge transfer.
+   • Workbook, sheet Supplementary Figure19, rows 2-17, columns C/D for enhanced contact 𝑋 and F/G
+     for weak contact 𝑌 . Retain the exact exported frequencies including 1.99566085069691 Hz. The sheet
+     labels amplitudes in intensity units. Their values agree with the normalized display. No unnormalized
+     pair of amplitude scales, two resistance values or fitted curves are given in these columns.
+   • Supplement sections 12 and 14 give the circuit and an optical calibration based on the Fig. 1c particle
+     and an assumed complete conversion. That calculation cannot by itself restore the two S19 normalizing
+     divisors. We found no pair of division factors or resistance-fit records in the S19 or R15 descriptions.
+     We do not assume that the Fig. 1c particle is the S19 particle.
+
+
+
+
+Working papers   C73–C80   73136115                                                                          12
+BATTERY AGENT      /   PARTICLE RESISTANCE                                                                       28 DEC 2026
+
+
+
+
+C79 · Reconstructing the plotted fits
+Use the magnitude of a single pole, motivated by Eq. 4 with constant positive capacitance 𝐶 and frequency-
+independent positive optical gain 𝑔. Write the divisor used to plot each series as 𝑁 . Then
+
+                                                𝐻                      𝑔𝐶                   1
+                              𝐴(𝑓) =                     ,       𝐻=       ,   𝜏 = 𝑅𝐶 =          .
+                                        √1 + (𝑓/𝑓𝑐 )2                  𝑁                   2𝜋𝑓𝑐
+
+Fit each arm by unweighted least squares in displayed amplitude. At each trial frequency eliminate 𝐻 by
+projection onto the unit-height curve. Bracket sampled derivative crossings on a 0.05-decade grid from 10−4
+through 102 Hz and refine by bisection. Repeat at fixed 𝐻 = 1. This is a reconstruction. The authors’
+exact fitting weights, normalization process and parameter constraints are unknown. 𝑓𝑐 here denotes the
+half-power frequency of this pole, distinct from an intersection of asymptotic regimes.
+
+Data fitted                           𝐻𝑋 , 𝐻𝑌                 𝑓𝑋 , 𝑓𝑌 in Hz           𝜏𝑌 /𝜏𝑋 = 𝑓𝑋 /𝑓𝑌 Ratio with unit heights
+Workbook                         1.000, 1.001                0.0669, 0.0187                     3.57                     3.56
+S19 central trace                1.000, 1.001                0.0668, 0.0187                     3.56                     3.56
+R15 central trace                1.000, 1.001                0.0666, 0.0187                     3.56                     3.56
+
+
+
+The workbook fit gives 2.38 and 8.49 s. Its largest absolute residuals are 0.032 and 0.024 in normalized
+amplitude. Conversely the S19 line fits predict the 16 measurements in each arm with root mean square
+errors of 0.017 and 0.015. Fitting the workbook directly predicts the S19 line centres within 0.7 pixel at every
+retained column and R15 within 1.8 pixels. A different scalar normalization can change 𝐻 without changing
+a free-height time estimate.
+
+Raster check and precision
+
+Extract native RGB and apply the separate PDF soft mask. Use zero-based pixel centres from the upper left.
+S19 is PDF page 18, object 125, 693 × 483 pixels. R15 is page 28, object 78, 708 × 490. Approximate 0.01
+and 10 Hz tick centres are 147 and 665.5 for S19, 149 and 673.5 for R15. Unit and zero amplitude are rows
+18.5 and 393.5 for S19, 19.5 and 399.5 for R15. Interpolate log frequency and linear amplitude.
+Use blue minus red for enhanced and the opposite for weak. Require a difference of at least 90 on the 0-255
+scale after masking. All 32 projected workbook positions in S19 and 30 in R15 have ink of the expected
+colour within four pixels in each coordinate. The two exceptions are weak-contact R15 at 4 and 8 Hz in the
+compressed tail. Overlapping points, lines and JPEG colours limit this check. Proximity cannot authenticate
+individual dots.
+Scan from 47 pixels left of the 0.01 Hz tick up to 1 Hz, excluding columns within six pixels of a workbook
+frequency and masking the legend. Use the midpoint of the top and bottom coloured pixels of each stroke.
+This leaves 266 columns per arm for S19 and 270 for R15. Smooth adjacent pixels are not independent
+replicates.
+Give each column a horizontal tolerance of one pixel and the midpoint a vertical tolerance of 1.5 pixels. For
+each resulting box [𝑓− , 𝑓+ ] × [𝑦− , 𝑦+ ], set 𝑧 = 1/𝑓𝑐2 . Require
+
+                                              2
+                                             𝑦− (1 + 𝑧𝑓−2 ) ≤ 𝐻 2 ≤ 𝑦+
+                                                                     2
+                                                                       (1 + 𝑧𝑓+2 ).
+
+Comparing every lower with every upper projects to an interval of admissible 𝑧. Divide the weak and enhanced
+intervals and take square roots. These are deterministic sensitivities to chosen extraction rules. The bounds
+permit independent displacements at each column. They do not estimate measurement uncertainty.
+   • The free-height central S19 interval is 3.37-3.77 and R15 gives 3.42-3.70. Using the entire stroke plus
+     one pixel on each axis gives S19 3.15-4.03. Lowering the threshold to 55, excluding nine pixels around
+     markers and expanding the stroke by two pixels gives 2.96-4.29. The CSV also raises the threshold to
+     130 with eight pixels excluded.
+   • Without a pole, bound the frequency where the displayed amplitude crosses 0.5 by the latest definitely
+     higher and earliest definitely lower boxes, assuming a decreasing trace. The central S19 ratio of crossing
+     frequencies is 3.32-3.79. This is a statement about the display level alone.
+
+
+
+Working papers   C73–C80   73136115                                                                                        13
+BATTERY AGENT      /   PARTICLE RESISTANCE                                                                            28 DEC 2026
+
+
+
+
+C80 · What would a resistance ratio of 20 require?
+Write 𝑟 = 𝑅𝑌 /𝑅𝑋 and 𝜌 = 𝑓𝑋 /𝑓𝑌 . For separately constant capacitances, 𝐶𝑋 /𝐶𝑌 = 𝑟/𝜌. Thus 𝑟 = 20 would
+require about 5.6 times as much capacitance after drying. With equal optical sensitivity and drive it also
+requires 𝑁𝑋 /𝑁𝑌 = (𝑟/𝜌)(𝐻𝑌 /𝐻𝑋 ) ≈ 5.6. Neither change is measured here. These amplitude data alone
+cannot decide between gains, scales and capacitance.
+Alternatively, take the same positive real 𝐶(𝑓) in both arms. For every 𝑟 ≥ 𝜌 > 1 the following pointwise
+construction gives the two fitted pole magnitudes exactly at all positive frequencies. With arbitrary 𝐶0 > 0,
+use
+
+                                                     𝐶0                                             1 √ 𝜌2 − 1
+                       𝐶(𝑓) =                                              ,      2𝜋𝑅𝑋 𝐶0 =                    .
+                                 √1 + (𝑓/𝑓𝑋 )2 (𝑟2 − 𝜌2 )/(𝑟2 − 1)                                 𝑓𝑋 𝑟2 − 1
+
+Take 𝑅𝑌 = 𝑟𝑅𝑋 and effective gains 𝐻𝑖 /𝐶0 . Substitution into 𝐴 = 𝑔eff 𝐶(𝑓)/√1 + (2𝜋𝑓𝑅𝐶(𝑓))2 gives the
+stated poles. At 𝑟 = 20 the workbook pole fit implies 𝐶(1)/𝐶(0.01) ≈ 0.068 in this construction. A
+real, frequency-dependent pointwise parameter does not establish a causal material response. This example
+matches magnitudes only.
+
+Sharp test using the workbook alone
+
+Following C70, rescale each observed arm by its own measured peak. Allow every entry to move independently
+by an absolute 𝜖 in these units, retaining positive fitted amplitudes. Require a common real 𝐶𝑖 at frequency
+𝑓𝑖 , two constant positive gains, two constant resistances and no extra series element. For adjusted amplitudes
+define
+
+
+                           𝑝𝑖 = (𝑓𝑖 𝑋𝑖 )−2 ,   𝑞𝑖 = (𝑓𝑖 𝑌𝑖 )−2 ,       𝑞𝑖 = 𝑎(𝑝𝑖 + 𝐵),       𝐵 = (𝑟2 − 1)𝑐,
+
+where 𝑎 = (𝑔𝑋 /𝑔𝑌 )2 , 𝑐 = (2𝜋𝑅𝑋 /𝑔𝑋 )2 and 𝑝𝑖 − 𝑐 = (𝑓𝑖 𝑔𝑋 𝐶𝑖 )−2 . Gains include rescaling. Superscripts −, +
+indicate inverse-square interval endpoints, allowing infinity when the amplitude interval reaches zero.
+                                  +        −
+Let 𝐿 = 0.01 Hz, 𝐻 = 1 Hz, 𝑃 = 𝑝𝐿   , 𝑆 = 𝑝𝐻 and 𝑑 = (𝐿/𝐻)2 . Subtract the constraints at 𝐿 and any
+                      −      −    +
+companion 𝑗 with 𝑃 > 𝑝𝑗 and 𝑞𝐿 > 𝑞𝑗 . Then
+
+                                                           −
+                                                          𝑞𝐿 − 𝑞𝑗+                    𝑞𝑗+∗
+                                     𝑎 ≥ 𝑎∗ = max                  ,      𝐵 ≤ 𝐵∗ =           − 𝑝𝑗−∗ .
+                                                     𝑗    𝑃 − 𝑝𝑗−                     𝑎∗
+
+The maximizing companion is 0.08 Hz at 3% and 5%, then 0.05 Hz at the larger allowances. For 𝑟 ≥ 20 set
+𝑐∗ = 𝐵∗ /399. When 𝑐∗ < 𝑆 < 𝑃 , the last fraction increases with 𝑐 and
+
+                                                 2
+                                          𝐶      𝑝 −𝑐      𝑃 −𝑐    𝑃 − 𝑐∗
+                                         ( 𝐻) = 𝑑 𝐿     ≤𝑑      ≤𝑑        .
+                                          𝐶𝐿     𝑝𝐻 − 𝑐    𝑆−𝑐     𝑆 − 𝑐∗
+
+Conversely 𝐶𝐻 /𝐶𝐿 ≥ 1/2 requires 𝑐 ≥ 𝑐50 = (𝑆 − 4𝑑𝑃 )/(1 − 4𝑑), hence 𝑟 ≤ √1 + 𝐵∗ /𝑐50 . This implication
+follows by cross-multiplying the exact ratio with 𝑝𝐻 > 𝑐, including when 𝑐 ≥ 𝑆.
+
+                       Per-arm allowance                   Maximum 𝐶𝐻 /𝐶𝐿 at 𝑟 ≥ 20                     Maximum 𝑟 if 𝐶𝐻 /𝐶𝐿 ≥ 0.5
+                                         3%                                         0.127                                    6.89
+                                         5%                                         0.163                                    9.82
+                                       7.5%                                         0.250                                   15.20
+                                        10%                                    Unbounded                                    22.91
+
+
+The code verifies attainability with rational arithmetic on decimal renderings of the exported numbers. Use
+𝑎∗ , 𝐵∗ and either 𝑐∗ or 𝑐50 . At every frequency intersect the 𝑝𝑖 band with [𝑞𝑖− /𝑎∗ − 𝐵∗ , 𝑞𝑖+ /𝑎∗ − 𝐵∗ ] and
+(𝑐, ∞). All are nonempty and allow 𝑝𝐿 = 𝑃 and 𝑝𝐻 = 𝑆 for the finite optima. At 10% and 𝑟 = 20, 𝑝𝐻
+can approach 𝑐 from above. The unbounded case allows a large nonmonotone capacitance. No smoothness,
+causality or passivity beyond positive real parameters is enforced. The 5% budget is illustrative. Hidden
+series dissipation, condition-dependent storage and phase shifts merit separate tests.
+
+
+Working papers   C73–C80    73136115                                                                                           14
+BATTERY AGENT        /     PARTICLE RESISTANCE                                                       28 DEC 2026
+
+
+
+
+Sensitivity of the extracted time ratio
+
+   Sensitivity of the time ratio to reading the plotted lines
+   Supplement figure S19                                   Review response figure R15
+
+
+                 Central line
+
+            Entire stroke
+
+            Stricter color
+
+           Wider window
+
+                                     3.0         3.2    3.4        3.6       3.8       4.0     4.2
+                                                       Weak / enhanced response time
+
+
+Figure 4. The dotted line gives the direct workbook time ratio. Bars are the intervals under four digitization
+rules for each display. Both images describe the same comparison. The intervals quantify the effect of reading
+a graph. They do not describe variability between particles.
+
+Replay
+Save the three linked files outside the repository. SHA-256 checks enforce these versions.
+Source file digests
+S19 workbook             65f06b9412c54ffc7e993bdbff192d108916930e77ce82456a140f11ca445e6b
+
+Supplement 3e7e2d6f43422fc21c422223a7dfa51451eeca46771835ef411a354e5db5a968
+Peer review        ad2f4cc38e83c0442e23a0d38c0aa10482b0398dde37abf9eb5846e626871090
+Use Python 3, xlrd 2.0.1 and PyMuPDF 1.26.6. Native JPEG decoding can vary by library. The optional
+full-source tests also use SciPy 1.17.0 to check the fit independently and solve primal linear programs on both
+sides of finite capacitance thresholds.
+export NIU_WORKBOOK=/path/to/41467_2022_30058_MOESM3_ESM.xls
+export NIU_SUPPLEMENT=/path/to/41467_2022_30058_MOESM1_ESM.pdf
+export NIU_REVIEW=/path/to/41467_2022_30058_MOESM2_ESM.pdf
+script=projects/charging/scripts/contact_provenance.py
+python3 -B "$script" "$NIU_WORKBOOK" "$NIU_SUPPLEMENT" "$NIU_REVIEW"
+python3 -B projects/charging/tests/test_contact_provenance.py -v
+
+The script verifies the four aggregate CSVs byte for byte. Add --write to regenerate. Without NIU_REVIEW
+the tests use only the standard library. The fit CSV retains guard digits for replay. Experimental precision
+and digitization precision are both much lower.
+
+
+
+
+Working papers    C73–C80       73136115                                                                      15
+

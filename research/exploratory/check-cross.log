@@ -1,0 +1,25 @@
+.........................................................
+----------------------------------------------------------------------
+Ran 57 tests in 7.798s
+
+OK
+Checked 1003 1C readings on 48 OCV histories across two cell models.
+Checked 2304 worst-error bounds for 48 pulse sequences.
+Checked 1499 forecasts using energy delivered before the target pulse.
+Checked forecast-time and retrospective rules across 503 remaining and 818 pooled files.
+Checked 1471 rested discharge forecasts in 24 OCV exports.
+Checked A20 on 496 1C targets in 24 files.
+Checked 23 minimax certificates and 248 held-cell forecasts.
+Checked 132 sampled cycling exports and 46 calendar inputs.
+Checked separate histories from 132 and 183 cycling records.
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.014s
+
+OK
+.............
+----------------------------------------------------------------------
+Ran 13 tests in 0.003s
+
+OK
+Checked 75 claim records, relative Markdown paths and 7 figures.

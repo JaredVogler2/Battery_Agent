@@ -1,0 +1,21 @@
+................................................
+----------------------------------------------------------------------
+Ran 48 tests in 6.960s
+
+OK
+Checked forecast-time and retrospective rules across 503 remaining and 818 pooled files.
+Checked 1471 rested discharge forecasts in 24 OCV exports.
+Checked 23 minimax certificates and 248 held-cell forecasts.
+Checked 132 sampled cycling exports and 46 calendar inputs.
+Checked separate histories from 132 and 183 cycling records.
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.013s
+
+OK
+.............
+----------------------------------------------------------------------
+Ran 13 tests in 0.003s
+
+OK
+Checked 70 claim records, relative Markdown paths and 6 figures.

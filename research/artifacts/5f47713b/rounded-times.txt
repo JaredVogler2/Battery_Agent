@@ -1,0 +1,4 @@
+A123 SN0030 {'cells': 1, 'files': 43, 'n': 1793, 'triple': 0.5033087990708323, 'nearest': np.float64(0.3050139663289604), 'inside': np.float64(0.30341860128905535), 'actual_ms': 2252.350217396208} earlier_than_window 842 inside_wins 1178
+A123 SN0756 {'cells': 1, 'files': 42, 'n': 1660, 'triple': 0.5289710779604788, 'nearest': np.float64(0.30976425179582573), 'inside': np.float64(0.3110319577605958), 'actual_ms': 2254.703370508191} earlier_than_window 726 inside_wins 1152
+A123 SN1140 {'cells': 1, 'files': 29, 'n': 871, 'triple': 0.5316950949289032, 'nearest': np.float64(0.314552430559177), 'inside': np.float64(0.31085062324495993), 'actual_ms': 2248.604443307488} earlier_than_window 426 inside_wins 581
+HAKADI 2 {'cells': 1, 'files': 5, 'n': 48, 'triple': 0.5377714304689853, 'nearest': np.float64(0.6257695911324147), 'inside': np.float64(0.6263560616386157), 'actual_ms': 2223.0} earlier_than_window 48 inside_wins 22

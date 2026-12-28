@@ -1,0 +1,26 @@
+Battery Agent   /   28 December 2026   /   13cd6e3b
+
+Begin with output/pdf/battery-discoveries.pdf for a one-page explanation.
+The technical studies in output/pdf/battery-materials.pdf cover
+  pp. 1–4    C60–C62   Cross-rate scaling, effective rate and mass corrections
+  pp. 5–8    C63–C64   Impedance in individual Prussian blue particles
+  pp. 9–13   M13–M14   State-dependent polarization and sodium inventory
+
+These are working papers on published data and idealized models. No new
+physical tests were performed. The collection does not establish novelty
+or patentability. The data sources and assumptions are given in each paper.
+
+Run sha256sum --check SHA256SUMS in this directory. Unzip the inner archive
+to a clean directory. It is a git archive of the revision in revision.txt.
+Follow tools/README.md for installation and offline checks. verification.txt
+records python3 tools/verify.py --all from that revision.
+
+raw-verification.txt records separate source replays of 17 aggregate outputs
+and the three optional tests using published data. Obtain the two workbooks
+and the impedance supplement using the links in the papers. Replace local
+paths in the log as needed. No original workbooks, source PDF or measured
+cell traces are in this update.
+
+To reproduce the three technical PDF illustrations, install Matplotlib and run
+python3 render-figures.py /path/to/unpacked/repository
+It writes scale.pdf, impedance.pdf and losses.pdf to the current directory.

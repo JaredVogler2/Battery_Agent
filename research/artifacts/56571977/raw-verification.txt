@@ -1,0 +1,23 @@
++ python3 --version
+Python 3.12.14
++ python3 -c 'import numpy,scipy; print(numpy.__version__,scipy.__version__)'
+2.3.5 1.17.0
++ node --version
+v24.22.3
++ python3 projects/ageing/scripts/duque_source.py /workspace/scratch/replication --offline
+Checked 289 1C traces from 9 Borealis archives.
++ python3 projects/ageing/scripts/duque_rates_source.py /workspace/scratch/replication --offline
+Checked 1135 half-rate and 289 double-rate files.
++ python3 projects/ageing/scripts/rate_extract.py --raw /workspace/scratch/replication
+Checked 289 1C traces from 9 Borealis archives.
+Checked 1135 half-rate and 289 double-rate files.
+Verified 1713 exports and 3435 fixed-charge prefix rows.
++ python3 projects/ageing/scripts/rate_visits.py
++ python3 projects/ageing/scripts/rate_thermal.py
++ python3 projects/ageing/scripts/check_rate_lp.py
+Verified 36 rate-temperature bounds using independent linear programs.
++ python3 projects/charging/scripts/uptake_amplitude.py
+Verified amplitude fits, finite alternations and full-curve bounds.
++ git diff --exit-code
++ echo 'Matched all new CSVs to source or model.'
+Matched all new CSVs to source or model.
