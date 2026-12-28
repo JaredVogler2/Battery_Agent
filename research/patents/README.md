@@ -1,5 +1,7 @@
 # Five battery proposals compared with U.S. grant claims
 
+**[Read the expanded claim and literature review](international/)** for applications, dependent claims, direct source checks and the revised assessment of the five experiments. The study below preserves the earlier first-claim search.
+
 28 December 2026 · [Study decisions](../../projects/frontiers/round-three.md) · [Detailed comparisons for F11, F12 and F14](documents.md) · [Materials review for F13 and F15](materials.md) · [Disclosure inventory](../disclosures.md)
 
 **No candidate has established patentability.** Prior claims cover important parts of all five directions. If allocating the next hardware work, start with the instrumented ion-inventory fixture (F13) and the two-current recovery instrument (F15). They have measurable failure conditions. The reservoir switching, current channels and statistical checks may still be routine engineering. No verified advantage over conventional apparatus has been demonstrated.
