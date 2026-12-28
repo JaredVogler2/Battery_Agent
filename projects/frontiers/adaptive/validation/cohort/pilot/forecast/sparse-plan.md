@@ -1,0 +1,10 @@
+# Can a handful of voltage readings match the full record?
+
+28 December 2026. Exploratory follow-up to the [history plan](../prefix-plan.md).
+
+We have already inspected the whole 20-cycle block, including a first calculation of the minimax forecast errors at 91 minutes. There are 153 pairs of discharges more than two minutes apart. For independent ±2 mV errors, a greedy search found that **four** readings suffice on both 30-second clocks to distinguish all such pairs by their respective deadlines. Some of the greedy solutions use exactly the first reading or depend on later readings after the earliest possible deadline. We have not solved for minimum counts or compared adaptive sampling yet.
+
+1. Determine the fewest fixed readings on the index and interpolated clocks. For the 91-minute warning and 60 s tolerance try both explicit deadlines for each pair and a common earlier deadline. Check a schedule restricted to times strictly after the first 30 s and reserve slack for jitter. Try to disprove the result with a lower bound certificate.
+2. Can one fewer reading work if we decide the next sampling time after each reading? Use exact arithmetic and worst outcomes. Retain difficult histories including ones at the endpoints of closed error intervals. If adaptation helps, compare to the best fixed approach with the same number of measurements. A digital result on a 30 s grid does not establish a continuous-time optimum.
+3. At minimum compare independent 1, 2, 2.4 and 2.5 mV errors and test an unknown constant offset. Explore added error margin, implementation jitter, readout quantization and chronological shifts. Issue a forecast only when all plausible candidates fit the requested tolerance. Report abstentions as failures if such a population claim is tested.
+4. A dictionary containing the true curve provides an optimistic control. A real device will see cells absent from its library. Challenge any candidate against later cycles it did not see, and if available a separate public series. Preserve evidence of model rejection and of wrong forecasts given without rejection. This cannot be a prospective test on the first archive.
