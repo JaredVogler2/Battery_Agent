@@ -6,7 +6,7 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
-- [How many readings predict the next second?](manuscripts/rest-forecast/) In a model, three readings nearly match continuous monitoring. In battery records, a simple rule learned from other cells has smaller average errors. [A diffusion test](manuscripts/rest-diffusion/) shows where the explanation breaks down.
+- [How many readings predict the next second?](manuscripts/rest-forecast/) In a model, three readings nearly match two seconds of continuous monitoring. [A fourth can help](manuscripts/rest-forecast/four.md) if it reaches farther back. In battery records, a simple rule learned from other cells has smaller average errors. [A diffusion test](manuscripts/rest-diffusion/) shows where the explanation breaks down.
 - [What if the battery has not fully rested?](manuscripts/pulse-history/) Comparing two longer discharges, 17 of 19 cold sodium settings challenged a passive linear model even with larger error allowances. An extra voltage sample helps when rest is short.
 - [What changes when a cold battery works harder?](manuscripts/pulse-kinetics/) Under a relaxed-start assumption on five sodium-ion cells at 10 °C, the linear model alone falls short in 43 of 44 comparisons when we allow 1 mV of error per voltage dip. At 5 mV the test is inconclusive for all 44.
 - [Predicting a voltage drop](manuscripts/impedance-pulses/) Six readings reduced error by 35% against a fixed rule at 100 milliseconds. A single reading chosen using a separate cell did better. [Frequency checks](manuscripts/impedance-extrapolation/) flag limits at high frequencies.

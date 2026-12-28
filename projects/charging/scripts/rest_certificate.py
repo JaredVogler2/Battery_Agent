@@ -17,8 +17,14 @@ RADIUS = Q('1e-20')
 
 def exp_bounds(x):
     """Enclose exp(-x) by the alternating tail at orders 100 and 101."""
-    if not 0<=x<=8:
+    if not 0<=x<=96:
         raise ValueError(x)
+    if x>8:
+        # For the fourth residual extremum of C101. Round outwards
+        # before taking a positive integer power to limit integer sizes.
+        a,b = exp_bounds(x/12)
+        scale = 10**60
+        return Q(a*scale//1,scale)**12,Q(-((-b*scale)//1),scale)**12
     # Sum the finite polynomial over the common denominator n! b^n.
     a,b = x.numerator,x.denominator
     num = den = power = 1
@@ -43,7 +49,7 @@ def enclose(terms,left,right):
     return lo,hi
 
 
-def stationary(terms,roots):
+def stationary(terms,roots,radius=RADIUS):
     """Cover every stationary point by sign-changing intervals.
 
     n distinct real exponentials have at most n-1 zeros by induction:
@@ -54,7 +60,7 @@ def stationary(terms,roots):
         raise ValueError('wrong number of brackets')
     boxes = []
     for r in roots:
-        a,b = r-RADIUS,r+RADIUS
+        a,b = r-radius,r+radius
         left = enclose(diff,a,a)
         right = enclose(diff,b,b)
         if (a<=0 or (boxes and a<=boxes[-1][1]) or
@@ -64,8 +70,10 @@ def stationary(terms,roots):
     return boxes
 
 
-def certify():
+def certify(H=Q(2)):
     """Upper bound for a three-reading predictor, lower for arbitrary prediction."""
+    if not Y<=H<=Q('2.06894933'):
+        raise ValueError('history outside certified window')
     err = [(1+C-D,-4),(-1,-5),(-C,X-4),(D,Y-4)]
     boxes = stationary(err,RATES)
     # At k=0 and in the limit k->infinity the residual vanishes.
@@ -76,7 +84,7 @@ def certify():
     # First isolate roots of its derivative in z using signs of sums
     # evaluated in the variable t=4-z.
     modes = [(w,-k) for w,k in zip(WEIGHTS,RATES,strict=True)]
-    bounds = stationary(modes,[4-Y,4-X])+[(Q(2),Q(2)),(Q(4),Q(4))]
+    bounds = stationary(modes,[4-Y,4-X])+[(4-H,4-H),(Q(4),Q(4))]
     lows,highs = zip(*(enclose(modes,a,b) for a,b in bounds))
     now = enclose(modes,Q(4),Q(4))
     future = enclose(modes,Q(5),Q(5))

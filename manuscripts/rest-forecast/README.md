@@ -4,7 +4,7 @@ C95–98 · Methods study and retrospective tests · 28 December 2026
 
 After a device stops drawing power, battery voltage can continue to change. At four seconds into a rest, how much can the last two seconds of readings tell us about voltage at five seconds?
 
-**Theoretical result.** For a specified family of exponential relaxations and bounded sample errors, three readings predict almost as well in the worst case as continuous measurement. In one certified example, the smallest possible worst error falls from 11.33 mV with the present and one past reading to 5.97 mV with the present and two past readings. Extra readings close to the present alone give no such gain. The [proof](bounds.md) locates the transition.
+**Theoretical result.** For a specified family of exponential relaxations and bounded sample errors, three readings predict almost as well in the worst case as continuous measurement. In one certified example, the smallest possible worst error falls from 11.33 mV with the present and one past reading to 5.97 mV with the present and two past readings. Extra readings close to the present alone give no such gain. The [proof](bounds.md) locates the transition for a third reading. A [fourth reading](four.md) lowers worst error to 5.61 mV when 2.3 seconds of history are available.
 
 **Battery result.** A different two-reading rule, trained on separate cells, had smaller average errors on measured records than either theoretical rule. Our forecasts concern a recorded voltage one second later. They do not establish equilibrium voltage, remaining charge or a gain in cell performance.
 

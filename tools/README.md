@@ -1,6 +1,6 @@
 # Reproduce a research milestone
 
-The [rest forecast checks](../projects/charging/REPRODUCE.md#c95100--voltage-forecasts-during-rest) include two rational certificates with --all. For the optional raw replay set A123_ROOT, MONIKES_ROOT and REHM_GEIS.
+The [rest forecast checks](../projects/charging/REPRODUCE.md#c95100--voltage-forecasts-during-rest) include rational bounds for two, three and four readings with --all. For the optional raw replay set A123_ROOT, MONIKES_ROOT and REHM_GEIS.
 
 The [rest history tests](../projects/charging/REPRODUCE.md) run with --all. Set REHM_GEIS for the optional raw comparison.
 

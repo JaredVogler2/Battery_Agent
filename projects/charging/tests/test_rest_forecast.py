@@ -11,12 +11,24 @@ from scipy.optimize import linprog
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
 import rest_certificate as cert
+import rest_four
 import rest_design as design
 import rest_diffusion as pulse
 import rest_forecast as forecast
 
 
 class RestBounds(unittest.TestCase):
+    def test_four_versus_three(self):
+        lo,hi = rest_four.prove()
+        self.assertGreater(lo,cert.Q('5.9695947178'))
+        self.assertLess(hi,cert.Q('5.9695947179'))
+
+    def test_outside_three_reading_window(self):
+        with self.assertRaises(ValueError):
+            cert.certify(cert.Q('2.07'))
+        with self.assertRaises(ValueError):
+            cert.exp_bounds(cert.Q(97))
+
     def test_certificates(self):
         for f in (cert.certify_pair,cert.certify):
             lo,hi = f()
