@@ -6,6 +6,8 @@
 
 No new physical cell was built here. We found no demonstrated increase in the energy density, lifetime or safety of a new battery produced by this project. The results below are candidates for publication or experimental follow-up. Public priority and patentability remain unresolved.
 
+**31 December follow-up** · The [particle-resistance article and proof package](../../manuscripts/particle-resistance/) extend the second finding to shorter electrical measurements. Each period at the lower endpoint can be 20 seconds. The electrical constraints remain hypothetical.
+
 ## Three findings I would lead with
 
 These are ranked by how directly they change a research decision, how well the calculation can be checked and whether the most important alternative explanation has been tested. The ranking includes both established and speculative work across the repository.

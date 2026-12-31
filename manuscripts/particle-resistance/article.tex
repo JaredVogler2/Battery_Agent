@@ -1,0 +1,168 @@
+\documentclass[11pt]{article}
+\input{style}
+\begin{document}
+\showtitle
+\section*{Abstract}
+A faster optical response after drying an electrode can suggest a lower particle resistance. How much of the resistance change can normalized optical measurements establish? We reanalyse 16 frequencies in each of two states of one Prussian blue particle. We assume that both states share a passive storage response and allow a separate optical gain in each state. With an absolute tolerance of 5\% of each measured peak, two circuits fit all 32 amplitudes. Their series resistances change fivefold and twentyfold, yet they predict identical complex responses at 0.2 and 0.4 Hz. We derive a test using independent electrical information. For a resistance change of at least twentyfold, the ratio of limiting low- to high-frequency effective series capacitances must exceed 7.2169. If the effective series capacitance falls by at most a factor of four from 0.05 to 10 Hz, that requirement rises above 1,383.71. A circuit below 1,383.73 meets both constraints. The bounds cover continuous distributions of relaxation rates. Both the optical tolerance and the electrical constraints are assumptions. These results identify what additional calibration and electrical measurements could exclude a large resistance change.
+
+\unitnote{\textbf{Keywords}\enspace Optical impedance, Prussian blue, inverse problems, single particles, relaxation spectra, measurement uncertainty}
+
+\section*{Introduction}
+A single-particle measurement removes an average over many particles. It can still combine several physical effects. The contact with the current collector influences apparent particle activity \cite{wei}. Niu and colleagues followed the optical response of an individual Prussian blue nanoparticle before and after vacuum drying and reported an approximately twentyfold drop in particle resistance \cite{niu}. Their particle resistor includes contact and charge transfer. Direct electrical measurements on individual Prussian blue particles have also shown why distinguishing the contributions is difficult \cite{roe}. This raises a practical question. Which resistance changes can be inferred by a reader who has the two normalized amplitude curves?
+
+The answer depends on what is measured. An ordered circuit with a specified number of elements can be identifiable from its transfer function \cite{alavi}. Multiple circuit topologies can also describe the same impedance \cite{george}. A different problem arises when two optical records have unknown scales and the number of relaxation processes is unspecified. In that setting, fitting a small circuit gives no guarantee that another admissible circuit has a similar series resistance.
+
+We study the resistance ratio under a shared storage assumption. We construct two explanations of one public data set, then bound the storage response that \emph{every} explanation with a sufficiently large ratio must exhibit. A measurement of that response could test the joint assumptions without deciding how many relaxation processes are present.
+
+\newpage
+\section*{Results}
+\subsection*{Two resistance changes fit the same particle}
+Let \(X\) denote the enhanced-contact state after drying and \(Y\) the weak-contact state before drying. We analyse the ratio \(r=R_Y/R_X\) of series resistances in the model below. Each state has its own constant optical gain. Within an explanation, both states have the same blocking capacitance and the same distribution of passive relaxation processes. The distribution can differ between competing explanations.
+
+Figure~\ref{fig:pair} compares two circuits with two relaxation times each. Across 32 amplitudes from Supplementary Fig.~19 of Niu et al.~\cite{niu}, their largest absolute deviations are 4.95001\% and 4.95004\% of peak, rounded up. The gains are identical across explanations. Both circuits give exactly the same complex optical response in each state at 0.2 and 0.4 Hz. Those phase predictions can be compared algebraically because all input decimals are treated as rational numbers.
+
+\begin{center}
+\includegraphics[width=.95\linewidth]{figures/figure1.pdf}
+\captionof{figure}{\textbf{Agreement at two selected frequencies does not resolve the ratio.}
+\textbf{a,b}, Published amplitudes divided by the observed peak in each state, with an assumed absolute allowance of 0.05, clipped at zero. Bars indicate admissible intervals, with no sampling or confidence interpretation. Curves are predictions. \textbf{c,d}, Predicted twentyfold lag minus fivefold lag. Diamonds mark exact agreement. The vertical scales differ. Phase was unavailable for this paired comparison. Optical values adapted from Niu et al.~\cite{niu} under CC BY 4.0.}
+\label{fig:pair}
+\end{center}
+
+\newpage
+The two circuits in Fig.~\ref{fig:pair} predict a lag difference of \(-45.8^\circ\) at 8 Hz in state \(X\), where both signals are small. Such a reading could distinguish these particular circuits. Another pair, at ratios of 3.6 and 20, agrees at all 16 frequencies at the cost of many modes and very large total strength (Supplementary Information, p.~S1).
+
+\subsection*{An electrical measurement changes the admissible explanations}
+For electrical impedance \(Z\) write \(J(f)=-f\,\operatorname{Im}Z(if)\), using the frequency convention in Methods. The effective series capacitance \(C_s(f)\) is proportional to \(1/J(f)\). Both states have the same \(J\) in each model. Define
+\begin{equation}
+ P=\frac{C_s(0^+)}{C_s(\infty)},\qquad
+ d_L=\frac{C_s(L)}{C_s(10\hz)}=\frac{J(10\hz)}{J(L)} .
+ \label{eq:metric}
+\end{equation}
+The symbol \(P\) compares two limiting values. The ratio \(d_L\) uses two accessible frequencies, with \(L\) denoting the lower one. Neither quantity measures the charge capacity of a complete battery.
+
+\minititle{Optical data alone.} For the specified 5\% intervals and \(r\ge20\), every admissible spectrum has \(P>7.2169745\). One circuit at \(r=20\) fits with \(P=7.216974677665\). It has \(d_{0.01}>7.18\), so a true ratio of at most four at these frequencies would exclude this circuit.
+
+\minititle{Adding two electrical observations.} Table~\ref{tab:bounds} shows that accommodating a small change in \(C_s\) within the measurement band requires much larger variation outside it. At \(L=0.05\hz\) and \(d_L\le4\), the infimum of \(P\) is between 1,383.71 and 1,383.73. The lower exclusion holds for any nonnegative finite relaxation spectrum, including continuous distributions, without imposing a minimum or maximum rate. The upper bound follows from a specific two-mode circuit. These figures describe the precision of the mathematical comparison given the inputs.
+
+\begin{center}
+\captionof{table}{\textbf{Required limiting capacitance ratio at 5\% optical tolerance.}
+Each row tests \(r\ge20\) and an upper bound of four on the true or indicated electrical ratio. The two rightmost columns bound the infimum from opposite sides. No electrical ratio was measured in this study.}
+\label{tab:bounds}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrlrr@{}}
+\toprule
+\(L\) (Hz) & Period (s) & Endpoint assumption & All fits require \(P>\) & One fit has \(P<\)\\
+\midrule
+0.001 & 1,000 & True ratio & 1,519.469 & 1,519.46944\\
+0.010 & 100 & True ratio & 1,513.59 & 1,513.61\\
+0.050 & 20 & True ratio & 1,383.71 & 1,383.73\\
+\addlinespace
+0.001 & 1,000 & Each reading within 2\% & 1,402.57 & 1,402.571\\
+0.010 & 100 & Each reading within 2\% & 1,397.35 & 1,397.37\\
+0.050 & 20 & Each reading within 2\% & 1,285.38 & 1,285.40\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+If each measured \(J\) differs from its true value by at most 2\% of that value, an indicated ratio at most four implies \(d_L\le4(1.02/0.98)=204/49\). This permits errors of opposite signs. A common scale error would cancel. The bounds in the last three rows use this larger admissible ratio. Moving \(L\) from 0.001 to 0.05 Hz reduces the duration of one cycle fiftyfold. Multiple cycles, settling and repeat measurements add time.
+
+\newpage
+\subsection*{Where the hidden response goes}
+A very fast relaxation behaves almost like a resistor over a restricted band. Increasing its rate while holding its apparent resistance fixed increases its contribution to \(P\). In the twentyfold example satisfying \(d_{0.05}\le4\), a mode near 245.39 Hz contributes about 1,381.78 to \(P\). Its rapid rise in \(J\) lies mostly beyond 10 Hz (Fig.~\ref{fig:beyond}). The data do not locate the missing response. For all such fits at \(r\ge20\) and 5\% tolerance, \(P/d_{0.05}>345.92\), so at least one of the two outside intervals, below 0.05 Hz or above 10 Hz, must contribute a factor greater than 18.59 (Supplementary Information, p.~S4).
+
+\begin{center}
+\includegraphics[width=\linewidth]{figures/figure2.pdf}
+\captionof{figure}{\textbf{A small in-band change can coexist with a large response at faster rates.}
+\textbf{a}, Three circuits compatible with the optical intervals. Dotted lines mark 0.05 and 10 Hz. Dots on the green curve show the two values used in its ratio. \textbf{b}, The same circuits over a wider model range, with the optical band shaded. The orange curve nearly minimizes \(P\) with only optical constraints. The green curve nearly minimizes it under the added ratio limit. These curves are calculations, distinct from the two matched examples in Fig.~\ref{fig:pair}.}
+\label{fig:beyond}
+\end{center}
+
+The matched fivefold and twentyfold circuits of Fig.~\ref{fig:pair} have \(d_{0.05}\) of 4.902 and 20.975. A limit of four would exclude \emph{both}. A separate fivefold control with just one relaxation fits all optical data within 2.914\% of peak, with \(P=1.763\) and \(d_{0.05}=1.677\) to three decimals. For instance, the two constraints \(d_{0.05}\le4\) and \(P\le100\) would exclude every twentyfold explanation under the stated model while allowing this smaller change.
+
+\subsection*{The result depends strongly on optical calibration}
+At \(L=0.01\hz\) with \(d_L\le4\), the lower exclusion for \(P\) falls from 2,147.64 at 4\% tolerance to 1,513.59 at 5\%, 1,002.53 at 6\% and 395.63 at 7.5\%. Each has a feasible example less than 0.02 above the reported exclusion. At 10\%, a single relaxation suffices for \(r=20\) with \(P<2.781\) and \(d_L<4\). Thus the same ceiling of 100 would lose its power to exclude a twentyfold explanation. The tolerance needs independent calibration before the comparison can support an experimental conclusion.
+
+\newpage
+\section*{Discussion}
+Optical tracking can localize electrochemical response to one particle. Interpreting the magnitude of a resistance change still requires information about how charge storage depends on frequency. The distinction matters when comparing treatments that could change both contact and the storage response. Niu et al.\ reported a change in their fitted particle resistor \cite{niu}. Our ratio concerns the limiting series term in a broader family. The two parameters need not be numerically identical. The normalized comparison alone cannot reconstruct the original calibration or establish that the original estimate was wrong.
+
+There are important precedents for bounding relaxation distributions with experimental errors \cite{colonomos}, constraining dispersion from finite frequency ranges \cite{milton}, and certifying reconstructions of passive responses from approximate complex measurements \cite{grabovsky}. Probabilistic inference has also been applied to multiple electrical spectra \cite{maradesa}. Related capacitance bounds concern interfaces approximating a constant phase element over a specified electrical band \cite{dippell}. Our problem couples two sets of \emph{optical magnitudes}, each with an unknown gain, through one passive spectrum. The quantity minimized is a ratio of limiting effective series capacitances conditional on a resistance contrast. A bound on an interface capacitance in farads would require a physical mapping before it could be used here.
+
+A paired experiment (Supplementary Information, p.~S5) could begin with repeat measurements on an unchanged particle and a blank substrate. Establish that the measured electrical contribution belongs to the optically tracked branch. Estimate amplitude uncertainty after normalization and quantify drift and phase error. Retain raw scales and phase records. Single-particle electrical measurements on Prussian blue in sodium electrolyte provide a useful precedent \cite{roe}. The potassium experiment analysed here involves a different interface. Even five periods at our 0.05 Hz endpoint take 100 s, making stability a central feasibility question.
+
+Before applying any ratio bound, test whether the imaginary impedances agree across conditions and the real parts differ by a constant over frequency. Within each state, the products of optical amplitude and \(f|Z_j|\) should also agree within uncertainty if the gain is constant. A substantial failure challenges the model. If these checks pass, an independent physical limit on the unresolved response is still needed. For example, an upper bound on the slow capacitance and a positive lower bound on the fast capacitance of the same branch would give an upper bound on \(P\). Such estimates require calibration and evidence that unmeasured processes are covered. A flat trace at the top of a finite sweep cannot supply the latter guarantee. An ideal diffusion response with unbounded total spectral strength would escape a finite ceiling.
+
+The case study is retrospective. There is one paired particle, no independent estimate of the error distribution and no validation series. The set of allowed errors is rectangular. Common normalization can correlate residuals. The phase choices, tolerances and shorter windows were explored with knowledge of the data. Other particles would require new bounds computed from their own amplitudes. The method can transfer to other experiments. Its numerical thresholds are specific to this particle and these uncertainty assumptions.
+
+\newpage
+\section*{Methods}
+\subsection*{Data and uncertainty}
+We used the public source workbook of Niu et al.~\cite{niu}, sheet \texttt{Supplementary Figure19}. Columns C--D and F--G in rows 2--17 give frequency and amplitude after and before drying, respectively. We retained all 16 frequencies per state, including 1.99566085069691 Hz. Two software routines checked the source file digest and decoded values. We converted each shortest round-trip decimal to a fraction and divided amplitudes by the observed maximum in that state. For normalized observation \(A_{jf}\), use
+\[
+ l_{jf}=\max(0,A_{jf}-e),\qquad h_{jf}=A_{jf}+e.
+\]
+We take \(e=0.05\) for the main comparison. This permits a fixed fraction of the measured peak even at low signal. It is a deterministic tolerance. We allow predicted peaks above unity because the reference peak is itself observed with possible error.
+
+\subsection*{Shared passive storage}
+Write \(s=if\) with \(f\) in Hz, absorbing \(2\pi\) and the common blocking scale into the impedance and gain parameters. For state \(j\in\{X,Y\}\), define
+\begin{equation}
+ Z_j(s)=R_j+\frac{1}{s}+\int_{(0,\infty)}\frac{\dif\mu(t)}{s+t},
+ \qquad H_j(s)=\frac{g_j}{sZ_j(s)} .
+ \label{eq:model}
+\end{equation}
+Here \(g_j>0\), \(R_Y\ge R_X>0\), and \(\mu\) is a common finite nonnegative measure within an explanation. The optical response tracks integrated current with a constant gain in each state. A mass \(w\) at \(t>0\) adds a parallel resistor--capacitor element in series, with time constant \(1/(2\pi t)\). The scaled \(R_j\) have units of time, so no absolute resistance in ohms follows. The high-frequency real limit is \(R_j\). This representation omits leakage, inductive effects, state-dependent storage and frequency-dependent optical transduction.
+
+With \(\nu=\delta_0+\mu\) and \(F_j=ifZ_j(if)=J_f+iY_{jf}\), direct multiplication gives
+\begin{equation}
+ J_f=\int\frac{f^2}{t^2+f^2}\,\dif\nu(t),\qquad
+ Y_{jf}=fR_j+\int\frac{ft}{t^2+f^2}\,\dif\nu(t).
+ \label{eq:rays}
+\end{equation}
+Taking limits of the bounded kernels gives \(J_{0^+}=1\), \(J_\infty=1+\mu((0,\infty))=P\) and \(1\le d_L\le P\). At any frequency, a physical effective series capacitance is \(-1/(2\pi f\,\operatorname{Im}Z_{\mathrm{physical}})\). Common scale factors cancel from Eq.~\eqref{eq:metric}. Fits require \(l_{jf}|F_j|\le g_j\le h_{jf}|F_j|\) at every frequency. We check examples by squaring both sides with exact rational inputs.
+
+\newpage
+\subsection*{Constructing equal responses}
+Start with \(R_Y>R_X\). For any \(r'>r\), reduce both series terms by \(\Delta=(r'R_X-R_Y)/(r'-1)\). Then \(0<\Delta<R_X\), their difference stays fixed and their ratio becomes \(r'\). The signed difference of the two spectra must then contribute \(\Delta\) to \(Z\) at each frequency selected for exact matching. For \(n\) frequencies, a partial fraction expansion with \(2n\) distinct rates gives alternating residues. Assigning opposite signs to different circuits leaves both spectra positive. The Supplementary Information (p.~S1) gives the construction and parameters.
+
+An approximate construction works across any bounded band. Add a single mass \(t\Delta\) at rate \(t\) to the circuit with reduced resistances. The absolute change in impedance is
+\[
+ \left|-\Delta+\frac{t\Delta}{t+if}\right|
+ =\frac{\Delta f}{\sqrt{t^2+f^2}}\le \frac{\Delta f_{\max}}{t}.
+\]
+Since \(|F_j|\ge1\), the optical perturbation is at most \(g_j\Delta f_{\max}^2/t\). Thus a fit with \(r>1\) and strict margins can accommodate a larger finite ratio by moving the mode sufficiently high, at the cost of growth in \(P\). This is why the electrical test needs an independent constraint on unmeasured response.
+
+\subsection*{Excluding every spectrum below a ceiling}
+For \(r\ge20\) write \(R_Y=20R_X+R_{\mathrm{extra}}\), \(R_{\mathrm{extra}}\ge0\). For a reference \(f_0\), eliminating \(g_j\) yields the necessary conditions
+\[
+ |F_j(f)|\ge \frac{l_{j f_0}}{h_{jf}}|F_j(f_0)|.
+\]
+We use \(f_0=0.02\hz\), three comparisons in \(X\) (0.08, 0.2, 0.8 Hz) and one in \(Y\) (0.01 Hz). Only the exclusion uses this subset. Feasible examples are checked at all 32 readings. Partition the four unknown numerator directions into intervals and bound each magnitude above by a linear form on its interval. Bound the reference below by projections. Subdivision in the argument of a complex variable has precedent in global optimization \cite{lu}.
+
+For each resulting box, we add two necessary linear inequalities, encoding \(d_L\le D\) and \(P\le M\). A nonnegative weighted sum has nonpositive coefficients on the free resistance variables and strictly negative coefficients on the blocking term and all rates. This contradicts feasibility. Candidate weights come from numerical linear programming. Exact polynomial signs certify the full continuous rate axis by two methods, Bernstein subdivision and Sturm root counting. The programs share the proposed multipliers. The separate optical-only bound uses a quadratic form in the response. The Supplementary Information (pp.~S2--S4) details both proofs. Supplementary Table~S1 includes searches that yielded only feasible examples.
+
+\newpage
+\subsection*{Computational provenance}
+The study used OpenAI Codex with parallel AI agents (including GPT-6 for this draft) for substantial scientific work, including proposing and deriving the constructions, selecting comparisons, writing and running analysis and verification code, reviewing publications, interpreting results and preparing this draft. The underlying optical observations come from Niu et al.~\cite{niu}. The figures plot source values and analytical predictions with Python and \href{https://matplotlib.org/}{Matplotlib 3.10.8}. The examples are model calculations. The verification programs check arithmetic on the same data and do not constitute independent human review. Human evaluation of the model, proof, originality and conclusions remains outstanding.
+
+\begingroup
+\small
+\setlength{\parskip}{1pt}
+\begin{thebibliography}{11}
+\setlength{\itemsep}{3pt}
+\bibitem{wei} Wei, W. et al. \doi{10.1021/jacs.0c06171}{Accessing the electrochemical activity of single nanoparticles by eliminating the heterogeneous electrical contacts.} \textit{J. Am. Chem. Soc.} \textbf{142,} 14307--14313 (2020).
+\bibitem{niu} Niu, B. et al. \doi{10.1038/s41467-022-30058-4}{Determining the depth of surface charging layer of single Prussian blue nanoparticles with pseudocapacitive behaviors.} \textit{Nat. Commun.} \textbf{13,} 2316 (2022).
+\bibitem{roe} Roehrich, B. \& Sepunaru, L. \doi{10.1021/acsmeasuresciau.4c00017}{Impedimetric measurement of exchange currents and ionic diffusion coefficients in individual pseudocapacitive nanoparticles.} \textit{ACS Meas. Sci. Au} \textbf{4,} 467--474 (2024).
+\bibitem{alavi} Alavi, S. M. M., Mahdi, A., Payne, S. J. \& Howey, D. A. \doi{10.1109/TCST.2016.2635582}{Identifiability of generalized Randles circuit models.} \textit{IEEE Trans. Control Syst. Technol.} \textbf{25,} 2112--2120 (2017).
+\bibitem{george} George, J. D. et al. \doi{10.1021/acsmeasuresciau.5c00151}{Robust interpretation of electrochemical impedance spectra using numerical complex analysis.} \textit{ACS Meas. Sci. Au} \textbf{6,} 324--339 (2026).
+\bibitem{colonomos} Colonomos, P. \& Gordon, R. G. \doi{10.1063/1.438461}{Bounded error analysis of experimental distributions of relaxation times.} \textit{J. Chem. Phys.} \textbf{71,} 1159--1166 (1979).
+\bibitem{milton} Milton, G. W., Eyre, D. J. \& Mantese, J. V. \doi{10.1103/PhysRevLett.79.3062}{Finite frequency range Kramers--Kronig relations: bounds on the dispersion.} \textit{Phys. Rev. Lett.} \textbf{79,} 3062--3065 (1997).
+\bibitem{grabovsky} Grabovsky, Y. \doi{10.1137/21M1392279}{Reconstructing Stieltjes functions from their approximate values: a search for a needle in a haystack.} \textit{SIAM J. Appl. Math.} \textbf{82,} 1135--1166 (2022).
+\bibitem{maradesa} Maradesa, A., Py, B. \& Ciucci, F. \doi{10.1016/j.jpowsour.2024.235236}{Probabilistic deconvolution of the distribution of relaxation times from multiple electrochemical impedance spectra.} \textit{J. Power Sources} \textbf{621,} 235236 (2024).
+\bibitem{dippell} Dippell, J., Danner, T. \& Latz, A. \doi{10.1039/D6CP00720A}{Lower bound of the capacitance of constant phase elements based on electrochemical impedance spectra.} \textit{Phys. Chem. Chem. Phys.} \textbf{28,} 17546--17557 (2026).
+\bibitem{lu} Lu, C., Deng, Z., Zhang, W.-Q. \& Fang, S.-C. \doi{10.1007/s10898-017-0551-8}{Argument division based branch-and-bound algorithm for unit-modulus constrained complex quadratic programming.} \textit{J. Glob. Optim.} \textbf{70,} 171--187 (2018).
+\end{thebibliography}
+\endgroup
+\minititle{Data and code availability.} The \href{https://pmc-oa-opendata.s3.amazonaws.com/PMC9051208.1/41467_2022_30058_MOESM3_ESM.xls}{source workbook} accompanies Ref.~\cite{niu} under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. The \repo{public review package} contains the peak-normalized values, calculations, source code, proof certificates and figure data. The Supplementary Information describes how to verify them.
+
+\minititle{Author contributions, funding and competing interests.} These declarations require confirmation by the participating human authors before submission.
+\end{document}

@@ -1,0 +1,144 @@
+\documentclass[11pt]{article}
+\input{style}
+\renewcommand{\docpart}{Supplementary Information}
+\renewcommand{\tablename}{Supplementary Table}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thepage}{S\arabic{page}}
+\hypersetup{pdftitle={Supplementary Information. Optical amplitudes alone leave single-particle resistance changes ambiguous}}
+\begin{document}
+\showtitle
+\section*{Exactly equal optical responses}
+In the article, \(s=if\) uses cycles per second. If the blocking capacitance is \(C_0\), then \(Z_j=2\pi C_0 Z_{j,\mathrm{physical}}\) and \(C_s(f)=C_0/J_f\). Each nonzero atom \((t,w)\) in the spectrum represents a parallel element of capacitance \(C_0/w\) and resistance \(w/(2\pi C_0t)\). Gains absorb the optical and drive scales. These conventions give \(H_j=g_j/(sZ_j)\).
+
+\subsection*{An interpolation identity}
+Let \(0<x=R_X<y=R_Y\) with \(y/x<20\). Set \(x'=(y-x)/19\), \(y'=20x'\) and \(\Delta=x-x'=y-y'>0\). For any \(n\) distinct positive frequencies \(f_i\) choose \(2n\) distinct rates \(0<t_1<\cdots<t_{2n}\). Define
+\[
+ Q(s)=\prod_{i=1}^n(s^2+f_i^2),\qquad
+ v_j=\frac{\Delta Q(t_j)}{\prod_{k\ne j}(t_j-t_k)}.
+\]
+The following rational functions have the same simple poles and residues and both vanish at infinity. Their difference is therefore the zero polynomial.
+\[
+ \sum_{j=1}^{2n}\frac{v_j}{s+t_j}=
+ \Delta\left(1-\frac{Q(s)}{\prod_{j=1}^{2n}(s+t_j)}\right).
+\]
+At \(s=if_i\) the right side equals \(\Delta\). Assign masses \(-v_j\) at odd positions to the smaller ratio and \(v_j\) at even positions to the larger one. All masses are positive. The change in storage exactly cancels the reduction in both series terms. Equal gains across explanations now give equal complex optical responses. Fitting the observed amplitudes is a further requirement.
+
+\subsection*{Reproducing Fig. 1}
+For 0.2 and 0.4 Hz set \(x=7.21410,\ y=5x,\ g_X=1.044390,\ g_Y=1.050494\). Use the ordered rates \(0.093188,\ 0.245529,\ 0.591043,\ 2.19771\) Hz. Compute the masses by the formula above, retaining exact decimal inputs. Both models predict lags of \(59.291^\circ\) and \(79.030^\circ\) for \(X,Y\) at 0.2 Hz, and \(62.144^\circ\) and \(81.117^\circ\) at 0.4 Hz. Lags are rounded to three decimals.
+
+For a separate example matching all 16 frequencies, use \(x=15,\ y=54,\ g_X=1.08707,\ g_Y=1.22705\) and the 32 rates in \texttt{contact\_matching.py}, case \texttt{all}. Both errors are below 4.293\% of peak. The larger ratio requires over 1.29 million units of spectral mass \emph{in this construction}. These are existence examples with no assertion of physical plausibility or optimal mass.
+
+\newpage
+\section*{Exclusion from optical amplitudes alone}
+At \(e=0.05\) and \(r\ge20\) we exclude all spectra with mass at most \(B=6.2169745\). The unit blocking term then gives \(P>7.2169745\). Write \(D_{jf}=|ifZ_j(if)|\) and use the lower and upper optical limits \(l,h\) in Methods. Put \(p=0.02\), \(q=0.01\) in Hz. Eliminating the two gains gives three necessary nonnegative quantities
+\[
+ D_{Xf}^2-(l_{Xp}/h_{Xf})^2D_{Xp}^2
+ \quad (f=0.8,\ 1.99566085069691),\qquad
+ (h_{Yq}/l_{Yp})^2 D_{Yq}^2-D_{Yp}^2 .
+\]
+Weight them in this order by \(0.07367971050745,\ 0.02378362836856,\ 2.291319689643\). Write the resulting sum as \(S=\sum_i d_i D_i^2\), where \(i\) labels a state and frequency. The coefficients \(d_i\) can have either sign after expansion. Feasibility implies \(S\ge0\).
+
+\subsection*{Eliminating the resistances}
+Fix \(R_Y=R\). The coefficient of \(R_X^2\) is \(\sum_{i\in X}d_i f_i^2>0\). Hence the maximum over \(0\le R_X\le R/20\) is at an endpoint. For either endpoint put \(v_i=f_i\) in \(Y\) and respectively \(0\) or \(f_i/20\) in \(X\). Turn \(\mu/B\) into a probability by assigning unused mass to infinity. With independent draws \(t,u\) from that probability, set
+\[
+ U_i(t)=1+B\,\frac{if_i}{t+if_i},\qquad U_i(\infty)=1,\qquad
+ D_i=|\mathbb E U_i+i v_i R|.
+\]
+Define \(A=\sum_i d_i v_i^2\), \(b(t)=\sum_i d_i v_i\,\operatorname{Im}U_i(t)\) and
+\(c(t,u)=\sum_i d_i\operatorname{Re}(U_i(t)\overline{U_i(u)})\). Both endpoints have \(A<0\). Maximizing the quadratic over real \(R\) and using independence gives
+\[
+ S=A R^2+2R\,\mathbb E b(t)+\mathbb E c(t,u)
+ \le\mathbb E\left[c(t,u)-b(t)b(u)/A\right].
+\]
+
+\subsection*{Sign on the full quadrant}
+Clear the positive denominator \(\prod_f(t^2+f^2)(u^2+f^2)\) over distinct frequencies. Split each axis by the maps \(z\mapsto z/(2+z)\) and \(z\mapsto1+2z\) for \(z\ge0\), clearing positive denominators again. Repeating this on both axes leaves 16 and 76 terminal rectangles for the two endpoints. All coefficients on each are strictly negative, including the leading terms for limits at infinity. This contradicts \(S\ge0\). The integer calculation is in \texttt{contact\_storage.py}.
+
+An example in the opposite direction uses \(r=20\), \(R_X=2.783720254132\), gains \(0.985767625355\) and \(1.256906363871\), and one mass \(6.216974677665\) at \(0.628830119021\) Hz. It satisfies every original interval, with \(P=7.216974677665\). Rounding inputs before checking can reverse feasibility.
+
+\newpage
+\section*{Adding the electrical constraint}
+Consider \(P\le M\), \(d_L\le D\) and \(R_Y=20R_X+R_{\rm extra}\) with \(R_X,R_{\rm extra}\ge0\). With \(\nu=\delta_0+\mu\), set \(\phi_f(t)=f^2/(t^2+f^2)\), \(\psi_f(t)=ft/(t^2+f^2)\). Represent \(F_j(f)\) by the vector
+\[
+ (x,y)=\left(\int\phi_f\,\dif\nu,\ fR_j+\int\psi_f\,\dif\nu\right).
+\]
+The reference is \(p=0.02\) Hz. For \((j,f)\) equal to \((X,0.08),(X,0.2),(X,0.8),(Y,0.01)\), the common gain in a given state requires \(|F_j(f)|\ge q_{jf}|F_j(p)|\), where \(q_{jf}=l_{jp}/h_{jf}\). We use necessary conditions so that an exclusion applies to the full data.
+
+\subsection*{Bounding the four unknown directions}
+Set \(u=y/(\sqrt{x^2+y^2}+x)\) and \(n(u)=(1-u^2,2u)/(1+u^2)\). For \(0\le a\le u\le b\le1\) the two inequalities
+\[
+ (1-a^2)y-2ax\ge0,\qquad 2bx-(1-b^2)y\ge0
+\]
+follow from the endpoint directions. The linear form \(U\) below bounds the magnitude from above throughout the interval, as can be verified by substitution.
+\[
+ U=\frac{(1-ab)x+(a+b)y}{1+ab},\qquad
+ \frac{U}{\sqrt{x^2+y^2}}-1=\frac{2(u-a)(b-u)}{(1+ab)(1+u^2)}\ge0.
+\]
+A projection gives \(U-q_{jf}n(c)\cdot F_j(p)\ge0\) for each \(c\in[0,1]\). Add the two linear constraints
+\[
+ \int(D\phi_L-\phi_{10})\,\dif\nu\ge0,\qquad
+ \int(M\mathbf 1_{\{0\}}-1)\,\dif\nu\ge0.
+\]
+The second uses the known unit mass at zero, handled separately from the positive rates.
+
+\subsection*{An exact contradiction in each box}
+Start with \([0,1]^4\). Each internal tree node bisects one direction interval and retains both halves. Each leaf lists nonnegative rational multipliers for selected inequalities. Their sum after weighting has nonpositive coefficients on both free resistance variables, a negative coefficient on the unit atom and a strictly negative coefficient on every positive rate. A feasible model would make this same sum nonnegative.
+
+To check the last sign, multiply by \(\prod_f(t^2+f^2)\) over distinct frequencies. The degree is at most 12 when \(L=0.01\) repeats a frequency and 14 for \(L=0.001,0.05\). For coefficients \(a_i\) and degree bound \(n\), substitute \(t=z/(1-z)\) and clear \((1-z)^n\). Bernstein coefficients \(a_i/\binom ni\) become strictly negative after interval subdivision. A second program reconstructs the polynomial by rational interpolation, checks its sign and counts positive roots by Sturm's theorem.
+
+\newpage
+\section*{Numerical checks and sensitivity}
+The table uses the same published amplitudes throughout. Each row with a lower value excludes \emph{every} \(r\ge20\) fit with \(P\) at or below that value when \(d_L\le D\). Upper values are strict and come from circuits at \(r=20\). The last two searches reached the subdivision depth limit without completing a lower proof. A blank gives no lower estimate from that search.
+
+\begin{center}
+\captionof{table}{\textbf{Shorter electrical windows.} The final column counts terminal boxes of directions. The rational inputs and all circuit parameters are in \texttt{certificates/cases.csv}.}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrcrrr@{}}
+\toprule
+\(L\) (Hz)& \(e\) (\% of peak) & \(D\)& Lower & Upper & Boxes\\
+\midrule
+0.01&4&4&2,147.64&2,147.66&45\\
+0.01&5&4&1,513.59&1,513.61&56\\
+0.01&6&4&1,002.53&1,002.55&43\\
+0.01&7.5&4&395.63&395.65&63\\
+0.01&5&\(204/49\)&1,397.35&1,397.37&53\\
+0.05&5&4&1,383.71&1,383.73&54\\
+0.05&5&\(204/49\)&1,285.38&1,285.40&60\\
+\addlinespace
+0.10&5&4&&1,083.92&\\
+0.05&7.5&4&&335.12&\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+The shorter windows account for 374 terminal boxes. Five earlier trees at \(L=0.001\) account for 312, including a coarser version, a different ratio limit and a comparison with \(P/J(L)\). The two trees for the first and fourth rows of the article's Table 1 have 68 and 64 leaves. Both implementations use the same proposed multipliers. Agreement checks their arithmetic. It cannot detect a shared modelling error.
+
+\minititle{Location of the extra response.} For \(e=0.05\) and \(d_{0.05}\le4\), a twentyfold or larger fit obeys
+\[
+ \frac{C_s(0^+)}{C_s(0.05)}\,\frac{C_s(10)}{C_s(\infty)}
+ =\frac{P}{d_{0.05}}>\frac{1383.71}{4}>18.59^2.
+\]
+At least one factor exceeds 18.59. The circuit in Fig. 2 has \(P=1383.7220754320994\) and \(d_{0.05}\) just below four. Its faster relaxation dominates the product.
+
+\minititle{Two controls.} The fivefold control in Fig. 2 uses \(R_X=10.482\), gains 1.019 and 1.183, and mass 0.763 at 0.187 Hz. It fits even with \(e=0.03\). At \(e=0.10\), a twentyfold counterexample to exclusion with \(P\le100\) uses \(R_X=4.425110505362\), gains \(0.919365371464\) and \(1.50491492954\), and mass \(1.780782135951\) at \(0.376344946008\) Hz. Both pass \(d_L\le4\) for \(L=0.01,0.05\). The ceiling of 100 illustrates a decision and has no experimental basis for this particle.
+
+\newpage
+\section*{From a calculation to a paired experiment}
+\unitnote{Proposed validation plan for discussion with an experimental collaborator. No new measurements have been made. Freeze the design after a separate feasibility pilot.}
+
+\subsection*{Recover the information behind the curves}
+Request original scales, optical phase records, the driving waveform, instrument transfer functions and the circuit used to relate particle resistance to the optical response. Record which quantities were fitted, fixed or measured independently. A known gain ratio, for example, could invalidate one or more present examples. Recompute the admissible set if such constraints are available.
+
+\subsection*{Test the measurement on unchanged particles}
+Use optical and electrical signals from the same branch under matched bias, temperature, electrolyte composition and state of charge. Include a blank support and unchanged particles measured twice on the same schedule. Vary the excitation to check linearity. Reverse sweep order on replicates and repeat the endpoint readings to estimate drift. Retain raw traces, signs, timing and failed contacts. Use the pilot to estimate the number of independent particles and the stable duration available per contact. One period at 0.05 Hz lasts 20 s. Verify stability over the full acquisition.
+
+Derive joint error limits for the background-corrected imaginary response and the normalized optical readings. Include the error in the reference peak, phase calibration, blank subtraction and timing. Document whether the limits are worst-case guarantees or simultaneous statistical intervals. A per-point standard deviation has a different interpretation from a bound on all 32 residuals.
+
+\subsection*{Decide what the readings can establish}
+On new paired particles, check that the two imaginary impedance spectra overlap within calibrated error and that the real difference can be constant. Check for a common value of \(A_{jf}f|Z_j(if)|\) within each state after propagating uncertainty. If these checks fail, investigate background, state-dependent storage and transduction before interpreting \(r\).
+
+For each admissible pair, propagate endpoint errors into an upper limit \(D\) on \(d_L\). Obtain an independent upper limit on \(P\) from physical or calibration evidence on the same branch, with explicit coverage of unresolved rates. Recompute the exclusion for that particle's data and tolerances. If the upper limit falls inside the excluded range, reject the combined model with \(r\ge20\). If either limit lacks support or the proof is inconclusive, report the unresolved range. A passing example proves compatibility only.
+
+\subsection*{Source and computation}
+The \repo{review archive} includes data derived from \doi{10.1038/s41467-022-30058-4}{Niu et al., Nature Communications 13, 2316 (2022)}, Supplementary Fig. 19, under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. Each state was divided by its observed peak. Run \texttt{python3 -B manuscripts/particle-resistance/reproduce.py} at the archive root. See \texttt{REPRODUCE.md} for the workbook audit and optional searches. The computational and writing assistance disclosed in the article applies to these notes.
+\end{document}

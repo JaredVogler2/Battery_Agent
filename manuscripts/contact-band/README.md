@@ -6,6 +6,8 @@ C103–105, C107 · 28 December 2026 · [Proof](proof.md) · [Exact calculations
 
 **[Sharper result for any finite total strength](dispersion/)** · At a true $J(10)/J(0.001)$ no larger than four, the smallest compatible slow-to-fast capacitance ratio is between **1519.469 and 1519.46944**. With the measured ratio at most four and 2% errors the interval becomes 1402.57 to 1402.571. These are conditional predictions. The new proof uses four intervals of unknown response direction and no frequency grid.
 
+**[31 December manuscript and supplement](../particle-resistance/)** · For the 0.05 to 10 Hz window, the corresponding bounds on the infimum are 1383.71 to 1383.73 with exact readings and 1285.38 to 1285.40 with 2% endpoint errors. [Examples and proof files](../particle-resistance/certificates/)
+
 ## What to measure
 
 Take the same two states of one Prussian blue particle as [Niu et al.](https://doi.org/10.1038/s41467-022-30058-4), Supplementary Figure 19. Use the [common passive storage model](../contact-identification/) with an independent optical gain in each condition. The published data are 16 **amplitudes** per condition. Allow error up to 5% of each condition's measured peak. This allowance is a sensitivity assumption. It has no measured confidence level.

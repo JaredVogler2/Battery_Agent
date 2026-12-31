@@ -1,5 +1,7 @@
 # Publication assessment · 28 December 2026
 
+**31 December update** · [Single-particle methods manuscript](../manuscripts/particle-resistance/) · [Paper](../manuscripts/particle-resistance/article.pdf) · [Coauthor search](../manuscripts/particle-resistance/collaborators.md) · [Submission checklist and AI disclosure](../manuscripts/particle-resistance/submission.md). The shorter electrical test retains a large conditional exclusion with a 20-second period. It awaits independent mathematical review and calibration.
+
 **[Updated review of all studies](novelty/)** · [Fourth round](../projects/frontiers/round-four.md)
 
 Two additional candidates warrant independent methods review alongside the diffusion paper below. The [recovery schedule](../projects/frontiers/adaptive/validation/cohort/) gives matching specimen counts, with strong [mismatch sensitivity](novelty/scheduling.md). The [particle study](../manuscripts/contact-band/) gives quantitative tests for large resistance changes. For a materials collaboration, the [mass-balance comparison](../projects/frontiers/oxygen/validation/redox/wash.md) narrows the possible explanations for an existing cathode treatment. The [new mathematical literature review](novelty/charging.md) and [sodium tester audit](novelty/ageing_station/) qualify several earlier claims.
