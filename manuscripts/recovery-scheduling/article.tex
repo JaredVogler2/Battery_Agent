@@ -1,0 +1,157 @@
+\documentclass[11pt]{article}
+\input{style}
+\begin{document}
+\showtitle
+\section*{Abstract}
+A battery that reaches its discharge cutoff can deliver more charge after a rest. Estimating how much has recovered at a particular age is difficult because the measurement itself takes time. If several cells start resting together, useful probe times can pass before earlier results arrive. We study how the timing of the first cutoffs changes the number of specimens needed to bound a reference charge. Six readings from published lithium--sulfur experiments set the scale of a model with uncertain currents, imprecise starts and delayed reports. At 330 minutes, a guaranteed interval of total width 100 mAh requires 50 specimens with simultaneous cutoffs and five with staggered cutoffs under the specified assumptions. A five-specimen schedule spreads cutoffs over 265 minutes 7 seconds. We derive the exact effect of specimen mismatch on the minimum sequential count with whole-second commands. Even with unlimited waiting, five probes cease to suffice above approximately 33.114 mAh of mismatch. The experimental readings establish neither this tolerance nor the assumption that probing leaves recovery unchanged. We propose a matched-age experiment to test both conditions.
+
+\unitnote{\textbf{Keywords}\enspace Lithium--sulfur batteries, capacity recovery, experimental design, sequential estimation, bounded errors, delayed feedback}
+
+\section*{Introduction}
+After a cell reaches its cutoff voltage, internal redistribution can make additional charge accessible. In lithium--sulfur pouches, rest duration affects charge delivered after cutoff \cite{zhang} and rest between pulses affects cumulative delivery \cite{knap}. A researcher interested in charge available after a specific rest faces a timing problem. During a slow second discharge the cell can continue to recover. Observing when that discharge stops gives information at an age that was unknown when the test began.
+
+Consider two specimens that reach their first cutoff together. A result from one may suggest probing the other at an age that has already passed. Delaying the second specimen's first cutoff keeps that option open. This distinction matters even if the laboratory has enough channels to test every specimen at once.
+
+We ask how many specimens a deterministic controller needs to guarantee an interval for a common reference history. We allow each specimen to differ from that history and impose separate bounds on the measurement errors. Our contribution is a comparison of simultaneous and staggered cutoffs under the same observation rules, together with an exact calculation of where the sequential count changes as the allowed mismatch grows.
+
+\newpage
+\section*{Results}
+\subsection*{Five specimens can cover a task that takes fifty at one origin}
+Define a specimen's recovery origin as its first discharge cutoff. Its age is the time since that event. The target is the reference quantity of unspent accessible charge at age 330 min. We require that the largest and smallest values compatible with the observations differ by at most 100 mAh. Each fresh specimen supplies at most one probe discharge.
+
+In the reference calculation, individual trajectories stay within 32 mAh of the reference at every age. Probe commands use whole seconds. The controller observes only a delayed charge and stop-time report, or the fact that it has yet to arrive on a functioning channel. Under the assumptions in Methods, 50 specimens with one recovery origin are necessary and sufficient. If the controller can stagger origins, the exact minimum is five. Figure~\ref{fig:time} shows one realization.
+
+\begin{center}
+\includegraphics[width=\linewidth]{figures/timeline.pdf}
+\captionof{figure}{\textbf{How later cutoffs preserve a choice of probe age.} Simulated history 79, counting from zero. Lines extend from each first cutoff to the group's decision. Triangles mark nominal starts. A diamond can precede the final report. Labels give elapsed minutes rounded to one decimal. Actual scheduling uses seconds. The first two cells share an origin. Each subsequent probe is selected using the earlier decisions.}
+\label{fig:time}
+\end{center}
+
+The first two commands are at ages 15,201 and 16,182 s. In this example the third cell starts recovering 5,241 s after the pair. Its nominal probe age of 16,611 s would already have passed at the first group decision, 21,792 s after the initial cutoffs. The delayed origin places its nominal start at 21,852 s, leaving the required 60 s of start uncertainty.
+
+The final report is still pending when the estimated range reaches 617.7574 to 717.7253 mAh, rounded outwards. It contains the simulated reference of 681.927 mAh. The pending channel has sustained the draw long enough to raise the lower limit. The decision leaves the discharge and data collection running.
+
+\newpage
+\subsection*{How much variation can the schedule tolerate?}
+The principal numerical uncertainty is how closely repeated histories can be matched. Let \(u\) be a uniform bound on the absolute departure of each specimen from the reference. The model allows an error of either sign at every age. The part of the 100 mAh width available for resolving the common trajectory is \(100-2u\) mAh when \(u\) is expressed in mAh. At \(u=32\), only 36 mAh remain.
+
+With unlimited waiting between probes we can compute the greatest admissible \(u\) separately for each budget. The exact whole-second thresholds for two through six specimens are given in Supplementary Table~S1. They also set lower bounds on the number of specimens for every schedule with overlapping observations.
+
+\begin{center}
+\includegraphics[width=\linewidth]{figures/sensitivity.pdf}
+\captionof{figure}{\textbf{Sensitivity to the assumed mismatch.} \textbf{a}, Exact minimum with complete feedback before each next command. Closed points include the limiting mismatch and open points exclude it. Labels are rounded. \textbf{b}, Minimum at one shared origin over a narrower range of \(u\). Dots show calculations in steps of 0.01 mAh and at the exact last feasible point. The scales differ. No variability distribution is fitted.}
+\label{fig:sens}
+\end{center}
+
+Five tests suffice up to and including \(u=113911/3440\) mAh, approximately 33.114 mAh. Six suffice up to and including \(23139/688\) mAh, approximately 33.632 mAh. At this latter point, the simultaneous design needs 228 specimens. Above it a pair of histories can answer identically at \emph{every} allowed probe age, so even an arbitrarily large finite budget fails. A finer clock or additional observations would change the question.
+
+At 32.20 mAh the simultaneous count rises to 54. Five sequential probes can still work, but the four-group design justified at 32 mAh cannot simply be reused. At 33.15 mAh, 94 simultaneous or six sequential probes are needed. The digits in the fractions describe exact decisions for the chosen inputs. Precision at this scale has no empirical support from the six source readings.
+
+\newpage
+\subsection*{The cost of waiting}
+For the five-specimen schedule at 32 mAh the successive gaps between recovery origins are 5,241, 5,371 and 5,295 s. Their sum of 15,907 s is the time from first to last origin. The last decision can occur another 19,975.2 s later. A simultaneous schedule using 50 specimens can decide about 333 min after its single origin (Table~\ref{tab:cost}).
+
+\begin{center}
+\captionof{table}{\textbf{Two feasible schedules at the same tolerances.} Time runs from the earliest recovery origin. The schedules exclude preparation, calibration and independent reference cells. The sequential count lower bound permits unlimited time.}
+\label{tab:cost}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Specimens per group & Count & Origin span (s) & Decision by (s)\\
+\midrule
+50 & 50 & 0 & 19,974\\
+2, 1, 1, 1 & 5 & 15,907 & 35,882.2\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+The staggered decision can therefore take almost ten hours from the first cutoff. The span is optimal for the monotone interval rules in the accompanying proof files. They require fixed gaps and joint commitments within groups. The earliest command in each group must protect the upper endpoint whenever the next required lower limit exceeds the initial minimum, even if earlier results already suffice. For general five-test designs a separate bound requires at least 220.243 min of span. Closing the remaining gap is an open problem. The specimen counts are exact independently of that open problem.
+
+\subsection*{Checks on the controller}
+We evaluated 276 constructed histories on the whole-second schedule. All returned intervals contained their simulated reference and met the width goal. The largest sampled width was 99.9734 mAh rounded up. Extending decision times after earlier reports made 33 additional reports available. In 15 histories the final group was still waiting for its report at decision. We also checked 3,040 combinations of extreme timing deviations on selected histories. These deterministic checks exercise the software. The interval proof covers the continuous range of possible reports.
+
+A separate timing check used 20 discharge windows extracted from a published lithium--sulfur cycling record \cite{cap,data}. We measured from the falling crossing below 2.44 V to the first sample at or below 1.50 V. Durations differed by more than 60 s in 8 of 19 consecutive pairs. We used these differences as offline forecast errors, without assuming access to any overlapping run's eventual duration. A planned 90, 92 and 91 min spacing with a 10 s processing allowance met the required gaps in 10 of 15 overlapping five-cycle windows. These windows come from one series under a different protocol. They illustrate why actual cutoffs must be recorded. They yield no success probability for a five-cell experiment.
+
+\newpage
+\section*{Discussion}
+Starting a set of discharges at different times is useful only if the results can still change later decisions. Our calculation identifies a case in which that distinction changes the minimum specimen count by a factor of ten. The price is a longer observation window and a stricter requirement on the timing of the first cutoffs. Which resource matters more depends on specimen cost, tester availability and staff time. A practical comparison should count occupied channel-hours, calibration runs, failed attempts and reference cells.
+
+Battery researchers already use sequential choices to optimize charging and allocate testing effort \cite{attia,prakash}. There are also close mathematical precedents. Slope-constrained root search allows imprecise measurements \cite{chern} and comparisons between sequential and parallel observations \cite{gal}. Bounded-error design can minimize the worst remaining parameter uncertainty \cite{denis}. Delayed search has a long history \cite{beamer,amb}. Missing events can constrain a state estimate \cite{liu}, and the time already spent waiting can reveal information when delay itself is an outcome \cite{delay}.
+
+In this problem a probe's duration depends on the unknown function. Its stop time is measured with error, and waiting for that information can remove an otherwise useful command age. The mathematical claim concerns that combination and a specific grid of admissible commands. Simultaneous starts of \emph{recovery} still allow arbitrary choices of different probe ages and attempts to use feedback. A common-origin lower bound must account for both.
+
+The most consequential physical assumption is that the probe leaves the underlying recovery trajectory unchanged. The six historical values mix a slow readout after a long rest with faster readouts after shorter rests. During a slow probe, further redistribution, polarization and changes in the discharge cutoff can affect the delivered charge. A seemingly small between-specimen difference could reflect these processes. Even exact timing would leave that ambiguity unresolved.
+
+A prospective test should randomize probe current within matched histories and examine both matched start ages and overlapping \emph{stop} ages. Equal rests alone give slow probes longer to recover during discharge. Independent measurements of actual current and start time should remain available for an audit. They should also feed a competing estimator to test whether the information restriction is relevant on modern equipment. A pilot and a rule for rejecting incompatible histories are given in the Supplementary Information, p.~S6.
+
+We have no experimental demonstration of the specimen reduction. A violation of the recovery model or error limits would invalidate its use for scheduling a laboratory comparison. In that event the most valuable result of a pilot may be a measurement of which assumption fails.
+
+\newpage
+\section*{Methods}
+\subsection*{Target and observation process}
+Let \(F(t)\) be the reference unspent accessible charge and \(F_i(t)\) its counterpart on specimen \(i\), in Ah at age \(t\) hours. Each curve is nondecreasing, takes values in \([0,3.4]\) Ah and satisfies \(0\le F_i(t')-F_i(t)\le L(t'-t)\) for \(t'\ge t\), with \(L=0.5\) Ah/h. The same inequality holds for \(F\). Initial charge is unknown. We assume \(|F_i(t)-F(t)|\le u\) for all \(t\), converting \(u\) to Ah here. The target is \(F(5.5)\). An individual future specimen could have a different value.
+
+A second discharge commanded for age \(h_i\) begins at \(h'_i\) within 60 s of that age. The controller commits by the earliest possible start. A hidden constant current \(r_i\) in \([0.6732,0.6868]\) A delivers charge until
+\[
+ q_i = r_i(t_i-h'_i)=F_i(t_i).
+\]
+The faster growth of demand, \(r_i>L\), ensures a unique first crossing. The model treats the right side as independent of this withdrawal. No live voltage, current or start indication is available. A report gives \(q_i\) within 10 mAh and \(t_i\) within 30 s. It arrives between zero and 60 s after the true end. The first cutoff is known exactly and channel operation is assured. We allow all combinations of these bounded errors and sufficient parallel channels.
+
+The absence of a report also constrains the history. At 60 s past the target, for instance, a probe with no report must have stopped after the target or still be running. The inventory then had to cover at least the smallest draw possible by the target age. A missed message or an interrupted discharge would defeat this inference.
+
+\subsection*{Historical scale}
+We used six experimental readings digitized from Figs.~3 and 4 of Zhang et al.~\cite{zhang}. The 3.4 Ah pouch had its first discharge at 1 C to 1.5 V at \(30\,^{\circ}\mathrm{C}\). Five readings follow rests of 10 to 120 min and a 1 C probe. The remaining value is the difference between total and first discharge after a 300 min rest with a 0.2 C probe. We used graphical allowances of 5 and 110 mAh respectively and treated historical rest times and currents as exact. These allowances reflect marker dimensions. No statistical confidence is assigned.
+
+With \(u=32\) mAh, the historical constraints give a reference interval of approximately 416.209 to 1,000.788 mAh. The assumed mismatch lies just above the minimum of about 31.865 mAh needed in a separate calculation imposing a concave reference under the same graphical allowances. That minimum cannot establish an upper limit on variation. We drop concavity throughout the scheduling analysis and treat \(u\) as a design variable (Supplementary Information, p.~S1).
+
+\newpage
+\subsection*{Eliminating the unknown histories}
+We work in seconds and charge units of \(1/7200\) Ah so the maximum recovery slope is one. Set \(K=19{,}800\) s, let \(x\) be the lead before \(K\) of a nominal probe start and write \(s\) for the true end relative to \(K\). The current and start limits give
+\[
+ -x-j+Bq\le s\le -x+j+Aq,\qquad
+ A=\frac{1250}{1683},\quad B=\frac{1250}{1717},\quad j=60.
+\]
+For any received report intersect these inequalities with its charge and time intervals. The age-\(K\) charge of that specimen lies between \(q-\max(0,s)\) and \(q+\max(0,-s)\). Minimize the first and maximize the second over the intersection. Expanding each limit by the mismatch gives a valid reference interval.
+
+Equivalently, trim the reference interval inward by the mismatch on both sides. For \(u\) expressed in mAh the allowed trimmed width is \(d=7.2(100-2u)\). Let \(D=144\) denote twice the charge error in scaled units. For two candidate trimmed values \(v,y\) define
+\begin{equation}
+ Y(v,y)=v+j-(1-A)(y-D),\qquad
+ X(v,y)=y-j-(1-B)(v+D).
+ \label{eq:leads}
+\end{equation}
+When \(y-v>D+60\), a lead strictly between these quantities separates the pair. Outside this open interval distinct histories can share even the true stop, so arrival timing adds no information on that branch. Supplementary Information, p.~S2 gives both arguments.
+
+For example, consider trimmed candidates of 600 and 640 mAh. At \(u=32\) mAh these would leave a reference width of 104 mAh. Equation~\eqref{eq:leads} gives limits of about 3,231.51 and 3,333.85 s. A lead of 3,300 s, commanding a probe at age 275 min, rules out at least one candidate after the report arrives.
+
+\subsection*{Three scheduling calculations}
+For simultaneous origins, a common early history forces every useful decision for a pair to be committed before feedback can distinguish the alternatives. A greedy cover of the closed intervals \([Y(v,v+d),X(v,v+d)]\) then gives the exact count (Supplementary Information, p.~S3).
+
+For unrestricted waiting, work backwards from one probe. Each step stores the least lower endpoint required to resolve a given upper endpoint. Whole-second commands make this requirement constant over intervals of upper endpoints. Intersecting the allowed lead ranges gives the next step and locates the changes in the minimum count (Supplementary Information, p.~S4). Finally we check a four-group policy using both returned readings and lower bounds from pending reports (Supplementary Information, p.~S5). All count and policy comparisons use rational arithmetic.
+
+\newpage
+\subsection*{Computational provenance}
+OpenAI Codex with parallel AI agents, including GPT-6 for this draft, contributed substantially to problem formulation, proofs, numerical search, analysis code, interpretation, literature review and writing. Matplotlib 3.10.8 renders the figures from calculated values. Synthetic histories are generated by code. The six historical charge values come from published experimental plots. The timing stress test reuses previously extracted windows. During preparation of this draft the original voltage file could not be retrieved for a fresh audit. Independent human evaluation of the mathematical argument, the physical model and originality remains outstanding.
+
+\begingroup
+\small
+\setlength{\parskip}{1pt}
+\begin{thebibliography}{13}
+\setlength{\itemsep}{2pt}
+\bibitem{zhang} Zhang, T., Marinescu, M., Walus, S. \& Offer, G. J. \doi{10.1016/j.electacta.2016.10.032}{Modelling transport-limited discharge capacity of lithium-sulfur cells.} \textit{Electrochim. Acta} \textbf{219}, 502--508 (2016).
+\bibitem{knap} Knap, V. et al. \doi{10.1149/07401.0095ecst}{Significance of the capacity recovery effect in pouch lithium-sulfur battery cells.} \textit{ECS Trans.} \textbf{74}, 95--100 (2016).
+\bibitem{cap} Capkova, D. et al. \doi{10.1016/j.cej.2025.170341}{Experimental study on cycle aging of 3.4 Ah lithium--sulfur pouch cells: temperature and current investigation.} \textit{Chem. Eng. J.} \textbf{525}, 170341 (2025).
+\bibitem{data} Knap, V., Bouzek, K. \& Carda, M. \doi{10.5281/zenodo.16527416}{Dataset for \textquotedblleft Experimental Study on Cycle Aging of 3.4 Ah Lithium-Sulfur Pouch Cells: Temperature and Current Investigation\textquotedblright.} Zenodo, version 1 (2025).
+\bibitem{attia} Attia, P. M. et al. \doi{10.1038/s41586-020-1994-5}{Closed-loop optimization of fast-charging protocols for batteries with machine learning.} \textit{Nature} \textbf{578}, 397--402 (2020).
+\bibitem{prakash} Prakash, N. et al. \doi{10.1016/j.jpowsour.2026.241525}{Cost-aware sequential Bayesian optimal experimental design for lithium-ion battery life testing.} \textit{J. Power Sources} \textbf{697}, 241525 (2027). Published online 22 September 2026.
+\bibitem{chern} Chernous'ko, F. L. \doi{10.1016/0041-5553(68)90152-3}{An optimal algorithm for finding the roots of an approximately computed function.} \textit{USSR Comput. Math. Math. Phys.} \textbf{8}, 1--23 (1968).
+\bibitem{gal} Gal, S. \& Miranker, W. \doi{10.1016/0097-3165(77)90074-7}{Optimal sequential and parallel seach [sic] for finding a root.} \textit{J. Combin. Theory Ser. A} \textbf{23}, 1--14 (1977).
+\bibitem{denis} Denis-Vidal, L., Jauberthie, C. \& Kieffer, M. \doi{10.1109/CDC40024.2019.9030003}{Optimal experiment design for bounded-error estimation of nonlinear models.} In \textit{58th IEEE Conf. Decision and Control}, 4147--4154 (2019).
+\bibitem{beamer} Beamer, J. H. \& Wilde, D. J. \doi{10.1287/mnsc.15.9.528}{Time delay in minimax optimization of unimodal functions of one variable.} \textit{Manag. Sci.} \textbf{15}, 528--538 (1969).
+\bibitem{amb} Ambainis, A., Bloch, S. A. \& Schweizer, D. L. \doi{10.1007/s00453-001-0097-4}{Delayed binary search, or playing twenty questions with a procrastinator.} \textit{Algorithmica} \textbf{32}, 641--650 (2002).
+\bibitem{liu} Liu, X., Zheng, K., Shi, D. \& Chen, T. \doi{10.1137/22M1539204}{State estimation with event sensors: observability analysis and multi-sensor fusion.} \textit{SIAM J. Control Optim.} \textbf{62}, 167--190 (2024).
+\bibitem{delay} Schlisselberg, O., Cohen, I., Lancewicki, T. \& Mansour, Y. \doi{10.1609/aaai.v39i19.34237}{Delay as payoff in MAB.} \textit{Proc. AAAI Conf. Artif. Intell.} \textbf{39}, 20310--20317 (2025).
+\end{thebibliography}
+\endgroup
+\minititle{Data and code availability.} The \repo{review archive} includes derived readings, proof files, software and tables. Timing windows are adapted from Ref.~\cite{data}, \copyright{} 2025 Dominika Capkova, \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+\minititle{Author contributions, funding and competing interests.} Human authors must confirm these declarations before submission.
+\end{document}

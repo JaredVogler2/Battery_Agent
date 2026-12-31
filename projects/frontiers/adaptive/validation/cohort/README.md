@@ -2,6 +2,8 @@
 
 F20 · 28 December 2026 · [Initial questions](plan.md) · [Controller](campaign.py) · [Proofs](pair.md) · [Earlier and competing work](references.md)
 
+**31 December 2026** · [Review manuscript](../../../../../manuscripts/recovery-scheduling/) · [Supplementary proof and proposed experiment](../../../../../manuscripts/recovery-scheduling/supplement.pdf) · [Exact sequential mismatch thresholds](../../../../../manuscripts/recovery-scheduling/serial.csv) · [Reproduce the results](../../../../../manuscripts/recovery-scheduling/REPRODUCE.md)
+
 **The recovery origin can matter as much as the instrument.** Under an explicit error model scaled to published lithium–sulfur data, fifty fresh specimens are necessary and sufficient for a 100 mAh interval if their recovery clocks start together and testers accept whole-second commands. Five suffice when recovery origins can be staggered. The improvement comes from using one specimen's result to select a useful probe age on another. The battery stores no extra charge as a result.
 
 This is a mathematical result and an offline prototype. We reused six readings from [Zhang et al.](https://doi.org/10.1016/j.electacta.2016.10.032) and deliberately stressed synthetic cell histories. The authors' physical experiment did not validate these prospective tolerances or run these schedules. A reversal in a key physical assumption could make the sample counts irrelevant.

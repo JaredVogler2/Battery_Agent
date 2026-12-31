@@ -69,6 +69,8 @@ if args.all:
     particle=root/'manuscripts/particle-resistance'
     for script in ('windows.py','test_windows.py'):
         subprocess.run([sys.executable,'-B',str(particle/script)],check=True,cwd=particle)
+    recovery=root/'manuscripts/recovery-scheduling'
+    subprocess.run([sys.executable,'-B',str(recovery/'reproduce.py'),'--tests'],check=True,cwd=root)
     contact=root/'manuscripts/contact-band/dispersion'
     for script in ('test_envelope.py','audit/sturm.py','audit/checks.py'):
         subprocess.run([sys.executable,'-B',str(contact/script)],check=True,cwd=contact)

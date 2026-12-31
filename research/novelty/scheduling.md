@@ -6,6 +6,8 @@
 
 **Subsequent result.** A [different lower-bound argument](../../projects/frontiers/adaptive/validation/cohort/span/clock/general/) now requires an origin span of at least 220.243053 min. The calculation below addresses the restricted optimum and sensitivity.
 
+**31 December extension** · [Article](../../manuscripts/recovery-scheduling/article.pdf) · [Supplementary proof, pp. S4–S5](../../manuscripts/recovery-scheduling/supplement.pdf) · [Exact thresholds](../../manuscripts/recovery-scheduling/serial.csv) · [Run the checks](../../manuscripts/recovery-scheduling/REPRODUCE.md). On a whole-second clock with unlimited waiting, five probes suffice through **113911/3440 mAh** (about 33.113663 mAh). Six suffice through **23139/688 mAh** (about 33.632267 mAh). At the latter endpoint 228 common-origin probes suffice. Any larger departure defeats every finite budget under these assumptions. The earlier 33.147277–33.147278 mAh bracket below allows continuous commands. The four-group timetable at 32 mAh has an additional timing constraint.
+
 ## A sensitivity large enough to change the conclusion
 
 I changed just the allowed departure $u$ of every specimen from the reference, including the six historical constraints. The trimmed prior stays at 448.209–968.788 mAh to display precision. The available width inside the trim becomes $100-2u$ mAh.

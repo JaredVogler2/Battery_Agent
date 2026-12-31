@@ -1,0 +1,153 @@
+\documentclass[11pt]{article}
+\input{style}
+\renewcommand{\docpart}{Supplementary Information}
+\renewcommand{\tablename}{Supplementary Table}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thepage}{S\arabic{page}}
+\hypersetup{pdftitle={Supplementary Information. Staggered starts in lithium--sulfur recovery tests}}
+\newcommand{\pos}[1]{(#1)_+}
+\begin{document}
+\showtitle
+\section*{Constructing the historical interval}
+A second discharge lasts long enough to change the age at which accessible charge is observed. For a known rest \(h\), readout current \(r\) and measured charge in \([l,c]\), the earliest and latest possible end ages are \(t_l=h+l/r\) and \(t_c=h+c/r\). Use Ah and hours in this section. The six centres below were digitized from \doi{10.1016/j.electacta.2016.10.032}{Zhang et al., Electrochimica Acta 219, 502--508 (2016)}, Figs.~3 and 4. All first discharges were nominally at 1 C.
+
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Rest (min) & 10 & 20 & 30 & 60 & 120 & 300\\
+\midrule
+Probe (A) & 3.40 & 3.40 & 3.40 & 3.40 & 3.40 & 0.68\\
+Charge (mAh) & 198.316 & 261.427 & 313.307 & 356.879 & 362.943 & 858.788\\
+Allowance (mAh) & 5 & 5 & 5 & 5 & 5 & 110\\
+\bottomrule
+\end{tabular*}
+\end{center}
+The last centre uses the total minus first discharge, subtracted before rounding the individual markers (about 3,410 and 2,551 mAh). The separate triangular marker gives 861.408 mAh. Digits preserve the graphical calculation. There is no uncertainty estimate for specimen matching in the source.
+
+\subsection*{Pointwise bounds and feasible references}
+With \(L=0.5\) Ah/h and \((x)_+=\max(x,0)\), each specimen must have at least \(l\) at \(t_l\) and at most \(c\) at \(t_c\), since \(r>L\). Conversely those two bounds imply a first crossing within the allowed range. The lowest and highest possible common curves at zero mismatch are
+\[
+ P(t)=\max\{0,\max_i[l_i-L\pos{t_{l_i}-t}]\},\quad
+ R(t)=\min\{3.4,\min_i[c_i+L\pos{t-t_{c_i}}]\}.
+\]
+All floor and ceiling pairs are compatible. Both envelopes are admissible. A constant between \(P(T)\) and \(R(T)\), clipped pointwise to the band, reaches that constant at \(T=5.5\). The two limits there are \(3809773/8500000\) and \(0.968788\) Ah.
+
+The specimen error \(u\) expands each bound by \(u\), subject to the physical limits. Necessity follows from the point constraints. To attain the two extremes, take the common specimen trajectory at an edge and shift only the reference outwards by \(u\), clipping to \([0,3.4]\). Thus trimming the reference limits inward by \(u\) leaves the original interval. This construction also applies after a sequence of identical end reports in the two possible histories described on p.~S2.
+
+\newpage
+\section*{What a probe can distinguish}
+Use seconds and units of \(1/7200\) Ah throughout the proofs. Define
+\[
+ a=7200(3809773/8500000),\quad b=7200(0.968788),\quad
+ d=7.2(100-2u),
+\]
+where \(u\) is in mAh. Write \(K=19800,\ j=60,\ D=144,\ \eta=30,\ \rho=60\) for target age, start error, twice the charge error, stop-time error and maximum reporting delay. Let \(A=1250/1683,\ B=1250/1717\). Nominal age is \(K-x\) for integer lead \(x\le K-j\). Set
+\[
+ Y(v,y)=v+j-(1-A)(y-D),\qquad X(v,y)=y-j-(1-B)(v+D).
+\]
+
+\subsection*{A received report}
+Given charge and time windows, intersect them with \(0\le q\le24480\) and \(-x-j+Bq\le t\le-x+j+Aq\), where \(t\) is the true end offset from \(K\). Update the trimmed lower endpoint by the maximum with \(\min(q-t_+)\) and the trimmed upper by the minimum with \(\max(q+(-t)_+)\). These extrema occur at the least charge and latest end for it, and the greatest charge and earliest end for it, since \(A,B<1\). The update safely ignores any extra information in the arrival time.
+
+Suppose both \(v,y\) remain in the trim with \(y-v>D+2\eta\). The two optimizing pairs obey \(q_1\le v+(t_1)_+\), \(q_2\ge y-(-t_2)_+\), \(q_2-q_1\le D\), \(|t_2-t_1|\le2\eta\). If \(t_1\le0\), then \(q_2\le v+D<y\), forcing \(t_2<0\) and \(y\le x+j+(1-B)(v+D)\). If \(t_2\ge0\), then \(q_1\ge y-D>v\), giving \(v\ge x-j+(1-A)(y-D)\). The remaining order would imply \(y-v\le D+2\eta\). Therefore \(x\ge X(v,y)\) or \(x\le Y(v,y)\).
+
+\subsection*{Constructing indistinguishable histories}
+For necessity restrict to worlds with a single specimen curve \(G\). Each common reply fixes a true end and bounds \(G\) there. These bounds and the historical constraints define a band as on p.~S1. Any curve with the prescribed shape inside it satisfies all past replies.
+
+In target-relative time \(t\), take curves \(G_1(t)=\min(y,v+t_+)\) and \(G_2(t)=\max(v,y-(-t)_+)\). Clip both pointwise to the current feasible specimen band. They keep the targets and their gap can only shrink. The low curve rises after the target and the high curve rises before it. Their gap is at most \(D\) outside \(|t|<y-v-D\).
+
+If \(x\ge X\), earliest fast demand reaches \(v+D\) by \(t=-(y-v-D)\), so the high curve has stopped by then. Move the low start later by the charge gap times \(B\). If \(x\le Y\), latest slow demand reaches \(y-D\) no earlier than \(t=y-v-D\). Use the low stop and advance the high start by the gap times \(A\). The two shifts fit because \(AD\le2j\). In both cases the same true end, midpoint charge and common delay conceal the distinction. The checkpoint values are inside the band by monotonicity, unit slope and feasibility of both targets.
+
+\newpage
+\section*{Why a common cutoff requires fifty}
+A common reply with a fixed true end adds upper and lower point bounds on the specimen curve at that end. The set of compatible curves stays closed under convex combinations, so every target between two retained targets remains feasible. The extrema form a new band as on p.~S1. All specimens in a possible world may use one such curve. Shifting the two references outwards by \(7.2u\) scaled units gives total width \(y-v+14.4u\). This also permits an adversary to give exact ends after each probe. Subsequent choices may use every such end and every arrival time.
+
+\subsection*{Covering a continuum of possible pairs}
+For a common origin consider the closed lead intervals
+\[
+ I(v)=[Y(v,v+d),X(v,v+d)],\qquad a\le v\le b-d .
+\]
+Hitting every interval suffices. If a wider trimmed pair \(v,y\) remained, the lead hitting \(I(v)\) would be strictly inside the separating interval for \(v,y\) by the signs in \(X,Y\). This is impossible by p.~S2. Here \(d>D+2\eta\) in all feasible cases.
+
+To see necessity even with feedback, run the controller on the constant \(a\) clipped to the original specimen band. Use earliest fast starts, accurate reports and zero delay. Suppose its path misses one \(I(v)\). The path is finite, so adjust \(v\) slightly left if needed and enlarge \(d\) to \(d'>d\) with \(y=v+d'\le b\), keeping all misses strict. The last useful commitment occurs at relative time \(-Y(v,y)-j\). It precedes \(-(y-a)\) because at \(d'=d\)
+\[
+ a>(1-A)b+d-(1-A)D-2j .
+\]
+The strict margin survives a sufficiently small enlargement.
+
+Use the same base until \(-(y-a)\). Then both curves rise at unit slope to \(v\) at \(-d'\). Continue with the two curves of p.~S2 from that time onward and clip throughout. The common ramp lies inside the band since the targets \(a,y\) are attainable. All reports visible by the last useful commitment can match the base exactly. Early misses with a later stop use the earliest fast high stop and the shifted low start of p.~S2. They cannot report earlier than the shared prefix if the base has not stopped by then. Late misses use the latest slow low stop, which is after the target. All subsequent uncommitted choices necessarily miss late and can receive common answers. The surviving reference width exceeds 100 mAh, a contradiction.
+
+\subsection*{Exact integer count}
+Both ends of \(I(v)\) increase. Starting with \(v=b-d\), choose \(p=\lceil Y(v,v+d)\rceil\). Provided \(p\le X(v,v+d)\), its coverage extends down to \((p+j+(1-B)D-d)/B\). No larger lead extends farther down. Repeat from that boundary until reaching \(a\). The closed intervals meet at shared edges. The downward and upward sweeps both give 50 at \(u=32\).
+
+\newpage
+\section*{Exact thresholds with complete feedback}
+Allow each probe to finish before the next command. For an incoming trimmed interval \([l,U]\), let \(M_n(U)\) be the least \(l\) permitting success in at most \(n\) more probes. Restrict to \(a+d<U\le b\), as smaller \(U\) needs no action. Complete feedback can simulate an overlapping policy by revealing results internally only when due. Thus its minimum count lower-bounds any timed policy. With unrestricted origins, long fixed gaps can realize complete feedback since the maximum discharge duration is bounded.
+
+\minititle{Last probe.} Here \(M_0(y)=y-d\). Both ends of \(I(v)\) increase, so the least lead serving the top is \(p=\lceil Y(U-d,U)\rceil\). Requiring \(p\le X(l,l+d)\) gives
+\[
+ M_1(U)=\max\{a,(p+j+(1-B)D-d)/B\}.
+\]
+The implementation checks \(M_1(U)\le U-d\) throughout each step. Each step ends at \((p+d-j-(1-A)D)/A\) or \(b\), whichever is smaller.
+
+\minititle{Recursion.} Write \(m=M_n(y)\) on a child step \((s,t]\) intersecting \((a+d,U]\). If \(m>l\), one integer lead must satisfy
+\[
+ \lceil Y(m,s)\rceil\ \le x\le\ \lfloor X(m,s)\rfloor .
+\]
+Indeed these are the tightest limits as \(y\) decreases to \(s\). A strict miss persists for some \(y>s\) and \(v<m\) close enough to \(m\) with \(v\ge l\). The common reply on p.~S2 preserves \([v,y]\), defeating the continuation. Conversely if the inequalities hold, a returned interval with top \(y\) and bottom below \(m\) contradicts p.~S2. Hence they suffice for the next step. Rows with \(m\le l\) are already covered. As \(U\) increases, more rows enter. Remove the shortest initial sequence of rows until the remaining lead intervals intersect. The largest removed \(m\), or \(a\) if none, is \(M_{n+1}(U)\). This proves monotonicity and the recursion, including steps cut short by \(U\).
+
+\begin{center}
+\captionof{table}{\textbf{Maximum mismatch for each sequential budget.} The last column counts probes at one common origin at exactly the listed limit. Exact fractions govern endpoint decisions.}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrr@{}}
+\toprule
+Budget & Exact \(u\) (mAh) & Rounded \(u\) (mAh) & Simultaneous count\\
+\midrule
+2 & \(25495/13464\) & 1.893568 & 4\\
+3 & \(235741/10320\) & 22.843120 & 12\\
+4 & \(104859/3440\) & 30.482267 & 32\\
+5 & \(113911/3440\) & 33.113663 & 92\\
+6 & \(23139/688\) & 33.632267 & 228\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\newpage
+\section*{Checking sharpness and allowing overlap}
+\subsection*{Why a larger mismatch fails}
+Even at \(u=0\), one probe needs \(M_1(b)/7.2=3380057/4500\approx751.124\) mAh, above the initial \(a/7.2\approx448.209\) mAh. The program \texttt{serial.py} checks \(M_n(b)=a<M_{n-1}(b)\) at each limit on p.~S4. For \(n=2,\ldots,5\), decrease \(d\) by an arbitrarily small \(\epsilon>0\). Every active requirement is inherited from a last-probe value and rises by \(\epsilon/B\). Each internal left edge moves down by \(\epsilon/A\). Thus whenever \(Y\) or \(X\) at such an edge is integral the lower lead must increase by one or the upper decrease by one, respectively. All strict comparisons persist locally because the partitions are finite. The first step remains inactive. At the two-probe limit \(Y(b-d,b)=4585\), so include a new final step with limiting left edge \(b\) and lead 4586. The program checks the other endpoint and feasibility margins.
+
+Reapplying the recursion with these tie rules gives limiting excesses \((M_n(b)-a)/7.2\) above 0.0110, 0.1395, 0.1402 and 0.5012 mAh respectively. The independent reverse scan in \texttt{test\_serial.py} also checks actual increases of \(10^{-10}\) mAh. A larger allowance only enlarges the set of possible discrepancies. At the six-test boundary, put \(v=[5042-j+(1-A)(d-D)]/A\). Then \(a<v<v+d<b\), \(Y(v,v+d)=5042\) and \(X(v,v+d)=5043\). Every integer misses the open interval. The pair survives every probe with common replies, giving a width above 100 mAh for any larger mismatch close to this boundary. Monotonicity extends the impossibility to all larger allowances.
+
+\subsection*{The timed construction at 32 mAh}
+With group gaps \(P_i=5241,5371,5295\) s, let \(Q_{i+1}(y)\) be the next group's lead at updated upper endpoint \(y\). Observe group \(i\) through offset \(s+\rho\), where
+\[
+ s=P_i-Q_{i+1}(y)-j-\rho.
+\]
+Begin with the incoming upper limit. Since \(Q_{i+1}\) is nondecreasing, a reduction can only preserve or extend the deadline. Recheck pending probes. Each extension requires a newly received report. For the final group use \(s=d-D=115.2\). A pending probe at \(s+\rho\) has a true end beyond \(s\). Its trimmed lower limit is at least \((x+s-j)/A-s_+\). Thus for each required next lower limit \(m\) above the inherited one, a sufficient lead satisfies
+\[
+ \max\{Y(m,y),Am+j-s+A s_+\}\le x\le X(m,y).
+\]
+The first group uses leads 4599 and 3618. The other three use the 2,592 intervals in \texttt{policy.csv}. The checker tests the inequalities including the limiting left edges, where they are tightest on constant steps. The final linear step uses \(m=y-d\). The program stops once the width is met and can ignore any late reports from a closed group. It assumes zero processing time.
+
+\newpage
+\section*{A proposed experiment to challenge the model}
+\unitnote{Planning document for an experimental collaborator. The study has collected no new measurements. The example values define a mathematical comparison. A laboratory would set conditions appropriate to its own cells and equipment.}
+
+\subsection*{Separate timing from changes in recovery}
+First replay the decision logic with simulated tester messages. Record the commanded and actual start, first cutoff, integrated current, second cutoff, report timestamp and receipt on synchronized instruments. Introduce delayed and missing messages and interrupt a virtual load. If channel health or a delivery guarantee is lost, suspend the inference from silence. Continue collecting data and record the failure.
+
+One exploratory screen could use three independent lots as blocks. Randomize one fresh specimen in each lot to each combination of two probe ages and two readout rates. The repository example uses 240 and 270 min with 0.68 and 3.4 A for comparable 3.4 Ah cells. These twelve specimens screen for gross violations and are additional to the design count. They cannot establish a population bound. Track loading, cell history, temperature, fixture and charge integration separately.
+
+If the stop-age ranges do not overlap, plan a separate block with ages adjusted to obtain matched ends. A slower draw can allow further recovery. For a conservative check let \([\underline q_i,\overline q_i]\) bound true delivered charge in Ah, and \([\underline t_i,\overline t_i]\) bound end age in hours. Every pair must satisfy
+\[
+ \underline q_i-\overline q_k\le 2u+L\max(0,\overline t_i-\underline t_k)
+\]
+with \(u\) in Ah. This follows from the common trajectory and the two possible specimen departures. Failure rejects the joint model at the specified limits. Passing this necessary check cannot establish a uniform bound between observations.
+
+\subsection*{Freeze the analysis before a new comparison}
+Choose mismatch and timing allowances using a separate calibration study. Define how uncertainty in the first cutoff is propagated. For a known cutoff and 10 s processing time add 10 s to each required gap. With independent planning errors of up to 60 s on each first cutoff add a further 120 s per gap. Rounding up gives 90, 92 and 91 min. Use the later actual cutoff of the initial pair, and check realized gaps. The earlier channel can be evaluated at its own age deadline. An uncertain measured origin would need an additional analysis.
+
+Use unseen lots for the test. Retain live signals for audit and for a comparison with a controller that observes them. Use independent reference cells with second cutoffs on both sides of 330 min. A disjoint reference interval challenges the assumptions. Report inconclusive wide overlaps, protocol deviations, failed channels, total cell use and occupied tester hours. The \repo{review archive} includes the calculations and source credits. The AI disclosure in the article applies to these notes.
+\end{document}

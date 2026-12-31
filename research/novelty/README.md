@@ -8,6 +8,8 @@ No new physical cell was built here. We found no demonstrated increase in the en
 
 **31 December follow-up** · The [particle-resistance article and proof package](../../manuscripts/particle-resistance/) extend the second finding to shorter electrical measurements. Each period at the lower endpoint can be 20 seconds. The electrical constraints remain hypothetical.
 
+**31 December follow-up** · The [lithium–sulfur recovery paper and proofs](../../manuscripts/recovery-scheduling/) extend the first finding below. With whole-second commands and unlimited waiting, five probes suffice up to approximately 33.114 mAh of allowed departure per specimen. The actual departure remains unmeasured.
+
 ## Three findings I would lead with
 
 These are ranked by how directly they change a research decision, how well the calculation can be checked and whether the most important alternative explanation has been tested. The ranking includes both established and speculative work across the repository.

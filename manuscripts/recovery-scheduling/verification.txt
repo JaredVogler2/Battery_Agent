@@ -1,0 +1,34 @@
+Verified Zhang and Capkova derived data hashes.
+Zhang source PDF matched the figure table.
+Prior at 330 min, mAh [416.208588, 1000.788000]
+Common origin, continuous 49, one second 50, 30 seconds 68, whole minutes infeasible.
+50-test decision offset 173.290069284 s. At 1 ms earlier, 51 disjoint requirements.
+Four serial probes reach at most 847.068763 of 968.788 mAh.
+Five suffice. First ages 15201 and 16182 s. Origin gaps 5241, 5371 and 5295 s.
+Guaranteed decision by 19975.2 s after last origin, 35882.2 s after first.
+Rows, price candidates, best tuple 2592 19656 (15907, 5241, 5371, 5295, 4859, 4977, 5019)
+Restricted optimum 263.7272152878 min continuous, 15907 s on integer clock.
+Successive general lower bounds in minutes 196.8280341488 215.2425519705 220.2430534331
+276 synthetic histories per clock. Integer timing corners 3040, final pending cases 15.
+273-minute plan, equal duration forecast. 8/16 windows fit.
+273-minute plan, previous duration forecast. 10/15 windows fit.
+mismatch mAh, common integer, common real 31.973449 49 49
+mismatch mAh, common integer, common real 31.973450 50 49
+mismatch mAh, common integer, common real 32 50 49
+mismatch mAh, common integer, common real 32.027810 50 50
+mismatch mAh, common integer, common real 32.027811 51 50
+mismatch mAh, common integer, common real 32.20 54 53
+mismatch mAh, common integer, common real 33.15 94 92
+mismatch mAh, common integer, common real 33.60 198 176
+Last feasible integer-clock mismatch, mAh 33.63226744186046
+Both sweeps matched for all finite counts. Above the boundary the grid has a gap.
+Whole-second sequential mismatch limits verified for 2 through 6 probes.
+Persistent pair at the grid limit (mAh) 936.045565116279 968.7810302325581
+Maximum mismatch in mAh for 2 through 6 serial tests 1.8935680333 22.8431201550 30.4822674419 33.1136627907 33.6322674419
+test_pathcheck.py 7 passed
+test_lower.py 4 passed
+test_clock.py 8 passed
+test_general.py 3 passed
+test_serial.py 6 passed
+28 tests passed in 5 suites.
+PASS. Recovery scheduling calculations checked.
