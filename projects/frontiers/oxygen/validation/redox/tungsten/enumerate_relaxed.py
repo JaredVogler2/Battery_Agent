@@ -33,10 +33,12 @@ def queue(key):
             yield w,pair
 
 
-def runner(key,dest,part=0,parts=1):
+def runner(key,dest,part=0,parts=1,start=0,stop=None,reverse=False):
     if not 0<=part<parts:
         raise ValueError('job split')
-    jobs=list(queue(key))[part::parts]
+    jobs=list(queue(key))[start:stop][part::parts]
+    if reverse:
+        jobs.reverse()
     print(key,'jobs',len(jobs),'split',part,'of',parts,flush=True)
     model=None
     for w,pair in jobs:
@@ -60,6 +62,9 @@ if __name__=='__main__':
     p.add_argument('--model',choices=WEIGHTS,required=True)
     p.add_argument('--part',type=int,default=0)
     p.add_argument('--parts',type=int,default=1)
+    p.add_argument('--start',type=int,default=0,help='zero-based inclusive queue index')
+    p.add_argument('--stop',type=int,help='exclusive queue index, before partitioning')
+    p.add_argument('--reverse',action='store_true')
     a=p.parse_args()
     a.dest.mkdir(exist_ok=True,parents=True)
-    runner(a.model,a.dest,a.part,a.parts)
+    runner(a.model,a.dest,a.part,a.parts,a.start,a.stop,a.reverse)

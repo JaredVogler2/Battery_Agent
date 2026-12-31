@@ -1,0 +1,15 @@
+model,metric,units,two_near_in_lowest_36,one_minus_two_gap,zero_minus_one_gap,winners
+mp.csv,all_formal_charges,inv_A,27,-0.1534145,-0.1576810,19-23
+mp.csv,point_shift,inv_A,36,0.1242986,0.0453383,19-23
+mp.csv,actual_shift,eV,36,0.2315092,0.1383228,19-23
+mp.csv,host_plus_fit,eV,36,0.1157722,-0.1267329,34-44
+mp.csv,host_plus_electronic,eV,36,0.2122747,-0.0876662,34-44
+mp.csv,host_plus_static,eV,15,-0.1743455,-0.2467039,34-44
+mp.csv,actual_W,eV,36,0.0404749,-0.1670990,34-44
+transfer.csv,all_formal_charges,inv_A,27,-0.1534145,-0.1576810,19-23
+transfer.csv,point_shift,inv_A,36,0.1242986,0.0453383,19-23
+transfer.csv,actual_shift,eV,36,0.1410122,0.0840874,19-23
+transfer.csv,host_plus_fit,eV,36,0.0506773,-0.1327509,34-44
+transfer.csv,host_plus_electronic,eV,36,0.2595627,-0.0480430,34-44
+transfer.csv,host_plus_static,eV,22,-0.1510825,-0.2073944,34-44
+transfer.csv,actual_W,eV,36,0.0145226,-0.1820698,34-44
