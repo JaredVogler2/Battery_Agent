@@ -2,6 +2,8 @@
 
 [Repository review and independent checks](../research/novelty/) · [Finite impedance proofs](../manuscripts/contact-band/) · [Sodium archive replay](../research/novelty/ageing_station/REPLAY.md)
 
+The [tungsten-treated cathode paper](../manuscripts/tungsten-balance/REPRODUCE.md) runs within --all or separately with `python3 -B manuscripts/tungsten-balance/reproduce.py --tests`. The full suite also checks the [related model archive](../projects/frontiers/oxygen/validation/redox/tungsten/models.md) using stored predictions.
+
 The [recovery scheduling article](../manuscripts/recovery-scheduling/REPRODUCE.md) runs within --all or separately with `python3 -B manuscripts/recovery-scheduling/reproduce.py --tests`. The offline replay checks the exact mismatch thresholds, both scheduling comparisons and the archived timing data.
 
 Four rounds of [five battery studies](../projects/frontiers/round-four.md) and [patent integrity checks](../research/patents/) run within --all or separately with `python3 -B projects/frontiers/verify.py`. Source replays and the bulk patent search are optional and documented in each study.

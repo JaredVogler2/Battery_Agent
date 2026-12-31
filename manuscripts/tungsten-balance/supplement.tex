@@ -1,0 +1,132 @@
+\documentclass[11pt]{article}
+\input{style}
+\renewcommand{\docpart}{Supplementary Information}
+\renewcommand{\tablename}{Supplementary Table}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thepage}{S\arabic{page}}
+\hypersetup{pdftitle={Supplementary Information. Testing a cathode mass-loss explanation}}
+\begin{document}
+\showtitle
+\section*{Reconstructing first-discharge capacities}
+We read supplementary Figs.~S16 and S17 and Table~S2 of \doi{10.1126/sciadv.aei9538}{Ying et al., Science Advances 12, eaei9538 (2026)}. The plots are on pages 17 and 18 of the supplementary PDF. The assay table is on page 32. The \repo{review package} contains the coordinates, extraction programs, source hashes and numerical results. The AI disclosure in Methods also applies to this supplement.
+
+\subsection*{Two ways to read the endpoints}
+Render each page using PyMuPDF at 2.3 pixels per point over the rectangle \((15,0,575,600)\) points from the upper left. Divide raster coordinates by two. In this registered frame, 0 and 300 mAh/g occur at \(x=121,406\) in S16 and \(139.5,423.5\) in S17. Set \(q=300(x-x_0)/(x_{300}-x_0)\) at the final visible row \(y=346\). The wider allowance of five horizontal pixels per reading covers line width, registration and extrapolation to cutoff as an assumption. The narrower three-pixel case gives a required loss of 9.33\%.
+
+\begin{center}
+\captionof{table}{\textbf{Readings from the rendered and embedded images.} The \(x\) column uses registered coordinates. Both capacities are in mAh/g.}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+Figure & Material & \(x\) & Registered & Embedded\\
+\midrule
+S16 & LRMO & 263.5 & 150.00 & 150.00\\
+S16 & C-LRMO & 273.5 & 160.53 & 160.62\\
+S16 & W-LRMO@Spinel & 295.5 & 183.68 & 183.90\\
+S17 & LRMO & 281.5 & 150.00 & 150.07\\
+S17 & Washed-LRMO & 230.5 & 96.13 & 96.34\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+The second procedure finds the two vertical frame lines in each embedded image. It takes the median of per-row median positions for each colour in the last six rows above the lower frame. Using three or twelve rows gives the same two treated endpoints. This procedure uses no manually selected positions. Both methods remain limited by the resolution of one publication.
+
+For S16, the common horizontal scale cancels. At the wide limits the smallest required loss is \(1-(152.5+5)/(174.5-5)=8/113\). The full mass convention matters. The published 10 mg composite at 60\% powder in a 10 mm die gives \(6/(\pi\,0.5^2)=7.64\) mg/cm\(^2\). This agreement cannot identify any per-electrode correction for the coating.
+
+\newpage
+\section*{Proof of the dry residue bounds}
+\subsection*{Accounting unit and assumptions}
+Take one mole of initial units normalized to 0.540 mol Mn per unit. Under Mn conservation the final amount uses the same unit. Let \(l_i,w_i\) be Li and W amounts and use \(\Delta l=l_0-l_1\), \(\Delta w=w_0-w_1\). Both losses are nonnegative in the removal hypotheses. We count only matter already in the dry starting powder. We allow no water uptake, external carbon, returning solute, net change of oxygen in the retained solid or additional material loss. This calculation bounds possible removed mass. It makes no equilibrium or solubility prediction.
+
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrr@{}}
+\toprule
+Element & Li & W & Mn & Co & Ni & O & H & C & N\\
+\midrule
+g/mol & 6.94 & 183.84 & 54.938 & 58.933 & 58.693 & 15.999 & 1.008 & 12.011 & 14.007\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\minititle{One salt.} Every lost W accounts for at most one lost \(\mathrm{Li_2WO_4}\) in this benchmark. The mass attributed to the salt is at most \(0.0046(261.716)=1.2038936\) g. The initial cation mass from Table~1 is 57.459718 g. We use this floor even though the real powder must contain other atoms. The loss ratio is bounded above by 0.020952 to six decimal places. Testing the exact stoichiometry gives \(\Delta l-2\Delta w=0.0118\) mol. This mismatch is examined on p.~S3.
+
+\minititle{Oxides.} A neutral oxide with \(x\) Li(I) and \(y\) W(VI) has \(x/2+3y\) oxide ions. Summing over any number of species, the mass is exactly
+\[
+ S_{\rm ox}=14.9395\Delta l+231.837\Delta w .
+\]
+The contributions per Li in anhydrous LiOH and \(\mathrm{Li_2CO_3}\) are 23.947 and 36.944 g/mol. Replacing any part of the oxide Li by these species cannot exceed
+\[
+ S_{\rm ext}=36.944\Delta l+231.837\Delta w .
+\]
+The latter mass is attainable in this bookkeeping by assigning all Li to carbonate and W to \(\mathrm{WO_3}\). This construction says nothing about whether the phases exist.
+
+\minititle{Denominator.} Let \(s\) be removed mass, \(b\) retained mass and \(B\) the final measured cation mass. Then \(s\le S\) and \(b\ge B\) imply \(s/(s+b)\le S/(S+B)\). At the printed ratios \(B=56.291995\) g and \(S_{\rm ext}=1.8422742\) g. The upper fraction is 3.1690\%. Adding two O per retained unit as an illustration gives 2.0440\%. The inequality uses different mass floors for the single salt and mixtures. Each is a separate upper bound.
+
+\newpage
+\section*{Uncertainty, normalization and the precursor check}
+For each printed non-Mn ratio \(z\), allow values between \(z(1-e)-h_z\) and \(z(1+e)+h_z\). Set \(h_z=0.0005\) for Li, Co and Ni and 0.00005 for W. The error model concerns ratios after normalization. Unknown correlations can restrict the allowed combinations. Our calculation retains all signs. It ignores the initial Ni and Co constraints for the mixture test. Allowing this extra freedom can only make exclusion more difficult.
+
+\subsection*{Locating the boundary}
+Both \(S_{\rm ext}\) and the loss fraction increase with initial Li or W. Decreasing final Li or W raises \(S_{\rm ext}\) and lowers \(B\). Decreasing final Ni or Co only lowers \(B\). Thus one corner maximizes the bound. Call it \(f(e)\). The program checks the result separately by enumerating the 64 corners at two error allowances. The independent species calculation solves the two elemental constraints for every one- or two-species basis of a finite test set. Its vertices include the maximizing carbonate and trioxide mixture. The general proof on p.~S2 covers arbitrary oxides.
+
+Let \(a=165.78947\ldots\), \(b=178.42105\ldots\) mAh/g be the favourable graph limits. Allow additional opposing fractional scale errors \(c\) on the two endpoints. Exclusion requires a strictly positive lower bound on the change per starting gram,
+\[
+ G(e,c)=[1-f(e)]\,b(1-c)-a(1+c)>0 .
+\]
+The boundary is \(c=([1-f(e)]b-a)/([1-f(e)]b+a)\) when nonnegative. Multiplying by \(S+B\) leaves an affine function of \(e\) at \(c=0\). Its zero is \(500023921/20261893432\). The diagonal \(G(e,e)\) is strictly decreasing over the tested range. Ninety rational bisections on \([0,0.03]\) place its zero between 1.10467\% and 1.10468\%. These digits describe arithmetic sensitivity. A nonpositive bound need not admit a physically realizable powder.
+
+\subsection*{Two different checks on lithium tungstate}
+If the final amount of Mn is \(r\) times the initial amount, the residual after allocating two Li to each lost W is \(1.1618-1.1500r\) at printed centres. At \(r=1\), including rounding, its lower limit is \(0.0106-2.4302e\). A 0.5\% allowance permits zero. Conserving Ni instead gives \(r=0.142/0.140\), reversing the central sign. The residual cannot identify a Li loss mechanism.
+
+The printed precursor \(\mathrm{(NH_4)_{10}H_2(W_2O_7)_6}\) has mass 3060.444 g/mol. If it supplies all W, 6 g provides at most \(6(12)(261.716)/3060.444=6.15713\) g equivalent tungstate. Divide by \(8/113\) to obtain the pre-wash ceiling of 86.97 g per 100 g of pristine oxide.
+
+\newpage
+\section*{Energy bounds and implications of the yield}
+For a falling discharge, let \(Q(v)\) be capacity delivered above potential \(v\) relative to lithium. Assume the discharge lies within \([2.2,4.6]\) V and \(Q\) is nonincreasing in \(v\). Integrating each charge increment over the voltage underneath it gives
+\[
+ E=2.2\,Q(2.2)+\int_{2.2}^{4.6}Q(v)\,dv .
+\]
+The product of V and mAh/g is mWh/g, numerically equal to Wh/kg. The Li--In counterelectrode potential has not been subtracted from the plotted lithium-reference voltages.
+
+\subsection*{Building the integration envelopes}
+Use \(v=2.2+2.4(y_{\rm low}-y)/(y_{\rm low}-128.5)\), with \(y_{\rm low}=349\) for S16 and 348 for S17. Place the final reading at 2.2 V. In the wide scenario use horizontal radii of five pixels and vertical radii of 2.5 pixels. Omit the eight obscured C-LRMO readings with \(186\le y\le214\). For the central estimate connect the remaining points by straight segments and add zero capacity at 4.6 V.
+
+For any other reading \((v_i,q_i)\) with voltage and capacity radii \(d,u_i\), a voltage below \(v_i-d\) implies \(Q(v)\ge q_i-u_i\). A voltage above \(v_i+d\) implies \(Q(v)\le q_i+u_i\). Use the greatest valid lower limit including zero and the least valid upper limit including the endpoint upper bound. The bounds are constant between successive interval edges. Integrate both staircases and include the endpoint term using its own limits.
+
+\begin{center}
+\captionof{table}{\textbf{Specific energy on the reported voltage scale.} Rounded estimates in Wh/kg of powder. The two LRMO curves come from different panels.}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+Figure & Powder & Lower & Centre & Upper\\
+\midrule
+S16 & LRMO & 524.42 & 557.41 & 591.89\\
+S16 & C-LRMO & 547.34 & 595.93 & 645.83\\
+S16 & W-LRMO@Spinel & 646.16 & 681.83 & 718.76\\
+S17 & LRMO & 524.32 & 557.52 & 592.14\\
+S17 & Washed-LRMO & 324.98 & 353.78 & 384.79\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+Energy per input gram increases when \(YE_1>E_0\). At the central treated readings this requires \(Y>0.87402\) to five decimals. A sufficient condition over the wide energy intervals is \(Y>645.83101/646.16040\), about 0.99949. This condition uses the graphical limits alone. Without the yield, neither estimate establishes an energy gain.
+
+\newpage
+\section*{A prospective test on matched lots}
+\unitnote{Proposed study for laboratory review. The example calculations below use invented readings. They do not describe the powders in the source paper.}
+
+\minititle{Establish the denominator first.} Request the unrounded first-discharge curves and current settings for Figs.~S16 and S17, the dry mass used in each capacity, any correction for the coating and sample identifiers linking the tested powders to Table~S2. Trace the mass from the pristine input to the sintered and washed products. Compare aliquots using one recorded drying criterion. Check for retained moisture and uptake during weighing.
+
+\minititle{Separate processing effects.} Use multiple independently prepared lots with randomized splits after sintering. Compare the wash and an unwashed reference. Include a W-free path matched for thermal, pH and drying history and a pristine wash control. Retain all failures. Block by lot, balance instrument positions and blind the electrochemical analysis to treatment. Use pilot variation and a minimum useful effect to set the size of an independent confirmatory study. Treat cells from one lot as nested replicates.
+
+\minititle{Close the material balance.} Keep powder, filtrate, captured fines, filter residues and vessel rinses. Use blanks, spike recoveries, independent digestions and calibration checks. Compare Li, W, Mn, Co and Ni in absolute moles, including uncertainty and covariance. Measure residual carbon, water and proton exchange where possible. A metal imbalance outside the predefined analytical limits prevents interpretation as a closed removal experiment. Report unassigned mass.
+
+\minititle{Match the current convention.} Record active powder, electrolyte and carbon masses, temperature, pressure, area and voltage reference. At \(j\) mA per recovered gram the current is \(Yj\) mA per input gram. To compare at the same input-specific rate \(j_0\), use \(j_0/Y\) per recovered gram in a separate arm within approved cell limits. Compare capacity and energy in both arms.
+
+\minititle{Prespecify the decision.} Put \(Y_-=m_{1,-}/m_{0,+}\), \(Y_+=m_{1,+}/m_{0,-}\) using the two dry masses of the washed split. For nonnegative specific output \(X\) on matched reference and washed specimens, the change is bounded by
+\[
+ [\,Y_- X_{1,-}-X_{0,+},\quad Y_+ X_{1,+}-X_{0,-}\,].
+\]
+A wholly positive interval indicates a gain for that lot. A wholly negative one indicates a loss. Otherwise the test is inconclusive. The archived \texttt{trial.py} example A has a charge gain of 8.70 to 13.30 mAh/g while its energy change spans \(-6.69\) to \(17.11\) mWh/g. Use the unrounded limits for decisions. These comparisons address measurement uncertainty within a split. They do not estimate the variation between lots.
+\end{document}

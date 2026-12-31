@@ -1,0 +1,4 @@
+id,before_g,before_err_g,after_g,after_err_g,before_mAh_g,before_err_mAh_g,after_mAh_g,after_err_mAh_g,before_Wh_kg,before_err_Wh_kg,after_Wh_kg,after_err_Wh_kg
+synthetic_A,10,0.01,9.5,0.01,160,1,180,1,580,5,616,6
+synthetic_B,10,0.01,9.5,0.01,160,1,180,1,580,5,658,6
+synthetic_C,10,0.01,8.3,0.01,160,1,180,1,580,5,658,6

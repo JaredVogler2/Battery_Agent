@@ -71,6 +71,11 @@ if args.all:
         subprocess.run([sys.executable,'-B',str(particle/script)],check=True,cwd=particle)
     recovery=root/'manuscripts/recovery-scheduling'
     subprocess.run([sys.executable,'-B',str(recovery/'reproduce.py'),'--tests'],check=True,cwd=root)
+    wash=root/'manuscripts/tungsten-balance'
+    subprocess.run([sys.executable,'-B',str(wash/'reproduce.py'),'--tests'],check=True,cwd=root)
+    tungsten=root/'projects/frontiers/oxygen/validation/redox/tungsten'
+    for script in ('test_models.py','review/periodic.py','review/quartet.py','review/test_review.py'):
+        subprocess.run([sys.executable,'-B',str(tungsten/script)],check=True,cwd=tungsten)
     contact=root/'manuscripts/contact-band/dispersion'
     for script in ('test_envelope.py','audit/sturm.py','audit/checks.py'):
         subprocess.run([sys.executable,'-B',str(contact/script)],check=True,cwd=contact)

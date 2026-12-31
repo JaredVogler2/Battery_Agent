@@ -1,0 +1,23 @@
+Four input tables matched.
+Matched seven legacy tables from anchors and published elemental ratios.
+Original PMC article, methods, Table S2 and native images checked.
+Rendered support for 111 visible positions matched.
+Largest absolute change from rendered coordinates, mAh/g 0.219619
+Last 3 rows. C and W 160.6208, 183.8991 mAh/g. Equal-charge loss 12.65823%
+Last 6 rows. C and W 160.6208, 183.8991 mAh/g. Equal-charge loss 12.65823%
+Last 12 rows. C and W 160.6208, 183.8991 mAh/g. Equal-charge loss 12.65823%
+Nominal powder loading 7.639437 mg/cm².
+Maximum salt 6.157130 g per 100 g pristine oxide. Pre-wash mass ceiling at the wide limit 86.969463 g.
+Thresholds with rounding and ±5 px
+  assay only 500023921/20261893432 2.4678045152991603 %
+  common assay and capacity scale 1.1046730145000896 %
+Max salt per 100 g starting oxide 6.157130141900979 g. Prewash grams required at most 86.96946325435133
+synthetic_A charge gain energy inconclusive
+synthetic_B charge gain energy gain
+synthetic_C charge loss energy loss
+...................
+----------------------------------------------------------------------
+Ran 19 tests in 0.182s
+
+OK
+PASS. Cathode mass balance checked.

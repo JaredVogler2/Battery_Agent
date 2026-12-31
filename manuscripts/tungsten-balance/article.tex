@@ -1,0 +1,127 @@
+\documentclass[11pt]{article}
+\input{style}
+\begin{document}
+\showtitle
+\section*{Abstract}
+Removing an inactive coating can increase the capacity reported per gram even if a cathode delivers no more charge. We test how much this effect could explain in published first discharges of a tungsten-treated lithium-rich oxide. Reading the unwashed and washed curves gives approximately 160.5 and 183.7 mAh/g. At equal total charge, the implied dry mass loss is 12.61\%, or 7.08\% with graph readings chosen to favour the mass-loss explanation. Under conserved manganese, the reported tungsten difference can account for at most 2.10\% as lithium tungstate. We derive a broader bound that allows mixtures of lithium and tungsten oxides, lithium hydroxide and lithium carbonate. The upper bound is 3.17\% at the printed elemental ratios. With rounding, the broader test becomes inconclusive when equal error allowances on composition and capacity reach about 1.105\%. Experimental error limits and paired powder yields remain unknown. We propose weighing matched powder splits and retaining wash products to distinguish changes in charge per starting gram from changes in the mass used for normalization.
+
+\unitnote{\textbf{Keywords}\enspace Lithium-rich cathodes, tungsten, washing, mass balance, specific capacity, solid-state batteries}
+
+\section*{Introduction}
+In a study of lithium-rich cathodes for all-solid-state batteries, Ying and colleagues found that a final water wash improved the first discharge after tungsten treatment but impaired it on pristine powder \cite{ying}. They discussed several processes, including resistance of a thick coating, lithium exchange and reconstruction of a surface layer. Their published controls invite a narrower quantitative question. How much inactive material would have to leave for the capacity per gram to increase without increasing the total charge delivered by the recovered batch?
+
+The question matters whenever the mass used for reporting changes during preparation \cite{cao}. Earlier studies have measured species in wash solutions \cite{klein}, separated coating from the combined effects of cleaning and reheating \cite{maskova} and quantified lithium--proton exchange \cite{oswald}. Here we combine a required mass loss from the discharge curves with an upper limit from elemental inventories. This comparison gives a test that can fail even when the dry yield has not been reported. It also shows when direct yield measurements are indispensable.
+
+\newpage
+\section*{Results}
+\subsection*{The mass loss needed to keep total charge unchanged}
+Let \(q_0\) and \(q_1\) denote first-discharge capacities per gram before and after washing, and \(Y\) the grams of dry washed powder recovered per gram of dry unwashed powder. We compare representative portions on the same starting basis. Equal charge requires \(Yq_1=q_0\). Thus the required loss fraction is
+\begin{equation}
+        f_{\rm req}=1-q_0/q_1 . \label{eq:loss}
+\end{equation}
+A loss smaller than this requires more charge per starting gram. A larger loss can leave less charge despite an increase in reported capacity.
+
+\begin{center}
+\includegraphics[width=\linewidth]{figures/comparison.pdf}
+\captionof{figure}{\textbf{The wash comparison and its mass requirement.} \textbf{a}, Endpoints estimated from Ying et al.~\cite{ying}, Figs.~S16 and S17. Bars span assumed horizontal reading errors of five pixels in the registered plots. Lines join treatment paths. The plain powder did not receive the same thermal history. \textbf{b}, The smallest loss required by the treated curves within those bars and three upper bounds on the mass available to leave. The blue bars use printed ratios at fixed Mn. They are alternative bounds and cannot be added.}
+\label{fig:comparison}
+\end{center}
+
+For the coated powder, \(q_0=160.53\) and \(q_1=183.68\) mAh/g to the displayed precision. Equation~\eqref{eq:loss} gives 12.61\% using unrounded values. Taking the highest initial and lowest final readings gives 165.79 and 178.42 mAh/g, requiring about 7.08\% loss. A second extraction from the original image arrays gives 12.66\% at the centres. Both extractions use the same experiments.
+
+Plain oxide gives a decrease of 53.87 mAh/g, compared with an increase of 23.16 mAh/g for the treated powder. The difference of the changes is 77.03 mAh/g. This comparison includes several processing differences and provides no estimate of the isolated effect of tungsten.
+
+\newpage
+\subsection*{How much inactive mass could leave?}
+The elemental ratios in Table~\ref{tab:assay} are normalized to a fixed amount of Mn. If the samples represent the same batch and all Mn stays in the powder, the difference in W is 0.0046 mol per mole of normalized units. Even assigning that entire difference to removable \(\mathrm{Li_2WO_4}\) gives only 1.204 g on this basis. The initial reported cations alone weigh 57.46 g. Their ratio gives a deliberately generous loss ceiling of 2.10\%. Adding two oxygen atoms per initial unit would reduce it to 1.35\%.
+
+\begin{center}
+\captionof{table}{\textbf{Elemental ratios before and after the final wash.} Transcribed from Ying et al.~\cite{ying}, Table~S2. The fixed Mn entry is a reporting convention. It provides no measurement of how much Mn was recovered.}
+\label{tab:assay}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Material & Li & Mn & Co & Ni & W\\
+\midrule
+C-LRMO & 1.196 & 0.540 & 0.136 & 0.142 & 0.0171\\
+W-LRMO@Spinel & 1.175 & 0.540 & 0.135 & 0.140 & 0.0125\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+A broader calculation assigns all the apparent lithium and tungsten loss to inactive residue. It allows any mixture of neutral lithium(I) and tungsten(VI) oxides with oxide ions, including either binary oxide. The mass in that family depends only on the two elemental losses. The ceiling is 2.39\%. Adding anhydrous lithium hydroxide and lithium carbonate as possibilities increases it to 3.17\%. The latter calculation even allows all lost lithium to leave as carbonate and all lost tungsten as tungsten trioxide, regardless of how easily either would wash out. We count only the measured cations in the retained powder to give the mass-loss explanation every advantage.
+
+At these ratios, even the broader ceiling leaves 6.98 mAh per starting gram between the two treated results at the favourable graph limits. This is a conditional lower bound. The actual removable phases, their electrochemical activity and the dry mass balance are unknown.
+
+\subsection*{A separate limit from the precursor dose}
+The nominal precursor supplies enough W for at most 6.16 g of lithium tungstate per 100 g of initial oxide. For even that much salt to account for the required 7.08\%, the mass just before washing would need to be at most 86.97 g on the same starting basis. This check uses the stated feed and no outside W source. It even allows removal of all the W added. It needs no elemental analysis, but recovery through the coating and sintering steps is unknown.
+
+\newpage
+\subsection*{When measurement uncertainty changes the answer}
+The printed ratios change slightly even for Co and Ni. A closed balance that removes only the listed residues would have to preserve both metals. To avoid rejecting the explanation on these small discrepancies alone, our broader test discards the initial Co and Ni information. It retains the final values as part of a minimum mass. The gap between the required loss and the extended ceiling in Fig.~\ref{fig:comparison} therefore tests a necessary condition, even though the reported numbers do not close a full balance exactly.
+
+Allowing half a printed digit in each reported ratio to Mn raises the broader ceiling to 3.27\%. With an additional 1\% relative error on each ratio the ceiling is 4.84\%. The graph limits still require 7.08\% if capacity calibration is exact. With another 1\% of opposing scale error on each capacity, the remaining difference shrinks to 0.64 mAh per starting gram.
+
+\begin{center}
+\includegraphics[width=\linewidth]{figures/tolerance.pdf}
+\captionof{figure}{\textbf{Limits of the test allowing dry oxides, carbonate and hydroxide.} Each axis gives a bound on individual errors of either sign. The shaded region excludes equal charge under the restricted material flows. The curve includes rounding and the wider graph limits. The dashed line assigns the same fractional allowance to each type of measurement. Values on and above the curve are inconclusive. These are sensitivity calculations without a statistical confidence level.}
+\label{fig:tolerance}
+\end{center}
+
+With no additional capacity error, the compositional allowance at the boundary is approximately 2.468\%. With equal allowances on both axes it is 1.105\%. A common multiplicative capacity factor cancels in Eq.~\eqref{eq:loss}. The most adverse case requires the two corrections to point in opposite directions. Nothing in the figures establishes which error allowances are realistic.
+
+\newpage
+\section*{Discussion}
+The useful distinction in the treated comparison is between a change in the mass counted and a change in charge obtained from the retained powder. A gram of inactive salt can affect both. Removing it changes the denominator. Removing a resistive layer can also make previously inaccessible charge available. Ying et al.~\cite{ying} explicitly considered the second process. We introduced the first as a reference calculation. Excluding it under the stated conditions gives no unique explanation of the improvement.
+
+Water treatment can itself change the electrochemical behaviour of lithium-rich oxides \cite{water}. Other work has combined tungsten doping with a lithium tungstate coating \cite{zou}. Assigning zero capacity to the removable compounds is a choice for testing dilution. Net electrochemical and interfacial effects may depend on which phase is retained, its distribution and the electrolyte.
+
+The strongest experimental challenge concerns matching. The elemental assays and discharge curves need to represent the same powders. A washed lot with intrinsically higher capacity would inflate the required loss. A washed lot with intrinsically less W would inflate the apparent salt loss. Normalizing to Mn cannot establish total Mn recovery. Powder fines in a filtrate, a weighing convention that excludes some coating, contamination, water loss or exchange with solution could each invalidate part of the calculation. The retained mass floor omits oxygen to make the test conservative. Its boundary gives no physically achievable composition by itself.
+
+\subsection*{Charge and energy can lead to different decisions}
+The integrated discharges for the two treated samples give central estimates of 596 and 682 Wh/kg of powder on the plotted lithium reference scale. The yield required for a gain in energy per starting gram is about 87.4\% at these centres. With the wide reading limits and an obscured segment omitted, the threshold for a guaranteed gain rises to 99.95\% (Supplementary Information, p.~S4). The published figures therefore leave the sign of the yield-adjusted energy change open. These integrals exclude the rest of the cell and do not give pouch-cell energy.
+
+\subsection*{A decisive follow-up}
+Measure dry yield, charge and energy on randomized splits of the same coated powder. Assay the filtrate, fine particles and vessel residues. Retain a process blank without tungsten. Compare a fixed current per recovered gram with a second test at fixed current per starting gram. A change of yield changes the relationship between the two rates. The paired analysis on p.~S5 can establish a gain for a measured lot even if the material leaving the powder is unidentified. Replicated independent lots are needed to assess whether the gain transfers.
+
+\newpage
+\section*{Methods}
+\subsection*{Data and comparison}
+We used supplementary Figs.~S16 and S17 and Table~S2 of Ying et al.~\cite{ying}. The parent oxide was \(\mathrm{Li_{1.2}Mn_{0.54}Co_{0.13}Ni_{0.13}O_2}\). The treated samples shared a nominal 6 wt\% ammonium tungstate feed relative to starting oxide and a second heat treatment. C-LRMO omitted the final wash. W-LRMO@Spinel received a water treatment and drying. The plain control compares pristine powder with Washed-LRMO. We assume the specific capacities include all tested cathode powder. Loading is consistent with this convention, although individual mass records are unavailable.
+
+The selected profiles are initial discharges in Li--In cells at 0.2 C, nominally 40 mA/g, \(25\,^\circ\mathrm{C}\), 50 MPa and 7.64 mg/cm\(^2\), plotted over 2.2--4.6 V against \(\mathrm{Li^+/Li}\). We converted the last visible horizontal coordinates into capacities. We checked the readings independently using colour medians on the original raster arrays. We bounded energy by integrating monotone envelopes through horizontal and vertical reading intervals (pp.~S1 and S4).
+
+\subsection*{Bounding the mass of mixtures}
+Use moles per mole of normalized units. Write \(\Delta l,\Delta w\) for decreases in Li and W. For a mixture restricted to oxides, charge neutrality fixes lost oxygen to \(\Delta l/2+3\Delta w\). Allowing hydroxide or carbonate increases the maximum mass per lost Li to half the molar mass of \(\mathrm{Li_2CO_3}\). Thus for the extended family
+\begin{equation}
+ S=36.944\,\Delta l+231.837\,\Delta w,\qquad
+ f_{\rm max}=\frac{S}{S+B},
+ \label{eq:limit}
+\end{equation}
+where \(S\) bounds the removed mass and \(B\) is the sum of the final Li, Mn, Ni, Co and W masses. The coefficients are in g/mol. All counted loss must be material present in the starting powder. The model excludes other material flows and assumes representative assays. It does not require these phases to be individually identified.
+
+We maximize the ratio in Eq.~\eqref{eq:limit} by increasing the initial Li and W and decreasing all final ratios except Mn. Comparing it with the smallest required loss gives Fig.~\ref{fig:tolerance}. Rational calculations and independent enumeration of mixture compositions and error endpoints are detailed on pp.~S2--S3. No statistical tests or fitted error distributions are used.
+
+\newpage
+\subsection*{Computational provenance}
+OpenAI Codex and parallel AI agents, including GPT-6 for this draft, contributed substantially to the question, mathematical reasoning, coding, source checks, analysis, interpretation, literature review and writing. Matplotlib 3.10.8 generated both figures from the analysis tables. The experimental observations come from Ying et al.~\cite{ying}. No new experimental data were collected. The examples for the proposed trial are synthetic. Independent human evaluation of the model, source interpretation and originality is pending.
+
+\begingroup
+\small
+\setlength{\parskip}{1pt}
+\begin{thebibliography}{7}
+\setlength{\itemsep}{4pt}
+\bibitem{ying} Ying, J. et al. \doi{10.1126/sciadv.aei9538}{A unified lattice--surface engineering strategy stabilizing oxygen redox in Li-rich cathodes for all-solid-state batteries.} \textit{Sci. Adv.} \textbf{12}, eaei9538 (2026).
+\bibitem{cao} Cao, Y. et al. \doi{10.1038/s41565-019-0371-8}{Bridging the academic and industrial metrics for next-generation practical batteries.} \textit{Nat. Nanotechnol.} \textbf{14}, 200--207 (2019).
+\bibitem{klein} Klein, F. et al. \doi{10.1002/cssc.202201061}{Enhanced electrochemical capacity of spherical Co-free \(\mathrm{Li_{1.2}Mn_{0.6}Ni_{0.2}O_2}\) particles after a water and acid treatment and its influence on the initial gas evolution behavior.} \textit{ChemSusChem} \textbf{15}, e202201061 (2022).
+\bibitem{maskova} Maskova, L. et al. \doi{10.1149/1945-7111/ad8483}{Wet-chemical synthesis of a protective coating on NCM111 cathode: the quantified effects of washing, sintering and coating.} \textit{J. Electrochem. Soc.} \textbf{171}, 100520 (2024).
+\bibitem{oswald} Oswald, S. et al. \doi{10.1039/D4TA03319A}{Effect of washing on nickel-rich NCMs: methodology to quantify the lithium/proton-exchange kinetics, the inserted protons, and the structural changes.} \textit{J. Mater. Chem. A} \textbf{12}, 25140--25164 (2024).
+\bibitem{water} Wang, M.-J. et al. \doi{10.1021/acssuschemeng.9b01719}{Simple water treatment strategy to optimize the \(\mathrm{Li_2MnO_3}\) activation of lithium-rich cathode materials.} \textit{ACS Sustain. Chem. Eng.} \textbf{7}, 12825--12837 (2019).
+\bibitem{zou} Zou, C. et al. \doi{10.1016/j.est.2025.120101}{Improving unstable anionic redox of Li-rich layered oxide cathodes at high voltage by synergistic bulk and interface engineering.} \textit{J. Energy Storage} \textbf{147}, 120101 (2026).
+\end{thebibliography}
+\endgroup
+
+\minititle{Data and code availability.} The \repo{review package} contains the transcribed measurements, derived data, interval calculations, checks, figure scripts and a tool for matched lots. The original article and supplementary information are available from Ref.~\cite{ying}, \copyright{} 2026 the authors, \href{https://creativecommons.org/licenses/by-nc/4.0/}{CC BY-NC 4.0}. We estimated capacities from published curves, integrated the discharges and calculated mass limits.
+
+\minititle{Author contributions, funding and competing interests.} Human contributors must confirm authorship, responsibilities, funding and interests before submission.
+\end{document}

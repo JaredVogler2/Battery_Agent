@@ -2,6 +2,8 @@
 
 [Overview](README.md) · [Calculations](wash.py) · [Measurements](wash_bracket.csv) · [Interaction](wash_effect.csv) · [Source checks](wash_check.csv)
 
+**31 December 2026** · [Mass-balance article and supplement](../../../../../manuscripts/tungsten-balance/) · [Broader dry mixture bounds](../../../../../manuscripts/tungsten-balance/bounds.csv) · [Source audit](../../../../../manuscripts/tungsten-balance/source-audit.md) · [Matched-lot calculator](../../../../../manuscripts/tungsten-balance/trial.md)
+
 ## What Ying et al. established
 
 [Ying et al., *Science Advances*](https://doi.org/10.1126/sciadv.aei9538) synthesized Li₁.₂Mn₀.₅₄Co₀.₁₃Ni₀.₁₃O₂, applied an ammonium tungstate precursor, annealed and washed. Fig. 1 and the methods describe 6 wt% precursor relative to starting oxide, pH 9–10, reheating in air at 300 °C for 2 h and 700 °C for 10 h, then a one-hour water dispersion and drying at 150 °C for 4 h under vacuum. **C-LRMO** omits the final wash. **Washed-LRMO** starts with plain oxide, without coating or that second sintering. The 6 wt% precursor is neither the W content nor the coating mass fraction. Fig. S15 already compares alternative amounts. Their discussion of Figs. S16–17 explicitly states the opposite wash effects and suggests excessive coating resistance, alkaline protection against exchange and a Li-deficient spinel surface.

@@ -10,6 +10,8 @@ No new physical cell was built here. We found no demonstrated increase in the en
 
 **31 December follow-up** · The [lithium–sulfur recovery paper and proofs](../../manuscripts/recovery-scheduling/) extend the first finding below. With whole-second commands and unlimited waiting, five probes suffice up to approximately 33.114 mAh of allowed departure per specimen. The actual departure remains unmeasured.
 
+**31 December follow-up** · The [washed cathode article](../../manuscripts/tungsten-balance/) extends the third finding to mixtures of dry lithium and tungsten oxides, hydroxide and carbonate. The 3.17% conditional ceiling is sensitive to combined error in the assay and capacity scales. A separate [model archive](../../projects/frontiers/oxygen/validation/redox/tungsten/models.md) checks how selected vacancy energy differences change after relaxation.
+
 ## Three findings I would lead with
 
 These are ranked by how directly they change a research decision, how well the calculation can be checked and whether the most important alternative explanation has been tested. The ranking includes both established and speculative work across the repository.
@@ -42,7 +44,7 @@ The claim worth reviewing is the link from measured amplitude intervals to a req
 
 **[F19 · Treatment comparison](../../projects/frontiers/oxygen/validation/redox/wash.md)** · [Cost in lost powder](../../projects/frontiers/oxygen/validation/redox/yield/) · [Defect chemistry](../../projects/frontiers/oxygen/validation/redox/tungsten/evidence/)
 
-[Ying et al.](https://doi.org/10.1126/sciadv.aei9538) had already shown that washing after tungsten treatment helped in their comparison and washing plain oxide hurt. Suppose the improvement per gram came only from removing inactive material, with the same charge left in the powder. Even allowing favorable graph-reading errors, that would require losing **at least 7.08%** of the initial powder mass. At fixed manganese, the reported lost tungsten could supply **at most 2.10%** as lithium tungstate. The central required loss is 12.61%.
+[Ying et al.](https://doi.org/10.1126/sciadv.aei9538) had already shown that washing after tungsten treatment helped in their comparison and washing plain oxide hurt. Suppose the improvement per gram came only from removing inactive material, with the same charge left in the powder. Even allowing favorable graph-reading errors, that would require losing **about 7.08% or more** of the initial powder mass. At fixed manganese, the reported lost tungsten could supply **at most 2.10%** as lithium tungstate. The central required loss is 12.61%.
 
 * **What this rules out.** The specific salt-only explanation is insufficient. Loss of other phases, altered electrical contact, lithium exchange, measurement differences and a change in active material remain plausible. The comparison isolating the final wash covers the first discharge.
 * **Where to look.** Two different assignments of missing lithium give the same bulk elemental totals and mean manganese valence but differ by **0.370** in predicted mean surface-spinel Mn valence. Also, the printed assignment of a 19.03° peak violates a selection rule for conventional cubic spinel. The indexing needs checking. That alone cannot exclude the phase.
