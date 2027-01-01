@@ -1,0 +1,42 @@
+Cold electrolyte measurements and a two-loop flow experiment
+Battery Agent | 1 January 2027 | F21 and F22
+https://github.com/JaredVogler2/Battery_Agent/tree/8908b9bbca782cfdcb51722b9d90ace321b2e7de/projects/frontiers/advances
+
+This package contains two research opportunities for laboratory evaluation.
+No new cells were tested. The ingredients have substantial prior art.
+The working examples in the flow calculator are hypothetical.
+
+1. Open projects/frontiers/advances/brief.pdf for the illustrated overview.
+2. For the measured cold split and proposed blinded comparison, see
+   projects/frontiers/cold-electrolyte/README.md and experiment.md.
+   The input template is results/pilot_template.csv. Use a separate copy.
+3. For the test with circulating electrolyte, open
+   projects/frontiers/flow-inventory/assay.html in a browser with JavaScript.
+   Read ASSAY.md and PILOT.md before interpreting an exclusion.
+
+To check the package, extract the entire folder and run from this directory
+with Python 3.11 or later.
+
+    python3 -B -S review.py
+
+The offline script checks the file hashes, 14 claims, 27 tests, three
+summary figures and the selected US grant records. It makes no downloads.
+For additional linear program and JavaScript checks, install NumPy,
+SciPy and Node.js, then run
+
+    python3 -B review.py --extended
+
+The full repository-wide tests require the full repository. Use the
+commands above for this subset. Each study describes how to check the
+underlying deposits separately. Those downloads are optional.
+
+Provenance and reuse
+
+The source investigators are credited in cold-electrolyte/data/README.md
+and flow-inventory/SOURCES.md under projects/frontiers. Retain those notices.
+The latter's supporting data include CC BY-NC 4.0 material. See the individual
+source terms before reuse. The patent comparison in research/patents/solutions
+is preliminary. Publication priority and patentability have not been established.
+
+File hashes detect changes relative to the supplied manifest. Verify the ZIP
+against its public release record when authenticity matters.

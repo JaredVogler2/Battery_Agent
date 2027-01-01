@@ -2,6 +2,12 @@
 
 The owner requested public release of all research outputs on 28 December 2026. Earlier files marked **private**, **restricted** or **withhold** describe their status when written. Those labels no longer apply. We preserved the original files so their hashes and earlier decisions remain verifiable. Public disclosure can affect patent rights. No filing, peer review, proof of novelty or hardware validation follows from this release.
 
+## Cold electrolytes and flow-cell assays · 1 January 2027
+
+[Portable F21 and F22 review](8908b9bb/) · [Download both studies](8908b9bb/Battery-F21-F22.zip) · [Illustrated brief](../../projects/frontiers/advances/brief.pdf) · [Interactive worksheet](../../projects/frontiers/flow-inventory/ASSAY.md)
+
+The package reproduces the reanalysis of published measurements and the charge limits offline. It includes the blinded test design, source attributions, prior-art comparisons and the reversal calculation.
+
 ## Five proposed experiments · 28 December 2026
 
 [Illustrated report](4948611d/Five-battery-experiments.pdf) · [Portable study package](4948611d/Battery-experiments.zip) · [Methods and source comparisons](../../projects/frontiers/round-three.md) · [Patent screen](../patents/) · [Verification records and checksums](4948611d/)
