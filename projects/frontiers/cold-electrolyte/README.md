@@ -2,7 +2,9 @@
 
 **F21 · 1 January 2027 · Reanalysis of published measurements and a proposed test**
 
-[Two advances in brief](../advances/brief.pdf) · [Complete data including 62 focal traces](data/curves.csv) · [Analysis](analysis.md) · [Pairing and resampling](pairing.md) · [Pilot](experiment.md) · [Sources](SOURCES.md) · [Reproduce](REPRODUCE.md)
+**[Publication draft and complete review package](../../../manuscripts/cold-electrolyte/)** · [What the original investigators already showed](../../../manuscripts/cold-electrolyte/literature.md) · [Test of a ranking reversal](../../../manuscripts/cold-electrolyte/validation.md)
+
+[Two advances in brief](https://github.com/JaredVogler2/Battery_Agent/blob/main/projects/frontiers/advances/brief.pdf) · [Complete data including 62 focal traces](data/curves.csv) · [Analysis](analysis.md) · [Pairing and resampling](pairing.md) · [Pilot](experiment.md) · [Sources](SOURCES.md) · [Reproduce](REPRODUCE.md)
 
 A lithium battery's liquid carries charged particles between its electrodes. The same recipe sometimes conducted well in the cold and sometimes conducted less than half as well. The engineering opportunity is to screen for **how often the liquid performs poorly**, alongside its typical performance.
 
@@ -41,4 +43,4 @@ A shortcut based on the 0 °C and 20 °C readings separated the two groups in th
 
 Use **0.90 mol LiPF₆ per kilogram of solvent** in the two proposed formulations and a 63/0/37 dilution control. Randomize independent preparations, include electrode contact and long cold holds, and measure phase changes directly. If the control works equally well, the evidence for PC specifically weakens. If the advantage vanishes with carbon contact or time, stop before cell development. [Protocol, statistical design and scoring tool](experiment.md)
 
-The [prior-art check](../../../research/patents/solutions/) finds broad solvent overlap with a US grant. The prospective contribution is a way to expose a hidden performance risk and a controlled test of its cause. Publication priority, legal novelty and commercial suitability remain open.
+The [prior-art check](https://github.com/JaredVogler2/Battery_Agent/tree/main/research/patents/solutions) finds broad solvent overlap with a US grant. The prospective contribution is a way to expose a hidden performance risk and a controlled test of its cause. Publication priority, legal novelty and commercial suitability remain open.

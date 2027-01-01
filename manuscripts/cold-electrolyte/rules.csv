@@ -1,0 +1,11 @@
+rule,recipes,mixed,lows_in_flagged,missed,other_in_flagged,errors_if_label_all
+never,0,0,0,22,0,22
+mean_below,1,1,6,16,2,18
+archived_fit_below,2,2,11,11,5,16
+median_below,3,3,15,7,7,14
+majority_low,3,3,15,7,7,14
+any_low,6,6,22,0,20,20
+repeated_gap_ge_2,5,5,21,1,15,16
+six_lowest_fits,6,4,18,4,23,27
+six_largest_errors,6,6,22,0,20,20
+six_largest_spans,6,6,22,0,20,20

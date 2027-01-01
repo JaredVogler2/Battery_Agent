@@ -1,0 +1,60 @@
+% Shared review format. Edit the byline and disclosures only after author agreement.
+% pdfTeX normally puts the absolute working directory into the trailer ID.
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.93]{helvet}
+\usepackage[letterpaper,left=1in,right=1in,top=.96in,bottom=.96in,headheight=14pt,headsep=17pt,footskip=29pt]{geometry}
+\usepackage{graphicx,booktabs,xcolor,microtype,fancyhdr,titlesec,caption}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{152F40}
+\definecolor{sea}{HTML}{00645E}
+\definecolor{muted}{HTML}{445967}
+\hypersetup{colorlinks=true,linkcolor=sea,urlcolor=sea,citecolor=sea,
+ pdftitle={Filtering can reverse low-temperature conductivity rankings in lithium electrolytes},
+ pdfauthor={},pdfsubject={Secondary analysis. Review draft.}}
+\newcommand{\papertitle}{Filtering can reverse low-temperature conductivity rankings in lithium electrolytes}
+\newcommand{\byline}{Authorship, affiliations and correspondence pending contributor agreement}
+\newcommand{\docpart}{Research article}
+\newcommand{\paperurl}{https://github.com/JaredVogler2/Battery_Agent/tree/main/manuscripts/cold-electrolyte}
+\newcommand{\repo}[1]{\href{\paperurl}{#1}}
+\newcommand{\doi}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\unitnote}[1]{{\small\textcolor{muted}{#1}\par}}
+\newcommand{\minititle}[1]{\par\smallskip\textbf{\textcolor{ink}{#1}}\enspace}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{1em}
+\linespread{1.09}
+\raggedbottom
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\captionsetup{hypcap=false,labelfont={bf,sf},font=small,justification=raggedright,singlelinecheck=false,
+ labelsep=period,skip=6pt}
+\renewcommand{\arraystretch}{1.17}
+\titleformat{\section}{\sffamily\bfseries\Large\color{ink}}{}{0pt}{}
+\titleformat{\subsection}{\sffamily\bfseries\large\color{sea}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{9pt plus 2pt}{3pt}
+\titlespacing*{\subsection}{0pt}{7pt plus 1pt}{2pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{sea}\bfseries ELECTROLYTE CONDUCTIVITY}
+\fancyhead[R]{\footnotesize\sffamily\color{muted}\docpart}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Review draft \enspace$\cdot$\enspace 1 January 2027 \enspace$\cdot$\enspace Human review pending}
+\fancyfoot[R]{\footnotesize\sffamily\bfseries\color{ink}\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\newcommand{\showtitle}{{\raggedright\sffamily\bfseries\color{ink}\fontsize{22}{25}\selectfont\papertitle\par}
+\vspace{4pt}\unitnote{\byline}\vspace{6pt}}
+\newcommand{\Tc}[1]{\ensuremath{#1\,^{\circ}\mathrm{C}}}
+\newcommand{\ms}{\ensuremath{\mathrm{mS\,cm^{-1}}}}
+\newcommand{\kgs}{\ensuremath{\mathrm{mol\,kg^{-1}}}}
+\newcommand{\LP}{LiPF\textsubscript{6}}
+\newcommand{\src}[2]{\href{https://github.com/JaredVogler2/Battery_Agent/blob/main/manuscripts/cold-electrolyte/#1}{#2}}
+\newcommand{\base}[2]{\href{https://github.com/JaredVogler2/Battery_Agent/blob/main/projects/frontiers/cold-electrolyte/#1}{#2}}
+\newcommand{\fig}[2]{\par\smallskip\noindent\begin{minipage}{\linewidth}
+\centering\includegraphics[width=\linewidth]{figures/#1.pdf}\captionof{figure}{#2}\end{minipage}\par\smallskip}
+\newcommand{\datapath}[1]{\par\medskip{\footnotesize\sffamily\color{muted}#1\par}}
+\newcommand{\cites}[1]{\textsuperscript{\textcolor{sea}{#1}}}
+\newcommand{\eqtag}[1]{\tag{#1}}
+\urlstyle{sf}
+\renewcommand{\ttdefault}{pcr}

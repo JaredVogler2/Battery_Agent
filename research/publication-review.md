@@ -1,5 +1,9 @@
 # Publication assessment · 28 December 2026
 
+**1 January 2027 update** · [Cold-electrolyte draft](../manuscripts/cold-electrolyte/) · [Source overlap](../manuscripts/cold-electrolyte/literature.md) · [Collaboration](../manuscripts/cold-electrolyte/collaborators.md) · [Publication route](../manuscripts/cold-electrolyte/submission.md)
+
+The strongest follow-up to F21 is a methods paper on how data processing can reverse a cold conductivity ranking. A later release from the source team already shows separated readings and alternative fits. Independent laboratory verification, full-text priority checks and human ownership of the analysis remain open. The solvent benefits are hypotheses.
+
 **31 December update** · [Single-particle methods manuscript](../manuscripts/particle-resistance/) · [Paper](../manuscripts/particle-resistance/article.pdf) · [Coauthor search](../manuscripts/particle-resistance/collaborators.md) · [Submission checklist and AI disclosure](../manuscripts/particle-resistance/submission.md). The shorter electrical test retains a large conditional exclusion with a 20-second period. It awaits independent mathematical review and calibration.
 
 **31 December update** · [Lithium–sulfur recovery manuscript](../manuscripts/recovery-scheduling/) · [Paper](../manuscripts/recovery-scheduling/article.pdf) · [Coauthor search](../manuscripts/recovery-scheduling/collaborators.md) · [Scientific handoff](../manuscripts/recovery-scheduling/submission.md). The new calculation gives exact mismatch thresholds for two through six sequential probes with whole-second commands. Independent mathematical review and a test of the readout assumptions remain open.

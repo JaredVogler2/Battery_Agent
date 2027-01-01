@@ -1,0 +1,282 @@
+\documentclass[11pt]{article}
+\input{style}
+\renewcommand{\docpart}{Supplementary Information}
+\renewcommand{\thepage}{S\arabic{page}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\hypersetup{pdftitle={Supplementary Information. Filtering can reverse low-temperature conductivity rankings in lithium electrolytes}}
+\pdfstringdefDisableCommands{\def\quad{ }}
+\begin{document}
+\showtitle
+
+\section{S1\quad Data sources and matching}
+The primary source is the lithium subset of \doi{10.5281/zenodo.18429013}{Fischer et al., Zenodo 18429013}. The lithium README credits \doi{10.1039/D3TA06249J}{Yan et al.} We pivoted the 10,938 records of \texttt{data/Li/raw/hts\_data.csv} into 1,085 contiguous blocks. These have ten regular temperatures from \Tc{-30} to \Tc{60}. Twenty-two blocks also include \Tc{25}, \Tc{26}, \Tc{27} and \Tc{70}. The ten focal formulations use the regular grid. Neither timestamps nor preparation and vial identifiers appear in that table. The order of setpoints cannot establish the direction of a physical temperature ramp.
+
+\subsection{Solvent and salt units}
+Write $w$ for the combined solvent mass in grams. With $g_P,g_F$ the gram amounts of \LP{} and LiFSI, calculate $n_P=1000g_P/151.904$ and $n_F=1000g_F/187.060$ in mmol. The combined molality is $(n_P+n_F)/w$ in \kgs{}, and the LiFSI percentage is $100n_F/(n_P+n_F)$. Each solvent percentage uses the denominator $w$. Use the exact five reported masses for the formulation key. We make no correction for unreported impurities.
+
+At 0.80--1.20~\kgs, select the unique mass vector within one percentage point of each of the three nominal solvent fractions and the LiFSI target. The ten matches persist for tolerances from 0.25 to 5 points. All matched B formulations have slightly higher salt loadings than A. Numbers beginning with Y in this study give the order of first appearance of mass vectors. The identifiers in the source notebooks follow a different convention (S3).
+
+\subsection{One conflict changes the denominator}
+In source records 4532--4551, counting the header, 2.5715~g LiFSI is paired with 16.92845~mmol, implying 151.904~g/mol. The other 9,038 positive LiFSI entries imply 187.060~g/mol. By mass the disputed records belong to Y016, present elsewhere in the file. They form a separate group by reported amounts. This accounts for the 210 mass vectors and 211 reported mmol groups. Using reported amounts throughout changes the selected count from 497 to 495 and leaves all focal readings intact. We used reported amounts when reproducing the fits.
+
+\subsection{A second collection}
+The \doi{10.5281/zenodo.7244939}{Rahmanian deposit} has 504 experiment identifiers, 109 formulations and 5,035 readings. Recalculation from cell constant and resistance agrees for all 5,035. Its \doi{10.1038/s41597-023-01936-3}{two-hour setpoint protocol} applies to this collection only. In the selected range it has 21 formulations with at most 40.47~wt\% EC. This archive cannot validate the 70~wt\% EC pair.
+
+\datapath{\base{data/README.md}{Provenance and licences}\qquad\base{extract.py}{Extraction}\qquad
+\base{independent.py}{Raw audit}\qquad\src{focal.csv}{All 62 focal records}\qquad\src{REPRODUCE.md}{Reproduction}}
+
+\newpage
+\section{S2\quad Matched comparisons and the mean difference}
+\begin{minipage}{\linewidth}
+\captionof{table}{\textbf{Data support and fits at \Tc{-20}.} Solvent fractions in A and B are given in Fig.~1. Salt is additional. The low count and mean use every original reading. D1--D3 columns report fitted conductivities in \ms. The final column counts observations entering D3 at this setpoint.}
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rllrrrrrrr@{}}
+\toprule
+LiFSI & Mix & Code & \kgs & Low / $n$ & Mean & D1 & D2 & D3 & $n_3$\\
+\midrule
+0\%   & A & Y055 & 0.8718 & 5/8 & 1.281 & 1.126 & 1.037 & 0.753 & 2\\
+      & B & Y061 & 0.8775 & 0/4 & 2.026 & 1.985 & 2.038 & 2.040 & 3\\[2pt]
+10\%  & A & Y054 & 0.8747 & 6/8 & 1.119 & 0.997 & 1.028 & 0.822 & 1\\
+      & B & Y060 & 0.8855 & 1/6 & 1.758 & 1.606 & 1.296 & 2.018 & 2\\[2pt]
+50\%  & A & Y053 & 0.8868 & 3/6 & 1.511 & 1.298 & 1.612 & \textbf{2.394} & \textbf{0}\\
+      & B & Y058 & 0.8952 & 0/6 & 2.055 & 2.027 & 2.092 & 2.090 & 3\\[2pt]
+90\%  & A & Y052 & 0.9026 & 4/6 & 1.391 & 1.375 & 0.840 & 0.842 & 3\\
+      & B & Y057 & 0.9078 & 0/4 & 2.437 & 2.417 & 2.475 & 2.469 & 3\\[2pt]
+100\% & A & Y051 & 0.9058 & 3/8 & 1.871 & 1.700 & 0.952 & 0.955 & 3\\
+      & B & Y056 & 0.9087 & 0/6 & 2.459 & 2.432 & 2.502 & 2.501 & 3\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\end{minipage}
+
+\subsection{Which part of the mean changed?}
+Within one salt share let $p$ be the fraction below the cutoff, $L$ the low mean, and $H$ the mean among other readings. With A as the reference, the change in the mean satisfies
+\[
+ \overline\kappa_B-\overline\kappa_A=
+ (p_A-p_B)(H_A-L_A)+(1-p_B)(H_B-H_A)+p_B(L_B-L_A).
+\]
+The last term is defined as zero when B has no low readings. Averaged equally across salt shares, the first term gives $+0.74639$ and the remaining two give $-0.03415$~\ms. Their sum is $+0.71224$~\ms. The mean change among higher readings alone is $-0.02451$~\ms. These are arithmetic decompositions conditional on the chosen threshold.
+
+The equal-salt frequencies are $0.58333$ and $0.03333$. Pooling the readings gives $21/36=0.58333$ and $1/26=0.03846$, as the number of observations per formulation varies. Even deleting the lowest A and the highest B value in each pair leaves positive mean changes from 0.373 to 0.906~\ms. No such deletion enters the headline counts.
+
+\subsection{What changes outside the chosen solvent constraint?}
+At EC/PC/EMC of 50/0/50 versus 45/5/50 the counts were 0/27 versus 0/27. At 30/0/70 versus 27/3/70 they were 0/45 versus 0/50. Both series replace a tenth of the original EC. The absolute amount of PC and the salt loadings differ across series. These are contextual comparisons without an identified interaction effect.
+
+\datapath{\base{results/backgrounds.csv}{Matched mass vectors}\qquad\base{results/contrasts.csv}{Decomposition}\qquad
+\src{schemes.csv}{All 30 focal estimates}\qquad\src{reversals.csv}{Signed changes}}
+
+\newpage
+\section{S3\quad Reconstructing the public comparison}
+Use the \doi{10.5281/zenodo.20748573}{v0.1.2 notebooks}, numbered from zero including text cells. The baseline coefficient file is \texttt{data/Li/processed/arrhenius\_df.csv} from the data archive. For reported mmol amounts $p,f,e,m,c$ of \LP, LiFSI, EC, EMC and PC, respectively, the matching coordinates are
+\[
+ x=\left(\frac{p+f}{p+f+e+m+c},\frac{p}{p+f},\frac{e}{e+m},\frac{c}{e+m+c}\right).
+\]
+For the salt-normalised coefficients use $d=1000/(T+273.15)-1000/333.15$, $T$ in Celsius. Recover the prediction as $1000x_1\,10^{S_0-S_1d-S_2d^2}$ in \ms. A log change of 0.10 corresponds to a factor $10^{0.10}$. The archived fit error is the natural logarithm of the mean absolute residual in $\log_{10}$ conductivity, averaged before taking that natural logarithm.
+
+\subsection{Three different inputs to the curve fit}
+\textbf{D1.} Notebook 1 uses all 10,897 positive rows. The cluster screen reports no deletions. The fit samples one value independently per temperature, 200 times. Fitting at a different inverse-temperature origin leaves the predicted quadratic unchanged. Of 211 fits, 210 pass the log error cutoff of $-2.5$. All three coefficients and the log error on those 210 curves match the archived numbers to within $4.2\times10^{-14}$ in the raw replay.
+
+\textbf{D2.} Notebook 1.1 takes a maximum of three readings per reported amount vector and temperature without replacement. It resets the sampling state to 42 for each group. From 6,220 records it removes 22 nonpositive values and 596 remaining at \Tc{-30}, leaving 5,602. There are 200 draws for each fit. Like D1 it excludes Y206 at the fit cutoff.
+
+\textbf{D3.} Notebook 1.2 starts with the same reduced input. Cells 12--13 remove 47 records using the peer check (S5). Cell 15 fits the 5,602 values \emph{before} those removals, using 50 draws. Cell 17 checks the 5,555 survivors against that interim fit and drops 10 more. Cell 19 uses 50 draws on the final 5,545. All 211 fits pass. Notebook 1.3 drops row 194 of D3 to align with D1 and D2.
+
+\subsection{Overlap with earlier work and independent checks}
+Notebook 1.3, cell 10, shows IDs 57, 62, 163 and 180, corresponding to Y131, Y052, Y055 and Y044. The displayed four-coordinate tuples uniquely identify all four. We matched 36 plotted coefficients, 27 comparison summaries, two sets of 21 printed error rows and all 10 removal indices. We reconstructed the full D2 and D3 fits. The replay takes the zero cluster deletions from the notebooks and does not rerun the original learning models.
+
+\datapath{\src{priority.py}{Three-scheme reconstruction}\qquad\src{d3.py}{Independent D3 check}\qquad
+\src{context.csv}{Common formulations}\qquad\src{literature.md}{Source map}}
+
+\newpage
+\section{S4\quad A controlled test of the ordering}
+\subsection{Separating the effect of support from final resampling}
+Take $q_T=1000/(T+273.15)-1000/253.15$, and let the design matrix $X$ have rows $(1,q_T,q_T^2)$ at temperatures with retained data. Let $Y_T$ be the base-ten logarithm of a uniformly drawn retained observation in \ms. The fitted log value at \Tc{-20} is the intercept. For fixed, full-rank $X$,
+\[
+ E[\widehat{Y}_{-20}]=e_1^\mathsf{T}(X^\mathsf{T}X)^{-1}X^\mathsf{T}E[Y].
+\]
+Thus taking the mean log response separately at each temperature gives the exact expected log fit. We report its antilog. This generally differs from the arithmetic expectation of the back-transformed fits. The code uses rational projection weights and floating-point logarithms. The identity requires fixed inputs after selection and does not average over intermediate filtering.
+
+Only \Tc{-20}, \Tc{-10} and \Tc{0} change between the selected and final sets for Y053 and Y058. Y058 keeps all three selected readings at each retained temperature. Y053 loses the same file position to the proximity criterion at each of those three setpoints. It then loses the two remaining \Tc{-20} readings at the disagreement check. These are source indices 3513 and 3514 in cell 17, using the reduced table's index. Figure~3a varies the resulting input lists at the three temperatures, holding the others fixed. It does not retrain the interim filter.
+
+The unfiltered three-reading case gives 1.52004 for A and 2.09100~\ms{} for B. Using only the peer survivors changes A to 2.28717. Using both checks changes A to 2.38499. Dropping all \Tc{-20} values while leaving \Tc{-10} and \Tc{0} unchanged gives 1.54420. The finite-draw estimates in Table~S1 differ because they retain the source sampling procedure.
+
+\subsection{Ordered selections}
+Both Y053 and Y058 have six readings per setpoint. Apply each ordered triple of distinct zero-based positions to both formulations at all nine eligible temperatures. The source selection is $(0,1,5)$. Keep all other reduced inputs and the no-removal assumption at the cluster step fixed. Restore the regression generator seed to 42 and recompute the interim screen and final fits in the complete feature ordering. No focal case fails the fit-error criterion.
+
+\begin{center}
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}rrrrr@{}}
+\toprule
+High A selected & Orders & A has no \Tc{-20} data & A higher & A minus B (\ms)\\
+\midrule
+0 & 6  & 0 & 0 & $-1.336$ to $-1.327$\\
+1 & 54 & 24 & 0 & $-1.419$ to $-1.200$\\
+2 & 54 & 23 & 54 & $+0.159$ to $+0.366$\\
+3 & 6  & 0 & 6 & $+0.199$ to $+0.206$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Each high count $h$ receives $3!\binom{3}{h}\binom{3}{3-h}$ orders. This enumerates a local perturbation of the two formulations. A new seed for the full workflow would also change other inputs.
+
+\datapath{\src{factorial.py}{Projection calculation}\qquad\src{factorial.csv}{All support choices}\qquad
+\src{triples.csv}{All ordered selections}}
+
+\newpage
+\section{S5\quad What a low-reading warning requires}
+For a chosen cutoff $c$, let $\ell$ of $n$ readings be strictly below it. The number of size-$m$ subsets with readings on both sides is
+\[
+ \binom{n}{m}-\binom{\ell}{m}-\binom{n-\ell}{m},
+\]
+where an impossible choice has count zero. Records with identical values retain different indices. To count surviving splits directly we check every unordered subset. A single available reading is kept by the source exception. Otherwise a reading $v_i$ survives the peer step if another index $j$ has $|\log_{10}(v_i/v_j)|\leq0.10$. The exact decimal implementation tests $\max(v_i,v_j)^{10}\leq10\min(v_i,v_j)^{10}$, equivalent for positive values.
+
+\subsection{Separation, perturbation and counterexamples}
+Write $L$ for the largest low and $H$ for the smallest higher reading. For $H/L>10^{0.10}$, a surviving mixed set requires two distinct indices on each side. Four readings are necessary. They may still be too far apart on the same side to survive. Conversely, at a cutoff of 1.25, readings of 1.2 and 1.3 can support each other. Mixed triples survive in the other collection, where such near pairs occur.
+
+With independent perturbations of each reading by factors in $[1-e,1+e]$, the original labels and absence of cross-cutoff peers are preserved for
+\[
+ e<\min\left\{c/L-1,\ 1-c/H,\ \frac{H-10^{0.10}L}{H+10^{0.10}L}\right\}.
+\]
+At 1.25~\ms{} the smallest bound among the six focal mixed sets is 0.23361. Thus even 23\% shifts preserve the three-reading obstruction \emph{within these six sets}. The actual removal of each individual reading, the ranking of the other formulations and the fitted curves need not survive. No instrument tolerance is inferred.
+
+\subsection{The information needed to flag a mixed set}
+For any unanticipated threshold, the test is $v_1<c\le v_n$ in the sorted raw set. For at least two on each side it is $n\geq4$ and $v_2<c\le v_{n-1}$. Four endpoint values and the count therefore answer both questions exactly. Recovering all frequencies requires the individual values or an equivalent distribution.
+
+A single label incurs at least $\min(\ell,n-\ell)$ disagreements per formulation. The six contributions are 3, 2, 3, 2, 3 and 1 in Table~1 order. All other in-range formulations contain only higher readings. Forcing the D1 value into a binary decision gives 11 missed lows and five false alarms. A median gives seven of each. Flagging all six mixed sets gives zero misses and 20 false alarms \emph{if} every constituent record is labelled low. This illustrates why a warning to inspect a set should be interpreted at the formulation level.
+
+\datapath{\src{subsets.csv}{All subsets by size}\qquad\src{tolerance.csv}{Error margins}\qquad\src{rules.csv}{Ten rules}\qquad
+\src{tradeoffs.csv}{All 64 label choices}\qquad\src{screen.py}{Reusable tool}}
+
+\newpage
+\section{S6\quad Sharp bounds for unlabelled groups}
+Let $x_1\le\ldots\le x_n$ be the readings of one formulation or their low indicators. Every reading belongs to exactly one group. We vary only the grouping of the observed records. We do not average readings across different compositions or add hypothetical unobserved units.
+
+\subsection{One grouping layer}
+For $k$ nonempty groups, take the mean within each and then give each group weight $1/k$. The smallest attainable result is
+\[
+ m_k=\frac1k\left(\sum_{i=1}^{k-1} x_i+\frac{1}{n-k+1}\sum_{i=k}^{n}x_i\right).
+\]
+Every reading has weight at least $1/[k(n-k+1)]$ and at most $1/k$. Under just these constraints and unit total weight, the minimum places the largest allowed weights on the smallest $k-1$ values and the least on every other value. This follows by shifting weight from any larger observation to a smaller one with unused capacity. This assignment is attainable with $k-1$ singletons and one group containing the rest. Minimise over $k=1,\ldots,n$ for the lower endpoint. Negate the values and repeat for the upper endpoint.
+
+\subsection{Arbitrary nesting}
+At each internal node, average its children equally. For any $j<n$ selected leaves the unselected leaves have total weight at least $2^{-j}$. To see this, let $f$ of the $m$ root subtrees be entirely selected. Then $f<m$ and the other subtrees each have at most $j-f$ selected leaves. By induction the unselected weight is at least $(m-f)2^{-(j-f)}/m\geq2^{-j}$, since $m/(m-f)\leq1+f\leq2^f$. A single leaf is the base case.
+
+A binary tree splitting off one leaf at a time attains all prefix bounds together. For $n\geq2$ the weights are $1/2,1/4,\ldots,1/2^{n-1},1/2^{n-1}$. Placing the heaviest weights on the smallest readings minimises the result by summation by parts. Reversing the order maximises it. For two grouping layers the code enumerates integer subtree sizes and their feasible weight vectors. Separate labelled-partition recursion checks every endpoint on all ten formulations.
+
+\subsection{Combining formulations}
+For each salt share, subtract the maximum for B from the minimum for A to bound the low-fraction contrast below. Reverse A and B for conductivity. Independent choices of grouping in different formulations attain the endpoints simultaneously. With two layers the low contrast spans 8.33 to 87.22 points and the mean gain spans 0.048 to 1.206~\ms. A common grouping across temperatures or observables might prevent attaining their separate extrema together. Arbitrary unequal weights or an omitted batch fall outside the guarantee.
+
+\datapath{\src{grouping.py}{Exact rational calculations}\qquad\src{grouping.csv}{All 176 rows}\qquad
+\src{test_grouping.py}{Exhaustive check}\qquad\src{thresholds.csv}{Threshold sensitivity}}
+
+\newpage
+\section{S7\quad Sensitivity to scope and record linkage}
+\subsection{Cold separation without choosing a cutoff}
+For each eligible formulation sort the readings and remove the highest and lowest before measuring the largest adjacent ratio $G$. For mass-defined molality 0.80--1.20~\kgs{} the five A formulations occupy the first five ranks at each of three temperatures. The same source supplies all three measurements. Including single extremes puts Y060 first at \Tc{-20} with a 3.43-fold gap. It ranks 38th after trimming.
+
+\begin{center}
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Setpoint & Minimum $G$ in A & Maximum $G$ elsewhere & Sufficient $e$\\
+\midrule
+\Tc{-30} & 3.043 & 1.634 & 15.4\%\\
+\Tc{-20} & 2.026 & 1.429 & 8.7\%\\
+\Tc{-10} & 1.625 & 1.289 & 5.7\%\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+Multiplying each value by any factor between $1-e$ and $1+e$ keeps each sorted value within those same factors. Thus $G$ changes by a factor between $1/q$ and $q$ for $q=(1+e)/(1-e)$. The table rounds down tolerances satisfying $q^2<\min G_A/\max G_{\rm other}$. For ratios to \Tc{40}, any matching of warm denominators changes $G$ by at most a factor $\max(\kappa_{40})/\min(\kappa_{40})$ within each formulation. At \Tc{-20} the worst bounds still separate, 1.837 versus 1.517. This challenges a constant scale error across a block, leaving temperature-dependent errors unresolved.
+
+With no salt restriction, use adjacent \emph{differences} to accommodate nonpositive readings. The same five A formulations lead the 160 eligible primary formulations at all three setpoints. Pooling both collections lets R065 displace one at \Tc{-20} and \Tc{-10}. It has no low observation at \Tc{-20}. Large separation and low conductivity are distinct targets.
+
+\subsection{A tempting shortcut using warmer measurements}
+Using the file blocks as recorded, a ratio $\kappa_0/\kappa_{20}<0.52$ flags all 22 low readings with no false positives among 497. This rule was chosen retrospectively. If the setpoints can be paired in any order within a formulation, 0--31 errors are possible. Even imposing nondecreasing conductivity from \Tc{-20} to \Tc{20} permits 0--19. The linked analysis gives the matching algorithm and its checks. Among 60 in-range observations in the other collection the same ratio gives 12 false alarms and no low observations. Sensitivity is unidentifiable there.
+
+The split, counts and peer obstruction at a single temperature need no linkage. In contrast, describing an individual vial's behaviour on warming would require identifiers and timestamps. Independent resampling across temperatures preserves the expected fitted log value for fixed inputs (S4). It can still change the spread of the resampled fits.
+
+\datapath{\base{results/margins.csv}{Gap limits}\qquad\base{results/absolute_gaps.csv}{Unrestricted scope}\qquad
+\base{pairing.md}{Matching algorithm}\qquad\base{results/transfer.csv}{Other collections and salt ranges}}
+
+\newpage
+\section{S8\quad Proposed validation}
+\textbf{No new data were collected.} The two questions below require different comparisons. The first concerns the ranking in Fig.~2. The second concerns a possible formulation change in a simpler single-salt system. Success at one cannot answer the other.
+
+\subsection{Can a change in rank be detected prospectively?}
+First confirm the source groupings and processing conventions with the investigators. Seek the vial map, retained quality-control decisions, salt assay, station, measurement times and temperature histories. Recompute both rankings using the verified records. Clarify what the removed measurements represent. A documented instrument failure is valuable evidence that a rejection was appropriate.
+
+For a new comparison, use the 50 mol\% LiFSI pair, with \LP{} making up the balance, at a common 0.90~\kgs. The original values 0.8868 and 0.8952 are slightly different. Randomise independent preparations in blocks. For development, use the \Tc{-30} to \Tc{60} grid at 10-degree intervals. Prespecify the thermal path and endpoint at \Tc{-20}, position selection, random seeds and minimum fit support. Lock both rankings and the retained-count report before accessing evaluation blocks. Compare with their mean log conductivity at \Tc{-20}. Report the arithmetic mean and low counts separately. Set a practical margin and sample size from feasibility data. Preserve raw values, ties and technical failures.
+
+\subsection{Does the partial PC substitution outperform dilution?}
+For the separate single-salt protocol, prepare A, B and C (63/0/37 EC/PC/EMC) at 0.90~\kgs{} \LP. C holds the EC fraction of B while replacing PC by EMC. Each of 36 independent blocks contains one fresh preparation per arm. Balance stock lots, operators and fixture locations. Randomise preparation order and position independently. Mask the analyst until quality decisions are fixed. Count each preparation once.
+
+Use sealed fixtures and approved laboratory procedures. Keep the graphite coupon and separator in contact with the liquid outside the calibrated sensing path. Establish a clear state at \Tc{20}, cool at $1\,^{\circ}\mathrm{C}$/min and begin the hold after internal equilibration. Take the median of three qualified spectra in the final 15 minutes of a 24-hour hold at \Tc{-20}. Record raw impedance, calibration, temperature, water and material lots. Use a separate sealed aliquot at \Tc{60}. Missing or censored data halt the proposed decision pending a prespecified handling rule.
+
+Compare matched aliquots with and without graphite at 24 and 72 hours. Pair optical observations with calorimetry on cooling and warming. Challenge the exceptional result at 10 mol\% LiFSI separately. Stop the cold-use claim if contact or duration removes the apparent gain. No cell test or cold charging is part of this protocol.
+
+\datapath{\src{validation.md}{Validation decisions}\qquad\base{experiment.md}{Protocol}\qquad
+\base{results/pilot_template.csv}{Blank worksheet}\qquad\base{trial.py}{Scoring program}}
+
+\newpage
+\section{S9\quad What the single-salt pilot can decide}
+The proposed screening rule is deliberately strict. Require no low B readings, an observed reduction of at least 20 percentage points versus each of A and C, and a one-sided exact paired tail probability of at most 0.025 for each comparison. Under independent exchangeable discordances the null assigns each direction probability $1/2$. Also require the median of the paired B/reference ratios to be at least 0.95 at both \Tc{20} and \Tc{60}. These warm screens do not establish statistical noninferiority.
+
+With no low B readings, there are no paired losses. Each reference must then have at least eight lows in 36 blocks. At eight wins the one-sided tail is $2^{-8}=0.00390625$. Thus the tail criterion adds no restriction to a passing trial. Zero B events would give an upper one-sided 95\% \doi{10.2307/2331986}{exact binomial limit} of $1-0.05^{1/36}=7.98\%$, assuming independent identically distributed B outcomes. The limit applies only to the defined exposure.
+
+\subsection{A joint calculation with fixed B risk}
+For independent identically distributed blocks let $t=P(B\ \mathrm{good})$, $a=P(A\ \mathrm{low},B\ \mathrm{good})$, $c=P(C\ \mathrm{low},B\ \mathrm{good})$, and $r$ the probability of both wins. A low B contributes no probability to passing. The polynomial for the remaining events is
+\[
+ G=t-a-c+r+(a-r)X+(c-r)Y+rXY .
+\]
+Sum coefficients of $G^{36}$ with both exponents at least eight. Differentiating this sum in $r$ gives $36[X^7Y^7]G^{35}\ge0$ by telescoping, since $\partial G/\partial r=(1-X)(1-Y)$. Sharp lower and upper probabilities follow at $r=\max(0,a+c-t)$ and $r=\min(a,c)$. The warm criteria can reduce these probabilities further.
+
+\begin{center}
+\small
+\begin{tabular*}{.95\linewidth}{@{\extracolsep{\fill}}rrrrr@{}}
+\toprule
+$a$ & $c$ & Risk B low & No B events & All cold rules, min to max\\
+\midrule
+0.35 & 0.35 & 0.5\% & 83.49\% & 78.21--80.85\%\\
+0.35 & 0.35 & 5\% & 15.78\% & 15.15--15.47\%\\
+0.35 & 0.35 & 10\% & 2.25\% & 2.20--2.23\%\\
+0.35 & 0.10 & 0\% & 100\% & 2.11--2.35\%\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+Even an 80\% chance of passing the cold rules requires $1-t\leq 1-0.8^{1/36}\approx0.618\%$. Each of $a,c$ must also be at least 0.27133 from the binomial tail for eight wins. These are separate necessary conditions. None of these rates is estimated from the archive. Revisit sample size, absolute risk tolerance and feasible contrasts before registration. A failure to beat C might make the simpler dilution alternative more attractive.
+
+\datapath{\src{planning.py}{Exact calculation}\qquad\src{planning.csv}{36 hypothetical scenarios}\qquad
+\src{test_audit.py}{Independent small-case checks}\qquad\src{article.pdf}{Article}}
+
+\newpage
+\section{S10\quad \texorpdfstring{A choice at \Tc{0} can change the rank at \Tc{-20}}{A choice at 0 C can change the rank at -20 C}}
+\subsection{A single substitution among the selected readings}
+Keep the same archived observations. At \Tc{0} only, interchange positions 1 and 2 for A (Y053). The selected indices in the original order change from $(0,1,5)$ to $(0,2,5)$. Recompute both filters and fits. With the original regression seeds the difference A minus B at \Tc{-20} changes from $+0.30394$ to $-0.10666$~\ms. A still has no direct observations there. One fewer reading survives at \Tc{-10}. The number of random draws consumed upstream can affect B slightly even though its inputs are fixed.
+
+\subsection{Replacing both finite regression loops by full averages}
+For each selection we fit all $3^9=19{,}683$ ways to draw one observation at each temperature for the interim curve. Apply the same checks against that mean log curve. For the survivors enumerate the full product again. Average the fitted logs before taking the antilog, and compute the fit error over all draws (S3). The final fit-error cutoff is met in all cases. This procedure removes regression sampling noise conditional on the selected observations. It differs from averaging decisions over many random interim fits.
+
+The same swap now changes A from 2.38499 to 2.03188~\ms{} while B stays at 2.09100. The retained inputs change only at \Tc{0}. Both fits for A use two observations there. Their values change from 4.79664 and 4.57782 to 3.41301 and 3.08581~\ms. The weight of \Tc{0} in the final projection (S4) is 0.43618, so the change in the predicted log is
+\[
+ \frac{0.43618}{2}\log_{10}\left(\frac{3.41301\times3.08581}{4.79664\times4.57782}\right)
+ \simeq -0.06959.
+\]
+
+\subsection{How far does the pattern extend?}
+Vary only the positions for A at the indicated temperature. With full averaging, order within a triple is irrelevant. Reusing the baseline triple counts as one case per row.
+\begin{center}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Changed setpoint & A higher, finite & A higher, full & No \Tc{-20} data for A, full\\
+\midrule
+\Tc{-20} & 102/120 & 16/20 & 12/20\\
+\Tc{-10} & 78/120 & 13/20 & 19/20\\
+\Tc{0} & 60/120 & 10/20 & 20/20\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Changing any one warmer setpoint gave 20/20 for A with full averaging. In a separate test reuse one triple across temperatures for A and independently one for B. Of $20^2$ combinations, 200 favour A, exactly those with at least two higher A readings selected at \Tc{-20}. The smallest absolute margin is 0.17732~\ms. Twelve of A's 20 triples leave no direct support there. The shared-position pattern need not hold when selections vary by temperature.
+
+\datapath{\src{setpoint.csv}{360 finite cases}\qquad\src{setpoint.py}{Finite replay}\qquad
+\src{averaged.csv}{580 full averages}\qquad\src{averaged.py}{All-draw calculation}}
+\end{document}

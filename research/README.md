@@ -1,5 +1,7 @@
 # Research and disclosure workflow
 
+**[Cold-electrolyte manuscript · 1 January 2027](../manuscripts/cold-electrolyte/)** · [Data processing and earlier work](../manuscripts/cold-electrolyte/literature.md) · [Suggested collaboration](../manuscripts/cold-electrolyte/collaborators.md) · [Reproduction and validation](../manuscripts/cold-electrolyte/REPRODUCE.md)
+
 **[F21 and F22 · 1 January 2027](../projects/frontiers/advances/)** · [Cold conductivity](../projects/frontiers/cold-electrolyte/) · [Flow-cell limits](../projects/frontiers/flow-inventory/) · [U.S. grant comparisons](patents/solutions/). Includes new analyses of published records and two experiments for independent laboratories.
 
 [Public reports, reviews and calculations](artifacts/) · [Engineering proposals](artifacts/8eb7f62c/PRIVATE-REVIEW.md)

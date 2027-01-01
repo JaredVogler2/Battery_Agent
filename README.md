@@ -8,6 +8,8 @@ We investigate battery designs and test methods that could improve useful life, 
 
 ## Start here
 
+- **[Cold-electrolyte paper for coauthor review](manuscripts/cold-electrolyte/)** At −20 °C two formulations switch order after filtering. The higher fitted estimate then has no measurements left at that temperature. [Article](manuscripts/cold-electrolyte/article.pdf) · [Supplement](manuscripts/cold-electrolyte/supplement.pdf) · [Review package](manuscripts/cold-electrolyte/review-package.zip) · [Proposed validation](manuscripts/cold-electrolyte/validation.md)
+
 - **[Two new opportunities to test](projects/frontiers/advances/)** · [Illustrated brief](projects/frontiers/advances/brief.pdf) · [Portable review](research/artifacts/8908b9bb/) · In [published lithium electrolyte data](projects/frontiers/cold-electrolyte/), five smooth fits miss a split at −20 °C. In a [proposed flow cell](projects/frontiers/flow-inventory/), measuring both loops before discharge can rule out 100 mAh. [Patent comparisons](research/patents/solutions/)
 
 - **[Single-particle resistance paper for coauthor review](manuscripts/particle-resistance/)** How a fivefold and a twentyfold resistance change can fit the same optical data, and what an electrical measurement could exclude. [Article](manuscripts/particle-resistance/article.pdf) · [Proofs and experimental plan](manuscripts/particle-resistance/supplement.pdf) · [Reproducible review package](manuscripts/particle-resistance/review-package.zip)

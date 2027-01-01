@@ -75,6 +75,9 @@ if args.all:
         subprocess.run([sys.executable,'-B',str(particle/script)],check=True,cwd=particle)
     recovery=root/'manuscripts/recovery-scheduling'
     subprocess.run([sys.executable,'-B',str(recovery/'reproduce.py'),'--tests'],check=True,cwd=root)
+    cold=root/'manuscripts/cold-electrolyte'
+    subprocess.run([sys.executable,'-B',str(cold/'reproduce.py'),'--tests','--fits'],check=True,cwd=root)
+    subprocess.run([sys.executable,'-B','-S',str(cold/'bundle.py'),'--check'],check=True,cwd=root)
     wash=root/'manuscripts/tungsten-balance'
     subprocess.run([sys.executable,'-B',str(wash/'reproduce.py'),'--tests'],check=True,cwd=root)
     tungsten=root/'projects/frontiers/oxygen/validation/redox/tungsten'

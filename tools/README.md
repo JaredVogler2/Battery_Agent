@@ -1,5 +1,7 @@
 # Reproduce a research milestone
 
+The [cold-electrolyte paper](../manuscripts/cold-electrolyte/REPRODUCE.md) runs offline with `python3 -B -S manuscripts/cold-electrolyte/reproduce.py --tests`. The full repository check includes `--fits` using NumPy. A separate `--download` option retrieves three versioned deposits and verifies the inputs and independent regressions.
+
 The [cold electrolyte and flow-battery opportunities](../projects/frontiers/advances/) are covered by `--all`. For these studies alone use `python3 -B projects/frontiers/verify.py --only electrolyte flow advances` for the standard-library checks. Run `python3 -B projects/frontiers/flow-inventory/lp_check.py` for the SciPy check of volumes, starting fractions and discharge limits. The [paired-assay worksheet](../projects/frontiers/flow-inventory/ASSAY.md) has a Node.js cross-check at `python3 -B projects/frontiers/flow-inventory/check_sheet.py`. [Raw conductivity replay](../projects/frontiers/cold-electrolyte/REPRODUCE.md) · [Flow data](../projects/frontiers/flow-inventory/SOURCES.md) · [Grant search](../research/patents/solutions/)
 
 [Repository review and independent checks](../research/novelty/) · [Finite impedance proofs](../manuscripts/contact-band/) · [Sodium archive replay](../research/novelty/ageing_station/REPLAY.md)

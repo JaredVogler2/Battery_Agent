@@ -1,0 +1,169 @@
+\documentclass[11pt]{article}
+\input{style}
+\begin{document}
+\showtitle
+
+\section{Abstract}
+At a design temperature, a fitted curve can favour an electrolyte even when no observations there survive data processing. We reconstructed three analysis schemes for published lithium electrolyte measurements. For a nearly equimolar LiFSI and \LP{} blend at \Tc{-20}, the original fits favoured a solvent containing 7\,wt\% propylene carbonate by 0.729~\ms. After subsampling and filtering, the solvent without propylene carbonate led by 0.304~\ms{} on extrapolation from \Tc{-10}. Changing one selected reading at \Tc{0} could reverse this ranking. Across five salt mixtures, 21 of 36 readings without propylene carbonate and 1 of 26 with it fell below an exploratory threshold of 1.25~\ms. For six formulations, 170 of 228 possible three-reading selections spanned that threshold. None retained both sides after a proximity check. We derive a condition for this loss, bound the contrast under unknown grouping and propose reporting raw ranges, retained counts and temperature coverage. Preparation identities, phase behaviour and causal effects remain unresolved.
+
+\unitnote{\textbf{Keywords}\enspace Lithium electrolytes, ionic conductivity, low temperature, data filtering, measurement variability}
+
+\section{Introduction}
+A formulator choosing a liquid for cold operation may want to know both its typical conductivity and whether apparently identical mixtures sometimes conduct much less well. The two questions call for different evidence. A point on a smooth curve answers neither how many observations support it at that temperature nor how far apart those observations were.
+
+Yan and colleagues measured blended lithium salts in carbonate solvents and modelled their conductivity with the Liquid Electrolyte Composition Analysis (LECA) library.\cites{1} Fischer and colleagues released the lithium data alongside a sodium electrolyte study and compared ways of preparing the lithium inputs.\cites{2--5} Their public notebook for Fig.~S5 already shows separated cold readings and alternative fits for two compositions studied here. We ask how those choices change a \emph{comparison between formulations}, and what information a laboratory can retain before applying a filter.
+
+There are good reasons to inspect unusually low values. Carbon contact can change supercooling in carbonate electrolytes, and solvent composition influences the liquid range.\cites{6,7} Instrument response and handling can also vary. A rule that removes isolated values for regression can erase the reason to investigate a formulation. We evaluate this possibility without assigning a physical cause to any reading.
+
+\datapath{Review materials\quad \src{supplement.pdf}{Supplementary Information}\qquad
+\repo{Data, code and source checks}\qquad \src{literature.md}{Prior work}}
+
+\newpage
+\section{Results}
+\subsection{Two ranges of readings recur across five salt mixtures}
+Mixture A contains nominally 70/0/30 ethylene carbonate (EC), propylene carbonate (PC) and ethyl methyl carbonate (EMC) by solvent mass. In B the proportions are 63/7/30. Each pair has approximately the same mole fraction of lithium bis(fluorosulfonyl)imide (LiFSI) in the salt, with \LP{} supplying the balance. Total salt loadings were 0.872--0.909~\kgs{} of solvent and differed by at most 0.011~\kgs{} in a pair. These are existing measurements.\cites{1,3}
+
+\fig{readings}{\textbf{All 62 focal readings at \Tc{-20}.} LiFSI is the nominal molar share of salt. Each point is a conductivity measurement. Small vertical shifts separate nearby points. Ticks show the original fits (D1). The shaded region marks readings below the retrospective cutoff. The lowest reading in the panel, 0.574~\ms, occurred in B with 10\% LiFSI.}
+
+Across A, 21/36 readings fell below 1.25~\ms, compared with 1/26 across B. Every cutoff from 1.006 through 1.794~\ms{} gives the same 62 labels. With each salt share weighted equally, the mean rose from 1.435 to 2.147~\ms. Among observations above the cutoff it changed from 2.219 to 2.194~\ms. The overall difference is consistent with a change in the frequency of low readings (Supplementary Section S2).
+
+The split also appears without a conductivity cutoff. After omitting one extreme at each end, the largest ratio of adjacent sorted readings was 2.03--2.50 for A at \Tc{-20}. The largest among 69 other eligible formulations was 1.43. The same five A formulations ranked first through fifth at \Tc{-30} and \Tc{-10}. The temperatures come from the same archive.
+
+\newpage
+\subsection{A change in processing reverses the order of a solvent pair}
+We evaluated the three schemes in the public comparison by Fischer et al.\cites{2--5} D1 uses the original positive readings. D2 selects up to three readings per composition and temperature and omits \Tc{-30}. D3 applies two more checks to the reduced data. The first asks whether another reading lies within 0.10 on a base-ten logarithmic scale. The second tests agreement with an interim curve. The schemes address different data conditions. The choice to rank these pairs at \Tc{-20} is ours.
+
+\fig{reversal}{\textbf{The 50 mol\% LiFSI comparison.} (a) Direct support for the A curve at \Tc{-20} disappears in two steps. The horizontal positions show the archived values. (b) Estimates for A and B switch order between D2 and D3. The D3 estimate of 2.394 for A exceeds the largest of its six original values, 2.294~\ms. Values in this panel are also given in Table~S1.}
+
+D1 favoured B by 0.729~\ms{} and D2 by 0.480~\ms. D3 favoured A by 0.304~\ms. For A the three selected readings were 0.6805, 2.2113 and 2.2937~\ms. The low one lacked a close neighbour. The two higher ones exceeded the interim prediction of 1.4069~\ms{} by factors of 1.57 and 1.63, beyond the $10^{0.15}=1.413$ upper limit. The two rejections appear in the source notebook under formulation 132. The final fit used only temperatures from \Tc{-10} to \Tc{60}. All three readings for B survived at \Tc{-20}.
+
+The other four pairs in Fig.~1 favoured B under all three schemes. Of ten comparisons at higher EMC contents, three reversed between D1 and D2 and none between D2 and D3. Across 210 common fit groups, 640 of 21,945 pair orderings changed between D1 and D3, including near ties. D3 had three extrapolations. It gave 69 predictions outside the original ranges, compared with 88 for D1. These counts cannot establish which method is more accurate.
+
+\datapath{Evidence\quad \src{schemes.csv}{Focal estimates}\qquad\src{reversals.csv}{Fifteen comparisons}\qquad
+\src{support.csv}{All fit inputs and temperature ranges}\qquad\src{d3.csv}{Exclusions}}
+
+\newpage
+\subsection{The ranking depends on what remains at two temperatures}
+D2 and D3 also differ in the number of regression draws. To separate that issue from the exclusions, we computed the expected fitted log conductivity exactly for each retained set, then transformed it back to conductivity units. We held the observed exclusions fixed and varied which sets entered the final regression. This removes Monte Carlo variation in the final fit. It leaves the interim selection decisions intact.
+
+\fig{sensitivity}{\textbf{Two tests of the 50 mol\% comparison.} (a) Each cell uses one fixed set of survivors at \Tc{-20}, \Tc{-10} and \Tc{0}. Three denotes all selected readings, two the pair that passed the proximity check, zero the absence of direct support. B retains three throughout. (b) Ranges of A minus B after repeating D3 for every ordered three-of-six selection, grouped by the number of higher A readings selected at \Tc{-20}. Each of 20 subsets has six orders.}
+
+Keeping all three selected values at \Tc{-10} preserved B's advantage in every case, even if no value at \Tc{-20} remained. In these 12 cases the order reversed exactly when the lowest selected reading at \emph{each} of \Tc{-20} and \Tc{-10} was excluded. The choice at \Tc{0} changed the magnitude. Thus, a check for extrapolation alone would miss part of the sensitivity.
+
+For a second test we varied the ordered selection shared by the two six-reading formulations, following the source convention of resetting the sampling seed for equally sized groups. We held other input selections and the regression seeds fixed. In the 60 orders containing two or three higher A readings at \Tc{-20}, the final curve favoured A. In the other 60 it favoured B. Of 47 orders that left A without a direct measurement there, 23 favoured A. These overlapping cases give no probability of better performance. The pattern depends on using the same positions at each temperature. Changing one selected value for A at \Tc{0} alone could switch the order, even after averaging every regression draw at both stages (S10).
+
+\datapath{Evidence\quad \src{factorial.csv}{All 12 temperature combinations}\qquad\src{triples.csv}{All 120 selections}\qquad
+\src{priority.py}{Implementation and source comparisons}}
+
+\newpage
+\subsection{When three readings cannot preserve both sides}
+For a chosen threshold $c$, call a set \emph{mixed} if it contains at least one reading below $c$ and at least one at or above $c$. Let $L$ be the largest low observation and $H$ the smallest other observation. If $H/L>10^{0.10}$, no pair from opposite sides can pass the D3 proximity check together as neighbours. To keep observations on both sides, each side needs at least two readings. With at most three, this is impossible. A singleton exception in the source rule cannot preserve two sides.
+
+All six mixed formulations in the selected salt range satisfy this condition at \Tc{-20}. Their smallest $H/L$ is 2.026. Table~1 counts every possible subset, avoiding dependence on the particular draw used for Fig.~2.
+
+\begin{center}
+\begin{minipage}{.98\linewidth}
+\captionof{table}{\textbf{Subsets showing both sides of 1.25~\ms{} at \Tc{-20}.} The denominators count combinations of observed records within one formulation. The last column changes the selection size while keeping the same proximity check.}
+\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Mixture & LiFSI & Low / total & Three before & Three after & Four after\\
+\midrule
+A & 0\%   & 5/8 & 45/56 & 0/56 & 30/70\\
+A & 10\%  & 6/8 & 36/56 & 0/56 & 15/70\\
+A & 50\%  & 3/6 & 18/20 & 0/20 & 6/15\\
+A & 90\%  & 4/6 & 16/20 & 0/20 & 4/15\\
+A & 100\% & 3/8 & 45/56 & 0/56 & 30/70\\
+B & 10\%  & 1/6 & 10/20 & 0/20 & 0/15\\
+\midrule
+All & & 22/42 & 170/228 & 0/228 & 85/255\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+\end{center}
+
+Among 210 fit groups common to D1--D3, 14 had raw readings on both sides. D2 preserved both sides in ten sets, D3 in one. Within Table~1 the peer check can retain only low readings, only higher readings or no readings at all. The respective counts are 125, 96 and 7 triples. Even four readings leave both sides visible in only 85 of 255 subsets. The single low in B has no close peer even in the full set.
+
+This result has a boundary. Among mixed formulations outside the selected salt range, 16 of 113 triples in the primary collection and 16 of 40 in a second collection\cites{8,9} retained both sides. In all such cases the threshold fell close enough to a pair for the two sides to support each other. The second collection contains no matched high-EC replicate of Fig.~1.
+
+\subsection{Fit errors flag some of the same formulations}
+The 78 mass formulations correspond to 79 fit groups because one has conflicting mole amounts (S1). The six largest D1 errors flagged all six mixed sets. The six largest D3 errors flagged four, as did the six lowest D1 conductivities. We chose six retrospectively. Raw minima and maxima identify every mixed set directly.
+
+\newpage
+\subsection{How much could unknown sample identities change the result?}
+We cannot tell how many preparations contributed to any set of readings. Equal weighting of readings may give greater influence to repeatedly measured samples.\cites{10} We therefore asked what values the descriptive contrast could take if we put each formulation's records into unknown groups and gave those groups equal weight. Each reading appears once. We average the resulting five salt-specific contrasts equally. The bounds in Fig.~4 allow different groupings in different formulations.
+
+\fig{thresholds}{\textbf{The contrast depends on the cutoff and the grouping.} Positive values indicate fewer low readings for B. The dark line gives each reading equal weight within a formulation. Teal lines bound a single partition into groups. Shading extends the bounds to any tree of equally averaged subgroups. The dashed line marks 1.25~\ms. These are attainable limits at each cutoff. They do not give confidence intervals or specify how many preparations existed.}
+
+At 1.25~\ms{} the equal-salt contrast was 55.0 percentage points. With one unknown grouping layer the range was 16.33 to 80.00 points. With arbitrary nested averaging the range was 5.625 to 92.1875 points. A reduction in the weighted fraction of low readings survives even this last test. The individual comparison at 10\% LiFSI can reverse with a single layer. At a cutoff below the lowest A reading, only B can contribute a low reading.
+
+The corresponding mean conductivity difference, B minus A, was $+0.712$~\ms. A single layer allowed $+0.172$ to $+1.093$~\ms. Under unrestricted nesting the lower endpoint slipped just below zero ($-0.000334$~\ms). This mathematical limit gives one reading half the total weight within each formulation. It illustrates how the conclusion depends on the quantity being compared.
+
+These calculations change the weights on observed records. They cannot account for missing preparations, a systematic offset between runs, or differences in thermal exposure. They apply to the mean of the low-reading indicators. The proportion of physical samples that would fail a test remains unknown.
+
+\datapath{Evidence\quad \src{grouping.csv}{Grouping limits}\qquad\src{thresholds.csv}{Every threshold interval}\qquad
+\src{test_grouping.py}{Independent enumeration}}
+
+\newpage
+\section{Discussion}
+\subsection{What to report before choosing a liquid}
+The comparison at 50 mol\% LiFSI shows how two reasonable questions can lead to different rankings. D3 yields a smooth curve after removing discordant values. For a laboratory interested in intermittent low conductivity, the discarded values are precisely the ones that need a sample-history check. The data cannot determine which reading best represents a future preparation.
+
+A minimal reporting change requires no modification to a fitted model. For each formulation and temperature, save the original count, minimum, second smallest, second largest and maximum before filtering. Also retain the count, reasons for exclusion and fitted temperature interval after filtering. For a selected cutoff, publish the raw and retained counts below it. A laboratory can then distinguish an isolated event from a repeated split and identify an extrapolation. Full readings, metadata and spectra should remain available for review.
+
+That distinction matters even for an ideal classifier. If a single label must represent every reading of each formulation in the selected range, at least 14 of 497 observed labels must disagree with it. A rule that misses no lows must flag at least 20 higher readings too. These are limits of the requested summary on this dataset. A mixed-set warning asks a different, answerable question. It identifies which formulations warrant investigation.
+
+\subsection{Chemical and experimental limits}
+The apparent advantage of B depends on the solvent constraint. Replacing one tenth of the EC mass with PC at 50 or 70~wt\% EMC changed the equal-salt mean by only $+0.009$ or $+0.002$~\ms. Neither comparison series contained any low reading. With \LP{} alone the 30/0/70 blend gave a median of 2.605~\ms{} at \Tc{-20}, compared with 2.017 for B, at different salt loadings. These comparisons do not support a universal PC recommendation.
+
+All five A formulations occur together in the source file before B. Their within-formulation variability at \Tc{20} is also greater in all five pairs. File order need not reflect time, but an unrecorded difference in lot, station, calibration or handling could explain part of the contrast. The chemistry itself has ample precedent.\cites{6,7,11} A liquidus calculation in a simpler EC/EMC/\LP{} system cannot predict the influence of PC or LiFSI.\cites{12} Conductivity alone cannot establish crystallisation.\cites{13}
+
+\subsection{Two experiments with different purposes}
+First recover preparation, station and thermal-history records. To test the ranking, compare A and B at 50 mol\% LiFSI and a common 0.90~\kgs. Lock predictions on development blocks and assess them against independent preparations at \Tc{-20}.
+
+To test the solvent hypothesis separately, compare A, B and a 63/0/37 EC/PC/EMC dilution control with \LP{} alone (S8--S9). A similar benefit from dilution would weaken the case for PC specifically. Carbon-contact, time and phase measurements, a second platform and cell tests would be needed before recommending cold-weather use.
+
+\newpage
+\section{Methods}
+\subsection{Scope and record units}
+We used the lithium table from the Fischer deposit and the composition and fit records that accompany it.\cites{1--5} We retained all 10,938 conductivities, including 41 nonpositive values, for provenance. We converted S/cm to \ms{} and inverse temperature to Celsius as $1000/\beta-273.15$. There were 210 distinct mass vectors. The selected range of 0.80--1.20~\kgs{} of combined solvent contained 497 observations at \Tc{-20} across 78 vectors. These values were positive. For the comparison collection\cites{8,9} we converted 5,035 measurements and retained experiment identifiers. Supplementary Section S1 gives the matching criteria and one mass-to-mole inconsistency outside the focal comparison.
+
+All decisions concerning solvent pairs, target temperature, salt interval, cutoff and diagnostics followed exploration of the archive. We present no confirmatory significance test of the empirical contrasts. At each temperature we use the multiset of reported readings. For a repeated gap we sort the positive observations $v_1\leq\ldots\leq v_n$ and take the largest $v_{i+1}/v_i$ over $2\leq i\leq n-2$ for $n\geq4$. The threshold analysis uses all observations, including extremes.
+
+\subsection{Reconstruction and perturbation}
+Following the archived notebooks, we grouped by the reported mole amounts, sampled one reading per temperature for each curve and fitted a quadratic in inverse temperature to log conductivity. Regression coefficients were averaged over 200 draws for D1 and D2, and 50 for the D3 interim and final steps. The D3 interim curve used the reduced data before proximity filtering. Its absolute log residual had to be below 0.15 for a peer survivor to enter the final fit. We used the saved zero-removal result for the initial density screen. We reproduced the D1 coefficients and checked the alternatives against published notebook outputs (S3).
+
+For Fig.~3a we fixed the surviving sets and used the linearity of least squares in the response. At each setpoint we substituted the mean log conductivity, giving the expectation of the fitted log value. For Fig.~3b we repeated the paired selection, screening and fitting with the same three ordered file positions at every included temperature in both formulations. The other selections were fixed. Sections S4--S6 give the sensitivity calculations, exact counts and proofs.
+
+\subsection{Research tools and oversight}
+OpenAI Codex (GPT-6) and parallel AI agents contributed substantially to question selection, literature searches, derivations, programming, interpretation and drafting. The numeric results come from deterministic analysis and seeded regression code. No new measurements were generated. Prospective human authors must independently assess the evidence and take responsibility for any submitted version. This document is for review.
+
+\newpage
+\section{Data and code availability}
+\small
+The original measurements, notebooks and LECA code are available in refs.~3--5 and 9. The \repo{review package} contains the converted measurements, analysis scripts, figures, proposed experiment and checksums. The primary data carry an MIT notice. The Rahmanian data and the v0.1.2 notebook release carry CC BY 4.0 notices. Attribution and modifications accompany the extracts. The public working directory is
+\par{\footnotesize\url{https://github.com/JaredVogler2/Battery_Agent/tree/main/manuscripts/cold-electrolyte}}\par
+
+\section{Declarations}
+Authorship, contributions, competing interests, funding and acknowledgements await confirmation by the human contributors. No source investigator has endorsed this draft. The proposed experiment has no recorded results.
+
+\section{References}
+\begingroup
+\setlength{\parskip}{0pt}
+\begin{list}{\arabic{enumi}.}{\usecounter{enumi}\setlength{\leftmargin}{18pt}\setlength{\labelsep}{5pt}\setlength{\itemsep}{4pt}\setlength{\parsep}{0pt}}
+\item Yan, P. et al. \doi{10.1039/D3TA06249J}{Non-aqueous battery electrolytes: high-throughput experimentation and machine learning-aided optimization of ionic conductivity}. \emph{J. Mater. Chem. A} \textbf{12}, 19123--19136 (2024).
+\item Fischer, M. et al. \doi{10.1039/D6DD00149A}{Unlocking a shortcut: acceleration of non-aqueous electrolyte development by active machine learning for sodium-based batteries}. \emph{Digital Discovery} \textbf{5}, 3740--3755 (2026).
+\item Fischer, M. et al. Data for \emph{Unlocking a shortcut}. Lithium subset. Zenodo \doi{10.5281/zenodo.18429013}{10.5281/zenodo.18429013} (2026).
+\item \emph{Active machine learning for sodium-based batteries}. Software and notebooks, \doi{10.5281/zenodo.19184274}{v0.1.1} and \doi{10.5281/zenodo.20748573}{v0.1.2}. Zenodo 19184274 and 20748573 (2026).
+\item Martin, H. \& Fischer, M. LECA, v0.0.2. Zenodo \doi{10.5281/zenodo.20703019}{10.5281/zenodo.20703019} (2026).
+\item Ding, S. P. et al. \doi{10.1149/1.1392579}{Diminution of supercooling of electrolytes by carbon particles}. \emph{J. Electrochem. Soc.} \textbf{146}, 3974--3980 (1999).
+\item Ding, M. S., Li, Q., Li, X., Xu, W. \& Xu, K. \doi{10.1021/acs.jpcc.7b03306}{Effects of solvent composition on liquid range, glass transition, and conductivity of electrolytes of a (Li, Cs)PF\textsubscript{6} salt in EC-PC-EMC solvents}. \emph{J. Phys. Chem. C} \textbf{121}, 11178--11183 (2017).
+\item Rahmanian, F. et al. \doi{10.1038/s41597-023-01936-3}{Conductivity experiments for electrolyte formulations and their automated analysis}. \emph{Sci. Data} \textbf{10}, 43 (2023).
+\item Rahmanian, F. et al. Dataset of 5035 conductivity experiments for lithium-ion battery electrolyte formulations at various temperatures. Zenodo \doi{10.5281/zenodo.7244939}{10.5281/zenodo.7244939} (2022).
+\item Williamson, J. M., Datta, S. \& Satten, G. A. \doi{10.1111/1541-0420.00005}{Marginal analyses of clustered data when cluster size is informative}. \emph{Biometrics} \textbf{59}, 36--42 (2003).
+\item Li, Q. et al. \doi{10.1021/acsami.7b04099}{Wide-temperature electrolytes for lithium-ion batteries}. \emph{ACS Appl. Mater. Interfaces} \textbf{9}, 18826--18835 (2017).
+\item Self, J. \& Bergstrom, H. K. \doi{10.1021/acs.jpclett.3c03169}{Hypoeutectic liquid--solid phase diagrams for ternary lithium-ion battery electrolytes}. \emph{J. Phys. Chem. Lett.} \textbf{15}, 416--421 (2024).
+\item Cheong, D. S. et al. \doi{10.1002/adma.202512268}{Lithium-ion conduction through frozen phase of organic electrolytes for lithium batteries}. \emph{Adv. Mater.} \textbf{38}, e12268 (2026).
+\end{list}
+\endgroup
+\end{document}

@@ -1,0 +1,200 @@
+Command run from the repository root, with INPUTS set to the pinned Zenodo files' directory
+python3 -B manuscripts/cold-electrolyte/reproduce.py --tests --originals "$INPUTS"
+
+Checking audit.py
+Checked focal.csv 62 rows
+Checked screen.csv 10 rows
+Checked tolerance.csv 6 rows
+Checked ranking.csv 78 rows
+Checked rules.csv 10 rows
+Checked tradeoffs.csv 64 rows
+Checked thresholds.csv 63 rows
+Checked subsets.csv 94 rows
+
+Checking grouping.py
+Checked grouping bounds for 62 observations, 10 recipes and 5 salt pairs.
+
+Checking planning.py
+Checked 36 fixed-risk scenarios.
+Necessary conditions for 80% acceptance. B risk at most 0.006179, each joint win probability at least 0.271330.
+
+Checking factorial.py
+Checked all 12 conditional regressions for the 50 mol% LiFSI pair.
+
+Checking test_electrolyte.py
+test_absolute_failure_guard (__main__.TestCalculations.test_absolute_failure_guard) ... ok
+test_equilibrium (__main__.TestCalculations.test_equilibrium) ... ok
+test_exhaustive_correspondence (__main__.TestCalculations.test_exhaustive_correspondence) ... ok
+test_path_counts (__main__.TestCalculations.test_path_counts) ... ok
+test_proposed_decision (__main__.TestCalculations.test_proposed_decision) ... ok
+test_counts_and_salt_pairs (__main__.TestData.test_counts_and_salt_pairs) ... ok
+test_fits_and_challenges (__main__.TestData.test_fits_and_challenges) ... ok
+test_integrity_errors (__main__.TestData.test_integrity_errors) ... ok
+test_marginal_separation_and_normalization (__main__.TestData.test_marginal_separation_and_normalization) ... ok
+test_pinned_tables (__main__.TestData.test_pinned_tables) ... ok
+test_substitution_elsewhere (__main__.TestData.test_substitution_elsewhere) ... ok
+test_unrestricted_loadings (__main__.TestData.test_unrestricted_loadings) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.190s
+
+OK
+Checked 1589 rows in classification.csv
+Checked 12 rows in transfer.csv
+Checked 78 rows in recipes.csv
+Checked 25 rows in allocation.csv
+Checked 6 rows in contrasts.csv
+Checked 2888 rows in gaps.csv
+Checked 3190 rows in absolute_gaps.csv
+Checked 15 rows in backgrounds.csv
+Checked 38 rows in margins.csv
+Checked 74 rows in replicates.csv
+Checked 211 rows in fits.csv
+Checked 237 rows in pairings.csv
+Checked 78 rows in resampling.csv
+Checked 5 rows in persistence.csv
+Checked 3 rows in normalization.csv
+Checked 16 rows in equilibrium.csv
+Checked 12 rows in activity_targets.csv
+Checked 30 rows in planning.csv
+Checked 6 rows in joint.csv
+Checked 108 rows in pilot_template.csv
+
+Checking article tests
+test_adverse_perturbations (test_audit.ArchiveTests.test_adverse_perturbations) ... ok
+test_all_subsets_against_logarithmic_rule (test_audit.ArchiveTests.test_all_subsets_against_logarithmic_rule) ... ok
+test_peer_special_cases (test_audit.ArchiveTests.test_peer_special_cases) ... ok
+test_ranking_and_optimal_errors (test_audit.ArchiveTests.test_ranking_and_optimal_errors) ... ok
+test_three_and_four_reading_counts (test_audit.ArchiveTests.test_three_and_four_reading_counts) ... ok
+test_threshold_endpoints (test_audit.ArchiveTests.test_threshold_endpoints) ... ok
+test_decimal_limits (test_audit.PlanTests.test_decimal_limits) ... ok
+test_endpoint_limits (test_audit.PlanTests.test_endpoint_limits) ... ok
+test_joint_probability_against_brute_force (test_audit.PlanTests.test_joint_probability_against_brute_force) ... ok
+test_pass_rule_when_b_has_no_events (test_audit.PlanTests.test_pass_rule_when_b_has_no_events) ... ok
+test_extremes_are_sufficient (test_audit.ReportTests.test_extremes_are_sufficient) ... ok
+test_invalid_records (test_audit.ReportTests.test_invalid_records) ... ok
+test_strict_boundary_and_decimals (test_audit.ReportTests.test_strict_boundary_and_decimals) ... ok
+test_boundary_inputs (test_grouping.GroupingTests.test_boundary_inputs) ... ok
+test_csv (test_grouping.GroupingTests.test_csv) ... ok
+test_labelled_partitions_and_nested_choices (test_grouping.GroupingTests.test_labelled_partitions_and_nested_choices) ... ok
+test_sharp_low_interval (test_grouping.GroupingTests.test_sharp_low_interval) ... ok
+test_context (test_sources.Checks.test_context) ... ok
+test_pins (test_sources.Checks.test_pins) ... ok
+test_projection_and_swap (test_sources.Checks.test_projection_and_swap) ... ok
+test_scheme_agreement (test_sources.Checks.test_scheme_agreement) ... ok
+test_selection_coverage (test_sources.Checks.test_selection_coverage) ... ok
+test_survivors (test_sources.Checks.test_survivors) ... ok
+test_do_not_score (test_holdout.Holdout.test_do_not_score) ... ok
+test_exact_margin_and_reverse (test_holdout.Holdout.test_exact_margin_and_reverse) ... ok
+test_held_pairs (test_holdout.Holdout.test_held_pairs) ... ok
+test_lock_keys (test_holdout.Holdout.test_lock_keys) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 5.885s
+
+OK
+Verified data.zip 913859490f6d4fc3c0c74b57bd96445fa25a3b55ba575f5936998fab1ba77612
+Verified Conductivtiy_experiment.csv 22b3445590b2d3a5c3ce48c9f784ca8af795dc66181eb0efc347efe31849c994
+Verified TibMont/active-machine-learning-for-sodium-based-batteries-v0.1.2.zip 5c0fbca63edfcf4b50aba498daf0029297d429179d60b4437288236e62516166
+
+Checking extract.py
+curves.csv de09167b8fafdb93bf34ecbf902128b2173ec576e0e4ee8218f164c047edb1ed
+sodium_scope.csv 0207a63985d539128a7a7937dab34a948eaf707a290801edd5ecbbacb34e3618
+published_fits.csv f975ad90f9ebaefa2aa574a77f6014ca22715e35831aa0785dd4c2415927c243
+Both deposits verified, 15,973 readings.
+
+Checking independent.py
+Li: 1085 blocks, 210 mass recipes, 211 mass-plus-mmol recipes.
+LiFSI mass and mmol disagree on lines 4532–4551 of one mass recipe.
+Rahmanian: 504 experiment IDs, 109 mass recipes, 5035 cell constant / R checks.
+PC 0% low/total at 0, 10, 50, 90, 100 mol% LiFSI: 5/8 6/8 3/6 4/6 3/8
+  +20 °C within-recipe sample CV range 2.10% to 7.13%
+  +60 °C within-recipe sample CV range 2.16% to 4.68%
+PC 7% low/total at 0, 10, 50, 90, 100 mol% LiFSI: 0/4 1/6 0/6 0/4 0/6
+  +20 °C within-recipe sample CV range 0.85% to 1.69%
+  +60 °C within-recipe sample CV range 0.41% to 1.67%
+Focus = five controls. For untrimmed subzero comparisons also include the PC recipe with 10 mol% LiFSI.
+-30 °C, divide by κ(40)=False, trim=False, n=78: control ranks [2, 3, 4, 5, 6], PC 10 mol% LiFSI rank 1, focus range 3.0432–6.4277, other max 1.6341
+-30 °C, divide by κ(40)=False, trim=True, n=74: control ranks [1, 2, 3, 4, 5], PC 10 mol% LiFSI rank 45, focus range 3.0432–4.0345, other max 1.6341
+-20 °C, divide by κ(40)=False, trim=False, n=78: control ranks [2, 3, 4, 5, 6], PC 10 mol% LiFSI rank 1, focus range 2.0264–3.4283, other max 1.4287
+-20 °C, divide by κ(40)=False, trim=True, n=74: control ranks [1, 2, 3, 4, 5], PC 10 mol% LiFSI rank 38, focus range 2.0264–2.4956, other max 1.4287
+-10 °C, divide by κ(40)=False, trim=False, n=78: control ranks [1, 3, 4, 5, 6], PC 10 mol% LiFSI rank 2, focus range 1.6253–1.9269, other max 1.2888
+-10 °C, divide by κ(40)=False, trim=True, n=74: control ranks [1, 2, 3, 4, 5], PC 10 mol% LiFSI rank 23, focus range 1.6253–1.9269, other max 1.2888
+  0 °C, divide by κ(40)=False, trim=False, n=78: control ranks [1, 2, 3, 4, 5], PC 10 mol% LiFSI rank 7, focus range 1.2431–1.3922, other max 1.1961
+  0 °C, divide by κ(40)=False, trim=True, n=74: control ranks [1, 2, 3, 4, 6], PC 10 mol% LiFSI rank 18, focus range 1.0503–1.3922, other max 1.1961
+-20 °C, divide by κ(40)=True, trim=False, n=78: control ranks [2, 3, 4, 5, 6], PC 10 mol% LiFSI rank 1, focus range 2.1030–3.3292, other max 1.4158
+-20 °C, divide by κ(40)=True, trim=True, n=74: control ranks [1, 2, 3, 4, 5], PC 10 mol% LiFSI rank 27, focus range 2.1030–2.5854, other max 1.4158
+Removing the sole nonmonotonic Li trace in range gives 20/35 vs 1/26.
+Li, gravimetric: n=497, recipes=78, TP FN FP TN=(22, 0, 0, 475)
+Li, reported mmol: n=495, recipes=78, TP FN FP TN=(22, 0, 0, 473)
+Rahmanian: n=60, recipes=21, TP FN FP TN=(0, 0, 12, 48)
+Rahmanian, increasing only: n=41, recipes=20, TP FN FP TN=(0, 0, 3, 38)
+Rahmanian in range: 11 recipes with flags, maximum EC 40.47% of solvent.
+Li κ(−20)/κ(40) low maximum 0.086115, other minimum 0.140077.
+
+Checking replay.py
+10938 rows, 41 nonpositive, 211 groups, 210 retained
+Temperature grids before the fit cutoff Counter({(-30, -20, -10, 0, 10, 20, 30, 40, 50, 60): 200, (-20, -10, 0, 10, 20, 30, 40, 50, 60): 6, (-30, -20, -10, 0, 10, 20, 25, 26, 27, 30, 40, 50, 60, 70): 5})
+Max differences in S0, S1, S2, log(MAE) [1.77635684e-15 3.99333344e-15 6.13398221e-15 4.17443857e-14]
+row  FSI%     logMAE   rank      fit   nearest gap     lower     upper
+ 70   0.00  -2.834076    3   1.126451   0.253749   0.872703   2.011145
+ 71  10.14  -3.007992    8   0.996682   0.110917   0.885765   1.794924
+ 73  50.10  -2.682823    1   1.298099   0.412020   0.886079   2.211267
+ 75  89.76  -2.818706    2   1.374563   0.368645   1.005919   2.366933
+ 77 100.00  -2.932148    6   1.700316   0.609999   0.999014   2.310315
+ 72   0.00  -5.167311  139   1.985447   0.027679        nan   2.013127
+ 74  10.06  -3.228993   12   1.606104   0.361238   0.573858   1.967342
+ 76  49.82  -5.080750  122   2.026999   0.002171        nan   2.029170
+ 78  89.81  -5.188317  146   2.416897   0.006151   2.410746   2.443057
+ 79 100.00  -5.073017  120   2.432132   0.014948   2.417184   2.449949
+
+Checking d3.py
+Verified 6220 draws, 22 nonpositive, 596 at −30, 47 peer and 10 fit removals.
+Checked both 211-formulation fit series and the four S5 panels.
+At −20 °C after D3: 9/9 low in A, 0/14 in B, no Y053 observations remain.
+
+Checking checkfits.py
+Verified both SHA-256 hashes, 210 published D1 fits and all 633 support rows.
+Maximum differences from support.csv were 4.996e-12 mS/cm and 4.9578e-12 in log error.
+Minimum log10 distances from the peer and residual cutoffs were 0.000682948 and 0.000893421.
+At -20 C, Y058 minus Y053 in D1, D2 and D3 was +0.728900, +0.480066, -0.303941 mS/cm.
+The smallest pair gap within any scheme was 5.3194306e-05 mS/cm among common fits.
+D1 to D3 changed 640/21945 pair orders, or 637/21528 excluding both Y016 groups.
+
+Checking priority.py
+Notebook and stored figure hashes confirmed
+S5 ID 57 = Y131. Unique by rounded labels and plotted feature sum.
+S5 ID 62 = Y052. Unique by rounded labels and plotted feature sum.
+S5 ID 163 = Y055. Unique by rounded labels and plotted feature sum.
+S5 ID 180 = Y044. Unique by rounded labels and plotted feature sum.
+Matched all 10 residual-screen exclusions
+Matched D1 archived curves, 27 summary numbers and 36 plotted coefficients
+120 paired ordered selections verified, 60 favor each fitted curve
+
+Checking support.py
+Matched all 10 residual-screen exclusions
+Matched D1 archived curves, 27 summary numbers and 36 plotted coefficients
+Checked support.csv
+Checked reversals.csv
+Checked context.csv
+
+Checking setpoint.py
+Matched all 10 residual-screen exclusions
+A positions changed at -20 | A higher 102 of 120
+A positions changed at -10 | A higher 78 of 120
+A positions changed at 0 | A higher 60 of 120
+
+Checking averaged.py
+A positions changed at all temperatures | A higher 200 of 400
+A positions changed at -20 | A higher 16 of 20
+A positions changed at -10 | A higher 13 of 20
+A positions changed at 0 | A higher 10 of 20
+A positions changed at 10 | A higher 20 of 20
+A positions changed at 20 | A higher 20 of 20
+A positions changed at 30 | A higher 20 of 20
+A positions changed at 40 | A higher 20 of 20
+A positions changed at 50 | A higher 20 of 20
+A positions changed at 60 | A higher 20 of 20
+All 580 cases agree with rational projection weights.
+
+All requested checks passed.
