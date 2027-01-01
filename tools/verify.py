@@ -65,6 +65,10 @@ print(f"Checked {len(claims)} claim records, relative Markdown paths and {len(fi
 
 if args.all:
     subprocess.run([sys.executable,'-B',str(root/'projects/frontiers/verify.py')],check=True,cwd=root)
+    subprocess.run([sys.executable,'-B',str(root/'projects/frontiers/flow-inventory/lp_check.py')],
+                   check=True,cwd=root,env=dict(os.environ,OPENBLAS_NUM_THREADS='1'))
+    subprocess.run([sys.executable,'-B',str(root/'projects/frontiers/flow-inventory/check_sheet.py')],
+                   check=True,cwd=root)
     subprocess.run([sys.executable,'-B',str(root/'research/novelty/check.py')],check=True,cwd=root)
     particle=root/'manuscripts/particle-resistance'
     for script in ('windows.py','test_windows.py'):
@@ -74,7 +78,8 @@ if args.all:
     wash=root/'manuscripts/tungsten-balance'
     subprocess.run([sys.executable,'-B',str(wash/'reproduce.py'),'--tests'],check=True,cwd=root)
     tungsten=root/'projects/frontiers/oxygen/validation/redox/tungsten'
-    for script in ('test_models.py','review/periodic.py','review/quartet.py','review/test_review.py'):
+    # Frontiers runs both tungsten unittest suites. Check their reference tables here.
+    for script in ('review/periodic.py','review/quartet.py'):
         subprocess.run([sys.executable,'-B',str(tungsten/script)],check=True,cwd=tungsten)
     contact=root/'manuscripts/contact-band/dispersion'
     for script in ('test_envelope.py','audit/sturm.py','audit/checks.py'):

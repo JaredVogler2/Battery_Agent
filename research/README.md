@@ -1,5 +1,7 @@
 # Research and disclosure workflow
 
+**[F21 and F22 · 1 January 2027](../projects/frontiers/advances/)** · [Cold conductivity](../projects/frontiers/cold-electrolyte/) · [Flow-cell limits](../projects/frontiers/flow-inventory/) · [U.S. grant comparisons](patents/solutions/). Includes new analyses of published records and two experiments for independent laboratories.
+
 [Public reports, reviews and calculations](artifacts/) · [Engineering proposals](artifacts/8eb7f62c/PRIVATE-REVIEW.md)
 
 The program seeks advances that improve batteries in practice. A useful outcome can be a validated design, a publishable measurement method, a reusable benchmark or a result that rules out a costly design choice.

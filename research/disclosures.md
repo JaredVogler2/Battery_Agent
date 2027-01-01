@@ -1,4 +1,4 @@
-# Public disclosure inventory · updated 28 December 2026
+# Public disclosure inventory · updated 1 January 2027
 
 GitHub reported public visibility for JaredVogler2/Battery_Agent on the review date. These are repository milestones. Commit dates are not independently verified first-publication dates, conception dates or proof of priority. Check hosting history, earlier presentations, prior repositories and third-party sources with counsel before relying on dates.
 
@@ -78,5 +78,6 @@ GitHub reported public visibility for JaredVogler2/Battery_Agent on the review d
 | F11–F15 · 28 December 2026 | [Instrument and materials proposals](../projects/frontiers/round-three.md) · [Patent screen](patents/) | Public release of the five proposed tests, named materials, software, quantitative design assumptions, counterexamples, and preliminary claim comparisons. No filing. |
 | F16–F20 · 28 December 2026 | [Five validation studies](../projects/frontiers/round-four.md) · [Related claims](patents/international/) | Recovery times, control and measurement concepts, processing and material hypotheses, model results, software and tests |
 | Repository review · 28 December 2026 | [Cross-project calculations](novelty/) · [Electrical tests](../manuscripts/contact-band/) | Public reviews, timing proofs, original counterexamples and analyses of published data. See the individual source notices. |
+| F21 and F22 · 1 January 2027 | [Studies, brief and experiments](../projects/frontiers/advances/) · [Grant comparisons](patents/solutions/) | Electrolyte gap analysis, secondary data extracts, experimental designs, flow inventory and reversal bounds, controls and software. Measurements remain attributable to the source investigators. |
 
 Public disclosure can affect filing options, which vary by jurisdiction. See [EPO guidance on absolute novelty](https://www.epo.org/en/legal/guidelines-epc/2025/g_vi_1.html) and [USPTO guidance on exceptions](https://www.uspto.gov/web/offices/pac/mpep/s2153.html). Do not assume a grace period applies. A scientific result, an inventive contribution and a patent claim require separate assessments.

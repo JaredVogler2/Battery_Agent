@@ -1,4 +1,8 @@
-# Five battery proposals compared with U.S. grant claims
+# Battery proposals compared with U.S. grant claims
+
+**[F21 and F22 · Cold electrolytes and flow-battery measurements](solutions/)** · 1 January 2027. Separate first-claim search and source comparisons.
+
+## Five earlier battery proposals
 
 **[Read the expanded claim and literature review](international/)** for applications, dependent claims, direct source checks and the revised assessment of the five experiments. The study below preserves the earlier first-claim search.
 

@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Flow battery · Pre-discharge check</title>
+<style>
+* {box-sizing:border-box}
+:root {--paper:#faf9f4;--ink:#122d45;--muted:#455e70;--teal:#006f68;--rust:#a54716;--line:#c9d5d8;--mint:#e1f3eb}
+body {margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main {max-width:1080px;margin:auto;padding:36px 32px}
+header,footer,.line,.mrow {display:flex;align-items:center;justify-content:space-between;gap:12px}
+header {padding-bottom:15px;border-bottom:1px solid var(--line)}
+.tag, header, .kicker {font-size:12px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}
+.tag {color:var(--muted)}
+h1,h2,p,dl,dd,h3 {margin:0}
+h1,h2,.big {font-family:Georgia,'Liberation Serif',serif;line-height:1.09}
+h1 {font-size:clamp(35px,4.6vw,52px);letter-spacing:-.03em;margin:28px 0 12px}
+h2 {font-size:25px;margin-bottom:13px}
+.lead {max-width:820px;color:var(--muted);font-size:17px}
+.grid {display:grid;grid-template-columns: .95fr 1.1fr;gap:24px;margin:26px 0 22px;align-items:start}
+form {padding:20px 6px 0 0}
+.result {padding:24px 25px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:3px;box-shadow:0 3px 9px #122d4505}
+.result[data-state=excluded] {border-top-color:var(--rust)}
+.result[data-state=inconsistent],.result[data-state=invalid] {border-top-color:var(--ink)}
+label {font-size:14px;font-weight:650;display:block}
+input,select,button {font:inherit;box-sizing:border-box;max-width:100%;color:inherit;border-radius:5px;border:1px solid #94a8ae;background:white}
+input,select {width:100%;padding:9px 10px;margin-top:5px}
+input {font-weight:600;color:var(--ink);font-size:18px}
+select {font-weight:500}
+:focus-visible {outline:3px solid #d99147;outline-offset:2px}
+.inputs {display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.help, .minor,footer {font-size:13px;color:var(--muted)}
+.presets {display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+button {font-size:13px;padding:8px 11px;font-weight:600;cursor:pointer;background:transparent}
+button:hover,.selected {border-color:var(--teal);color:var(--teal);background:var(--mint)}
+#exampleNote {margin-top:8px}
+.examples {margin-top:20px;padding-top:15px;border-top:1px solid var(--line)}
+.big {font-weight:700;font-size:49px;letter-spacing:-.03em;line-height:1.2}
+.unit {font-size:22px;margin-left:5px;color:var(--muted)}
+#status {font-size:18px;font-weight:700;color:var(--teal);margin:4px 0}
+[data-state=excluded] #status {color:var(--rust)}
+[data-state=invalid] #status,[data-state=inconsistent] #status {color:var(--ink)}
+#reason {font-size:14px;color:var(--muted)}
+#extra {font-size:13px;margin:10px 0 0;color:var(--rust);font-weight:550}
+hr {border:0;border-top:1px solid var(--line);margin:18px 0}
+.mrow {font-size:14px;margin-top:12px;align-items:baseline}
+.track {height:10px;width:100%;margin:6px 0 1px;background:#edf1f2;position:relative;border-radius:1px}
+.track::before {content:"";position:absolute;top:-4px;bottom:-4px;left:66.66667%;width:2px;background:var(--ink)}
+.meter {background:#98b6b3;height:100%}
+.meter.primary {background:var(--teal)}
+[data-state=excluded] .meter.primary {background:var(--rust)}
+#outcome {margin-bottom:8px}
+#capnote {font-size:13px;color:var(--muted);margin-top:14px}
+.scale {margin-top:9px;font-size:12px;display:flex;color:var(--muted);justify-content:space-between;position:relative}
+.scale b {position:absolute;left:66.66667%;transform:translateX(-50%);color:var(--ink);white-space:nowrap}
+details {border-top:1px solid var(--line);padding:14px 0}
+summary {font-size:15px;font-weight:650;cursor:pointer}
+details p {margin-top:12px;font-size:14px;max-width:850px}
+a {color:var(--teal);font-weight:600}
+footer {padding-top:10px;flex-wrap:wrap}
+noscript {display:block;color:var(--rust);font-weight:bold}
+@media(max-width:810px){main{padding:24px 18px}.grid{grid-template-columns:minmax(0,1fr);margin-top:16px}
+form{padding-right:0}.result{padding:19px}h1{font-size:36px}.lead{font-size:16px}header,.tag{font-size:10px}
+input,select{font-size:16px}select{padding:9px 5px}.inputs{gap:10px}label{font-size:13px}}
+@media(max-width:520px){.tag .subtag{display:none}.presets{display:grid;grid-template-columns:repeat(2,1fr)}
+header{gap:4px}.tag{white-space:nowrap}h1{margin-top:22px}}
+@media print{body,main{background:white;font-size:12px}main{padding:0}.grid{grid-template-columns:1fr 1fr;gap:14px}
+h1{font-size:29px}.examples{display:none}details{break-inside:avoid}.result{box-shadow:none}}
+</style>
+</head>
+<body>
+<main>
+<header><span>Battery Agent &nbsp; / &nbsp; F22</span><span class="tag"><span class="subtag">Research worksheet &nbsp; · &nbsp; </span>01 Jan 2027</span></header>
+<h1>Can this run still deliver 100 mAh?</h1>
+<p class="lead">Use both liquid samples at the instant the current reverses. This test can rule out a discharge target for the proposed 36.1% starting fill. It cannot guarantee capacity.</p>
+<noscript>Enable JavaScript in a local browser to use this worksheet.</noscript>
+<div class="grid">
+<form id="assays" autocomplete="off">
+  <h2>Oxidation at reversal</h2>
+  <label>Counter loop and enforced oxidation limits
+    <select id="volume">
+      <option value="55">55 mL &nbsp; · &nbsp; 6.6–93.4% &nbsp; · &nbsp; Flow test</option>
+      <option value="52.5">52.5 mL &nbsp; · &nbsp; 5–95% &nbsp; · &nbsp; Base model</option>
+    </select>
+  </label>
+  <div class="inputs">
+    <label>Working side (%)<input id="working" type="number" min="0" max="100" step="any" inputmode="decimal" value="50" required></label>
+    <label>Counter side (%)<input id="counter" type="number" min="0" max="100" step="any" inputmode="decimal" value="24.75" required></label>
+    <label>Working error (± points)<input id="ew" type="number" min="0" max="100" step="any" inputmode="decimal" value="1" required></label>
+    <label>Counter error (± points)<input id="ec" type="number" min="0" max="100" step="any" inputmode="decimal" value="1" required></label>
+  </div>
+  <p class="help">Enter the percentage of mediator present as ferricyanide in each complete loop. Use absolute error limits including sampling and timing uncertainty.</p>
+  <div class="examples">
+    <p class="kicker">Try an illustrative case</p>
+    <div class="presets">
+      <button type="button" data-preset="50,24.75,1">Paired limit</button>
+      <button type="button" data-preset="50,24.75,2">Wider error</button>
+      <button type="button" data-preset="60,25,1">Open</button>
+      <button type="button" data-preset="40,15,1">Conflict</button>
+    </div>
+    <p class="minor" id="exampleNote">Hypothetical inputs for the 55 mL design.</p>
+  </div>
+</form>
+<section class="result" id="panel" aria-live="polite" aria-atomic="true">
+  <p class="kicker">Joint upper bound</p>
+  <div id="outcome"><strong class="big" id="bound">—</strong><span class="unit" id="unit">mAh</span></div>
+  <div id="status">Waiting for readings</div>
+  <p id="reason"></p><p id="extra" hidden></p>
+  <div id="comparison" hidden>
+    <hr>
+    <p class="kicker">Effect of combining the measurements</p>
+    <div class="mrow"><span>Oxidation difference only</span><strong id="v0"></strong></div>
+    <div class="track" aria-hidden="true"><div class="meter" id="m0"></div></div>
+    <div class="mrow"><span>Counter reading only</span><strong id="v1"></strong></div>
+    <div class="track" aria-hidden="true"><div class="meter" id="m1"></div></div>
+    <div class="mrow"><span>Both readings together</span><strong id="v2"></strong></div>
+    <div class="track" aria-hidden="true"><div class="meter primary" id="m2"></div></div>
+    <div class="scale"><span>0</span><b>100 mAh</b><span>150</span></div>
+    <p id="capnote"></p>
+  </div>
+</section>
+</div>
+<details open>
+  <summary>When the calculation applies</summary>
+  <p>Use only for two potassium ferri/ferrocyanide loops starting at 36.1% oxidation within one percentage point. The working loop holds 25 mL and receives Prussian blue. Both nominal concentrations are 0.100 M in 1 M KCl. Each total mediator inventory must be within 1%. Account for all wetted volume and verify the selected oxidation limits.</p>
+  <p>Assume at most 1 mAh of drift before the blank and 2 mAh between runs. The solid at reversal carries no more oxidized charge than at introduction. There is no capacity credit for side reactions, leakage or crossover. For the 55 mL test separately verify at least 0.099 M, flow of at least 20 mL/min, absolute current at most 50 mA and outlets within 5–95%.</p>
+</details>
+<details>
+  <summary>How to read the three bounds</summary>
+  <p>The first check keeps only the largest possible difference between the working and counter fractions. The second checks how much more charge the counter liquid can accept. The third uses both measurements and conservation of charge at once. It cannot exceed either simpler limit.</p>
+  <p>The calculation deliberately allows unlimited accessible solid and ideal charge transfer. “Open” means inventory alone cannot rule the target out. “Conflict” means the readings and stated assumptions cannot hold together. Do not interpret a conflict as zero capacity. Values are rounded for display. No result is a battery operating instruction.</p>
+</details>
+<footer><span>Offline calculation · No readings are stored or transmitted</span><a href="https://github.com/JaredVogler2/Battery_Agent/blob/main/projects/frontiers/flow-inventory/ASSAY.md">Read the derivation and limitations</a></footer>
+</main>
+<script id="model">
+"use strict";
+function bounds(volume, working, counter, ew, ec) {
+  if (![52.5, 55].includes(volume) ||
+      ![working,counter,ew,ec].every(v => Number.isFinite(v) && v >= 0 && v <= 100)) {
+    return {decision:"invalid"};
+  }
+  const lo = volume === 55 ? .066 : .05, hi = 1-lo;
+  const q = 96485.33212*.100/3600, f = .361-.01;
+  const amin = .99*25*q, amax = 1.01*25*q, cmin = .99*volume*q, cmax = 1.01*volume*q;
+  const x0 = (working-ew)/100, x1 = (working+ew)/100;
+  const y0 = (counter-ec)/100, y1 = (counter+ec)/100;
+  const crosses_guard = Math.min(x0,y0)<lo || Math.max(x1,y1)>hi;
+  if (Math.max(x0,y0)>hi || Math.min(x1,y1)<lo) {
+    return {decision:"inconsistent",reason:"guard",crosses_guard};
+  }
+  const X = Math.min(hi,x1), Y = Math.min(hi,y1), floor = Math.max(lo,y0);
+  const w = (f-X)*(X >= f ? amax : amin)-3;
+  const c = Y<f ? Math.min(cmax,w/(Y-f)) : cmax;
+  if (c<cmin-1e-10 || c*(Y-f)<w-1e-10) {
+    return {decision:"inconsistent",reason:"inventory",crosses_guard};
+  }
+  const cap = Math.max(cmin,c);
+  const y = Math.max(floor,f+w/cap);
+  const upper_mAh = Math.max(0,cap*(hi-y));
+  const delta = Math.max(0,X-floor);
+  const ratio = a => (a*delta+3)/(a+cmax);
+  const gradient_only = cmax*Math.min(hi-lo,hi-f+Math.max(ratio(amin),ratio(amax)));
+  return {decision:upper_mAh<100-1e-8 ? "excluded":"open",reason:"charge",crosses_guard,
+    counter_inventory:cap, favorable_counter_pct:100*y,
+    gradient_only,counter_only:cmax*(hi-floor),upper_mAh};
+}
+</script>
+<script>
+"use strict";
+const get = id => document.getElementById(id);
+const show = (id,text) => get(id).textContent = text;
+const keys = ["volume","working","counter","ew","ec"];
+const buttons = [...document.querySelectorAll("[data-preset]")];
+function update() {
+  const [v,x,y,ex,ey] = keys.map(k => get(k).value.trim()==="" ? NaN : Number(get(k).value));
+  const ans = bounds(v,x,y,ex,ey);
+  const {decision,upper_mAh:q} = ans;
+  const ok = Number.isFinite(q);
+  const exactLabel = n => Math.abs(100-n)<1e-8 ? "≈100.00" : Math.abs(100-n)<.005 ? (n<100 ? "<100.00" : ">100.00") : n.toFixed(2);
+  let example = false;
+  for (const button of buttons) {
+    const [a,b,r] = button.dataset.preset.split(",").map(Number);
+    const picked = v===55 && x===a && y===b && ex===r && ey===r;
+    example = example || picked;
+    button.classList.toggle("selected",picked);
+    button.setAttribute("aria-pressed",picked);
+  }
+  show("exampleNote", example ? "Hypothetical inputs for the 55 mL design." : "Choose a case to replace the inputs with example values.");
+  get("panel").dataset.state = decision;
+  show("bound", ok ? exactLabel(q) : "—");
+  get("comparison").hidden = get("unit").hidden = !ok;
+  get("extra").hidden = !ok || !ans.crosses_guard;
+  show("extra", "An assay interval crosses the selected limits. This result uses only the overlap. Verify the actual guard separately.");
+  if (decision==="invalid") {
+    show("status","Check the inputs");
+    show("reason","Enter both readings and both error limits as numbers from 0 to 100.");
+    return;
+  }
+  if (!ok) {
+    show("status","Conflict with the assumptions");
+    show("reason",ans.reason==="guard" ? "At least one assay interval falls entirely outside the selected oxidation range. Check the protocol and the reading."
+      : "Even the most favorable combination cannot reconcile the two samples with the initial charge. Check sample timing, concentration, drift and the solid’s state. No capacity conclusion follows.");
+    return;
+  }
+  const excluded = decision==="excluded";
+  show("status",excluded ? "100 mAh is excluded" : "100 mAh remains open");
+  const separate = Math.min(ans.gradient_only,ans.counter_only);
+  const detail = separate>=100 ? "Each simpler check leaves the target open. Together the readings require a smaller upper limit."
+    : "At least one simpler check also rules out the target.";
+  show("reason",excluded ? detail : "The accounting leaves room for this target. Actual capacity can be lower because of the solid, flow or electrochemical losses.");
+  [ans.gradient_only,ans.counter_only,q].forEach((n,i) => {
+    show("v"+i,exactLabel(n)+" mAh");
+    get("m"+i).style.width = (100*n/150)+"%";
+  });
+  show("capnote","The most favorable compatible case uses a full counter inventory of "+
+    ans.counter_inventory.toFixed(2)+" mAh and "+ans.favorable_counter_pct.toFixed(2)+"% counter oxidation at reversal.");
+}
+get("assays").addEventListener("submit",event => event.preventDefault());
+get("assays").addEventListener("input",update);
+for (const b of buttons) b.addEventListener("click", () => {
+  const [x,y,e] = b.dataset.preset.split(",");
+  [55,x,y,e,e].forEach((n,i) => get(keys[i]).value = n);
+  update();
+});
+update();
+</script>
+</body>
+</html>

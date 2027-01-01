@@ -1,4 +1,4 @@
-"""Replay the twenty studies and patent screens, with each suite in a fresh process."""
+"""Replay F01–F22 and the patent screens, with each suite in a fresh process."""
 import argparse
 import os
 from pathlib import Path
@@ -20,7 +20,8 @@ VALIDATION = {
     'oxygen': ('extension', 'instrument', 'converter', 'bench', 'transition', 'bridge',
                'reconfigure', 'reconfigure/art', 'redox', 'redox/fractions',
                'redox/fractions/control', 'redox/yield', 'redox/tungsten',
-               'redox/tungsten/evidence'),
+               'redox/tungsten/evidence', 'redox/tungsten/test_models.py',
+               'redox/tungsten/review/test_review.py'),
     'adaptive': ('test_sequence.py', 'check', 'rates', 'physical', 'variation',
                  'review', 'cohort', 'cohort/audit', 'cohort/pathcheck',
                  'cohort/deadlines', 'cohort/alkaline',
@@ -43,6 +44,9 @@ def suites():
         yield track, tuple(paths)
     patents = HERE.parents[1]/'research'/'patents'
     yield 'patents', (patents/'test_patents.py', patents/'international'/'test_protocol.py')
+    yield 'electrolyte', (HERE/'cold-electrolyte'/'test_electrolyte.py',)
+    yield 'flow', (HERE/'flow-inventory'/'test_inventory.py',)
+    yield 'advances', (HERE/'advances'/'charts.py', patents/'solutions'/'scan.py')
 
 
 def verify(only=None):
@@ -58,10 +62,11 @@ def verify(only=None):
             continue
         for path in paths:
             print(f'Checking {path.relative_to(HERE.parents[1])}', flush=True)
-            subprocess.run([sys.executable, '-B', str(path), '-v'], cwd=path.parent,
+            flags = ['-v'] if path.name.startswith('test_') else []
+            subprocess.run([sys.executable, '-B', str(path), *flags], cwd=path.parent,
                            check=True, env=dict(os.environ, OPENBLAS_NUM_THREADS='1'))
             count += 1
-    message = 'selected groups' if only else 'twenty battery investigations and both patent screens'
+    message = 'selected groups' if only else 'F01–F22 and the patent screens'
     print(f'Checked {message} in {count} suites.')
 
 

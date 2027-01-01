@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="645" viewBox="0 0 1060 645" role="img" aria-labelledby="title description">
+<title id="title">Conductivity at -20 °C by salt composition</title>
+<desc id="description">62 individual readings. The five original mixtures show two clusters. Their fitted values lie in the gaps. Only one substituted observation is low.</desc>
+<g font-family="Liberation Sans,Arial,sans-serif">
+<rect x="0.000" y="0.000" width="1060.000" height="645.000" fill="#FFFFFF"/>
+<circle cx="31.000" cy="27.000" r="8" fill="#A54716" stroke="white"/>
+<text x="49.000" y="34.000" font-size="20" fill="#A54716" font-weight="700" text-anchor="start">Original</text>
+<rect x="167.000" y="20.000" width="14" height="14" fill="#006F68" stroke="white"/>
+<text x="191.000" y="34.000" font-size="20" fill="#006F68" font-weight="700" text-anchor="start">7% PC</text>
+<path d="M313.000,19.000 l8,8 l-8,8 l-8,-8 z" fill="white" stroke="#122D45" stroke-width="2.5"/>
+<text x="334.000" y="34.000" font-size="20" fill="#122D45" font-weight="400" text-anchor="start">Original fitted curve</text>
+<rect x="590.000" y="17.000" width="28.000" height="20.000" fill="#FCF1E8"/>
+<text x="627.000" y="34.000" font-size="20" fill="#122D45" font-weight="400" text-anchor="start">Below 1.25 mS/cm</text>
+<text x="65.000" y="78.000" font-size="18" fill="#435D70" font-weight="700" text-anchor="middle">LiFSI</text>
+<text x="506.000" y="78.000" font-size="20" fill="#122D45" font-weight="700" text-anchor="middle">Ionic conductivity at -20 °C  (mS/cm)</text>
+<text x="973.000" y="78.000" font-size="18" fill="#435D70" font-weight="700" text-anchor="middle">Low / total</text>
+<rect x="140.000" y="97.000" width="274.605" height="475.000" fill="#FCF1E8"/>
+<line x1="20.000" y1="97.000" x2="1040.000" y2="97.000" stroke="#D7E2E8" stroke-width="1.5"/>
+<line x1="20.000" y1="192.000" x2="1040.000" y2="192.000" stroke="#D7E2E8" stroke-width="1.5"/>
+<line x1="20.000" y1="287.000" x2="1040.000" y2="287.000" stroke="#D7E2E8" stroke-width="1.5"/>
+<line x1="20.000" y1="382.000" x2="1040.000" y2="382.000" stroke="#D7E2E8" stroke-width="1.5"/>
+<line x1="20.000" y1="477.000" x2="1040.000" y2="477.000" stroke="#D7E2E8" stroke-width="1.5"/>
+<line x1="20.000" y1="572.000" x2="1040.000" y2="572.000" stroke="#D7E2E8" stroke-width="1.5"/>
+<line x1="157.163" y1="97.000" x2="157.163" y2="572.000" stroke="#D7E2E8" stroke-width="1.5"/>
+<text x="157.163" y="600.000" font-size="19" fill="#435D70" font-weight="400" text-anchor="middle">0.5</text>
+<line x1="328.791" y1="97.000" x2="328.791" y2="572.000" stroke="#D7E2E8" stroke-width="1.5"/>
+<text x="328.791" y="600.000" font-size="19" fill="#435D70" font-weight="400" text-anchor="middle">1.0</text>
+<line x1="500.419" y1="97.000" x2="500.419" y2="572.000" stroke="#D7E2E8" stroke-width="1.5"/>
+<text x="500.419" y="600.000" font-size="19" fill="#435D70" font-weight="400" text-anchor="middle">1.5</text>
+<line x1="672.047" y1="97.000" x2="672.047" y2="572.000" stroke="#D7E2E8" stroke-width="1.5"/>
+<text x="672.047" y="600.000" font-size="19" fill="#435D70" font-weight="400" text-anchor="middle">2.0</text>
+<line x1="843.674" y1="97.000" x2="843.674" y2="572.000" stroke="#D7E2E8" stroke-width="1.5"/>
+<text x="843.674" y="600.000" font-size="19" fill="#435D70" font-weight="400" text-anchor="middle">2.5</text>
+<line x1="414.605" y1="97.000" x2="414.605" y2="572.000" stroke="#A54716" stroke-width="1.6" stroke-dasharray="5 5"/>
+<text x="414.605" y="600.000" font-size="19" fill="#A54716" font-weight="700" text-anchor="middle">1.25</text>
+<text x="65.000" y="151.500" font-size="24" fill="#122D45" font-weight="700" text-anchor="middle">0%</text>
+<circle cx="256.150" cy="115.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="257.744" cy="123.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="261.728" cy="131.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="277.147" cy="119.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="285.095" cy="127.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="675.872" cy="123.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="690.263" cy="119.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="697.776" cy="127.500" r="4.6" fill="#A54716" stroke="white"/>
+<path d="M372.196,115.500 l8,8 l-8,8 l-8,-8 z" fill="white" stroke="#122D45" stroke-width="2.5"/>
+<text x="970.000" y="130.500" font-size="21" fill="#A54716" font-weight="700" text-anchor="middle">5 / 8</text>
+<rect x="671.952" y="152.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<rect x="673.220" y="160.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<rect x="673.419" y="168.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<rect x="686.510" y="160.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<text x="970.000" y="172.500" font-size="21" fill="#006F68" font-weight="700" text-anchor="middle">0 / 4</text>
+<text x="65.000" y="246.500" font-size="24" fill="#122D45" font-weight="700" text-anchor="middle">10%</text>
+<circle cx="246.345" cy="218.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="263.457" cy="218.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="275.510" cy="206.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="278.798" cy="214.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="282.078" cy="222.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="289.579" cy="230.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="601.653" cy="218.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="720.066" cy="218.500" r="4.6" fill="#A54716" stroke="white"/>
+<path d="M327.652,210.500 l8,8 l-8,8 l-8,-8 z" fill="white" stroke="#122D45" stroke-width="2.5"/>
+<text x="970.000" y="225.500" font-size="21" fill="#A54716" font-weight="700" text-anchor="middle">6 / 8</text>
+<rect x="177.915" y="255.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<rect x="656.236" y="239.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<rect x="659.603" y="247.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<rect x="663.169" y="255.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<rect x="671.127" y="263.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<rect x="677.350" y="271.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<text x="970.000" y="267.500" font-size="21" fill="#006F68" font-weight="700" text-anchor="middle">1 / 6</text>
+<text x="65.000" y="341.500" font-size="24" fill="#122D45" font-weight="700" text-anchor="middle">50%</text>
+<circle cx="219.108" cy="313.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="230.899" cy="313.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="289.687" cy="313.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="744.565" cy="313.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="767.151" cy="309.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="772.863" cy="317.500" r="4.6" fill="#A54716" stroke="white"/>
+<path d="M431.115,305.500 l8,8 l-8,8 l-8,-8 z" fill="white" stroke="#122D45" stroke-width="2.5"/>
+<text x="970.000" y="320.500" font-size="21" fill="#A54716" font-weight="700" text-anchor="middle">3 / 6</text>
+<rect x="677.459" y="330.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<rect x="684.580" y="338.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<rect x="684.667" y="346.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<rect x="686.115" y="354.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<rect x="689.482" y="362.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<rect x="696.465" y="370.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<text x="970.000" y="362.500" font-size="21" fill="#006F68" font-weight="700" text-anchor="middle">0 / 6</text>
+<text x="65.000" y="436.500" font-size="24" fill="#122D45" font-weight="700" text-anchor="middle">90%</text>
+<circle cx="230.657" cy="408.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="275.266" cy="408.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="321.147" cy="408.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="330.822" cy="408.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="797.998" cy="408.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="822.679" cy="408.500" r="4.6" fill="#A54716" stroke="white"/>
+<path d="M457.362,400.500 l8,8 l-8,8 l-8,-8 z" fill="white" stroke="#122D45" stroke-width="2.5"/>
+<text x="970.000" y="415.500" font-size="21" fill="#A54716" font-weight="700" text-anchor="middle">4 / 6</text>
+<rect x="808.438" y="445.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<rect x="819.528" y="437.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<rect x="819.741" y="445.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<rect x="821.753" y="453.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<text x="970.000" y="457.500" font-size="21" fill="#006F68" font-weight="700" text-anchor="middle">0 / 4</text>
+<text x="65.000" y="531.500" font-size="24" fill="#122D45" font-weight="700" text-anchor="middle">100%</text>
+<circle cx="292.201" cy="503.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="327.471" cy="499.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="328.452" cy="507.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="778.564" cy="503.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="790.823" cy="503.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="827.870" cy="495.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="834.868" cy="503.500" r="4.6" fill="#A54716" stroke="white"/>
+<circle cx="842.367" cy="511.500" r="4.6" fill="#A54716" stroke="white"/>
+<path d="M569.178,495.500 l8,8 l-8,8 l-8,-8 z" fill="white" stroke="#122D45" stroke-width="2.5"/>
+<text x="970.000" y="510.500" font-size="21" fill="#A54716" font-weight="700" text-anchor="middle">3 / 8</text>
+<rect x="810.647" y="540.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<rect x="821.894" y="524.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<rect x="824.028" y="532.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<rect x="828.596" y="540.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<rect x="830.734" y="548.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<rect x="833.715" y="556.900" width="9.2" height="9.2" fill="#006F68" stroke="white"/>
+<text x="970.000" y="552.500" font-size="21" fill="#006F68" font-weight="700" text-anchor="middle">0 / 6</text>
+<text x="20.000" y="633.000" font-size="17" fill="#435D70" font-weight="400" text-anchor="start">LiFSI is a molar share of the salts. PC is a mass share of the solvents. Each symbol is one reading or fit.</text>
+</g>
+</svg>

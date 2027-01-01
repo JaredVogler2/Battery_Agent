@@ -1,0 +1,13 @@
+archive,subset,traces,recipes,flagged_low,false_alarm,missed,unflagged_high,max_ec_wt
+Y,all,497,78,22,0,0,475,70.086226
+Y,monotone,496,78,21,0,0,475,70.086226
+Y_reported_mmol,all,495,78,22,0,0,473,70.086226
+Y_reported_mmol,monotone,494,78,21,0,0,473,70.086226
+Y_below,all,354,70,16,0,30,308,63.0243235
+Y_below,monotone,354,70,16,0,30,308,63.0243235
+Y_above,all,234,62,192,0,18,24,70.0412342
+Y_above,monotone,227,61,185,0,18,24,70.0412342
+R,all,60,21,0,12,0,48,40.4691862
+R,monotone,41,20,0,3,0,38,40.4691862
+R_all,all,504,109,45,36,30,393,40.4691862
+R_all,monotone,423,107,41,8,26,348,40.4691862

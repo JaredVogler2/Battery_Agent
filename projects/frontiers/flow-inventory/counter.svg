@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="584" viewBox="0 0 1060 584">
+<title>How counter oxidation changes the inventory bounds</title>
+<desc>At 30% initial counter oxidation the blank and matched solid can both attain their separate maxima in the model. A 15 mAh excess in the incoming solid puts the loaded ceiling below 100 mAh there.</desc>
+<rect width="1060" height="584" fill="#ffffff"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="34.00" y="43.00" text-anchor="start" font-size="28" font-weight="700" fill="#1a3554">One counter fill preserves both capacity ceilings</text>
+<text x="34.00" y="77.00" text-anchor="start" font-size="19" font-weight="400" fill="#526782">Inventory model for 25 and 45 mL of 0.100 M mediator with 5–95% liquid limits</text>
+<text x="34.00" y="105.00" text-anchor="start" font-size="16" font-weight="600" fill="#526782">Maximum swing (mAh)</text>
+<text x="71.00" y="479.00" text-anchor="end" font-size="16" font-weight="400" fill="#526782">40</text>
+<path d="M88.00,473.00 L748.00,473.00" stroke="#d7e0e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="71.00" y="392.00" text-anchor="end" font-size="16" font-weight="400" fill="#526782">60</text>
+<path d="M88.00,386.00 L748.00,386.00" stroke="#d7e0e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="71.00" y="305.00" text-anchor="end" font-size="16" font-weight="400" fill="#526782">80</text>
+<path d="M88.00,299.00 L748.00,299.00" stroke="#d7e0e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="71.00" y="218.00" text-anchor="end" font-size="16" font-weight="400" fill="#526782">100</text>
+<path d="M88.00,212.00 L748.00,212.00" stroke="#d7e0e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="71.00" y="131.00" text-anchor="end" font-size="16" font-weight="400" fill="#526782">120</text>
+<path d="M88.00,125.00 L748.00,125.00" stroke="#d7e0e9" stroke-width="1" stroke-dasharray="none"/>
+<path d="M88.00,212.00 L748.00,212.00" stroke="#526782" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="763.00" y="217.00" text-anchor="start" font-size="16" font-weight="400" fill="#526782">100 mAh test target</text>
+<path d="M308.00,125.00 L308.00,473.00" stroke="#97a9bb" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="315.00" y="119.00" text-anchor="start" font-size="16" font-weight="700" fill="#1a3554">30% fill</text>
+<text x="88.00" y="499.00" text-anchor="middle" font-size="16" font-weight="400" fill="#526782">20</text>
+<text x="198.00" y="499.00" text-anchor="middle" font-size="16" font-weight="400" fill="#526782">25</text>
+<text x="308.00" y="499.00" text-anchor="middle" font-size="16" font-weight="700" fill="#1a3554">30</text>
+<text x="418.00" y="499.00" text-anchor="middle" font-size="16" font-weight="400" fill="#526782">35</text>
+<text x="528.00" y="499.00" text-anchor="middle" font-size="16" font-weight="400" fill="#526782">40</text>
+<text x="638.00" y="499.00" text-anchor="middle" font-size="16" font-weight="400" fill="#526782">45</text>
+<text x="748.00" y="499.00" text-anchor="middle" font-size="16" font-weight="400" fill="#526782">50</text>
+<path d="M88.00,174.82 L308.00,174.82" stroke="#006b62" stroke-width="4" stroke-dasharray="none"/>
+<path d="M308.00,174.82 L748.00,279.75" stroke="#006b62" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="88.00" cy="174.82" r="5.5" fill="#006b62"/>
+<circle cx="308.00" cy="174.82" r="5.5" fill="#006b62"/>
+<circle cx="748.00" cy="279.75" r="5.5" fill="#006b62"/>
+<text x="297.00" y="162.82" text-anchor="end" font-size="17" font-weight="700" fill="#006b62">108.5</text>
+<text x="763.00" y="285.75" text-anchor="start" font-size="18" font-weight="700" fill="#006b62">Matched solid</text>
+<path d="M88.00,187.61 L308.00,240.07" stroke="#ae4812" stroke-width="4" stroke-dasharray="none"/>
+<path d="M308.00,240.07 L748.00,345.00" stroke="#ae4812" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="88.00" cy="187.61" r="5.5" fill="#ae4812"/>
+<circle cx="308.00" cy="240.07" r="5.5" fill="#ae4812"/>
+<circle cx="748.00" cy="345.00" r="5.5" fill="#ae4812"/>
+<text x="297.00" y="263.07" text-anchor="end" font-size="17" font-weight="700" fill="#ae4812">93.5</text>
+<text x="763.00" y="351.00" text-anchor="start" font-size="18" font-weight="700" fill="#ae4812">15 mAh solid excess</text>
+<path d="M88.00,437.14 L308.00,384.68" stroke="#1a3554" stroke-width="4" stroke-dasharray="none"/>
+<path d="M308.00,384.68 L748.00,384.68" stroke="#1a3554" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="88.00" cy="437.14" r="5.5" fill="#1a3554"/>
+<circle cx="308.00" cy="384.68" r="5.5" fill="#1a3554"/>
+<circle cx="748.00" cy="384.68" r="5.5" fill="#1a3554"/>
+<text x="297.00" y="372.68" text-anchor="end" font-size="17" font-weight="700" fill="#1a3554">60.3</text>
+<text x="763.00" y="390.68" text-anchor="start" font-size="18" font-weight="700" fill="#1a3554">Liquid only</text>
+<text x="418.00" y="534.00" text-anchor="middle" font-size="19" font-weight="600" fill="#1a3554">Starting ferricyanide in the counter tank (%)</text>
+<text x="34.00" y="570.00" text-anchor="start" font-size="16" font-weight="400" fill="#526782">Both solid scenarios start with 80 mAh of oxidized charge above the solid floor.</text>
+</g>
+</svg>

@@ -1,4 +1,8 @@
-# Five open questions about future batteries
+# Battery research frontiers
+
+**[F21 and F22 · 1 January 2027](advances/)** · [Illustrated brief](advances/brief.pdf) · [Conductivity splits in cold lithium electrolytes](cold-electrolyte/) · [Charging a smaller flow-cell counter loop](flow-inventory/) · [Prior art](../../research/patents/solutions/)
+
+## Five open questions about future batteries
 
 28 December 2026 · [Claim register](../../research/claims.csv) · [Publication assessment](../../research/publication-review.md) · [Prior work](../../research/prior-work.md)
 
